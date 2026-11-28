@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-11-28T20:27:46.854Z",
+  "updatedAt": "2026-11-28T20:43:07.197Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T20:27:46.854Z",
+    "at": "2026-11-28T20:43:07.197Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/3: write",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:70fb207b",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-11-28T20:43:04.377Z",
+      "index": 2,
+      "verb": "write",
+      "targetId": "Waiting for a visitor",
+      "until": "2026-11-28T21:03:07.197Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T19:52:56.391Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1314,
+    "ticks": 1331,
     "decideCalls": 7,
     "callsByKind": {
       "morning": 1,
@@ -49,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 19,
+      "stepDone": 20,
       "sparked": 1,
       "reflected": 1,
       "replan": 4
@@ -74,7 +77,8 @@
       "wander https://en.wikipedia.org/wiki/Indiana-class_battleship": 1,
       "tinker Drake Flow Chart Still": 1,
       "write Program flow": 1,
-      "wander https://en.wikipedia.org/wiki/Henry_Hintermeister": 1
+      "wander https://en.wikipedia.org/wiki/Henry_Hintermeister": 1,
+      "write Waiting for a visitor": 1
     },
     "longestGapMinutes": 1
   },
@@ -92,14 +96,14 @@
     }
   },
   "allowance": {
-    "points": 1034,
+    "points": 1024,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 292
+    "minutes": 307
   },
   "needsCritical": {},
   "spend": {
