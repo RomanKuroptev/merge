@@ -1,35 +1,36 @@
 {
-  "updatedAt": "2026-11-28T20:07:28.534Z",
+  "updatedAt": "2026-11-28T20:13:04.377Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T20:07:28.534Z",
+    "at": "2026-11-28T20:13:04.377Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: rest, wandered from https://en.wikipedia.org/wiki/Henry_Hintermeister",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:70fb207b",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Henry_Hintermeister",
-      "until": "2026-11-28T20:12:56.391Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-11-28T20:43:04.377Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T19:52:56.391Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1293,
+    "ticks": 1299,
     "decideCalls": 7,
     "callsByKind": {
       "morning": 1,
       "thought": 21,
-      "read": 11,
+      "read": 13,
       "decide": 6,
       "sketch": 4,
       "reflection": 2,
@@ -40,7 +41,7 @@
     "spendByKind": {
       "morning": 0.00221295,
       "thought": 0.012012475000000002,
-      "read": 0.00751066,
+      "read": 0.00858841,
       "decide": 0.0105436,
       "sketch": 0.146892,
       "reflection": 0.05461,
@@ -50,7 +51,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "sparked": 1,
       "reflected": 1,
       "replan": 4
@@ -62,7 +63,7 @@
     "stepsStarted": {
       "wander https://github.com/engmung/Patternflow": 1,
       "tinker Flow Map Still: boxes and arrows, one cat sitting at the on…": 1,
-      "rest": 5,
+      "rest": 6,
       "wander https://github.com/StopBanning/toaster": 1,
       "tend home": 1,
       "write program flow": 1,
@@ -81,7 +82,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 11,
+      "used": 13,
       "max": 40
     }
   },
@@ -89,7 +90,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.418
+      "share": 0.407
     }
   },
   "allowance": {
@@ -100,11 +101,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 271
+    "minutes": 277
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.55170264,
+    "monthUsd": 4.55278039,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -128,14 +129,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 36,
-      "strangers": 36,
+      "trips": 37,
+      "strangers": 37,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.418,
+      "share": 0.407,
       "wouldFire": false
     },
     "draws": {
@@ -151,6 +152,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 5 times today"
+    "started \"rest\" 6 times today"
   ]
 }
