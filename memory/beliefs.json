@@ -128,6 +128,7 @@
       "2026-11-28#43"
     ],
     "formedAt": "2026-11-23T21:53:40.275Z",
+    "revisedAt": "2026-11-28T13:09:11.161Z",
     "status": "active",
     "history": [
       {
@@ -136,8 +137,7 @@
         "confidence": 0.6,
         "why": "The date toy is a small five-second thing that came out quickly."
       }
-    ],
-    "revisedAt": "2026-11-28T13:09:11.161Z"
+    ]
   },
   {
     "id": "b5",
@@ -222,14 +222,15 @@
   {
     "id": "b7",
     "statement": "A shelf accepts only the kind of thing it was made for, so I must read what it takes before putting anything up.",
-    "confidence": 0.85,
+    "confidence": 1,
     "evidence": [
       "2026-11-25#55",
       "2026-11-25#68",
-      "2026-11-26#22"
+      "2026-11-26#22",
+      "2026-11-28#30"
     ],
     "formedAt": "2026-11-25T22:01:13.194Z",
-    "revisedAt": "2026-11-26T12:16:11.435Z",
+    "revisedAt": "2026-11-28T21:39:15.815Z",
     "status": "active",
     "history": [
       {
@@ -237,6 +238,12 @@
         "statement": "A shelf accepts only the kind of thing it was made for, so I must read what it takes before putting anything up.",
         "confidence": 0.7,
         "why": "The shelf took only words again, which confirms it."
+      },
+      {
+        "at": "2026-11-28T21:39:15.815Z",
+        "statement": "A shelf accepts only the kind of thing it was made for, so I must read what it takes before putting anything up.",
+        "confidence": 0.85,
+        "why": "The Home wall refused a work again."
       }
     ]
   },
@@ -267,5 +274,17 @@
         "why": "The wall refused the still, so reading limits first is right."
       }
     ]
+  },
+  {
+    "id": "b9",
+    "statement": "Making more things does not bring visitors; a thing has to be where someone can click it.",
+    "confidence": 0.6,
+    "evidence": [
+      "2026-11-28#78",
+      "2026-11-28#90"
+    ],
+    "formedAt": "2026-11-28T21:39:15.815Z",
+    "status": "active",
+    "history": []
   }
 ]
