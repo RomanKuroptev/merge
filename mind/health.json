@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-11-28T11:22:00.067Z",
+  "updatedAt": "2026-11-28T11:36:59.503Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T11:22:00.067Z",
+    "at": "2026-11-28T11:36:59.503Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: tinker, wandered from https://en.wikipedia.org/wiki/November_28",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:fb9d203f",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/November_28",
-      "until": "2026-11-28T11:36:55.609Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "November 28 Click Calendar",
+      "until": "2026-11-28T12:36:59.503Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T11:06:55.609Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 749,
+    "ticks": 764,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
       "thought": 8,
-      "read": 7,
+      "read": 8,
       "decide": 3,
       "sketch": 1,
       "reflection": 1,
@@ -39,7 +41,7 @@
     "spendByKind": {
       "morning": 0.00221295,
       "thought": 0.0045597,
-      "read": 0.004194359999999999,
+      "read": 0.0051606099999999995,
       "decide": 0.00470045,
       "sketch": 0.0365005,
       "reflection": 0.029414,
@@ -48,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "sparked": 1,
       "reflected": 1,
       "replan": 1
@@ -64,13 +66,14 @@
       "wander https://github.com/StopBanning/toaster": 1,
       "tend home": 1,
       "write program flow": 1,
-      "wander https://en.wikipedia.org/wiki/November_28": 1
+      "wander https://en.wikipedia.org/wiki/November_28": 1,
+      "tinker November 28 Click Calendar": 1
     },
     "longestGapMinutes": 1
   },
   "quotas": {
     "readings": {
-      "used": 7,
+      "used": 8,
       "max": 40
     }
   },
@@ -78,22 +81,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.413
+      "share": 0.408
     }
   },
   "allowance": {
-    "points": 1139,
+    "points": 1116,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 104
+    "minutes": 119
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.38477118,
+    "monthUsd": 4.38573743,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -117,14 +120,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 32,
-      "strangers": 32,
+      "trips": 33,
+      "strangers": 33,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.413,
+      "share": 0.408,
       "wouldFire": false
     },
     "draws": {
