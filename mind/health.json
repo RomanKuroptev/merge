@@ -1,35 +1,39 @@
 {
-  "updatedAt": "2026-11-28T19:38:06.830Z",
+  "updatedAt": "2026-11-28T19:52:56.391Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T19:38:06.830Z",
+    "at": "2026-11-28T19:52:56.391Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/3: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-11-28:bff4bd27",
-    "stepsLeft": 0,
+    "planId": "2026-11-28:70fb207b",
+    "stepsLeft": 2,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-11-28T19:52:48.131Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Henry_Hintermeister",
+      "until": "2026-11-28T20:12:56.391Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-11-28T16:57:32.139Z",
+    "lastReplanAt": "2026-11-28T19:52:56.391Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1262,
-    "decideCalls": 6,
+    "ticks": 1277,
+    "decideCalls": 7,
     "callsByKind": {
       "morning": 1,
       "thought": 20,
       "read": 11,
-      "decide": 5,
+      "decide": 6,
       "sketch": 4,
       "reflection": 2,
       "tend": 1,
@@ -40,7 +44,7 @@
       "morning": 0.00221295,
       "thought": 0.011443700000000001,
       "read": 0.00751066,
-      "decide": 0.00856935,
+      "decide": 0.0105436,
       "sketch": 0.146892,
       "reflection": 0.05461,
       "tend": 0.0013684749999999999,
@@ -49,10 +53,10 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
+      "stepDone": 18,
       "sparked": 1,
       "reflected": 1,
-      "replan": 3
+      "replan": 4
     },
     "failures": 0,
     "rejections": 0,
@@ -73,7 +77,8 @@
       "write November 28 Click Calendar": 1,
       "wander https://en.wikipedia.org/wiki/Indiana-class_battleship": 1,
       "tinker Drake Flow Chart Still": 1,
-      "write Program flow": 1
+      "write Program flow": 1,
+      "wander https://en.wikipedia.org/wiki/Henry_Hintermeister": 1
     },
     "longestGapMinutes": 1
   },
@@ -91,18 +96,18 @@
     }
   },
   "allowance": {
-    "points": 1038,
+    "points": 1034,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 242
+    "minutes": 257
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.54915961,
+    "monthUsd": 4.55113386,
     "capUsd": 15,
     "paceUsd": 14
   },
