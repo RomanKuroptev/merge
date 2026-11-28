@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-11-28T12:21:43.125Z",
+  "updatedAt": "2026-11-28T12:37:02.813Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T12:21:43.125Z",
+    "at": "2026-11-28T12:37:02.813Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: wander, sketched \"November 28 Click Calendar\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:fb9d203f",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "November 28 Click Calendar",
-      "until": "2026-11-28T12:36:59.503Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://github.com/OthmanAdi/casebound",
+      "until": "2026-11-28T13:07:02.813Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T11:06:55.609Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 810,
+    "ticks": 827,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
       "thought": 9,
       "read": 8,
       "decide": 3,
-      "sketch": 1,
+      "sketch": 2,
       "reflection": 1,
       "tend": 1,
       "art": 1
@@ -41,14 +43,14 @@
       "thought": 0.0051563749999999995,
       "read": 0.0051606099999999995,
       "decide": 0.00470045,
-      "sketch": 0.0365005,
+      "sketch": 0.071615,
       "reflection": 0.029414,
       "tend": 0.0013684749999999999,
       "art": 0.00051225
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "sparked": 1,
       "reflected": 1,
       "replan": 1
@@ -65,7 +67,8 @@
       "tend home": 1,
       "write program flow": 1,
       "wander https://en.wikipedia.org/wiki/November_28": 1,
-      "tinker November 28 Click Calendar": 1
+      "tinker November 28 Click Calendar": 1,
+      "wander https://github.com/OthmanAdi/casebound": 1
     },
     "longestGapMinutes": 1
   },
@@ -83,18 +86,18 @@
     }
   },
   "allowance": {
-    "points": 1116,
+    "points": 1112,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 164
+    "minutes": 179
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.3863341,
+    "monthUsd": 4.4214486,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -102,11 +105,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 21,
+      "made": 22,
       "wouldFire": 1,
       "byKind": {
         "meme": 7,
-        "tool": 4,
+        "tool": 5,
         "art": 9,
         "game": 1
       }
@@ -129,8 +132,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 17,
-      "constraintsOffered": 21,
+      "collisionsUsed": 18,
+      "constraintsOffered": 22,
       "constraintsRefused": 0
     },
     "places": {
