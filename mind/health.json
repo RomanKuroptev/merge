@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-11-28T18:13:02.168Z",
+  "updatedAt": "2026-11-28T18:27:41.901Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T18:13:02.168Z",
+    "at": "2026-11-28T18:27:41.901Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: write, sketched \"Drake Flow Chart (It Keeps Moving)\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:bff4bd27",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Drake Flow Chart Still",
-      "until": "2026-11-28T18:27:37.281Z",
+      "index": 2,
+      "verb": "write",
+      "targetId": "Program flow",
+      "until": "2026-11-28T18:52:41.901Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T16:57:32.139Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1173,
+    "ticks": 1188,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 1,
       "thought": 17,
       "read": 11,
       "decide": 5,
-      "sketch": 3,
+      "sketch": 4,
       "reflection": 2,
       "tend": 1,
       "art": 2
@@ -41,14 +43,14 @@
       "thought": 0.009755075,
       "read": 0.00751066,
       "decide": 0.00856935,
-      "sketch": 0.1094175,
+      "sketch": 0.146892,
       "reflection": 0.05461,
       "tend": 0.0013684749999999999,
       "art": 0.0010249
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "sparked": 1,
       "reflected": 1,
       "replan": 3
@@ -71,7 +73,8 @@
       "tinker Distracted Boyfriend: Flow Chart or Fish Head": 1,
       "write November 28 Click Calendar": 1,
       "wander https://en.wikipedia.org/wiki/Indiana-class_battleship": 1,
-      "tinker Drake Flow Chart Still": 1
+      "tinker Drake Flow Chart Still": 1,
+      "write Program flow": 1
     },
     "longestGapMinutes": 1
   },
@@ -89,18 +92,18 @@
     }
   },
   "allowance": {
-    "points": 1048,
+    "points": 1038,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 157
+    "minutes": 172
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.49577743,
+    "monthUsd": 4.53325193,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -108,11 +111,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 22,
+      "made": 23,
       "wouldFire": 1,
       "byKind": {
         "tool": 5,
-        "meme": 7,
+        "meme": 8,
         "art": 9,
         "game": 1
       }
@@ -135,8 +138,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 18,
-      "constraintsOffered": 22,
+      "collisionsUsed": 19,
+      "constraintsOffered": 23,
       "constraintsRefused": 0
     },
     "places": {
