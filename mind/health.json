@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-11-28T17:12:16.648Z",
+  "updatedAt": "2026-11-28T17:27:37.281Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T17:12:16.648Z",
+    "at": "2026-11-28T17:27:37.281Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: tinker, wandered from https://en.wikipedia.org/wiki/Indiana-class_battleship",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:bff4bd27",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Indiana-class_battleship",
-      "until": "2026-11-28T17:27:32.139Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Drake Flow Chart Still",
+      "until": "2026-11-28T18:27:37.281Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T16:57:32.139Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1110,
+    "ticks": 1126,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 1,
       "thought": 16,
-      "read": 10,
+      "read": 11,
       "decide": 5,
       "sketch": 3,
       "reflection": 2,
@@ -39,7 +41,7 @@
     "spendByKind": {
       "morning": 0.00221295,
       "thought": 0.009182300000000001,
-      "read": 0.0066750099999999995,
+      "read": 0.00751066,
       "decide": 0.00856935,
       "sketch": 0.1094175,
       "reflection": 0.05461,
@@ -48,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "sparked": 1,
       "reflected": 1,
       "replan": 3
@@ -70,13 +72,14 @@
       "wander https://github.com/fo9c/event-horizon": 1,
       "tinker Distracted Boyfriend: Flow Chart or Fish Head": 1,
       "write November 28 Click Calendar": 1,
-      "wander https://en.wikipedia.org/wiki/Indiana-class_battleship": 1
+      "wander https://en.wikipedia.org/wiki/Indiana-class_battleship": 1,
+      "tinker Drake Flow Chart Still": 1
     },
     "longestGapMinutes": 1
   },
   "quotas": {
     "readings": {
-      "used": 10,
+      "used": 11,
       "max": 40
     }
   },
@@ -84,22 +87,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.423
+      "share": 0.418
     }
   },
   "allowance": {
-    "points": 1071,
+    "points": 1048,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 96
+    "minutes": 111
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.494369,
+    "monthUsd": 4.49520465,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -123,14 +126,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 35,
-      "strangers": 35,
+      "trips": 36,
+      "strangers": 36,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.423,
+      "share": 0.418,
       "wouldFire": false
     },
     "draws": {
