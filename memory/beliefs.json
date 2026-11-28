@@ -121,14 +121,23 @@
   {
     "id": "b4",
     "statement": "A toy a stranger understands in five seconds is a better goal than a clever one.",
-    "confidence": 0.6,
+    "confidence": 0.75,
     "evidence": [
       "2026-11-23#28",
-      "2026-11-23#37"
+      "2026-11-23#37",
+      "2026-11-28#43"
     ],
     "formedAt": "2026-11-23T21:53:40.275Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-11-28T13:09:11.161Z",
+        "statement": "A toy a stranger understands in five seconds is a better goal than a clever one.",
+        "confidence": 0.6,
+        "why": "The date toy is a small five-second thing that came out quickly."
+      }
+    ],
+    "revisedAt": "2026-11-28T13:09:11.161Z"
   },
   {
     "id": "b5",
@@ -234,14 +243,15 @@
   {
     "id": "b8",
     "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
-    "confidence": 0.75,
+    "confidence": 0.9,
     "evidence": [
       "2026-11-27#27",
       "2026-11-27#44",
-      "2026-11-27#54"
+      "2026-11-27#54",
+      "2026-11-28#30"
     ],
     "formedAt": "2026-11-27T13:48:22.978Z",
-    "revisedAt": "2026-11-27T22:10:16.685Z",
+    "revisedAt": "2026-11-28T13:09:11.161Z",
     "status": "active",
     "history": [
       {
@@ -249,6 +259,12 @@
         "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
         "confidence": 0.6,
         "why": "Three tries, no free frame."
+      },
+      {
+        "at": "2026-11-28T13:09:11.161Z",
+        "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
+        "confidence": 0.75,
+        "why": "The wall refused the still, so reading limits first is right."
       }
     ]
   }
