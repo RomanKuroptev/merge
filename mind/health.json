@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-11-28T14:22:05.427Z",
+  "updatedAt": "2026-11-28T14:37:15.398Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T14:22:05.427Z",
+    "at": "2026-11-28T14:37:15.398Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: tinker, wandered from https://github.com/fo9c/event-horizon",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:8a4f7b98",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/fo9c/event-horizon",
-      "until": "2026-11-28T14:37:14.921Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Distracted Boyfriend: Flow Chart or Fish Head",
+      "until": "2026-11-28T15:37:15.398Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T14:07:14.921Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 934,
+    "ticks": 950,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
       "thought": 12,
-      "read": 9,
+      "read": 10,
       "decide": 4,
       "sketch": 2,
       "reflection": 2,
@@ -39,7 +41,7 @@
     "spendByKind": {
       "morning": 0.00221295,
       "thought": 0.0068705,
-      "read": 0.0059625599999999996,
+      "read": 0.0066750099999999995,
       "decide": 0.0064762,
       "sketch": 0.071615,
       "reflection": 0.05461,
@@ -48,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
+      "stepDone": 11,
       "sparked": 1,
       "reflected": 1,
       "replan": 2
@@ -67,13 +69,14 @@
       "wander https://en.wikipedia.org/wiki/November_28": 1,
       "tinker November 28 Click Calendar": 1,
       "wander https://github.com/OthmanAdi/casebound": 1,
-      "wander https://github.com/fo9c/event-horizon": 1
+      "wander https://github.com/fo9c/event-horizon": 1,
+      "tinker Distracted Boyfriend: Flow Chart or Fish Head": 1
     },
     "longestGapMinutes": 1
   },
   "quotas": {
     "readings": {
-      "used": 9,
+      "used": 10,
       "max": 40
     }
   },
@@ -81,22 +84,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.416
+      "share": 0.423
     }
   },
   "allowance": {
-    "points": 1108,
+    "points": 1085,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 284
+    "minutes": 299
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.45093644,
+    "monthUsd": 4.45164889,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -120,14 +123,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 34,
-      "strangers": 34,
+      "trips": 35,
+      "strangers": 35,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.416,
+      "share": 0.423,
       "wouldFire": false
     },
     "draws": {
