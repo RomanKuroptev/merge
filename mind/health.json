@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-11-28T15:22:41.345Z",
+  "updatedAt": "2026-11-28T15:37:20.342Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T15:22:41.345Z",
+    "at": "2026-11-28T15:37:20.342Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: write, sketched \"Distracted Cat: Flow or Fish Head\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:8a4f7b98",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Distracted Boyfriend: Flow Chart or Fish Head",
-      "until": "2026-11-28T15:37:15.398Z",
+      "index": 2,
+      "verb": "write",
+      "targetId": "November 28 Click Calendar",
+      "until": "2026-11-28T15:57:20.342Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T14:07:14.921Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 996,
+    "ticks": 1012,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
       "thought": 13,
       "read": 10,
       "decide": 4,
-      "sketch": 2,
+      "sketch": 3,
       "reflection": 2,
       "tend": 1,
       "art": 1
@@ -41,14 +43,14 @@
       "thought": 0.007468075,
       "read": 0.0066750099999999995,
       "decide": 0.0064762,
-      "sketch": 0.071615,
+      "sketch": 0.1094175,
       "reflection": 0.05461,
       "tend": 0.0013684749999999999,
       "art": 0.00051225
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 12,
       "sparked": 1,
       "reflected": 1,
       "replan": 2
@@ -68,7 +70,8 @@
       "tinker November 28 Click Calendar": 1,
       "wander https://github.com/OthmanAdi/casebound": 1,
       "wander https://github.com/fo9c/event-horizon": 1,
-      "tinker Distracted Boyfriend: Flow Chart or Fish Head": 1
+      "tinker Distracted Boyfriend: Flow Chart or Fish Head": 1,
+      "write November 28 Click Calendar": 1
     },
     "longestGapMinutes": 1
   },
@@ -86,18 +89,18 @@
     }
   },
   "allowance": {
-    "points": 1085,
+    "points": 1075,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 344
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.45224647,
+    "monthUsd": 4.49004897,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -105,10 +108,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 22,
+      "made": 23,
       "wouldFire": 1,
       "byKind": {
-        "meme": 7,
+        "meme": 8,
         "tool": 5,
         "art": 9,
         "game": 1
@@ -132,8 +135,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 18,
-      "constraintsOffered": 22,
+      "collisionsUsed": 19,
+      "constraintsOffered": 23,
       "constraintsRefused": 0
     },
     "places": {
