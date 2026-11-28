@@ -1,35 +1,36 @@
 {
-  "updatedAt": "2026-11-28T12:52:02.891Z",
+  "updatedAt": "2026-11-28T13:07:11.686Z",
   "engine": "v0.19.4",
   "date": "2026-11-28",
   "lastTick": {
-    "at": "2026-11-28T12:52:02.891Z",
+    "at": "2026-11-28T13:07:11.686Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, wandered from https://github.com/OthmanAdi/casebound",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-28:fb9d203f",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://github.com/OthmanAdi/casebound",
-      "until": "2026-11-28T13:07:02.813Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-11-28T14:07:11.686Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-28T11:06:55.609Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 842,
+    "ticks": 857,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
       "thought": 10,
-      "read": 8,
+      "read": 9,
       "decide": 3,
       "sketch": 2,
       "reflection": 1,
@@ -39,7 +40,7 @@
     "spendByKind": {
       "morning": 0.00221295,
       "thought": 0.00572975,
-      "read": 0.0051606099999999995,
+      "read": 0.0059625599999999996,
       "decide": 0.00470045,
       "sketch": 0.071615,
       "reflection": 0.029414,
@@ -48,7 +49,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
+      "stepDone": 9,
       "sparked": 1,
       "reflected": 1,
       "replan": 1
@@ -60,7 +61,7 @@
     "stepsStarted": {
       "wander https://github.com/engmung/Patternflow": 1,
       "tinker Flow Map Still: boxes and arrows, one cat sitting at the on…": 1,
-      "rest": 2,
+      "rest": 3,
       "wander https://github.com/StopBanning/toaster": 1,
       "tend home": 1,
       "write program flow": 1,
@@ -72,7 +73,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 8,
+      "used": 9,
       "max": 40
     }
   },
@@ -80,7 +81,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.408
+      "share": 0.416
     }
   },
   "allowance": {
@@ -91,11 +92,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 194
+    "minutes": 209
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.42202198,
+    "monthUsd": 4.42282393,
     "capUsd": 15,
     "paceUsd": 14
   },
@@ -119,14 +120,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 33,
-      "strangers": 33,
+      "trips": 34,
+      "strangers": 34,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.408,
+      "share": 0.416,
       "wouldFire": false
     },
     "draws": {
@@ -141,5 +142,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "started \"rest\" 3 times today"
+  ]
 }
