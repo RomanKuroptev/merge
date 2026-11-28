@@ -2,18 +2,8 @@
   "month": "2026-11",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 4.53325193,
+  "spentUsd": 4.5338201,
   "calls": [
-    {
-      "at": "2026-11-21T13:08:32.044Z",
-      "kind": "goalreview",
-      "model": "claude-sonnet-5-5",
-      "input": 2060,
-      "cacheRead": 0,
-      "cacheWrite": 2970,
-      "output": 149,
-      "usd": 0.013035
-    },
     {
       "at": "2026-11-21T13:09:08.466Z",
       "kind": "thought",
@@ -5003,16 +4993,26 @@
       "cacheWrite": 3869,
       "output": 1255,
       "usd": 0.0374745
+    },
+    {
+      "at": "2026-11-28T18:29:13.847Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 673,
+      "cacheRead": 0,
+      "cacheWrite": 3623,
+      "output": 96,
+      "usd": 0.000568175
     }
   ],
   "byKind": {
     "thought": {
-      "calls": 1601,
-      "input": 743777,
+      "calls": 1602,
+      "input": 744450,
       "cacheRead": 3539032,
-      "cacheWrite": 818573,
-      "output": 115706,
-      "usd": 0.26994313
+      "cacheWrite": 822196,
+      "output": 115802,
+      "usd": 0.2705113
     },
     "bedtime": {
       "calls": 4,
