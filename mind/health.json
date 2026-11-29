@@ -1,48 +1,51 @@
 {
-  "updatedAt": "2026-11-29T09:51:34.899Z",
+  "updatedAt": "2026-11-29T10:04:34.803Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T09:51:34.899Z",
+    "at": "2026-11-29T10:04:34.803Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 5/8: rest, wrote \"Notes on Five Second Toys\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-29:20245447",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
-      "verb": "write",
-      "targetId": "Five Second Toys",
-      "until": "2026-11-29T10:04:29.599Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-11-29T11:34:34.803Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-29T06:34:04.364Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 655,
+    "ticks": 669,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 2,
       "thought": 4,
       "read": 2,
       "sketch": 1,
-      "reflection": 1
+      "reflection": 1,
+      "art": 1
     },
     "spendByKind": {
       "morning": 0.00407535,
       "thought": 0.0022526,
       "read": 0.00054655,
       "sketch": 0.0312645,
-      "reflection": 0.029166
+      "reflection": 0.029166,
+      "art": 0.0005113
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3
+      "stepDone": 4
     },
     "failures": 0,
     "rejections": 0,
@@ -50,7 +53,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36749": 1,
-      "rest": 1,
+      "rest": 2,
       "tinker Dot Pulse Dweet": 1,
       "write Five Second Toys": 1
     },
@@ -76,12 +79,12 @@
     "dailySetOn": "2026-11-22"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 196
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.64116794,
+    "monthUsd": 4.64167924,
     "capUsd": 15,
     "paceUsd": 14.5
   },
@@ -89,18 +92,18 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 24,
+      "made": 23,
       "wouldFire": 1,
       "byKind": {
-        "tool": 5,
         "meme": 8,
         "art": 10,
+        "tool": 4,
         "game": 1
       }
     },
     "texts": {
-      "texts": 20,
-      "meanMaxSimilarity": 0.012921087388418897,
+      "texts": 21,
+      "meanMaxSimilarity": 0.012826224262714847,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
@@ -116,8 +119,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 20,
-      "constraintsOffered": 24,
+      "collisionsUsed": 19,
+      "constraintsOffered": 23,
       "constraintsRefused": 0
     },
     "places": {
