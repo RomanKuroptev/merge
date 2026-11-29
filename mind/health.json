@@ -1,33 +1,34 @@
 {
-  "updatedAt": "2026-11-29T17:20:22.919Z",
+  "updatedAt": "2026-11-29T17:35:35.694Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T17:20:22.919Z",
+    "at": "2026-11-29T17:35:35.694Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "",
     "think": null,
     "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-29:0ae12c3d",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-11-29T17:21:03.969Z",
+      "index": 4,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/November_29",
+      "until": "2026-11-29T17:51:06.124Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-29T14:15:08.910Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1118,
+    "ticks": 1135,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 2,
-      "thought": 12,
+      "thought": 13,
       "read": 9,
       "sketch": 1,
       "reflection": 1,
@@ -36,7 +37,7 @@
     },
     "spendByKind": {
       "morning": 0.00407535,
-      "thought": 0.006463625,
+      "thought": 0.00702765,
       "read": 0.0048150300000000005,
       "sketch": 0.0312645,
       "reflection": 0.029166,
@@ -45,7 +46,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 12,
       "replan": 1,
       "buildResult": 1
     },
@@ -61,7 +62,8 @@
       "wander https://github.com/L5lua/L5": 1,
       "wander https://en.wikipedia.org/wiki/1927_World_Snooker_Championsh…": 1,
       "wander https://github.com/Arnav8452/atom": 1,
-      "build Dot Pulse Clickable": 1
+      "build Dot Pulse Clickable": 1,
+      "wander https://en.wikipedia.org/wiki/November_29": 1
     },
     "longestGapMinutes": 2
   },
@@ -79,18 +81,18 @@
     }
   },
   "allowance": {
-    "points": 1255,
+    "points": 1251,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 434
+    "minutes": 450
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.67394787,
+    "monthUsd": 4.6745119,
     "capUsd": 15,
     "paceUsd": 14.5
   },
