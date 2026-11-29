@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-11-29T07:49:00.042Z",
+  "updatedAt": "2026-11-29T08:04:20.474Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T07:49:00.042Z",
+    "at": "2026-11-29T08:04:20.474Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/8: tinker",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-29:20245447",
-    "stepsLeft": 6,
+    "stepsLeft": 5,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-11-29T08:04:12.629Z",
+      "index": 2,
+      "verb": "tinker",
+      "targetId": "Dot Pulse Dweet",
+      "until": "2026-11-29T09:34:20.474Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-29T06:34:04.364Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 529,
+    "ticks": 545,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 2,
@@ -37,7 +40,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 1
+      "stepDone": 2
     },
     "failures": 0,
     "rejections": 0,
@@ -45,7 +48,8 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36749": 1,
-      "rest": 1
+      "rest": 1,
+      "tinker Dot Pulse Dweet": 1
     },
     "longestGapMinutes": 2
   },
@@ -63,14 +67,14 @@
     }
   },
   "allowance": {
-    "points": 1320,
+    "points": 1297,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 74
+    "minutes": 89
   },
   "needsCritical": {},
   "spend": {
@@ -92,8 +96,8 @@
       }
     },
     "texts": {
-      "texts": 21,
-      "meanMaxSimilarity": 0.012305797512779902,
+      "texts": 20,
+      "meanMaxSimilarity": 0.012921087388418897,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
