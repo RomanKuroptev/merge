@@ -2,38 +2,8 @@
   "month": "2026-11",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 4.67601703,
+  "spentUsd": 4.67976307,
   "calls": [
-    {
-      "at": "2026-11-21T21:26:51.838Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 390,
-      "cacheRead": 0,
-      "cacheWrite": 3433,
-      "output": 67,
-      "usd": 0.000501625
-    },
-    {
-      "at": "2026-11-21T22:10:12.479Z",
-      "kind": "sleep",
-      "model": "claude-sonnet-5-5",
-      "input": 3763,
-      "cacheRead": 0,
-      "cacheWrite": 3793,
-      "output": 940,
-      "usd": 0.01320425
-    },
-    {
-      "at": "2026-11-22T07:04:19.904Z",
-      "kind": "morning",
-      "model": "claude-haiku-5-5",
-      "input": 4429,
-      "cacheRead": 0,
-      "cacheWrite": 3560,
-      "output": 2934,
-      "usd": 0.0023549
-    },
     {
       "at": "2026-11-22T07:09:23.426Z",
       "kind": "thought",
@@ -5003,16 +4973,46 @@
       "cacheWrite": 3665,
       "output": 110,
       "usd": 0.000582025
+    },
+    {
+      "at": "2026-11-29T18:51:15.209Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 5894,
+      "cacheRead": 0,
+      "cacheWrite": 3792,
+      "output": 1331,
+      "usd": 0.0017289
+    },
+    {
+      "at": "2026-11-29T18:51:15.209Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 5954,
+      "cacheRead": 3792,
+      "cacheWrite": 0,
+      "output": 1695,
+      "usd": 0.0014808199999999999
+    },
+    {
+      "at": "2026-11-29T18:51:41.272Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 482,
+      "cacheRead": 0,
+      "cacheWrite": 3665,
+      "output": 60,
+      "usd": 0.000536325
     }
   ],
   "byKind": {
     "thought": {
-      "calls": 1622,
-      "input": 757869,
+      "calls": 1623,
+      "input": 758351,
       "cacheRead": 3542697,
-      "cacheWrite": 891411,
-      "output": 117719,
-      "usd": 0.28150031
+      "cacheWrite": 895076,
+      "output": 117779,
+      "usd": 0.28203663
     },
     "bedtime": {
       "calls": 4,
@@ -5047,12 +5047,12 @@
       "usd": 0.10711256
     },
     "decide": {
-      "calls": 147,
-      "input": 652621,
-      "cacheRead": 121528,
-      "cacheWrite": 370497,
-      "output": 192318,
-      "usd": 0.20894868
+      "calls": 149,
+      "input": 664469,
+      "cacheRead": 125320,
+      "cacheWrite": 374289,
+      "output": 195344,
+      "usd": 0.2121584
     },
     "art": {
       "calls": 60,
