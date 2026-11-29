@@ -1,50 +1,56 @@
 {
-  "updatedAt": "2026-11-29T14:00:09.904Z",
+  "updatedAt": "2026-11-29T14:15:08.910Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T14:00:09.904Z",
+    "at": "2026-11-29T14:15:08.910Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://en.wikipedia.org/wiki/1927_World_Snooker_Championship, thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-11-29:20245447",
-    "stepsLeft": 0,
+    "planId": "2026-11-29:0ae12c3d",
+    "stepsLeft": 5,
     "current": {
-      "index": 7,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/1927_World_Snooker_Championsh…",
-      "until": "2026-11-29T14:14:59.113Z",
+      "targetId": "https://github.com/Arnav8452/atom",
+      "until": "2026-11-29T14:50:08.910Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-11-29T06:34:04.364Z",
+    "lastReplanAt": "2026-11-29T14:15:08.910Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 910,
-    "decideCalls": 2,
+    "ticks": 926,
+    "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
       "thought": 8,
-      "read": 5,
+      "read": 8,
       "sketch": 1,
       "reflection": 1,
-      "art": 1
+      "art": 1,
+      "decide": 1
     },
     "spendByKind": {
       "morning": 0.00407535,
       "thought": 0.0045782999999999996,
-      "read": 0.0024897900000000004,
+      "read": 0.0038971300000000004,
       "sketch": 0.0312645,
       "reflection": 0.029166,
-      "art": 0.0005113
+      "art": 0.0005113,
+      "decide": 0.0019825999999999997
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7
+      "stepDone": 8,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -56,13 +62,14 @@
       "tinker Dot Pulse Dweet": 1,
       "write Five Second Toys": 1,
       "wander https://github.com/L5lua/L5": 1,
-      "wander https://en.wikipedia.org/wiki/1927_World_Snooker_Championsh…": 1
+      "wander https://en.wikipedia.org/wiki/1927_World_Snooker_Championsh…": 1,
+      "wander https://github.com/Arnav8452/atom": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 5,
+      "used": 8,
       "max": 40
     }
   },
@@ -70,22 +77,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.419
+      "share": 0.404
     }
   },
   "allowance": {
-    "points": 1279,
+    "points": 1275,
     "max": 1500,
     "daily": 300,
     "dailySetOn": "2026-11-22"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 233
+    "minutes": 248
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.64594819,
+    "monthUsd": 4.64933813,
     "capUsd": 15,
     "paceUsd": 14.5
   },
@@ -109,14 +116,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 33,
-      "strangers": 33,
+      "trips": 34,
+      "strangers": 34,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.419,
+      "share": 0.404,
       "wouldFire": false
     },
     "draws": {
