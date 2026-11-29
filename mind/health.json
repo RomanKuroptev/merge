@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T21:26:51.026Z",
+  "updatedAt": "2026-11-29T21:42:09.561Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T21:26:51.026Z",
-    "asleep": false,
+    "at": "2026-11-29T21:42:09.561Z",
+    "asleep": true,
     "summary": "",
     "think": null,
     "triggers": [],
@@ -15,10 +15,10 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-11-29T19:51:20.403Z",
-    "idleMinutes": 16
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 1373,
+    "ticks": 1389,
     "decideCalls": 7,
     "callsByKind": {
       "morning": 2,
@@ -28,7 +28,8 @@
       "reflection": 1,
       "art": 1,
       "decide": 5,
-      "weekly": 1
+      "weekly": 1,
+      "sleep": 1
     },
     "spendByKind": {
       "morning": 0.00407535,
@@ -38,7 +39,8 @@
       "reflection": 0.029166,
       "art": 0.0005113,
       "decide": 0.00848162,
-      "weekly": 0.019177
+      "weekly": 0.019177,
+      "sleep": 0.01717725
     },
     "triggersByKind": {
       "newDay": 1,
@@ -85,11 +87,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 154
+    "minutes": 169
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.70546175,
+    "monthUsd": 4.722639,
     "capUsd": 15,
     "paceUsd": 14.5
   },
@@ -107,8 +109,8 @@
       }
     },
     "texts": {
-      "texts": 17,
-      "meanMaxSimilarity": 0.011205566142697018,
+      "texts": 18,
+      "meanMaxSimilarity": 0.01211560174013339,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
