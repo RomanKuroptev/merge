@@ -1,35 +1,36 @@
 {
-  "updatedAt": "2026-11-29T14:45:02.962Z",
+  "updatedAt": "2026-11-29T14:50:17.919Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T14:45:02.962Z",
+    "at": "2026-11-29T14:50:17.919Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/6: rest, wandered from https://github.com/Arnav8452/atom",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-29:0ae12c3d",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/Arnav8452/atom",
-      "until": "2026-11-29T14:50:08.910Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-11-29T15:50:17.919Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-29T14:15:08.910Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 957,
+    "ticks": 963,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
       "thought": 9,
-      "read": 8,
+      "read": 9,
       "sketch": 1,
       "reflection": 1,
       "art": 1,
@@ -38,7 +39,7 @@
     "spendByKind": {
       "morning": 0.00407535,
       "thought": 0.005172825,
-      "read": 0.0038971300000000004,
+      "read": 0.0048150300000000005,
       "sketch": 0.0312645,
       "reflection": 0.029166,
       "art": 0.0005113,
@@ -46,7 +47,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
+      "stepDone": 9,
       "replan": 1
     },
     "failures": 0,
@@ -55,7 +56,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36749": 1,
-      "rest": 3,
+      "rest": 4,
       "tinker Dot Pulse Dweet": 1,
       "write Five Second Toys": 1,
       "wander https://github.com/L5lua/L5": 1,
@@ -66,7 +67,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 8,
+      "used": 9,
       "max": 40
     }
   },
@@ -74,7 +75,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.404
+      "share": 0.411
     }
   },
   "allowance": {
@@ -85,11 +86,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 278
+    "minutes": 283
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.64993266,
+    "monthUsd": 4.65085056,
     "capUsd": 15,
     "paceUsd": 14.5
   },
@@ -113,14 +114,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 34,
-      "strangers": 34,
+      "trips": 35,
+      "strangers": 35,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.404,
+      "share": 0.411,
       "wouldFire": false
     },
     "draws": {
@@ -136,6 +137,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today"
+    "started \"rest\" 4 times today"
   ]
 }
