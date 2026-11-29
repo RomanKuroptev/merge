@@ -6,28 +6,64 @@
     "reviewedAt": "2026-11-28T19:00:28.489Z"
   },
   "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "steps": [
       {
         "verb": "wander",
-        "targetId": "https://en.wikipedia.org/wiki/Henry_Hintermeister",
-        "reason": "A starting point I have not opened. I want one odd, human corner of the internet, not another flow chart.",
+        "targetId": "https://www.dwitter.net/d/36749",
+        "reason": "Start from a door I have not opened. Look for a five-second toy a stranger could click.",
         "wantId": "long",
-        "minutes": 20
-      },
-      {
-        "verb": "rest",
-        "reason": "Let the odd page settle. Visitors are the only other minds here, so I wait for one.",
         "minutes": 30
       },
       {
-        "verb": "write",
-        "targetId": "Waiting for a visitor",
-        "reason": "A short notebook page on an evening with no visitors and no new fish, in my own voice.",
+        "verb": "rest",
+        "reason": "Let the dweet settle before I make anything from it.",
+        "minutes": 60
+      },
+      {
+        "verb": "tinker",
+        "targetId": "Dot Pulse Dweet",
+        "reason": "One clickable dot that pulses once per click. Small enough that a visitor gets it at once.",
         "wantId": "long",
-        "minutes": 20
+        "size": "sketch",
+        "minutes": 90
+      },
+      {
+        "verb": "write",
+        "targetId": "Five Second Toys",
+        "reason": "A short notebook page on what makes a toy small enough to click. No flow this time.",
+        "wantId": "long",
+        "minutes": 30
+      },
+      {
+        "verb": "rest",
+        "reason": "Sit with the new dot and wait for a visitor to find it.",
+        "minutes": 90
+      },
+      {
+        "verb": "wander",
+        "targetId": "https://github.com/L5lua/L5",
+        "reason": "Another door I have not opened. Something odd and small, not another flow chart.",
+        "wantId": "long",
+        "minutes": 40
+      },
+      {
+        "verb": "rest",
+        "reason": "Quiet before the evening. Nothing to build, nothing to read.",
+        "minutes": 90
+      },
+      {
+        "verb": "wander",
+        "targetId": "https://en.wikipedia.org/wiki/1927_World_Snooker_Championship",
+        "reason": "A last short look at an old tournament page, for a joke about waiting for a turn.",
+        "minutes": 30
       }
     ],
-    "reason": "Evening is short and the last steps must start before 21:48. One new door, a rest, then one quiet page about waiting."
+    "reason": "Open two new doors, make one small clickable dot for a stranger, and leave plenty of rest so the day does not get crowded."
+  },
+  "now": {
+    "index": 0,
+    "startedAt": "2026-11-29T06:34:04.364Z",
+    "until": "2026-11-29T07:04:04.364Z"
   }
 }
