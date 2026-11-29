@@ -1,54 +1,59 @@
 {
-  "updatedAt": "2026-11-29T06:49:13.715Z",
+  "updatedAt": "2026-11-29T07:04:12.629Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T06:49:13.715Z",
+    "at": "2026-11-29T07:04:12.629Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/8: rest, wandered from https://www.dwitter.net/d/36749",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-29:20245447",
-    "stepsLeft": 7,
+    "stepsLeft": 6,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36749",
-      "until": "2026-11-29T07:04:04.364Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-11-29T08:04:12.629Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-29T06:34:04.364Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 467,
+    "ticks": 483,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 2,
-      "thought": 1
+      "thought": 1,
+      "read": 2
     },
     "spendByKind": {
       "morning": 0.00407535,
-      "thought": 0.0005465750000000001
+      "thought": 0.0005465750000000001,
+      "read": 0.00054655
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "stepDone": 1
     },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
-      "wander https://www.dwitter.net/d/36749": 1
+      "wander https://www.dwitter.net/d/36749": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 0,
+      "used": 2,
       "max": 40
     }
   },
@@ -56,7 +61,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.407
+      "share": 0.398
     }
   },
   "allowance": {
@@ -67,11 +72,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 15
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.57848486,
+    "monthUsd": 4.57903141,
     "capUsd": 15,
     "paceUsd": 14.5
   },
@@ -95,14 +100,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 37,
-      "strangers": 37,
+      "trips": 32,
+      "strangers": 32,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.407,
+      "share": 0.398,
       "wouldFire": false
     },
     "draws": {
