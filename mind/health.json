@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-11-29T06:34:04.364Z",
+  "updatedAt": "2026-11-29T06:49:13.715Z",
   "engine": "v0.19.4",
   "date": "2026-11-29",
   "lastTick": {
-    "at": "2026-11-29T06:34:04.364Z",
+    "at": "2026-11-29T06:49:13.715Z",
     "asleep": false,
-    "summary": "morning plan, step 1/8: wander, woke up",
-    "think": "morning",
-    "triggers": [
-      "newDay"
-    ],
+    "summary": "sync",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,13 +24,15 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 452,
+    "ticks": 467,
     "decideCalls": 2,
     "callsByKind": {
-      "morning": 2
+      "morning": 2,
+      "thought": 1
     },
     "spendByKind": {
-      "morning": 0.00407535
+      "morning": 0.00407535,
+      "thought": 0.0005465750000000001
     },
     "triggersByKind": {
       "newDay": 1
@@ -44,7 +44,7 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36749": 1
     },
-    "longestGapMinutes": 0
+    "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
@@ -67,11 +67,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 0
+    "minutes": 15
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.57793828,
+    "monthUsd": 4.57848486,
     "capUsd": 15,
     "paceUsd": 14.5
   },
