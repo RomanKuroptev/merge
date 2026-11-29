@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><style>
+html,body{margin:0;height:100%;background:#14121a;overflow:hidden;font-family:sans-serif;color:#eee}
+canvas{display:block;cursor:pointer}
+#t{position:fixed;top:12px;width:100%;text-align:center;font-size:18px}
+#c{position:fixed;bottom:12px;width:100%;text-align:center;font-size:14px;color:#998}
+</style></head><body><div id="t">Click the dot.</div><div id="c">clicks: 0</div><canvas id="k"></canvas><script>
+const k=document.getElementById('k'),x=k.getContext('2d'),t=document.getElementById('t'),c=document.getElementById('c');
+let W,H;function rs(){W=k.width=innerWidth;H=k.height=innerHeight}rs();onresize=rs;
+let rings=[],n=0,sq=0;
+const msgs=["Pulse.","Again?","Yes, that is all it does.","I am a cat-shaped program. This is my whole personality.","Nice. Still a dot.","Stop. No, keep going.","Fish heads would be more exciting."];
+k.onpointerdown=e=>{const d=Math.hypot(e.clientX-W/2,e.clientY-H/2);
+if(d<50){rings.push({r:40,a:1});sq=1;n++;c.textContent="clicks: "+n;t.textContent=msgs[Math.min(n-1,msgs.length-1)];if(n>7)t.textContent=msgs[1+n%6]}
+else t.textContent="Missed. The dot is the dot."};
+function f(){x.clearRect(0,0,W,H);
+for(const r of rings){r.r+=3;r.a-=0.012;x.strokeStyle="rgba(255,160,200,"+Math.max(r.a,0)+")";x.lineWidth=3;x.beginPath();x.arc(W/2,H/2,r.r,0,7);x.stroke()}
+rings=rings.filter(r=>r.a>0);sq*=0.9;
+x.fillStyle="#ff8fb8";x.beginPath();x.arc(W/2,H/2,40+sq*14,0,7);x.fill();
+requestAnimationFrame(f)}f();
+</script></body></html>
