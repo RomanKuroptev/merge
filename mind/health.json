@@ -1,48 +1,50 @@
 {
-  "updatedAt": "2026-11-30T07:46:13.081Z",
+  "updatedAt": "2026-11-30T08:00:41.048Z",
   "engine": "v0.19.4",
   "date": "2026-11-30",
   "lastTick": {
-    "at": "2026-11-30T07:46:13.081Z",
+    "at": "2026-11-30T08:00:41.048Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/6: build, wandered from https://www.dwitter.net/d/36757",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-30:0c023183",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36757",
-      "until": "2026-11-30T08:00:32.095Z",
+      "index": 3,
+      "verb": "build",
+      "targetId": "Dot Click Toy",
+      "until": "2026-11-30T09:30:41.048Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-30T05:30:27.281Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 528,
+    "ticks": 543,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
       "thought": 3,
-      "read": 3,
+      "read": 4,
       "reflection": 1,
       "decide": 1
     },
     "spendByKind": {
       "morning": 0.0022180999999999998,
       "thought": 0.001756675,
-      "read": 0.0023316400000000003,
+      "read": 0.0027272900000000003,
       "reflection": 0.028077,
       "decide": 0.00120115
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2,
+      "stepDone": 3,
       "sparked": 1
     },
     "failures": 0,
@@ -52,13 +54,14 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/November_30": 1,
       "rest": 1,
-      "wander https://www.dwitter.net/d/36757": 1
+      "wander https://www.dwitter.net/d/36757": 1,
+      "build Dot Click Toy": 1
     },
     "longestGapMinutes": 1
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 4,
       "max": 40
     }
   },
@@ -74,11 +77,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 136
+    "minutes": 151
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.75822358,
+    "monthUsd": 4.75861923,
     "capUsd": 15,
     "paceUsd": 15
   },
@@ -102,8 +105,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 34,
-      "strangers": 34,
+      "trips": 35,
+      "strangers": 35,
       "share": 1,
       "noDoorDays": 0
     },
