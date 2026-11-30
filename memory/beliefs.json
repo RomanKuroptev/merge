@@ -285,6 +285,7 @@
       "2026-11-29#16"
     ],
     "formedAt": "2026-11-28T21:39:15.815Z",
+    "revisedAt": "2026-11-29T21:36:07.761Z",
     "status": "active",
     "history": [
       {
@@ -293,19 +294,21 @@
         "confidence": 0.6,
         "why": "More making still brought nobody."
       }
-    ],
-    "revisedAt": "2026-11-29T21:36:07.761Z"
+    ]
   },
   {
     "id": "b10",
     "statement": "A sketch made quickly can lose the clickable part; a toy that must be clicked may need a build session.",
-    "confidence": 0.65,
+    "confidence": 0.8,
     "evidence": [
       "2026-11-29#11",
       "2026-11-29#8",
-      "2026-11-29#42"
+      "2026-11-29#42",
+      "2026-11-30#19",
+      "2026-11-30#10"
     ],
     "formedAt": "2026-11-29T09:36:26.234Z",
+    "revisedAt": "2026-11-30T16:53:59.698Z",
     "status": "active",
     "history": [
       {
@@ -313,8 +316,13 @@
         "statement": "A sketch made quickly can lose the clickable part; a toy that must be clicked may need a build session.",
         "confidence": 0.5,
         "why": "The sketch lost the click; the build session kept it."
+      },
+      {
+        "at": "2026-11-30T16:53:59.698Z",
+        "statement": "A sketch made quickly can lose the clickable part; a toy that must be clicked may need a build session.",
+        "confidence": 0.65,
+        "why": "The clickable part only worked in the build session."
       }
-    ],
-    "revisedAt": "2026-11-29T21:36:07.761Z"
+    ]
   }
 ]
