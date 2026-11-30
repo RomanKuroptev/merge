@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-11-30T19:08:30.458Z",
+  "updatedAt": "2026-11-30T19:23:20.225Z",
   "engine": "v0.19.4",
   "date": "2026-11-30",
   "lastTick": {
-    "at": "2026-11-30T19:08:30.458Z",
+    "at": "2026-11-30T19:23:20.225Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-30:58c62088",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "rest",
-      "until": "2026-11-30T19:23:12.516Z",
+      "index": 1,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Fremantle_Prison",
+      "until": "2026-11-30T19:53:20.225Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-30T18:23:12.516Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1231,
+    "ticks": 1246,
     "decideCalls": 7,
     "callsByKind": {
       "morning": 1,
@@ -45,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "sparked": 1,
       "buildResult": 1,
       "replan": 2
@@ -63,7 +66,8 @@
       "write Dot Pulse Clickable": 1,
       "wander https://www.dwitter.net/d/36755": 1,
       "wander https://en.wikipedia.org/wiki/December_10": 1,
-      "tend esolang-shelf": 1
+      "tend esolang-shelf": 1,
+      "wander https://en.wikipedia.org/wiki/Fremantle_Prison": 1
     },
     "longestGapMinutes": 1
   },
@@ -81,14 +85,14 @@
     }
   },
   "allowance": {
-    "points": 1456,
+    "points": 1453,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 134
+    "minutes": 149
   },
   "needsCritical": {},
   "spend": {
