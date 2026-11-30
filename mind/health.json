@@ -1,35 +1,36 @@
 {
-  "updatedAt": "2026-11-30T13:07:02.765Z",
+  "updatedAt": "2026-11-30T13:22:55.687Z",
   "engine": "v0.19.4",
   "date": "2026-11-30",
   "lastTick": {
-    "at": "2026-11-30T13:07:02.765Z",
+    "at": "2026-11-30T13:22:55.687Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/6: rest, wandered from https://www.dwitter.net/d/36755",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-11-30:b94b9338",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36755",
-      "until": "2026-11-30T13:22:52.041Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-11-30T14:52:55.687Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-11-30T12:52:52.041Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 859,
+    "ticks": 875,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 1,
       "thought": 10,
-      "read": 5,
+      "read": 8,
       "reflection": 1,
       "decide": 5,
       "art": 1
@@ -37,14 +38,14 @@
     "spendByKind": {
       "morning": 0.0022180999999999998,
       "thought": 0.005295595000000001,
-      "read": 0.0032674400000000004,
+      "read": 0.00394417,
       "reflection": 0.028077,
       "decide": 0.00764403,
       "art": 0.00048835
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "sparked": 1,
       "buildResult": 1,
       "replan": 1
@@ -55,7 +56,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/November_30": 1,
-      "rest": 4,
+      "rest": 5,
       "wander https://www.dwitter.net/d/36757": 1,
       "build Dot Click Toy": 1,
       "wander https://github.com/css-doodle/css-doodle": 1,
@@ -66,7 +67,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 5,
+      "used": 8,
       "max": 40
     }
   },
@@ -82,11 +83,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 184
+    "minutes": 200
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.78711466,
+    "monthUsd": 4.78779139,
     "capUsd": 15,
     "paceUsd": 15
   },
@@ -104,14 +105,14 @@
       }
     },
     "texts": {
-      "texts": 18,
-      "meanMaxSimilarity": 0.012579647476481165,
+      "texts": 17,
+      "meanMaxSimilarity": 0.012944954577945212,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 36,
-      "strangers": 36,
+      "trips": 37,
+      "strangers": 37,
       "share": 1,
       "noDoorDays": 0
     },
@@ -129,6 +130,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 4 times today"
+    "started \"rest\" 5 times today"
   ]
 }
