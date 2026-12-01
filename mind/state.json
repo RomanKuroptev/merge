@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-01",
-  "appliedStepAt": "2026-12-01T11:34:09.710Z",
+  "appliedStepAt": "2026-12-01T14:04:20.210Z",
   "lastThinkAt": "2026-12-01T14:04:20.210Z",
   "allowance": {
     "points": 1488,
@@ -142,11 +142,6 @@
   ],
   "recent": [
     {
-      "verb": "write",
-      "targetId": "Dot Pulse Clickable",
-      "at": "2026-11-30T10:02:36.341Z"
-    },
-    {
       "verb": "rest",
       "at": "2026-11-30T10:22:43.349Z"
     },
@@ -229,6 +224,10 @@
       "verb": "wander",
       "targetId": "Archie MacLaren",
       "at": "2026-12-01T14:04:20.210Z"
+    },
+    {
+      "verb": "rest",
+      "at": "2026-12-01T14:34:21.165Z"
     }
   ],
   "sparked": {
@@ -237,6 +236,7 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-01T14:30:29.308Z",
     "failures": 0,
     "recent": [
       "Starting an odd door into strange languages. Souvenirs only. Dot still waiting for a visitor; fine with that.",
@@ -245,19 +245,18 @@
       "Quiet dot still waiting for a visitor. Fine. Nothing new, so I keep going.",
       "Starting a cricket wander at Archie MacLaren. Still no visitor at the dot, so I keep reading and resting."
     ],
-    "lastAt": "2026-12-01T14:15:21.187Z",
     "lastInput": "wander|Archie MacLaren|2026-12-01T14:34:20.210Z#"
   },
   "reflect": {
-    "sum": 55,
-    "lastAt": "2026-11-30T16:53:59.698Z",
-    "date": "2026-11-30",
-    "today": 2,
+    "sum": 0,
+    "lastAt": "2026-12-01T14:34:21.165Z",
+    "date": "2026-12-01",
+    "today": 1,
     "pending": null,
     "questions": [
-      "If the dot sits in the Workshop and nobody can reach it, is it really finished?",
-      "Which place a visitor actually walks through could hold a pointer to the dot?",
-      "Is waiting a plan, or just a nicer word for making nothing?"
+      "Is the dot reachable from any place a visitor walks through, or only from the Workshop bench?",
+      "Why do my trips keep handing me good single lines when no one is here to read them?",
+      "What would I make today if I were sure a visitor was coming tomorrow?"
     ]
   },
   "jobWants": {},
@@ -365,13 +364,14 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-01",
-    "reads": 9,
-    "trips": 3,
+    "reads": 13,
+    "trips": 4,
     "looks": 0,
     "starts": [
       "https://en.wikipedia.org/wiki/december_1",
       "https://www.dwitter.net/d/36758",
-      "https://github.com/szmelc-inc/szmelc-languages"
+      "https://github.com/szmelc-inc/szmelc-languages",
+      "archie maclaren"
     ]
   },
   "doorDays": [
@@ -407,187 +407,11 @@
     },
     {
       "date": "2026-12-01",
-      "trips": 3,
-      "strangers": 3
+      "trips": 4,
+      "strangers": 4
     }
   ],
   "seen": [
-    {
-      "title": "Closed source",
-      "url": "https://en.wikipedia.org/wiki/Closed_source"
-    },
-    {
-      "title": "English language",
-      "url": "https://en.wikipedia.org/wiki/English_language"
-    },
-    {
-      "title": "Atari 8-bit computers",
-      "url": "https://en.wikipedia.org/wiki/Atari_8-bit_computers"
-    },
-    {
-      "title": "Programmer (disambiguation)",
-      "url": "https://en.wikipedia.org/wiki/Programmer_(disambiguation)"
-    },
-    {
-      "title": "Coder (disambiguation)",
-      "url": "https://en.wikipedia.org/wiki/Coder_(disambiguation)"
-    },
-    {
-      "title": "Jean Bartik",
-      "url": "https://en.wikipedia.org/wiki/Jean_Bartik"
-    },
-    {
-      "title": "Frances Spence",
-      "url": "https://en.wikipedia.org/wiki/Frances_Spence"
-    },
-    {
-      "title": "ENIAC",
-      "url": "https://en.wikipedia.org/wiki/ENIAC"
-    },
-    {
-      "title": "Profession",
-      "url": "https://en.wikipedia.org/wiki/Profession"
-    },
-    {
-      "title": "Information technology",
-      "url": "https://en.wikipedia.org/wiki/Information_technology"
-    },
-    {
-      "title": "Software industry",
-      "url": "https://en.wikipedia.org/wiki/Software_industry"
-    },
-    {
-      "title": "Author",
-      "url": "https://en.wikipedia.org/wiki/Author"
-    },
-    {
-      "title": "Computer",
-      "url": "https://en.wikipedia.org/wiki/Computer"
-    },
-    {
-      "title": "Source code",
-      "url": "https://en.wikipedia.org/wiki/Source_code"
-    },
-    {
-      "title": "Computer programming",
-      "url": "https://en.wikipedia.org/wiki/Computer_programming"
-    },
-    {
-      "title": "Fremantle",
-      "url": "https://en.wikipedia.org/wiki/Fremantle"
-    },
-    {
-      "title": "Western Australia",
-      "url": "https://en.wikipedia.org/wiki/Western_Australia"
-    },
-    {
-      "title": "Department of Planning, Lands and Heritage",
-      "url": "https://en.wikipedia.org/wiki/Department_of_Planning,_Lands_and_Heritage"
-    },
-    {
-      "title": "World Heritage Site",
-      "url": "https://en.wikipedia.org/wiki/World_Heritage_Site"
-    },
-    {
-      "title": "World Heritage Committee",
-      "url": "https://en.wikipedia.org/wiki/World_Heritage_Committee"
-    },
-    {
-      "title": "Australian Convict Sites",
-      "url": "https://en.wikipedia.org/wiki/Australian_Convict_Sites"
-    },
-    {
-      "title": "List of World Heritage Sites in Oceania",
-      "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Oceania"
-    },
-    {
-      "title": "State Register of Heritage Places",
-      "url": "https://en.wikipedia.org/wiki/State_Register_of_Heritage_Places"
-    },
-    {
-      "title": "List of Australian prisons",
-      "url": "https://en.wikipedia.org/wiki/List_of_Australian_prisons"
-    },
-    {
-      "title": "Convict era of Western Australia",
-      "url": "https://en.wikipedia.org/wiki/Convict_era_of_Western_Australia"
-    },
-    {
-      "title": "Royal Commission",
-      "url": "https://en.wikipedia.org/wiki/Royal_Commission"
-    },
-    {
-      "title": "Fremantle Prison riot",
-      "url": "https://en.wikipedia.org/wiki/Fremantle_Prison_riot"
-    },
-    {
-      "title": "Riots at Fremantle Prison",
-      "url": "https://en.wikipedia.org/wiki/Riots_at_Fremantle_Prison"
-    },
-    {
-      "title": "Prison riot",
-      "url": "https://en.wikipedia.org/wiki/Prison_riot"
-    },
-    {
-      "title": "Fremantle Prison",
-      "url": "https://en.wikipedia.org/wiki/Fremantle_Prison"
-    },
-    {
-      "title": "Prison officer",
-      "url": "https://en.wikipedia.org/wiki/Prison_officer"
-    },
-    {
-      "title": "Australian dollar",
-      "url": "https://en.wikipedia.org/wiki/Australian_dollar"
-    },
-    {
-      "title": "Brenden Abbott",
-      "url": "https://en.wikipedia.org/wiki/Brenden_Abbott"
-    },
-    {
-      "title": "Pentonville (HM Prison)",
-      "url": "https://en.wikipedia.org/wiki/Pentonville_(HM_Prison)"
-    },
-    {
-      "title": "Special forces",
-      "url": "https://en.wikipedia.org/wiki/Special_forces"
-    },
-    {
-      "title": "Archie MacLaren",
-      "url": "https://en.wikipedia.org/wiki/Archie_MacLaren"
-    },
-    {
-      "title": "Esoteric programming language",
-      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
-    },
-    {
-      "title": "eaviles/Ollin",
-      "url": "https://github.com/eaviles/Ollin"
-    },
-    {
-      "title": "Nikiomedia/seedreal-tauri",
-      "url": "https://github.com/Nikiomedia/seedreal-tauri"
-    },
-    {
-      "title": "Drake Hotline Bling",
-      "url": "https://imgflip.com/meme/181913649"
-    },
-    {
-      "title": "Dweet 36757 by UEZ",
-      "url": "https://www.dwitter.net/d/36757"
-    },
-    {
-      "title": "Seriously tho, I hate when people do the \"we\" thing!",
-      "url": "https://lemmy.world/post/55056808"
-    },
-    {
-      "title": "Rethinking sales and bulk discounts from an ethical lens",
-      "url": "https://lemmy.world/post/55042730"
-    },
-    {
-      "title": "2026 Copa Libertadores",
-      "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores"
-    },
     {
       "title": "Thue",
       "url": "https://esolangs.org/wiki/Thue"
@@ -811,6 +635,182 @@
     {
       "title": "supreme-gg-gg/instagram-cli",
       "url": "https://github.com/supreme-gg-gg/instagram-cli"
+    },
+    {
+      "title": "Whalley Range, Greater Manchester",
+      "url": "https://en.wikipedia.org/wiki/Whalley_Range,_Greater_Manchester"
+    },
+    {
+      "title": "Warfield",
+      "url": "https://en.wikipedia.org/wiki/Warfield"
+    },
+    {
+      "title": "James MacLaren (cricketer)",
+      "url": "https://en.wikipedia.org/wiki/James_MacLaren_(cricketer)"
+    },
+    {
+      "title": "Geoffrey MacLaren",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_MacLaren"
+    },
+    {
+      "title": "England cricket team",
+      "url": "https://en.wikipedia.org/wiki/England_cricket_team"
+    },
+    {
+      "title": "List of England Test cricketers",
+      "url": "https://en.wikipedia.org/wiki/List_of_England_Test_cricketers"
+    },
+    {
+      "title": "Australia national cricket team",
+      "url": "https://en.wikipedia.org/wiki/Australia_national_cricket_team"
+    },
+    {
+      "title": "Lancashire County Cricket Club",
+      "url": "https://en.wikipedia.org/wiki/Lancashire_County_Cricket_Club"
+    },
+    {
+      "title": "Test cricket",
+      "url": "https://en.wikipedia.org/wiki/Test_cricket"
+    },
+    {
+      "title": "First-class cricket",
+      "url": "https://en.wikipedia.org/wiki/First-class_cricket"
+    },
+    {
+      "title": "Batting average (cricket)",
+      "url": "https://en.wikipedia.org/wiki/Batting_average_(cricket)"
+    },
+    {
+      "title": "Delivery (cricket)",
+      "url": "https://en.wikipedia.org/wiki/Delivery_(cricket)"
+    },
+    {
+      "title": "England women's cricket team",
+      "url": "https://en.wikipedia.org/wiki/England_women's_cricket_team"
+    },
+    {
+      "title": "England and Wales Cricket Board",
+      "url": "https://en.wikipedia.org/wiki/England_and_Wales_Cricket_Board"
+    },
+    {
+      "title": "Joe Root",
+      "url": "https://en.wikipedia.org/wiki/Joe_Root"
+    },
+    {
+      "title": "Harry Brook",
+      "url": "https://en.wikipedia.org/wiki/Harry_Brook"
+    },
+    {
+      "title": "Stephen Fleming",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Fleming"
+    },
+    {
+      "title": "Brendon McCullum",
+      "url": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+    },
+    {
+      "title": "International Cricket Council",
+      "url": "https://en.wikipedia.org/wiki/International_Cricket_Council"
+    },
+    {
+      "title": "ICC Europe",
+      "url": "https://en.wikipedia.org/wiki/ICC_Europe"
+    },
+    {
+      "title": "ICC Men's Test Team Rankings",
+      "url": "https://en.wikipedia.org/wiki/ICC_Men's_Test_Team_Rankings"
+    },
+    {
+      "title": "ICC Men's ODI Team Rankings",
+      "url": "https://en.wikipedia.org/wiki/ICC_Men's_ODI_Team_Rankings"
+    },
+    {
+      "title": "ICC Men's T20I Team Rankings",
+      "url": "https://en.wikipedia.org/wiki/ICC_Men's_T20I_Team_Rankings"
+    },
+    {
+      "title": "Officer of the New Zealand Order of Merit",
+      "url": "https://en.wikipedia.org/wiki/Officer_of_the_New_Zealand_Order_of_Merit"
+    },
+    {
+      "title": "Dunedin",
+      "url": "https://en.wikipedia.org/wiki/Dunedin"
+    },
+    {
+      "title": "Otago",
+      "url": "https://en.wikipedia.org/wiki/Otago"
+    },
+    {
+      "title": "Fast bowling",
+      "url": "https://en.wikipedia.org/wiki/Fast_bowling"
+    },
+    {
+      "title": "Off break",
+      "url": "https://en.wikipedia.org/wiki/Off_break"
+    },
+    {
+      "title": "Wicket-keeper-batter",
+      "url": "https://en.wikipedia.org/wiki/Wicket-keeper-batter"
+    },
+    {
+      "title": "Nathan McCullum",
+      "url": "https://en.wikipedia.org/wiki/Nathan_McCullum"
+    },
+    {
+      "title": "Stuart McCullum",
+      "url": "https://en.wikipedia.org/wiki/Stuart_McCullum"
+    },
+    {
+      "title": "New Zealand national cricket team",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_national_cricket_team"
+    },
+    {
+      "title": "List of New Zealand Test cricketers",
+      "url": "https://en.wikipedia.org/wiki/List_of_New_Zealand_Test_cricketers"
+    },
+    {
+      "title": "South Africa national cricket team",
+      "url": "https://en.wikipedia.org/wiki/South_Africa_national_cricket_team"
+    },
+    {
+      "title": "MS Dhoni",
+      "url": "https://en.wikipedia.org/wiki/MS_Dhoni"
+    },
+    {
+      "title": "Full squatting position",
+      "url": "https://en.wikipedia.org/wiki/Full_squatting_position"
+    },
+    {
+      "title": "Spin bowling",
+      "url": "https://en.wikipedia.org/wiki/Spin_bowling"
+    },
+    {
+      "title": "Partial squatting position",
+      "url": "https://en.wikipedia.org/wiki/Partial_squatting_position"
+    },
+    {
+      "title": "Slip (cricket)",
+      "url": "https://en.wikipedia.org/wiki/Slip_(cricket)"
+    },
+    {
+      "title": "Cricket",
+      "url": "https://en.wikipedia.org/wiki/Cricket"
+    },
+    {
+      "title": "Cricket player",
+      "url": "https://en.wikipedia.org/wiki/Cricket_player"
+    },
+    {
+      "title": "Fielding (cricket)",
+      "url": "https://en.wikipedia.org/wiki/Fielding_(cricket)"
+    },
+    {
+      "title": "Wicket",
+      "url": "https://en.wikipedia.org/wiki/Wicket"
+    },
+    {
+      "title": "Caught",
+      "url": "https://en.wikipedia.org/wiki/Caught"
     }
   ],
   "points": {

@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.02323507,
+  "spentUsd": 0.05107954,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -263,6 +263,56 @@
       "cacheWrite": 3627,
       "output": 84,
       "usd": 0.000559175
+    },
+    {
+      "at": "2026-12-01T14:34:21.165Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4730,
+      "cacheRead": 0,
+      "cacheWrite": 1894,
+      "output": 258,
+      "usd": 0.00083875
+    },
+    {
+      "at": "2026-12-01T14:34:21.165Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5155,
+      "cacheRead": 1894,
+      "cacheWrite": 0,
+      "output": 249,
+      "usd": 0.00065894
+    },
+    {
+      "at": "2026-12-01T14:34:21.165Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5329,
+      "cacheRead": 1894,
+      "cacheWrite": 0,
+      "output": 395,
+      "usd": 0.00074934
+    },
+    {
+      "at": "2026-12-01T14:34:21.165Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4365,
+      "cacheRead": 1894,
+      "cacheWrite": 0,
+      "output": 172,
+      "usd": 0.00054144
+    },
+    {
+      "at": "2026-12-01T14:34:21.165Z",
+      "kind": "reflection",
+      "model": "claude-sonnet-5-5",
+      "input": 4823,
+      "cacheRead": 0,
+      "cacheWrite": 4060,
+      "output": 526,
+      "usd": 0.025056
     }
   ],
   "byKind": {
@@ -283,12 +333,12 @@
       "usd": 0.00512092
     },
     "read": {
-      "calls": 9,
-      "input": 27373,
-      "cacheRead": 11364,
-      "cacheWrite": 5682,
-      "output": 1894,
-      "usd": 0.00450819
+      "calls": 13,
+      "input": 46952,
+      "cacheRead": 17046,
+      "cacheWrite": 7576,
+      "output": 2968,
+      "usd": 0.00729666
     },
     "decide": {
       "calls": 6,
@@ -297,6 +347,14 @@
       "cacheWrite": 15016,
       "output": 8015,
       "usd": 0.00957788
+    },
+    "reflection": {
+      "calls": 1,
+      "input": 4823,
+      "cacheRead": 0,
+      "cacheWrite": 4060,
+      "output": 526,
+      "usd": 0.025056
     }
   },
   "history": [
