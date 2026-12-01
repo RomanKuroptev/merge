@@ -1,46 +1,47 @@
 {
-  "updatedAt": "2026-12-01T07:49:19.065Z",
+  "updatedAt": "2026-12-01T08:03:57.917Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T07:49:19.065Z",
+    "at": "2026-12-01T08:03:57.917Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/7: rest, wandered from https://www.dwitter.net/d/36758",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-01:e4472b2a",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36758",
-      "until": "2026-12-01T08:03:57.699Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-01T09:33:57.917Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-01T05:33:38.722Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 531,
+    "ticks": 547,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
       "thought": 3,
-      "read": 3,
+      "read": 7,
       "decide": 1
     },
     "spendByKind": {
       "morning": 0.00402809,
       "thought": 0.001723925,
-      "read": 0.00235503,
+      "read": 0.0031704000000000003,
       "decide": 0.00118755
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2,
+      "stepDone": 3,
       "sparked": 1
     },
     "failures": 0,
@@ -49,14 +50,14 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/December_1": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://www.dwitter.net/d/36758": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 7,
       "max": 40
     }
   },
@@ -64,7 +65,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.737
+      "share": 0.609
     }
   },
   "allowance": {
@@ -75,11 +76,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 135
+    "minutes": 150
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.00929461,
+    "monthUsd": 0.01010998,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
@@ -87,10 +88,9 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 16,
+      "made": 15,
       "wouldFire": 0,
       "byKind": {
-        "game": 1,
         "art": 7,
         "meme": 7,
         "tool": 1
@@ -103,19 +103,19 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 35,
-      "strangers": 35,
+      "trips": 36,
+      "strangers": 36,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.737,
+      "share": 0.609,
       "wouldFire": true
     },
     "draws": {
       "collisionsUsed": 12,
-      "constraintsOffered": 16,
+      "constraintsOffered": 15,
       "constraintsRefused": 0
     },
     "places": {
