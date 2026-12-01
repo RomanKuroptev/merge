@@ -1,42 +1,50 @@
 {
-  "updatedAt": "2026-12-01T13:49:58.479Z",
+  "updatedAt": "2026-12-01T14:04:20.210Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T13:49:58.479Z",
+    "at": "2026-12-01T14:04:20.210Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-01:e4472b2a",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-01T05:33:38.722Z",
-    "idleMinutes": 45
+    "planId": "2026-12-01:c42ff147",
+    "stepsLeft": 5,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "Archie MacLaren",
+      "until": "2026-12-01T14:34:20.210Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-01T14:04:20.210Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 902,
-    "decideCalls": 6,
+    "ticks": 917,
+    "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
       "thought": 8,
       "read": 9,
-      "decide": 4
+      "decide": 6
     },
     "spendByKind": {
       "morning": 0.00402809,
       "thought": 0.0045617,
       "read": 0.0045081900000000005,
-      "decide": 0.0060891899999999995
+      "decide": 0.00957788
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 7,
       "sparked": 2,
-      "replan": 1
+      "replan": 2
     },
     "failures": 0,
     "rejections": 1,
@@ -46,7 +54,8 @@
       "wander https://en.wikipedia.org/wiki/December_1": 1,
       "rest": 4,
       "wander https://www.dwitter.net/d/36758": 1,
-      "wander https://github.com/Szmelc-INC/Szmelc-Languages": 1
+      "wander https://github.com/Szmelc-INC/Szmelc-Languages": 1,
+      "wander Archie MacLaren": 1
     },
     "longestGapMinutes": 2
   },
@@ -64,18 +73,18 @@
     }
   },
   "allowance": {
-    "points": 1491,
+    "points": 1488,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 254
+    "minutes": 268
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.01918721,
+    "monthUsd": 0.0226759,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
