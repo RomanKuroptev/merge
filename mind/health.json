@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-01T19:49:57.631Z",
+  "updatedAt": "2026-12-01T20:04:46.856Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T19:49:57.631Z",
+    "at": "2026-12-01T20:04:46.856Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-01:d62d5af6",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-01T20:04:40.653Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/December_8",
+      "until": "2026-12-01T20:34:46.856Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-01T18:34:37.969Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1272,
+    "ticks": 1287,
     "decideCalls": 10,
     "callsByKind": {
       "morning": 2,
@@ -43,7 +46,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "sparked": 2,
       "replan": 3
     },
@@ -59,7 +62,8 @@
       "wander Archie MacLaren": 1,
       "wander December 9": 1,
       "tend workshop": 1,
-      "wander https://www.dwitter.net/d/36760": 1
+      "wander https://www.dwitter.net/d/36760": 1,
+      "wander https://en.wikipedia.org/wiki/December_8": 1
     },
     "longestGapMinutes": 2
   },
@@ -77,14 +81,14 @@
     }
   },
   "allowance": {
-    "points": 1480,
+    "points": 1477,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 135
+    "minutes": 150
   },
   "needsCritical": {},
   "spend": {
