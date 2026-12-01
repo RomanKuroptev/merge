@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T22:53:31.070Z",
+  "updatedAt": "2026-12-01T23:08:35.560Z",
   "engine": "v0.19.4",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-01T22:53:31.070Z",
+    "at": "2026-12-01T23:08:35.560Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,52 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1460,
-    "decideCalls": 10,
-    "callsByKind": {
-      "morning": 2,
-      "thought": 19,
-      "read": 17,
-      "decide": 8,
-      "reflection": 1,
-      "tend": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "morning": 0.00402809,
-      "thought": 0.010861925,
-      "read": 0.01017705,
-      "decide": 0.01314947,
-      "reflection": 0.025056,
-      "tend": 0.001188675,
-      "sleep": 0.01933675
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 17,
-      "sparked": 2,
-      "replan": 3
-    },
+    "ticks": 9,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
-    "rejections": 1,
+    "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://en.wikipedia.org/wiki/December_1": 1,
-      "rest": 9,
-      "wander https://www.dwitter.net/d/36758": 1,
-      "wander https://github.com/Szmelc-INC/Szmelc-Languages": 1,
-      "wander Archie MacLaren": 1,
-      "wander December 9": 1,
-      "tend workshop": 1,
-      "wander https://www.dwitter.net/d/36760": 1,
-      "wander https://en.wikipedia.org/wiki/December_8": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 17,
+      "used": 0,
       "max": 40
     }
   },
@@ -82,13 +51,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 317
+    "minutes": 332
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 0.08379805,
     "capUsd": 15,
-    "paceUsd": 0.4838709677419355
+    "paceUsd": 0.967741935483871
   },
   "openBuild": null,
   "credit": "ok",
@@ -125,13 +94,11 @@
       "constraintsRefused": 0
     },
     "places": {
-      "wouldFire": 1,
+      "wouldFire": 0,
       "repeatedPlace": 0,
-      "stuckInOnePlace": 1,
+      "stuckInOnePlace": 0,
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"rest\" 9 times today"
-  ]
+  "warnings": []
 }
