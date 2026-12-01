@@ -1,7 +1,7 @@
 {
   "lastPlanDate": "2026-12-01",
-  "appliedStepAt": "2026-12-01T10:03:59.874Z",
-  "lastThinkAt": "2026-12-01T08:04:28.182Z",
+  "appliedStepAt": "2026-12-01T11:34:09.710Z",
+  "lastThinkAt": "2026-12-01T13:04:18.470Z",
   "allowance": {
     "points": 1491,
     "day": "2026-12-01"
@@ -236,6 +236,7 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-01T13:04:08.256Z",
     "failures": 0,
     "recent": [
       "Guessing what a dweet draws before running it. Quiet dot still waiting for a visitor; fine with that.",
@@ -244,7 +245,6 @@
       "Quiet dot, still waiting for a visitor. Two languages kept from the wander; the rest hum is fine.",
       "Evening rest. The dot still waits for a visitor, and the quiet is fine."
     ],
-    "lastAt": "2026-12-01T12:48:56.709Z",
     "lastInput": "rest||2026-12-01T13:04:09.710Z#"
   },
   "reflect": {
@@ -983,6 +983,17 @@
       "reasons": [
         "step 4: it would start 39 minutes before bed, and nothing starts in the last 45"
       ]
+    },
+    {
+      "at": "2026-12-01T13:04:18.470Z",
+      "reasons": [
+        "step 1: \"rest\" three times in a row"
+      ]
     }
-  ]
+  ],
+  "planRejects": {
+    "count": 1,
+    "lastAt": "2026-12-01T13:04:18.470Z"
+  },
+  "replanAfter": "2026-12-01T14:04:18.470Z"
 }
