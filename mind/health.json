@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-01T07:18:58.537Z",
+  "updatedAt": "2026-12-01T07:33:57.699Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T07:18:58.537Z",
+    "at": "2026-12-01T07:33:57.699Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/7: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-01:e4472b2a",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-01T07:33:48.464Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36758",
+      "until": "2026-12-01T08:03:57.699Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-01T05:33:38.722Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 500,
+    "ticks": 515,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
@@ -39,7 +42,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 1,
+      "stepDone": 2,
       "sparked": 1
     },
     "failures": 0,
@@ -48,7 +51,8 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/December_1": 1,
-      "rest": 1
+      "rest": 1,
+      "wander https://www.dwitter.net/d/36758": 1
     },
     "longestGapMinutes": 2
   },
@@ -66,14 +70,14 @@
     }
   },
   "allowance": {
-    "points": 1497,
+    "points": 1494,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 105
+    "minutes": 120
   },
   "needsCritical": {},
   "spend": {
