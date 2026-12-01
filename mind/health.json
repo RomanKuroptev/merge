@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-01T05:33:38.722Z",
+  "updatedAt": "2026-12-01T05:47:49.897Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T05:33:38.722Z",
+    "at": "2026-12-01T05:47:49.897Z",
     "asleep": false,
-    "summary": "morning plan, step 1/7: wander, woke up",
-    "think": "morning",
-    "triggers": [
-      "newDay"
-    ],
+    "summary": "",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,13 +24,15 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 392,
+    "ticks": 406,
     "decideCalls": 2,
     "callsByKind": {
-      "morning": 2
+      "morning": 2,
+      "thought": 1
     },
     "spendByKind": {
-      "morning": 0.00402809
+      "morning": 0.00402809,
+      "thought": 0.000545475
     },
     "triggersByKind": {
       "newDay": 1
@@ -44,7 +44,7 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/December_1": 1
     },
-    "longestGapMinutes": 0
+    "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
@@ -67,11 +67,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 0
+    "minutes": 14
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.00402809,
+    "monthUsd": 0.00457357,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
