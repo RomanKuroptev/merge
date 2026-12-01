@@ -1,35 +1,36 @@
 {
-  "updatedAt": "2026-12-01T18:49:21.490Z",
+  "updatedAt": "2026-12-01T19:04:40.653Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T18:49:21.490Z",
+    "at": "2026-12-01T19:04:40.653Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: rest, wandered from https://www.dwitter.net/d/36760",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-01:d62d5af6",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36760",
-      "until": "2026-12-01T19:04:37.969Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-12-01T20:04:40.653Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-01T18:34:37.969Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1209,
+    "ticks": 1226,
     "decideCalls": 10,
     "callsByKind": {
       "morning": 2,
       "thought": 15,
-      "read": 14,
+      "read": 15,
       "decide": 8,
       "reflection": 1,
       "tend": 1
@@ -37,14 +38,14 @@
     "spendByKind": {
       "morning": 0.00402809,
       "thought": 0.008615325,
-      "read": 0.00825171,
+      "read": 0.00861256,
       "decide": 0.01314947,
       "reflection": 0.025056,
       "tend": 0.001188675
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "sparked": 2,
       "replan": 3
     },
@@ -54,7 +55,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/December_1": 1,
-      "rest": 7,
+      "rest": 8,
       "wander https://www.dwitter.net/d/36758": 1,
       "wander https://github.com/Szmelc-INC/Szmelc-Languages": 1,
       "wander Archie MacLaren": 1,
@@ -66,7 +67,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 15,
       "max": 40
     }
   },
@@ -74,7 +75,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.633
+      "share": 0.613
     }
   },
   "allowance": {
@@ -85,11 +86,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.06028934,
+    "monthUsd": 0.06065019,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
@@ -112,14 +113,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 39,
-      "strangers": 39,
+      "trips": 40,
+      "strangers": 40,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.633,
+      "share": 0.613,
       "wouldFire": true
     },
     "draws": {
@@ -135,6 +136,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 7 times today"
+    "started \"rest\" 8 times today"
   ]
 }
