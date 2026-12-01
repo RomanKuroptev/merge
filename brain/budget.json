@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.0069286,
+  "spentUsd": 0.00873373,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -63,6 +63,26 @@
       "cacheWrite": 0,
       "output": 206,
       "usd": 0.00068594
+    },
+    {
+      "at": "2026-12-01T06:04:11.130Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 837,
+      "cacheRead": 0,
+      "cacheWrite": 3627,
+      "output": 161,
+      "usd": 0.0006175750000000001
+    },
+    {
+      "at": "2026-12-01T06:04:11.130Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 5848,
+      "cacheRead": 0,
+      "cacheWrite": 3754,
+      "output": 267,
+      "usd": 0.00118755
     }
   ],
   "byKind": {
@@ -75,12 +95,12 @@
       "usd": 0.00402809
     },
     "thought": {
-      "calls": 1,
-      "input": 566,
+      "calls": 2,
+      "input": 1403,
       "cacheRead": 0,
-      "cacheWrite": 3627,
-      "output": 71,
-      "usd": 0.00054548
+      "cacheWrite": 7254,
+      "output": 232,
+      "usd": 0.00116306
     },
     "read": {
       "calls": 3,
@@ -89,6 +109,14 @@
       "cacheWrite": 1894,
       "output": 814,
       "usd": 0.00235503
+    },
+    "decide": {
+      "calls": 1,
+      "input": 5848,
+      "cacheRead": 0,
+      "cacheWrite": 3754,
+      "output": 267,
+      "usd": 0.00118755
     }
   },
   "history": [

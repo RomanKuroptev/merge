@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-01T06:03:48.464Z",
+  "updatedAt": "2026-12-01T06:18:23.698Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T06:03:48.464Z",
+    "at": "2026-12-01T06:18:23.698Z",
     "asleep": false,
-    "summary": "step 2/7: rest, wandered from https://en.wikipedia.org/wiki/December_1",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -25,21 +23,24 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 423,
-    "decideCalls": 2,
+    "ticks": 438,
+    "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
-      "thought": 1,
-      "read": 3
+      "thought": 2,
+      "read": 3,
+      "decide": 1
     },
     "spendByKind": {
       "morning": 0.00402809,
-      "thought": 0.000545475,
-      "read": 0.00235503
+      "thought": 0.00116305,
+      "read": 0.00235503,
+      "decide": 0.00118755
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 1
+      "stepDone": 1,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -72,11 +73,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 30
+    "minutes": 44
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.0069286,
+    "monthUsd": 0.00873373,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
