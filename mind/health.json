@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-01T16:49:11.832Z",
+  "updatedAt": "2026-12-01T17:04:30.485Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T16:49:11.832Z",
+    "at": "2026-12-01T17:04:30.485Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/6: tend",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-01:c42ff147",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-01T17:04:24.720Z",
+      "index": 4,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-01T17:34:30.485Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-01T14:04:20.210Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1086,
+    "ticks": 1102,
     "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
@@ -41,7 +44,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
+      "stepDone": 11,
       "sparked": 2,
       "replan": 2
     },
@@ -55,7 +58,8 @@
       "wander https://www.dwitter.net/d/36758": 1,
       "wander https://github.com/Szmelc-INC/Szmelc-Languages": 1,
       "wander Archie MacLaren": 1,
-      "wander December 9": 1
+      "wander December 9": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
@@ -73,14 +77,14 @@
     }
   },
   "allowance": {
-    "points": 1485,
+    "points": 1483,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 431
+    "minutes": 446
   },
   "needsCritical": {},
   "spend": {
