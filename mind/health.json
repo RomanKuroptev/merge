@@ -1,48 +1,51 @@
 {
-  "updatedAt": "2026-12-01T17:19:21.106Z",
+  "updatedAt": "2026-12-01T17:34:31.468Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T17:19:21.106Z",
+    "at": "2026-12-01T17:34:31.468Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 6/6: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-01:c42ff147",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-01T17:34:30.485Z",
+      "index": 5,
+      "verb": "rest",
+      "until": "2026-12-01T18:34:31.468Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-01T14:04:20.210Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1117,
+    "ticks": 1133,
     "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
-      "thought": 13,
+      "thought": 14,
       "read": 14,
       "decide": 6,
-      "reflection": 1
+      "reflection": 1,
+      "tend": 1
     },
     "spendByKind": {
       "morning": 0.00402809,
-      "thought": 0.007503875,
+      "thought": 0.00804655,
       "read": 0.00825171,
       "decide": 0.00957788,
-      "reflection": 0.025056
+      "reflection": 0.025056,
+      "tend": 0.001188675
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 12,
       "sparked": 2,
       "replan": 2
     },
@@ -52,7 +55,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/December_1": 1,
-      "rest": 6,
+      "rest": 7,
       "wander https://www.dwitter.net/d/36758": 1,
       "wander https://github.com/Szmelc-INC/Szmelc-Languages": 1,
       "wander Archie MacLaren": 1,
@@ -81,12 +84,12 @@
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 461
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.05441761,
+    "monthUsd": 0.05614897,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
@@ -132,6 +135,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 6 times today"
+    "started \"rest\" 7 times today"
   ]
 }
