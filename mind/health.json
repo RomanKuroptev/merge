@@ -1,33 +1,49 @@
 {
-  "updatedAt": "2026-12-01T05:26:35.044Z",
+  "updatedAt": "2026-12-01T05:33:38.722Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T05:26:35.044Z",
-    "asleep": true,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-01T05:33:38.722Z",
+    "asleep": false,
+    "summary": "morning plan, step 1/7: wander, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-11-30:58c62088",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-11-30T18:23:12.516Z",
+    "planId": "2026-12-01:e4472b2a",
+    "stepsLeft": 6,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/December_1",
+      "until": "2026-12-01T06:03:38.722Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-01T05:33:38.722Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 385,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 392,
+    "decideCalls": 2,
+    "callsByKind": {
+      "morning": 2
+    },
+    "spendByKind": {
+      "morning": 0.00402809
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://en.wikipedia.org/wiki/December_1": 1
+    },
     "longestGapMinutes": 0
   },
   "quotas": {
@@ -44,18 +60,18 @@
     }
   },
   "allowance": {
-    "points": 1453,
+    "points": 1497,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 748
+    "label": "very good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0,
+    "monthUsd": 0.00402809,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
