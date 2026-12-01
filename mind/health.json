@@ -1,35 +1,39 @@
 {
-  "updatedAt": "2026-12-01T18:18:57.933Z",
+  "updatedAt": "2026-12-01T18:34:37.969Z",
   "engine": "v0.19.4",
   "date": "2026-12-01",
   "lastTick": {
-    "at": "2026-12-01T18:18:57.933Z",
+    "at": "2026-12-01T18:34:37.969Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-01:c42ff147",
-    "stepsLeft": 0,
+    "planId": "2026-12-01:d62d5af6",
+    "stepsLeft": 3,
     "current": {
-      "index": 5,
-      "verb": "rest",
-      "until": "2026-12-01T18:34:31.468Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36760",
+      "until": "2026-12-01T19:04:37.969Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-01T14:04:20.210Z",
+    "lastReplanAt": "2026-12-01T18:34:37.969Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1178,
-    "decideCalls": 8,
+    "ticks": 1194,
+    "decideCalls": 10,
     "callsByKind": {
       "morning": 2,
       "thought": 14,
       "read": 14,
-      "decide": 6,
+      "decide": 8,
       "reflection": 1,
       "tend": 1
     },
@@ -37,15 +41,15 @@
       "morning": 0.00402809,
       "thought": 0.00804655,
       "read": 0.00825171,
-      "decide": 0.00957788,
+      "decide": 0.01314947,
       "reflection": 0.025056,
       "tend": 0.001188675
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "sparked": 2,
-      "replan": 2
+      "replan": 3
     },
     "failures": 0,
     "rejections": 1,
@@ -58,7 +62,8 @@
       "wander https://github.com/Szmelc-INC/Szmelc-Languages": 1,
       "wander Archie MacLaren": 1,
       "wander December 9": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "wander https://www.dwitter.net/d/36760": 1
     },
     "longestGapMinutes": 2
   },
@@ -76,18 +81,18 @@
     }
   },
   "allowance": {
-    "points": 1483,
+    "points": 1480,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 44
+    "minutes": 60
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.05614897,
+    "monthUsd": 0.05972056,
     "capUsd": 15,
     "paceUsd": 0.4838709677419355
   },
