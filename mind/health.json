@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-12-02T15:03:10.278Z",
+  "updatedAt": "2026-12-02T15:18:31.057Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T15:03:10.278Z",
+    "at": "2026-12-02T15:18:31.057Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/6: tend, wandered from https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(1883)",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:aa89a86d",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 3,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…",
-      "until": "2026-12-02T15:18:29.119Z",
+      "index": 4,
+      "verb": "tend",
+      "targetId": "esolang-shelf",
+      "until": "2026-12-02T15:48:31.057Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T12:18:21.505Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 974,
+    "ticks": 990,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
       "thought": 11,
-      "read": 6,
+      "read": 12,
       "decide": 2,
       "sketch": 2,
       "tend": 1,
@@ -38,7 +40,7 @@
     "spendByKind": {
       "morning": 0.002256175,
       "thought": 0.006223300000000001,
-      "read": 0.002145895,
+      "read": 0.00599252,
       "decide": 0.0034703499999999997,
       "sketch": 0.066126,
       "tend": 0.0012418,
@@ -46,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
+      "stepDone": 11,
       "sparked": 1,
       "replan": 1
     },
@@ -62,13 +64,14 @@
       "tend workshop": 1,
       "wander https://lemmy.world/post/55092771": 1,
       "tinker Cricket batting record still: one frame, one score, no loop": 1,
-      "wander https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…": 1
+      "wander https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…": 1,
+      "tend esolang-shelf": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 12,
       "max": 40
     }
   },
@@ -76,22 +79,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.538
+      "share": 0.6
     }
   },
   "allowance": {
-    "points": 1442,
+    "points": 1440,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 313
+    "minutes": 328
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.1900101,
+    "monthUsd": 0.19385673,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -114,14 +117,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 38,
-      "strangers": 38,
+      "trips": 39,
+      "strangers": 39,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.538,
+      "share": 0.6,
       "wouldFire": false
     },
     "draws": {
