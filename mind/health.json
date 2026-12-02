@@ -1,48 +1,51 @@
 {
-  "updatedAt": "2026-12-02T10:32:45.911Z",
+  "updatedAt": "2026-12-02T10:48:16.455Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T10:32:45.911Z",
+    "at": "2026-12-02T10:48:16.455Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 7/7: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:5c67b1f6",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 5,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-02T10:48:09.238Z",
+      "index": 6,
+      "verb": "rest",
+      "until": "2026-12-02T12:18:16.455Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T06:17:48.221Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 699,
+    "ticks": 715,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
       "thought": 6,
       "read": 3,
       "decide": 1,
-      "sketch": 1
+      "sketch": 1,
+      "tend": 1
     },
     "spendByKind": {
       "morning": 0.002256175,
       "thought": 0.0034165,
       "read": 0.00141334,
       "decide": 0.0012589749999999999,
-      "sketch": 0.030803
+      "sketch": 0.030803,
+      "tend": 0.0012418
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "sparked": 1
     },
     "failures": 0,
@@ -51,7 +54,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://github.com/villares/sketch-a-day": 1,
-      "rest": 2,
+      "rest": 3,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
       "wander https://www.dwitter.net/d/36796": 1,
       "tend workshop": 1
@@ -79,11 +82,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 44
+    "minutes": 59
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.12294606,
+    "monthUsd": 0.12418786,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -128,5 +131,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "started \"rest\" 3 times today"
+  ]
 }
