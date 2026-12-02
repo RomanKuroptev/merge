@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-12-02T17:33:29.601Z",
+  "updatedAt": "2026-12-02T17:48:47.935Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T17:33:29.601Z",
+    "at": "2026-12-02T17:48:47.935Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/6: tinker, wandered from https://www.dwitter.net/d/36795",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:60bc19af",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36795",
-      "until": "2026-12-02T17:48:45.857Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Fermi pile: one frame, no loop",
+      "until": "2026-12-02T18:48:47.935Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T17:18:45.857Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1129,
+    "ticks": 1145,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
       "thought": 14,
-      "read": 12,
+      "read": 14,
       "decide": 4,
       "sketch": 2,
       "tend": 2,
@@ -38,7 +40,7 @@
     "spendByKind": {
       "morning": 0.002256175,
       "thought": 0.0079141,
-      "read": 0.00599252,
+      "read": 0.0065233850000000005,
       "decide": 0.007400515,
       "sketch": 0.066126,
       "tend": 0.0026049999999999997,
@@ -46,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "sparked": 1,
       "replan": 2
     },
@@ -64,13 +66,14 @@
       "tinker Cricket batting record still: one frame, one score, no loop": 1,
       "wander https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…": 1,
       "tend esolang-shelf": 1,
-      "wander https://www.dwitter.net/d/36795": 1
+      "wander https://www.dwitter.net/d/36795": 1,
+      "tinker Fermi pile: one frame, no loop": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 12,
+      "used": 14,
       "max": 40
     }
   },
@@ -78,22 +81,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.6
+      "share": 0.574
     }
   },
   "allowance": {
-    "points": 1437,
+    "points": 1415,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 105
+    "minutes": 120
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.2008409,
+    "monthUsd": 0.20137177,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -116,14 +119,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 39,
-      "strangers": 39,
+      "trips": 40,
+      "strangers": 40,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.6,
+      "share": 0.574,
       "wouldFire": false
     },
     "draws": {
