@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-12-02T12:33:23.129Z",
+  "updatedAt": "2026-12-02T12:48:23.845Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T12:33:23.129Z",
+    "at": "2026-12-02T12:48:23.845Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/6: tinker, wandered from https://lemmy.world/post/55092771",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:aa89a86d",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://lemmy.world/post/55092771",
-      "until": "2026-12-02T12:48:21.505Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Cricket batting record still: one frame, one score, no loop",
+      "until": "2026-12-02T13:48:23.845Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T12:18:21.505Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 824,
+    "ticks": 839,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
       "thought": 8,
-      "read": 3,
+      "read": 6,
       "decide": 2,
       "sketch": 1,
       "tend": 1,
@@ -38,7 +40,7 @@
     "spendByKind": {
       "morning": 0.002256175,
       "thought": 0.0045523000000000004,
-      "read": 0.00141334,
+      "read": 0.002145895,
       "decide": 0.0034703499999999997,
       "sketch": 0.030803,
       "tend": 0.0012418,
@@ -46,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "sparked": 1,
       "replan": 1
     },
@@ -60,13 +62,14 @@
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
       "wander https://www.dwitter.net/d/36796": 1,
       "tend workshop": 1,
-      "wander https://lemmy.world/post/55092771": 1
+      "wander https://lemmy.world/post/55092771": 1,
+      "tinker Cricket batting record still: one frame, one score, no loop": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 6,
       "max": 40
     }
   },
@@ -74,22 +77,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.583
+      "share": 0.538
     }
   },
   "allowance": {
-    "points": 1467,
+    "points": 1445,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 164
+    "minutes": 179
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.15228354,
+    "monthUsd": 0.1530161,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -97,11 +100,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 13,
+      "made": 12,
       "wouldFire": 0,
       "byKind": {
-        "meme": 6,
         "art": 6,
+        "meme": 5,
         "tool": 1
       }
     },
@@ -112,19 +115,19 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 37,
-      "strangers": 37,
+      "trips": 38,
+      "strangers": 38,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.583,
+      "share": 0.538,
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 12,
-      "constraintsOffered": 13,
+      "collisionsUsed": 11,
+      "constraintsOffered": 12,
       "constraintsRefused": 0
     },
     "places": {
