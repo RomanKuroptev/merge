@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-02T19:03:53.289Z",
+  "updatedAt": "2026-12-02T19:18:52.336Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T19:03:53.289Z",
+    "at": "2026-12-02T19:18:52.336Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/6: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:60bc19af",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-02T19:18:51.964Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-02T20:18:52.336Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T17:18:45.857Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1224,
+    "ticks": 1239,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
@@ -32,7 +33,7 @@
       "read": 14,
       "decide": 4,
       "sketch": 3,
-      "tend": 2,
+      "tend": 3,
       "reflection": 1,
       "goalreview": 1
     },
@@ -42,13 +43,13 @@
       "read": 0.0065233850000000005,
       "decide": 0.007400515,
       "sketch": 0.101407,
-      "tend": 0.0026049999999999997,
+      "tend": 0.0037783999999999995,
       "reflection": 0.0247485,
       "goalreview": 0.01377
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "sparked": 1,
       "replan": 2
     },
@@ -58,7 +59,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://github.com/villares/sketch-a-day": 1,
-      "rest": 5,
+      "rest": 6,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
       "wander https://www.dwitter.net/d/36796": 1,
       "tend workshop": 2,
@@ -92,11 +93,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 195
+    "minutes": 210
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.25212467,
+    "monthUsd": 0.25329807,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -142,6 +143,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 5 times today"
+    "started \"rest\" 6 times today"
   ]
 }
