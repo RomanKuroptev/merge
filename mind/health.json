@@ -1,29 +1,26 @@
 {
-  "updatedAt": "2026-12-02T21:33:49.640Z",
+  "updatedAt": "2026-12-02T21:49:07.797Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T21:33:49.640Z",
+    "at": "2026-12-02T21:49:07.797Z",
     "asleep": false,
     "summary": "sync",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:60bc19af",
     "stepsLeft": 0,
-    "current": {
-      "index": 5,
-      "verb": "rest",
-      "until": "2026-12-02T21:48:59.109Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-02T17:18:45.857Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1380,
+    "ticks": 1396,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
@@ -47,7 +44,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "sparked": 1,
       "replan": 2
     },
@@ -92,7 +89,7 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 344
+    "minutes": 359
   },
   "needsCritical": {},
   "spend": {
@@ -104,11 +101,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 14,
+      "made": 13,
       "wouldFire": 2,
       "byKind": {
-        "art": 8,
         "meme": 5,
+        "art": 7,
         "tool": 1
       }
     },
@@ -130,8 +127,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 13,
-      "constraintsOffered": 14,
+      "collisionsUsed": 12,
+      "constraintsOffered": 13,
       "constraintsRefused": 0
     },
     "places": {
