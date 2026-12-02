@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-02T09:33:08.603Z",
+  "updatedAt": "2026-12-02T09:48:07.453Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T09:33:08.603Z",
+    "at": "2026-12-02T09:48:07.453Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/7: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:5c67b1f6",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-02T09:48:07.241Z",
+      "index": 4,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36796",
+      "until": "2026-12-02T10:18:07.453Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T06:17:48.221Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 636,
+    "ticks": 651,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
@@ -41,7 +44,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3,
+      "stepDone": 4,
       "sparked": 1
     },
     "failures": 0,
@@ -51,7 +54,8 @@
     "stepsStarted": {
       "wander https://github.com/villares/sketch-a-day": 1,
       "rest": 2,
-      "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1
+      "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
+      "wander https://www.dwitter.net/d/36796": 1
     },
     "longestGapMinutes": 2
   },
@@ -69,14 +73,14 @@
     }
   },
   "allowance": {
-    "points": 1475,
+    "points": 1472,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 196
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
