@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-02T15:33:09.839Z",
+  "updatedAt": "2026-12-02T15:48:39.249Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T15:33:09.839Z",
+    "at": "2026-12-02T15:48:39.249Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 6/6: rest, tended Esolang Shelf",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:aa89a86d",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "tend",
-      "targetId": "esolang-shelf",
-      "until": "2026-12-02T15:48:31.057Z",
+      "index": 5,
+      "verb": "rest",
+      "until": "2026-12-02T17:18:39.249Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T12:18:21.505Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1005,
+    "ticks": 1021,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
@@ -32,7 +33,7 @@
       "read": 12,
       "decide": 2,
       "sketch": 2,
-      "tend": 1,
+      "tend": 2,
       "reflection": 1
     },
     "spendByKind": {
@@ -41,12 +42,12 @@
       "read": 0.00599252,
       "decide": 0.0034703499999999997,
       "sketch": 0.066126,
-      "tend": 0.0012418,
+      "tend": 0.0026049999999999997,
       "reflection": 0.0247485
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 12,
       "sparked": 1,
       "replan": 1
     },
@@ -56,7 +57,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://github.com/villares/sketch-a-day": 1,
-      "rest": 4,
+      "rest": 5,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
       "wander https://www.dwitter.net/d/36796": 1,
       "tend workshop": 1,
@@ -87,12 +88,12 @@
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 343
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.19442383,
+    "monthUsd": 0.19578703,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -138,6 +139,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 4 times today"
+    "started \"rest\" 5 times today"
   ]
 }
