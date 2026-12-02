@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-02T18:33:12.316Z",
+  "updatedAt": "2026-12-02T18:48:51.964Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T18:33:12.316Z",
+    "at": "2026-12-02T18:48:51.964Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/6: tend, sketched \"Fermi Pile: One Frame, No Grid\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:60bc19af",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Fermi pile: one frame, no loop",
-      "until": "2026-12-02T18:48:47.935Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-02T19:18:51.964Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T17:18:45.857Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1191,
+    "ticks": 1207,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
       "thought": 15,
       "read": 14,
       "decide": 4,
-      "sketch": 2,
+      "sketch": 3,
       "tend": 2,
       "reflection": 1
     },
@@ -40,13 +42,13 @@
       "thought": 0.008490300000000001,
       "read": 0.0065233850000000005,
       "decide": 0.007400515,
-      "sketch": 0.066126,
+      "sketch": 0.101407,
       "tend": 0.0026049999999999997,
       "reflection": 0.0247485
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "sparked": 1,
       "replan": 2
     },
@@ -59,7 +61,7 @@
       "rest": 5,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
       "wander https://www.dwitter.net/d/36796": 1,
-      "tend workshop": 1,
+      "tend workshop": 2,
       "wander https://lemmy.world/post/55092771": 1,
       "tinker Cricket batting record still: one frame, one score, no loop": 1,
       "wander https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…": 1,
@@ -83,18 +85,18 @@
     }
   },
   "allowance": {
-    "points": 1415,
+    "points": 1413,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 164
+    "minutes": 180
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.20194797,
+    "monthUsd": 0.23722897,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -102,10 +104,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 13,
-      "wouldFire": 1,
+      "made": 14,
+      "wouldFire": 2,
       "byKind": {
-        "art": 7,
+        "art": 8,
         "meme": 5,
         "tool": 1
       }
@@ -128,8 +130,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 12,
-      "constraintsOffered": 13,
+      "collisionsUsed": 13,
+      "constraintsOffered": 14,
       "constraintsRefused": 0
     },
     "places": {
