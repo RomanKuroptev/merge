@@ -1,35 +1,36 @@
 {
-  "updatedAt": "2026-12-02T20:33:59.629Z",
+  "updatedAt": "2026-12-02T20:48:59.109Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T20:33:59.629Z",
+    "at": "2026-12-02T20:48:59.109Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 6/6: rest, wandered from https://en.wikipedia.org/wiki/Woman_of_Peiting",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:60bc19af",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Woman_of_Peiting",
-      "until": "2026-12-02T20:48:57.312Z",
+      "index": 5,
+      "verb": "rest",
+      "until": "2026-12-02T21:48:59.109Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T17:18:45.857Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1318,
+    "ticks": 1333,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
       "thought": 19,
-      "read": 14,
+      "read": 15,
       "decide": 4,
       "sketch": 3,
       "tend": 3,
@@ -39,7 +40,7 @@
     "spendByKind": {
       "morning": 0.002256175,
       "thought": 0.010745000000000001,
-      "read": 0.0065233850000000005,
+      "read": 0.007305160000000001,
       "decide": 0.007400515,
       "sketch": 0.101407,
       "tend": 0.0037783999999999995,
@@ -48,7 +49,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
+      "stepDone": 18,
       "sparked": 1,
       "replan": 2
     },
@@ -58,7 +59,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://github.com/villares/sketch-a-day": 1,
-      "rest": 6,
+      "rest": 7,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
       "wander https://www.dwitter.net/d/36796": 1,
       "tend workshop": 2,
@@ -74,7 +75,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 15,
       "max": 40
     }
   },
@@ -82,7 +83,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.574
+      "share": 0.583
     }
   },
   "allowance": {
@@ -93,11 +94,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 285
+    "minutes": 300
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.25442707,
+    "monthUsd": 0.25520884,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -120,14 +121,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
+      "trips": 41,
+      "strangers": 41,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.574,
+      "share": 0.583,
       "wouldFire": false
     },
     "draws": {
@@ -143,6 +144,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 6 times today"
+    "started \"rest\" 7 times today"
   ]
 }
