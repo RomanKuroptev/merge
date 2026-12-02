@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-02T07:33:10.017Z",
+  "updatedAt": "2026-12-02T07:47:57.929Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T07:33:10.017Z",
+    "at": "2026-12-02T07:47:57.929Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/7: tinker",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:5c67b1f6",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-02T07:47:54.584Z",
+      "index": 2,
+      "verb": "tinker",
+      "targetId": "Sketch-a-day calendar still: one frame, one date, no loop",
+      "until": "2026-12-02T08:47:57.929Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T06:17:48.221Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 514,
+    "ticks": 529,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
@@ -39,7 +42,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 1,
+      "stepDone": 2,
       "sparked": 1
     },
     "failures": 0,
@@ -48,7 +51,8 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://github.com/villares/sketch-a-day": 1,
-      "rest": 1
+      "rest": 1,
+      "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1
     },
     "longestGapMinutes": 2
   },
@@ -66,14 +70,14 @@
     }
   },
   "allowance": {
-    "points": 1497,
+    "points": 1475,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 76
+    "minutes": 91
   },
   "needsCritical": {},
   "spend": {
