@@ -1,33 +1,49 @@
 {
-  "updatedAt": "2026-12-02T06:10:45.020Z",
+  "updatedAt": "2026-12-02T06:17:48.221Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T06:10:45.020Z",
-    "asleep": true,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-02T06:17:48.221Z",
+    "asleep": false,
+    "summary": "morning plan, step 1/7: wander, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-01:d62d5af6",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-01T18:34:37.969Z",
+    "planId": "2026-12-02:5c67b1f6",
+    "stepsLeft": 6,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/villares/sketch-a-day",
+      "until": "2026-12-02T06:47:48.221Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-02T06:17:48.221Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 429,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 436,
+    "decideCalls": 1,
+    "callsByKind": {
+      "morning": 1
+    },
+    "spendByKind": {
+      "morning": 0.002256175
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://github.com/villares/sketch-a-day": 1
+    },
     "longestGapMinutes": 0
   },
   "quotas": {
@@ -44,18 +60,18 @@
     }
   },
   "allowance": {
-    "points": 1477,
+    "points": 1497,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 752
+    "label": "very good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.08379805,
+    "monthUsd": 0.08605423,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
