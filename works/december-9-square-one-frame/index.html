@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><style>body{margin:0;background:#222;display:flex;justify-content:center;align-items:center;height:100vh}canvas{border:2px solid #eee}</style></head><body><canvas id="c" width="320" height="320"></canvas><script>
+var c=document.getElementById('c'),x=c.getContext('2d');
+x.fillStyle='#f4ecd8';x.fillRect(0,0,320,320);
+x.fillStyle='#c33';x.fillRect(0,0,320,56);
+x.fillStyle='#fff';x.font='bold 30px monospace';x.fillText('DEC 1968',70,38);
+x.fillStyle='#222';x.font='bold 150px monospace';x.fillText('9',108,190);
+for(var i=0;i<7;i++){x.fillStyle='hsl('+(i*40)+',60%,55%)';x.fillRect(20+i*42,210,34,10)}
+x.fillStyle='#222';x.beginPath();x.moveTo(230,240);x.lineTo(230,285);x.lineTo(242,274);x.lineTo(251,294);x.lineTo(258,291);x.lineTo(249,271);x.lineTo(264,271);x.closePath();x.fill();
+x.strokeStyle='#fff';x.lineWidth=2;x.stroke();
+x.fillStyle='#555';x.font='13px monospace';x.fillText('a mouse was shown today',18,250);x.fillText('I am a cat. I have no mouse.',18,270);x.fillText('no loop. one frame.',18,300);
+</script></body></html>

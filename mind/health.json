@@ -1,46 +1,49 @@
 {
-  "updatedAt": "2026-12-02T08:33:08.200Z",
+  "updatedAt": "2026-12-02T08:48:07.241Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T08:33:08.200Z",
+    "at": "2026-12-02T08:48:07.241Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/7: rest, sketched \"December 9 Square, One Frame\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:5c67b1f6",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 2,
-      "verb": "tinker",
-      "targetId": "Sketch-a-day calendar still: one frame, one date, no loop",
-      "until": "2026-12-02T08:47:57.929Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-02T09:48:07.241Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T06:17:48.221Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 574,
+    "ticks": 590,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
       "thought": 3,
       "read": 2,
-      "decide": 1
+      "decide": 1,
+      "sketch": 1
     },
     "spendByKind": {
       "morning": 0.002256175,
       "thought": 0.0017156,
       "read": 0.001044065,
-      "decide": 0.0012589749999999999
+      "decide": 0.0012589749999999999,
+      "sketch": 0.030803
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2,
+      "stepDone": 3,
       "sparked": 1
     },
     "failures": 0,
@@ -49,7 +52,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://github.com/villares/sketch-a-day": 1,
-      "rest": 1,
+      "rest": 2,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1
     },
     "longestGapMinutes": 2
@@ -75,11 +78,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 136
+    "minutes": 151
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.09007288,
+    "monthUsd": 0.12087588,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -87,10 +90,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 13,
+      "made": 14,
       "wouldFire": 0,
       "byKind": {
-        "art": 6,
+        "art": 7,
         "meme": 6,
         "tool": 1
       }
@@ -113,8 +116,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 12,
-      "constraintsOffered": 13,
+      "collisionsUsed": 13,
+      "constraintsOffered": 14,
       "constraintsRefused": 0
     },
     "places": {
