@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-02T20:03:36.892Z",
+  "updatedAt": "2026-12-02T20:18:57.312Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T20:03:36.892Z",
+    "at": "2026-12-02T20:18:57.312Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/6: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:60bc19af",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-02T20:18:52.336Z",
+      "index": 4,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Woman_of_Peiting",
+      "until": "2026-12-02T20:48:57.312Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T17:18:45.857Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1286,
+    "ticks": 1302,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
@@ -47,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 16,
+      "stepDone": 17,
       "sparked": 1,
       "replan": 2
     },
@@ -66,7 +69,8 @@
       "wander https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…": 1,
       "tend esolang-shelf": 1,
       "wander https://www.dwitter.net/d/36795": 1,
-      "tinker Fermi pile: one frame, no loop": 1
+      "tinker Fermi pile: one frame, no loop": 1,
+      "wander https://en.wikipedia.org/wiki/Woman_of_Peiting": 1
     },
     "longestGapMinutes": 4
   },
@@ -84,14 +88,14 @@
     }
   },
   "allowance": {
-    "points": 1413,
+    "points": 1410,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 255
+    "minutes": 270
   },
   "needsCritical": {},
   "spend": {
