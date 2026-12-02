@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-02T14:33:10.079Z",
+  "updatedAt": "2026-12-02T14:48:29.119Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T14:33:10.079Z",
+    "at": "2026-12-02T14:48:29.119Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/6: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:aa89a86d",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "rest",
-      "until": "2026-12-02T14:48:24.208Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…",
+      "until": "2026-12-02T15:18:29.119Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T12:18:21.505Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 943,
+    "ticks": 959,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
@@ -45,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "sparked": 1,
       "replan": 1
     },
@@ -60,7 +63,8 @@
       "wander https://www.dwitter.net/d/36796": 1,
       "tend workshop": 1,
       "wander https://lemmy.world/post/55092771": 1,
-      "tinker Cricket batting record still: one frame, one score, no loop": 1
+      "tinker Cricket batting record still: one frame, one score, no loop": 1,
+      "wander https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…": 1
     },
     "longestGapMinutes": 4
   },
@@ -78,14 +82,14 @@
     }
   },
   "allowance": {
-    "points": 1445,
+    "points": 1442,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 282
+    "minutes": 298
   },
   "needsCritical": {},
   "spend": {
