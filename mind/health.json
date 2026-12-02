@@ -1,35 +1,39 @@
 {
-  "updatedAt": "2026-12-02T17:04:06.361Z",
+  "updatedAt": "2026-12-02T17:18:45.857Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T17:04:06.361Z",
+    "at": "2026-12-02T17:18:45.857Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-02:aa89a86d",
-    "stepsLeft": 0,
+    "planId": "2026-12-02:60bc19af",
+    "stepsLeft": 5,
     "current": {
-      "index": 5,
-      "verb": "rest",
-      "until": "2026-12-02T17:18:39.249Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36795",
+      "until": "2026-12-02T17:48:45.857Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-02T12:18:21.505Z",
+    "lastReplanAt": "2026-12-02T17:18:45.857Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1098,
-    "decideCalls": 3,
+    "ticks": 1113,
+    "decideCalls": 5,
     "callsByKind": {
       "morning": 1,
       "thought": 13,
       "read": 12,
-      "decide": 2,
+      "decide": 4,
       "sketch": 2,
       "tend": 2,
       "reflection": 1
@@ -38,16 +42,16 @@
       "morning": 0.002256175,
       "thought": 0.007354900000000001,
       "read": 0.00599252,
-      "decide": 0.0034703499999999997,
+      "decide": 0.007400515,
       "sketch": 0.066126,
       "tend": 0.0026049999999999997,
       "reflection": 0.0247485
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "sparked": 1,
-      "replan": 1
+      "replan": 2
     },
     "failures": 0,
     "rejections": 0,
@@ -62,7 +66,8 @@
       "wander https://lemmy.world/post/55092771": 1,
       "tinker Cricket batting record still: one frame, one score, no loop": 1,
       "wander https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_(18…": 1,
-      "tend esolang-shelf": 1
+      "tend esolang-shelf": 1,
+      "wander https://www.dwitter.net/d/36795": 1
     },
     "longestGapMinutes": 4
   },
@@ -80,18 +85,18 @@
     }
   },
   "allowance": {
-    "points": 1440,
+    "points": 1437,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.19635153,
+    "monthUsd": 0.2002817,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
