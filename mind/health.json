@@ -1,48 +1,50 @@
 {
-  "updatedAt": "2026-12-02T10:03:28.957Z",
+  "updatedAt": "2026-12-02T10:18:09.238Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T10:03:28.957Z",
+    "at": "2026-12-02T10:18:09.238Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 6/7: tend, wandered from https://www.dwitter.net/d/36796",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-02:5c67b1f6",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 4,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36796",
-      "until": "2026-12-02T10:18:07.453Z",
+      "index": 5,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-02T10:48:09.238Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-02T06:17:48.221Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 668,
+    "ticks": 683,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
       "thought": 5,
-      "read": 2,
+      "read": 3,
       "decide": 1,
       "sketch": 1
     },
     "spendByKind": {
       "morning": 0.002256175,
       "thought": 0.0028509,
-      "read": 0.001044065,
+      "read": 0.00141334,
       "decide": 0.0012589749999999999,
       "sketch": 0.030803
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4,
+      "stepDone": 5,
       "sparked": 1
     },
     "failures": 0,
@@ -53,13 +55,14 @@
       "wander https://github.com/villares/sketch-a-day": 1,
       "rest": 2,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
-      "wander https://www.dwitter.net/d/36796": 1
+      "wander https://www.dwitter.net/d/36796": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 2,
+      "used": 3,
       "max": 40
     }
   },
@@ -67,22 +70,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.6
+      "share": 0.583
     }
   },
   "allowance": {
-    "points": 1472,
+    "points": 1470,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 15
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.12201118,
+    "monthUsd": 0.12238046,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
@@ -105,14 +108,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 36,
-      "strangers": 36,
+      "trips": 37,
+      "strangers": 37,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.6,
+      "share": 0.583,
       "wouldFire": false
     },
     "draws": {
