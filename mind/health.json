@@ -1,35 +1,39 @@
 {
-  "updatedAt": "2026-12-02T12:02:58.330Z",
+  "updatedAt": "2026-12-02T12:18:21.505Z",
   "engine": "v0.19.4",
   "date": "2026-12-02",
   "lastTick": {
-    "at": "2026-12-02T12:02:58.330Z",
+    "at": "2026-12-02T12:18:21.505Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-02:5c67b1f6",
-    "stepsLeft": 0,
+    "planId": "2026-12-02:aa89a86d",
+    "stepsLeft": 5,
     "current": {
-      "index": 6,
-      "verb": "rest",
-      "until": "2026-12-02T12:18:16.455Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://lemmy.world/post/55092771",
+      "until": "2026-12-02T12:48:21.505Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-02T06:17:48.221Z",
+    "lastReplanAt": "2026-12-02T12:18:21.505Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 792,
-    "decideCalls": 2,
+    "ticks": 808,
+    "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
       "thought": 7,
       "read": 3,
-      "decide": 1,
+      "decide": 2,
       "sketch": 1,
       "tend": 1
     },
@@ -37,14 +41,15 @@
       "morning": 0.002256175,
       "thought": 0.003988,
       "read": 0.00141334,
-      "decide": 0.0012589749999999999,
+      "decide": 0.0034703499999999997,
       "sketch": 0.030803,
       "tend": 0.0012418
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
-      "sparked": 1
+      "stepDone": 7,
+      "sparked": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -55,7 +60,8 @@
       "rest": 3,
       "tinker Sketch-a-day calendar still: one frame, one date, no loop": 1,
       "wander https://www.dwitter.net/d/36796": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "wander https://lemmy.world/post/55092771": 1
     },
     "longestGapMinutes": 2
   },
@@ -73,18 +79,18 @@
     }
   },
   "allowance": {
-    "points": 1470,
+    "points": 1467,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 134
+    "minutes": 149
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.12475936,
+    "monthUsd": 0.12697074,
     "capUsd": 15,
     "paceUsd": 0.967741935483871
   },
