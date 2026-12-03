@@ -1,29 +1,31 @@
 {
-  "updatedAt": "2026-12-03T20:12:42.520Z",
+  "updatedAt": "2026-12-03T20:28:16.397Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T20:12:42.520Z",
+    "at": "2026-12-03T20:28:16.397Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/4: rest",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:5b32d344",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
+      "index": 3,
       "verb": "rest",
-      "until": "2026-12-03T20:28:12.079Z",
+      "until": "2026-12-03T21:13:16.397Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T18:28:04.559Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1293,
+    "ticks": 1309,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
@@ -47,7 +49,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "replan": 3
     },
     "failures": 0,
@@ -57,7 +59,7 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36801": 1,
       "tinker Lovelace Dec 10: one frame, no loop": 1,
-      "rest": 7,
+      "rest": 8,
       "wander https://www.dwitter.net/d/36802": 1,
       "wander https://www.dwitter.net/d/36803": 1,
       "wander https://esolangs.org/wiki/Brainfuck": 1,
@@ -89,7 +91,7 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 194
+    "minutes": 209
   },
   "needsCritical": {},
   "spend": {
@@ -139,6 +141,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 7 times today"
+    "started \"rest\" 8 times today"
   ]
 }
