@@ -1,50 +1,53 @@
 {
-  "updatedAt": "2026-12-03T16:43:11.806Z",
+  "updatedAt": "2026-12-03T16:58:01.214Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T16:43:11.806Z",
+    "at": "2026-12-03T16:58:01.214Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, wandered from https://imgflip.com/meme/252600902",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:b3ce0ab2",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://imgflip.com/meme/252600902",
-      "until": "2026-12-03T16:57:59.656Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-03T18:28:01.214Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T14:27:53.034Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1077,
+    "ticks": 1092,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
       "thought": 12,
-      "read": 8,
+      "read": 10,
       "reflection": 1,
       "sketch": 1,
-      "decide": 2
+      "decide": 2,
+      "vision": 2
     },
     "spendByKind": {
       "morning": 0.002100775,
       "thought": 0.0067969,
-      "read": 0.0036853600000000004,
+      "read": 0.004182725,
       "reflection": 0.0248645,
       "sketch": 0.030841,
-      "decide": 0.00360115
+      "decide": 0.00360115,
+      "vision": 0.000498405
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 12,
       "replan": 2
     },
     "failures": 0,
@@ -54,7 +57,7 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36801": 1,
       "tinker Lovelace Dec 10: one frame, no loop": 1,
-      "rest": 5,
+      "rest": 6,
       "wander https://www.dwitter.net/d/36802": 1,
       "wander https://www.dwitter.net/d/36803": 1,
       "wander https://esolangs.org/wiki/Brainfuck": 1,
@@ -65,7 +68,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 8,
+      "used": 10,
       "max": 40
     }
   },
@@ -73,7 +76,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.5
+      "share": 0.483
     }
   },
   "allowance": {
@@ -83,12 +86,12 @@
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 433
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.34689745,
+    "monthUsd": 0.34789322,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
@@ -111,14 +114,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 42,
-      "strangers": 42,
+      "trips": 43,
+      "strangers": 43,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.5,
+      "share": 0.483,
       "wouldFire": false
     },
     "draws": {
@@ -134,6 +137,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 5 times today"
+    "started \"rest\" 6 times today"
   ]
 }
