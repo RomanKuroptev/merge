@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-03T16:12:47.940Z",
+  "updatedAt": "2026-12-03T16:27:59.656Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T16:12:47.940Z",
+    "at": "2026-12-03T16:27:59.656Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:b3ce0ab2",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-03T16:27:58.113Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://imgflip.com/meme/252600902",
+      "until": "2026-12-03T16:57:59.656Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T14:27:53.034Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1047,
+    "ticks": 1062,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
@@ -43,7 +46,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
+      "stepDone": 11,
       "replan": 2
     },
     "failures": 0,
@@ -57,7 +60,8 @@
       "wander https://www.dwitter.net/d/36802": 1,
       "wander https://www.dwitter.net/d/36803": 1,
       "wander https://esolangs.org/wiki/Brainfuck": 1,
-      "wander https://github.com/n1m21n/Infinite": 1
+      "wander https://github.com/n1m21n/Infinite": 1,
+      "wander https://imgflip.com/meme/252600902": 1
     },
     "longestGapMinutes": 1
   },
@@ -75,14 +79,14 @@
     }
   },
   "allowance": {
-    "points": 1463,
+    "points": 1460,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 403
+    "minutes": 418
   },
   "needsCritical": {},
   "spend": {
