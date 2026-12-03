@@ -1,37 +1,41 @@
 {
-  "updatedAt": "2026-12-03T14:13:05.760Z",
+  "updatedAt": "2026-12-03T14:27:53.034Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T14:13:05.760Z",
+    "at": "2026-12-03T14:27:53.034Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-03:8dd1396b",
-    "stepsLeft": 0,
+    "planId": "2026-12-03:b3ce0ab2",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-03T14:27:44.614Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/n1m21n/Infinite",
+      "until": "2026-12-03T14:57:53.034Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-03T10:27:26.569Z",
+    "lastReplanAt": "2026-12-03T14:27:53.034Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 923,
-    "decideCalls": 2,
+    "ticks": 938,
+    "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
       "thought": 9,
       "read": 4,
       "reflection": 1,
       "sketch": 1,
-      "decide": 1
+      "decide": 2
     },
     "spendByKind": {
       "morning": 0.002100775,
@@ -39,12 +43,12 @@
       "read": 0.0012786149999999999,
       "reflection": 0.0248645,
       "sketch": 0.030841,
-      "decide": 0.001906975
+      "decide": 0.00360115
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
-      "replan": 1
+      "stepDone": 9,
+      "replan": 2
     },
     "failures": 0,
     "rejections": 0,
@@ -56,7 +60,8 @@
       "rest": 4,
       "wander https://www.dwitter.net/d/36802": 1,
       "wander https://www.dwitter.net/d/36803": 1,
-      "wander https://esolangs.org/wiki/Brainfuck": 1
+      "wander https://esolangs.org/wiki/Brainfuck": 1,
+      "wander https://github.com/n1m21n/Infinite": 1
     },
     "longestGapMinutes": 1
   },
@@ -74,18 +79,18 @@
     }
   },
   "allowance": {
-    "points": 1466,
+    "points": 1463,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 284
+    "minutes": 299
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.34106922,
+    "monthUsd": 0.3427634,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
