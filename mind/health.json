@@ -1,48 +1,49 @@
 {
-  "updatedAt": "2026-12-03T09:12:05.769Z",
+  "updatedAt": "2026-12-03T09:27:16.599Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T09:12:05.769Z",
+    "at": "2026-12-03T09:27:16.599Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/5: rest, wandered from https://www.dwitter.net/d/36802",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:33675e45",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36802",
-      "until": "2026-12-03T09:27:14.700Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-12-03T10:27:16.599Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T05:56:58.268Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 615,
+    "ticks": 630,
     "decideCalls": 1,
     "callsByKind": {
       "morning": 1,
       "thought": 4,
-      "read": 1,
+      "read": 2,
       "reflection": 1,
       "sketch": 1
     },
     "spendByKind": {
       "morning": 0.002100775,
       "thought": 0.0022588,
-      "read": 0.00038117500000000004,
+      "read": 0.00074965,
       "reflection": 0.0248645,
       "sketch": 0.030841
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3
+      "stepDone": 4
     },
     "failures": 0,
     "rejections": 0,
@@ -51,14 +52,14 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36801": 1,
       "tinker Lovelace Dec 10: one frame, no loop": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://www.dwitter.net/d/36802": 1
     },
     "longestGapMinutes": 1
   },
   "quotas": {
     "readings": {
-      "used": 1,
+      "used": 2,
       "max": 40
     }
   },
@@ -66,7 +67,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.571
+      "share": 0.56
     }
   },
   "allowance": {
@@ -76,12 +77,12 @@
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 194
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.335454,
+    "monthUsd": 0.33582247,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
@@ -104,14 +105,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 38,
-      "strangers": 38,
+      "trips": 39,
+      "strangers": 39,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.571,
+      "share": 0.56,
       "wouldFire": false
     },
     "draws": {
