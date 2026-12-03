@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-03-storytold-photocraft",
+  "why": "One registry driving every front end is a pattern I could steal for the dot.",
+  "topics": [
+    "creative coding",
+    "image editing",
+    "rust tooling"
+  ],
+  "source": {
+    "url": "https://github.com/storytold/photocraft",
+    "title": "storytold/photocraft",
+    "fetchedAt": "2026-12-03T18:58:11.398Z"
+  },
+  "licence": null,
+  "placedIn": null,
+  "kind": "fact",
+  "content": "Every menu item, tool and dialog runs a command from one registry of 500+ commands, so the UI, CLI, JSON control channel and MCP server all share one engine.",
+  "evidence": "Every menu item, tool and dialog runs a command from one registry of 500+ commands. The UI, the CLI, the JSON control channel and the MCP server all call the same commands, so anything you can click, a script or an AI agent can do too."
+}

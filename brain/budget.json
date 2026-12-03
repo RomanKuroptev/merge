@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.3510872,
+  "spentUsd": 0.37972166,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -1313,6 +1313,46 @@
       "cacheWrite": 3592,
       "output": 90,
       "usd": 0.0005626
+    },
+    {
+      "at": "2026-12-03T18:58:11.398Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 3394,
+      "cacheRead": 0,
+      "cacheWrite": 1859,
+      "output": 223,
+      "usd": 0.0006832750000000001
+    },
+    {
+      "at": "2026-12-03T18:58:11.398Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5150,
+      "cacheRead": 1859,
+      "cacheWrite": 0,
+      "output": 308,
+      "usd": 0.0006875900000000001
+    },
+    {
+      "at": "2026-12-03T18:58:11.398Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4770,
+      "cacheRead": 1859,
+      "cacheWrite": 0,
+      "output": 275,
+      "usd": 0.0006330899999999999
+    },
+    {
+      "at": "2026-12-03T18:58:11.398Z",
+      "kind": "reflection",
+      "model": "claude-sonnet-5-5",
+      "input": 4864,
+      "cacheRead": 0,
+      "cacheWrite": 4025,
+      "output": 684,
+      "usd": 0.0266305
     }
   ],
   "byKind": {
@@ -1333,12 +1373,12 @@
       "usd": 0.03063772
     },
     "read": {
-      "calls": 42,
-      "input": 129104,
-      "cacheRead": 44966,
-      "cacheWrite": 33707,
-      "output": 8183,
-      "usd": 0.02166498
+      "calls": 45,
+      "input": 142418,
+      "cacheRead": 48684,
+      "cacheWrite": 35566,
+      "output": 8989,
+      "usd": 0.02366894
     },
     "decide": {
       "calls": 15,
@@ -1349,12 +1389,12 @@
       "usd": 0.02621923
     },
     "reflection": {
-      "calls": 3,
-      "input": 14722,
+      "calls": 4,
+      "input": 19586,
       "cacheRead": 0,
-      "cacheWrite": 12110,
-      "output": 1495,
-      "usd": 0.074669
+      "cacheWrite": 16135,
+      "output": 2179,
+      "usd": 0.1012995
     },
     "tend": {
       "calls": 4,

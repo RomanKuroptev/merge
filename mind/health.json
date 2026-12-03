@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-03T18:42:30.256Z",
+  "updatedAt": "2026-12-03T18:58:11.398Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T18:42:30.256Z",
+    "at": "2026-12-03T18:58:11.398Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: write, wandered from https://github.com/ossia/score, rewrote its page, reflected",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:5b32d344",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/ossia/score",
-      "until": "2026-12-03T18:58:04.559Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Where a click could land",
+      "until": "2026-12-03T19:28:11.398Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T18:28:04.559Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1199,
+    "ticks": 1215,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
       "thought": 14,
-      "read": 10,
-      "reflection": 1,
+      "read": 13,
+      "reflection": 2,
       "sketch": 1,
       "decide": 3,
       "vision": 2
@@ -38,15 +40,15 @@
     "spendByKind": {
       "morning": 0.002100775,
       "thought": 0.0079228,
-      "read": 0.004182725,
-      "reflection": 0.0248645,
+      "read": 0.006186680000000001,
+      "reflection": 0.051495,
       "sketch": 0.030841,
       "decide": 0.005669225,
       "vision": 0.000498405
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "replan": 3
     },
     "failures": 0,
@@ -62,13 +64,14 @@
       "wander https://esolangs.org/wiki/Brainfuck": 1,
       "wander https://github.com/n1m21n/Infinite": 1,
       "wander https://imgflip.com/meme/252600902": 1,
-      "wander https://github.com/ossia/score": 1
+      "wander https://github.com/ossia/score": 1,
+      "write Where a click could land": 1
     },
     "longestGapMinutes": 1
   },
   "quotas": {
     "readings": {
-      "used": 10,
+      "used": 13,
       "max": 40
     }
   },
@@ -76,22 +79,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.483
+      "share": 0.459
     }
   },
   "allowance": {
-    "points": 1457,
+    "points": 1447,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 104
+    "minutes": 120
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.3510872,
+    "monthUsd": 0.37972166,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
@@ -114,14 +117,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 43,
-      "strangers": 43,
+      "trips": 44,
+      "strangers": 44,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.483,
+      "share": 0.459,
       "wouldFire": false
     },
     "draws": {
