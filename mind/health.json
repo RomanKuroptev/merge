@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-03T08:42:46.921Z",
+  "updatedAt": "2026-12-03T08:57:14.700Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T08:42:46.921Z",
+    "at": "2026-12-03T08:57:14.700Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:33675e45",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "rest",
-      "until": "2026-12-03T08:57:05.740Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36802",
+      "until": "2026-12-03T09:27:14.700Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T05:56:58.268Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 585,
+    "ticks": 600,
     "decideCalls": 1,
     "callsByKind": {
       "morning": 1,
@@ -41,7 +44,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2
+      "stepDone": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -50,7 +53,8 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36801": 1,
       "tinker Lovelace Dec 10: one frame, no loop": 1,
-      "rest": 1
+      "rest": 1,
+      "wander https://www.dwitter.net/d/36802": 1
     },
     "longestGapMinutes": 1
   },
@@ -68,14 +72,14 @@
     }
   },
   "allowance": {
-    "points": 1475,
+    "points": 1472,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 165
+    "minutes": 179
   },
   "needsCritical": {},
   "spend": {
