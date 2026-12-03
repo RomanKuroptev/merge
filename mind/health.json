@@ -1,37 +1,41 @@
 {
-  "updatedAt": "2026-12-03T18:12:59.684Z",
+  "updatedAt": "2026-12-03T18:28:04.559Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T18:12:59.684Z",
+    "at": "2026-12-03T18:28:04.559Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-03:b3ce0ab2",
-    "stepsLeft": 0,
+    "planId": "2026-12-03:5b32d344",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-03T18:28:01.214Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/ossia/score",
+      "until": "2026-12-03T18:58:04.559Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-03T14:27:53.034Z",
+    "lastReplanAt": "2026-12-03T18:28:04.559Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1168,
-    "decideCalls": 3,
+    "ticks": 1183,
+    "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
       "thought": 13,
       "read": 10,
       "reflection": 1,
       "sketch": 1,
-      "decide": 2,
+      "decide": 3,
       "vision": 2
     },
     "spendByKind": {
@@ -40,13 +44,13 @@
       "read": 0.004182725,
       "reflection": 0.0248645,
       "sketch": 0.030841,
-      "decide": 0.00360115,
+      "decide": 0.005669225,
       "vision": 0.000498405
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
-      "replan": 2
+      "stepDone": 13,
+      "replan": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -60,7 +64,8 @@
       "wander https://www.dwitter.net/d/36803": 1,
       "wander https://esolangs.org/wiki/Brainfuck": 1,
       "wander https://github.com/n1m21n/Infinite": 1,
-      "wander https://imgflip.com/meme/252600902": 1
+      "wander https://imgflip.com/meme/252600902": 1,
+      "wander https://github.com/ossia/score": 1
     },
     "longestGapMinutes": 1
   },
@@ -78,18 +83,18 @@
     }
   },
   "allowance": {
-    "points": 1460,
+    "points": 1457,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.34845652,
+    "monthUsd": 0.3505246,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
