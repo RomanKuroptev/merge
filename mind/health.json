@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-03T12:42:51.975Z",
+  "updatedAt": "2026-12-03T12:57:44.614Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T12:42:51.975Z",
+    "at": "2026-12-03T12:57:44.614Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, went back to https://esolangs.org/wiki/Brainfuck, read nothing new",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:8dd1396b",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://esolangs.org/wiki/Brainfuck",
-      "until": "2026-12-03T12:57:36.749Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-03T14:27:44.614Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T10:27:26.569Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 831,
+    "ticks": 846,
     "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
@@ -44,7 +45,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "replan": 1
     },
     "failures": 0,
@@ -54,7 +55,7 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36801": 1,
       "tinker Lovelace Dec 10: one frame, no loop": 1,
-      "rest": 3,
+      "rest": 4,
       "wander https://www.dwitter.net/d/36802": 1,
       "wander https://www.dwitter.net/d/36803": 1,
       "wander https://esolangs.org/wiki/Brainfuck": 1
@@ -82,7 +83,7 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 195
+    "minutes": 210
   },
   "needsCritical": {},
   "spend": {
@@ -109,8 +110,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
+      "trips": 41,
+      "strangers": 41,
       "share": 1,
       "noDoorDays": 0
     },
@@ -132,6 +133,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today"
+    "started \"rest\" 4 times today"
   ]
 }
