@@ -1,46 +1,49 @@
 {
-  "updatedAt": "2026-12-03T07:11:56.033Z",
+  "updatedAt": "2026-12-03T07:27:05.740Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T07:11:56.033Z",
+    "at": "2026-12-03T07:27:05.740Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/5: rest, sketched \"Lovelace Dec 10: One Frame\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-03:33675e45",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Lovelace Dec 10: one frame, no loop",
-      "until": "2026-12-03T07:27:05.310Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-03T08:57:05.740Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-03T05:56:58.268Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 492,
+    "ticks": 507,
     "decideCalls": 1,
     "callsByKind": {
       "morning": 1,
       "thought": 2,
       "read": 1,
-      "reflection": 1
+      "reflection": 1,
+      "sketch": 1
     },
     "spendByKind": {
       "morning": 0.002100775,
       "thought": 0.0011155,
       "read": 0.00038117500000000004,
-      "reflection": 0.0248645
+      "reflection": 0.0248645,
+      "sketch": 0.030841
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 1
+      "stepDone": 2
     },
     "failures": 0,
     "rejections": 0,
@@ -48,7 +51,8 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36801": 1,
-      "tinker Lovelace Dec 10: one frame, no loop": 1
+      "tinker Lovelace Dec 10: one frame, no loop": 1,
+      "rest": 1
     },
     "longestGapMinutes": 1
   },
@@ -73,11 +77,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.3034697,
+    "monthUsd": 0.3343107,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
@@ -85,11 +89,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 13,
-      "wouldFire": 2,
+      "made": 14,
+      "wouldFire": 3,
       "byKind": {
         "meme": 5,
-        "art": 7,
+        "art": 8,
         "tool": 1
       }
     },
@@ -111,8 +115,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 12,
-      "constraintsOffered": 13,
+      "collisionsUsed": 13,
+      "constraintsOffered": 14,
       "constraintsRefused": 0
     },
     "places": {
