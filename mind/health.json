@@ -1,33 +1,49 @@
 {
-  "updatedAt": "2026-12-03T05:51:55.204Z",
+  "updatedAt": "2026-12-03T05:56:58.268Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T05:51:55.204Z",
-    "asleep": true,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-03T05:56:58.268Z",
+    "asleep": false,
+    "summary": "morning plan, step 1/5: wander, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-02:60bc19af",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-02T17:18:45.857Z",
+    "planId": "2026-12-03:33675e45",
+    "stepsLeft": 4,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36801",
+      "until": "2026-12-03T06:26:58.268Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-03T05:56:58.268Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 410,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 415,
+    "decideCalls": 1,
+    "callsByKind": {
+      "morning": 1
+    },
+    "spendByKind": {
+      "morning": 0.002100775
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://www.dwitter.net/d/36801": 1
+    },
     "longestGapMinutes": 0
   },
   "quotas": {
@@ -44,18 +60,18 @@
     }
   },
   "allowance": {
-    "points": 1410,
+    "points": 1497,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 839
+    "label": "very good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.27500774,
+    "monthUsd": 0.27710852,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
