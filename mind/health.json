@@ -1,47 +1,54 @@
 {
-  "updatedAt": "2026-12-03T10:11:44.718Z",
+  "updatedAt": "2026-12-03T10:27:26.569Z",
   "engine": "v0.19.4",
   "date": "2026-12-03",
   "lastTick": {
-    "at": "2026-12-03T10:11:44.718Z",
+    "at": "2026-12-03T10:27:26.569Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-03:33675e45",
-    "stepsLeft": 0,
+    "planId": "2026-12-03:8dd1396b",
+    "stepsLeft": 3,
     "current": {
-      "index": 4,
-      "verb": "rest",
-      "until": "2026-12-03T10:27:16.599Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36803",
+      "until": "2026-12-03T10:57:26.569Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-03T05:56:58.268Z",
+    "lastReplanAt": "2026-12-03T10:27:26.569Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 676,
-    "decideCalls": 1,
+    "ticks": 692,
+    "decideCalls": 2,
     "callsByKind": {
       "morning": 1,
       "thought": 5,
       "read": 2,
       "reflection": 1,
-      "sketch": 1
+      "sketch": 1,
+      "decide": 1
     },
     "spendByKind": {
       "morning": 0.002100775,
       "thought": 0.0028274,
       "read": 0.00074965,
       "reflection": 0.0248645,
-      "sketch": 0.030841
+      "sketch": 0.030841,
+      "decide": 0.001906975
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4
+      "stepDone": 5,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -51,7 +58,8 @@
       "wander https://www.dwitter.net/d/36801": 1,
       "tinker Lovelace Dec 10: one frame, no loop": 1,
       "rest": 2,
-      "wander https://www.dwitter.net/d/36802": 1
+      "wander https://www.dwitter.net/d/36802": 1,
+      "wander https://www.dwitter.net/d/36803": 1
     },
     "longestGapMinutes": 1
   },
@@ -69,18 +77,18 @@
     }
   },
   "allowance": {
-    "points": 1472,
+    "points": 1469,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 45
+    "minutes": 61
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.33639107,
+    "monthUsd": 0.33829805,
     "capUsd": 15,
     "paceUsd": 1.4516129032258065
   },
