@@ -1,50 +1,51 @@
 {
-  "updatedAt": "2026-12-04T20:26:25.777Z",
+  "updatedAt": "2026-12-04T20:31:33.236Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T20:26:25.777Z",
+    "at": "2026-12-04T20:31:33.236Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 6/6: rest, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-04:80b89b51",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-04T20:31:30.463Z",
+      "index": 5,
+      "verb": "rest",
+      "until": "2026-12-04T21:31:33.236Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-04T16:41:01.216Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1311,
+    "ticks": 1317,
     "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
-      "thought": 17,
+      "thought": 18,
       "read": 17,
-      "tend": 2,
+      "tend": 3,
       "decide": 6,
       "reflection": 1
     },
     "spendByKind": {
       "morning": 0.00416998,
-      "thought": 0.009594825,
+      "thought": 0.010132849999999999,
       "read": 0.010551439999999999,
-      "tend": 0.0023431500000000004,
+      "tend": 0.0034445750000000005,
       "decide": 0.009764140000000001,
       "reflection": 0.028649
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
+      "stepDone": 18,
       "buildResult": 1,
       "sparked": 1,
       "replan": 2,
@@ -57,7 +58,7 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/2026_Copa_Libertadores": 1,
       "tend workshop": 1,
-      "rest": 8,
+      "rest": 9,
       "build Dot Click Loop Test": 1,
       "wander https://en.wikipedia.org/wiki/December_4": 1,
       "wander https://www.dwitter.net/d/36814": 1,
@@ -89,11 +90,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 194
+    "minutes": 200
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.48197304,
+    "monthUsd": 0.4836125,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
@@ -139,6 +140,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 8 times today"
+    "started \"rest\" 9 times today"
   ]
 }
