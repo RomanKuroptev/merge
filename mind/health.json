@@ -1,50 +1,51 @@
 {
-  "updatedAt": "2026-12-04T13:38:40.041Z",
+  "updatedAt": "2026-12-04T13:50:46.966Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T13:38:40.041Z",
+    "at": "2026-12-04T13:50:46.966Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/6: rest, wandered from https://github.com/gogpu/gg",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-04:8eedf311",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://github.com/gogpu/gg",
-      "until": "2026-12-04T13:50:46.893Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-04T14:50:46.966Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-04T11:20:40.697Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 891,
+    "ticks": 903,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
-      "thought": 9,
-      "read": 8,
+      "thought": 10,
+      "read": 10,
       "tend": 1,
       "decide": 4,
       "reflection": 1
     },
     "spendByKind": {
       "morning": 0.00416998,
-      "thought": 0.005099825,
-      "read": 0.0046517,
+      "thought": 0.00563935,
+      "read": 0.00625694,
       "tend": 0.001272625,
       "decide": 0.005939100000000001,
       "reflection": 0.028649
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "buildResult": 1,
       "sparked": 1,
       "replan": 1,
@@ -57,7 +58,7 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/2026_Copa_Libertadores": 1,
       "tend workshop": 1,
-      "rest": 4,
+      "rest": 5,
       "build Dot Click Loop Test": 1,
       "wander https://en.wikipedia.org/wiki/December_4": 1,
       "wander https://www.dwitter.net/d/36814": 1,
@@ -67,7 +68,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 8,
+      "used": 10,
       "max": 40
     }
   },
@@ -75,7 +76,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.478
+      "share": 0.465
     }
   },
   "allowance": {
@@ -86,11 +87,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 228
+    "minutes": 240
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.4666827,
+    "monthUsd": 0.46882747,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
@@ -113,14 +114,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 42,
-      "strangers": 42,
+      "trips": 43,
+      "strangers": 43,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.478,
+      "share": 0.465,
       "wouldFire": false
     },
     "draws": {
@@ -136,6 +137,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 4 times today"
+    "started \"rest\" 5 times today"
   ]
 }
