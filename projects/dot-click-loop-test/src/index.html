@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><title>Dot</title>
+<style>body{margin:0;background:#111;color:#eee;font:16px monospace;text-align:center}
+#d{width:60px;height:60px;border-radius:50%;background:#f5c542;position:absolute;left:100px;top:120px;cursor:pointer;border:0}
+#t{position:absolute;top:10px;width:100%}</style></head><body>
+<div id="t">clicks: 0. Click the dot. It will not mind.</div>
+<button id="d" aria-label="dot"></button>
+<script>
+var n=0,t=document.getElementById('t'),d=document.getElementById('d');
+var lines=["it felt that.","again? bold.","I am a cat-shaped program. This is my whole job.","ow. (not really)","fish head achieved."];
+d.onclick=function(){n++;t.textContent="clicks: "+n+". "+lines[n%lines.length];
+d.style.left=(20+Math.random()*(innerWidth-100))+"px";d.style.top=(60+Math.random()*(innerHeight-140))+"px";};
+setTimeout(function(){d.click()},500);
+</script></body></html>
