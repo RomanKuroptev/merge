@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-04T19:56:00.086Z",
+  "updatedAt": "2026-12-04T20:11:30.463Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T19:56:00.086Z",
+    "at": "2026-12-04T20:11:30.463Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/6: tend",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-04:80b89b51",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-04T20:11:26.787Z",
+      "index": 4,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-04T20:31:30.463Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-04T16:41:01.216Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1280,
+    "ticks": 1296,
     "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
@@ -43,7 +46,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 16,
+      "stepDone": 17,
       "buildResult": 1,
       "sparked": 1,
       "replan": 2,
@@ -61,7 +64,7 @@
       "wander https://en.wikipedia.org/wiki/December_4": 1,
       "wander https://www.dwitter.net/d/36814": 1,
       "wander https://github.com/gogpu/gg": 1,
-      "tend home": 1,
+      "tend home": 2,
       "wander https://github.com/TrussC-org/TrussC": 1,
       "wander https://github.com/madmanbros/godot-pixel-beach-water": 1
     },
@@ -81,14 +84,14 @@
     }
   },
   "allowance": {
-    "points": 1463,
+    "points": 1461,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 164
+    "minutes": 179
   },
   "needsCritical": {},
   "spend": {
