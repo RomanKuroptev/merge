@@ -1,48 +1,49 @@
 {
-  "updatedAt": "2026-12-04T09:49:01.528Z",
+  "updatedAt": "2026-12-04T09:50:35.160Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T09:49:01.528Z",
+    "at": "2026-12-04T09:50:35.160Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 7/7: rest, wandered from https://en.wikipedia.org/wiki/December_4",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-04:78f5fbe2",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 5,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/December_4",
-      "until": "2026-12-04T09:50:32.276Z",
+      "index": 6,
+      "verb": "rest",
+      "until": "2026-12-04T11:20:35.160Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-04T05:38:46.414Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 654,
+    "ticks": 656,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
       "thought": 5,
-      "read": 1,
+      "read": 5,
       "tend": 1,
       "decide": 1
     },
     "spendByKind": {
       "morning": 0.00416998,
       "thought": 0.0028070250000000003,
-      "read": 0.0010360999999999999,
+      "read": 0.003971339999999999,
       "tend": 0.001272625,
       "decide": 0.0014215999999999999
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "buildResult": 1
     },
     "failures": 0,
@@ -52,7 +53,7 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/2026_Copa_Libertadores": 1,
       "tend workshop": 1,
-      "rest": 2,
+      "rest": 3,
       "build Dot Click Loop Test": 1,
       "wander https://en.wikipedia.org/wiki/December_4": 1
     },
@@ -60,7 +61,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 1,
+      "used": 5,
       "max": 40
     }
   },
@@ -68,7 +69,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.468
+      "share": 0.5
     }
   },
   "allowance": {
@@ -78,12 +79,12 @@
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 248
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.42760778,
+    "monthUsd": 0.43054302,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
@@ -106,14 +107,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
+      "trips": 41,
+      "strangers": 41,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.468,
+      "share": 0.5,
       "wouldFire": false
     },
     "draws": {
@@ -128,5 +129,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "started \"rest\" 3 times today"
+  ]
 }
