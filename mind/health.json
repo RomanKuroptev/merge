@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-04T09:50:35.160Z",
+  "updatedAt": "2026-12-04T10:05:16.404Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T09:50:35.160Z",
+    "at": "2026-12-04T10:05:16.404Z",
     "asleep": false,
-    "summary": "step 7/7: rest, wandered from https://en.wikipedia.org/wiki/December_4",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -25,26 +23,27 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 656,
-    "decideCalls": 3,
+    "ticks": 672,
+    "decideCalls": 4,
     "callsByKind": {
       "morning": 2,
-      "thought": 5,
+      "thought": 6,
       "read": 5,
       "tend": 1,
-      "decide": 1
+      "decide": 2
     },
     "spendByKind": {
       "morning": 0.00416998,
-      "thought": 0.0028070250000000003,
+      "thought": 0.0034174500000000003,
       "read": 0.003971339999999999,
       "tend": 0.001272625,
-      "decide": 0.0014215999999999999
+      "decide": 0.0026709000000000004
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 6,
-      "buildResult": 1
+      "buildResult": 1,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -80,11 +79,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 0
+    "minutes": 14
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.43054302,
+    "monthUsd": 0.43240275,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
