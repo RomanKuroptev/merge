@@ -1,36 +1,40 @@
 {
-  "updatedAt": "2026-12-04T16:26:11.026Z",
+  "updatedAt": "2026-12-04T16:41:01.216Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T16:26:11.026Z",
+    "at": "2026-12-04T16:41:01.216Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-04:8eedf311",
-    "stepsLeft": 0,
+    "planId": "2026-12-04:80b89b51",
+    "stepsLeft": 5,
     "current": {
-      "index": 5,
-      "verb": "rest",
-      "until": "2026-12-04T16:40:51.634Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/TrussC-org/TrussC",
+      "until": "2026-12-04T17:11:01.216Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-04T11:20:40.697Z",
+    "lastReplanAt": "2026-12-04T16:41:01.216Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1063,
-    "decideCalls": 6,
+    "ticks": 1079,
+    "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
       "thought": 12,
       "read": 10,
       "tend": 2,
-      "decide": 4,
+      "decide": 6,
       "reflection": 1
     },
     "spendByKind": {
@@ -38,15 +42,15 @@
       "thought": 0.0067653,
       "read": 0.00625694,
       "tend": 0.0023431500000000004,
-      "decide": 0.005939100000000001,
+      "decide": 0.009764140000000001,
       "reflection": 0.028649
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "buildResult": 1,
       "sparked": 1,
-      "replan": 1,
+      "replan": 2,
       "reflected": 1
     },
     "failures": 0,
@@ -61,7 +65,8 @@
       "wander https://en.wikipedia.org/wiki/December_4": 1,
       "wander https://www.dwitter.net/d/36814": 1,
       "wander https://github.com/gogpu/gg": 1,
-      "tend home": 1
+      "tend home": 1,
+      "wander https://github.com/TrussC-org/TrussC": 1
     },
     "longestGapMinutes": 2
   },
@@ -79,18 +84,18 @@
     }
   },
   "allowance": {
-    "points": 1469,
+    "points": 1466,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 393
+    "minutes": 408
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.47102396,
+    "monthUsd": 0.474849,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
