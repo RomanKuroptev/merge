@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-04T14:35:25.420Z",
+  "updatedAt": "2026-12-04T14:50:48.307Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T14:35:25.420Z",
+    "at": "2026-12-04T14:50:48.307Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/6: tend",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-04:8eedf311",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-04T14:50:46.966Z",
+      "index": 4,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-04T15:10:48.307Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-04T11:20:40.697Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 949,
+    "ticks": 965,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
@@ -43,7 +46,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
+      "stepDone": 11,
       "buildResult": 1,
       "sparked": 1,
       "replan": 1,
@@ -60,7 +63,8 @@
       "build Dot Click Loop Test": 1,
       "wander https://en.wikipedia.org/wiki/December_4": 1,
       "wander https://www.dwitter.net/d/36814": 1,
-      "wander https://github.com/gogpu/gg": 1
+      "wander https://github.com/gogpu/gg": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -78,14 +82,14 @@
     }
   },
   "allowance": {
-    "points": 1471,
+    "points": 1469,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 284
+    "minutes": 299
   },
   "needsCritical": {},
   "spend": {
