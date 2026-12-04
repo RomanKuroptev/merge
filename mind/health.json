@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T22:47:33.097Z",
+  "updatedAt": "2026-12-04T23:02:37.875Z",
   "engine": "v0.19.4",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-04T22:47:33.097Z",
+    "at": "2026-12-04T23:02:37.875Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,55 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1455,
-    "decideCalls": 8,
-    "callsByKind": {
-      "morning": 2,
-      "thought": 19,
-      "read": 17,
-      "tend": 3,
-      "decide": 6,
-      "reflection": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "morning": 0.00416998,
-      "thought": 0.010667074999999998,
-      "read": 0.010551439999999999,
-      "tend": 0.0034445750000000005,
-      "decide": 0.009764140000000001,
-      "reflection": 0.028649,
-      "sleep": 0.01939825
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 19,
-      "buildResult": 1,
-      "sparked": 1,
-      "replan": 2,
-      "reflected": 1
-    },
+    "ticks": 3,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://en.wikipedia.org/wiki/2026_Copa_Libertadores": 1,
-      "tend workshop": 1,
-      "rest": 9,
-      "build Dot Click Loop Test": 1,
-      "wander https://en.wikipedia.org/wiki/December_4": 1,
-      "wander https://www.dwitter.net/d/36814": 1,
-      "wander https://github.com/gogpu/gg": 1,
-      "tend home": 2,
-      "wander https://github.com/TrussC-org/TrussC": 1,
-      "wander https://github.com/madmanbros/godot-pixel-beach-water": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 17,
+      "used": 0,
       "max": 40
     }
   },
@@ -85,13 +51,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 335
+    "minutes": 350
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 0.50354498,
     "capUsd": 15,
-    "paceUsd": 1.935483870967742
+    "paceUsd": 2.4193548387096775
   },
   "openBuild": null,
   "credit": "ok",
@@ -134,7 +100,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"rest\" 9 times today"
-  ]
+  "warnings": []
 }
