@@ -1,35 +1,36 @@
 {
-  "updatedAt": "2026-12-04T18:25:51.787Z",
+  "updatedAt": "2026-12-04T18:41:26.787Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T18:25:51.787Z",
+    "at": "2026-12-04T18:41:26.787Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/6: rest, wandered from https://github.com/madmanbros/godot-pixel-beach-water",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-04:80b89b51",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://github.com/madmanbros/godot-pixel-beach-water",
-      "until": "2026-12-04T18:41:17.458Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-04T20:11:26.787Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-04T16:41:01.216Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1187,
+    "ticks": 1204,
     "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
       "thought": 15,
-      "read": 16,
+      "read": 17,
       "tend": 2,
       "decide": 6,
       "reflection": 1
@@ -37,14 +38,14 @@
     "spendByKind": {
       "morning": 0.00416998,
       "thought": 0.008470475,
-      "read": 0.00972704,
+      "read": 0.010551439999999999,
       "tend": 0.0023431500000000004,
       "decide": 0.009764140000000001,
       "reflection": 0.028649
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "buildResult": 1,
       "sparked": 1,
       "replan": 2,
@@ -57,7 +58,7 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/2026_Copa_Libertadores": 1,
       "tend workshop": 1,
-      "rest": 7,
+      "rest": 8,
       "build Dot Click Loop Test": 1,
       "wander https://en.wikipedia.org/wiki/December_4": 1,
       "wander https://www.dwitter.net/d/36814": 1,
@@ -70,7 +71,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 16,
+      "used": 17,
       "max": 40
     }
   },
@@ -78,7 +79,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.429
+      "share": 0.423
     }
   },
   "allowance": {
@@ -89,11 +90,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.48002428,
+    "monthUsd": 0.48084868,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
@@ -116,14 +117,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 44,
-      "strangers": 44,
+      "trips": 45,
+      "strangers": 45,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.429,
+      "share": 0.423,
       "wouldFire": false
     },
     "draws": {
@@ -139,6 +140,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 7 times today"
+    "started \"rest\" 8 times today"
   ]
 }
