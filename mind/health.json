@@ -1,33 +1,49 @@
 {
-  "updatedAt": "2026-12-04T05:32:43.056Z",
+  "updatedAt": "2026-12-04T05:38:46.414Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T05:32:43.056Z",
-    "asleep": true,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-04T05:38:46.414Z",
+    "asleep": false,
+    "summary": "morning plan, step 1/7: wander, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-03:5b32d344",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-03T18:28:04.559Z",
+    "planId": "2026-12-04:78f5fbe2",
+    "stepsLeft": 6,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores",
+      "until": "2026-12-04T06:08:46.414Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-04T05:38:46.414Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 390,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 396,
+    "decideCalls": 2,
+    "callsByKind": {
+      "morning": 2
+    },
+    "spendByKind": {
+      "morning": 0.00416998
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://en.wikipedia.org/wiki/2026_Copa_Libertadores": 1
+    },
     "longestGapMinutes": 0
   },
   "quotas": {
@@ -44,18 +60,18 @@
     }
   },
   "allowance": {
-    "points": 1447,
+    "points": 1497,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 749
+    "label": "very good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.40167843,
+    "monthUsd": 0.40584841,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
