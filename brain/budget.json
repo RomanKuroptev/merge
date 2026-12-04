@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.47541073,
+  "spentUsd": 0.47888083,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -1773,6 +1773,66 @@
       "cacheWrite": 3597,
       "output": 83,
       "usd": 0.000561725
+    },
+    {
+      "at": "2026-12-04T17:11:08.169Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 3506,
+      "cacheRead": 0,
+      "cacheWrite": 1864,
+      "output": 267,
+      "usd": 0.0007171
+    },
+    {
+      "at": "2026-12-04T17:11:08.169Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4671,
+      "cacheRead": 1864,
+      "cacheWrite": 0,
+      "output": 273,
+      "usd": 0.00062224
+    },
+    {
+      "at": "2026-12-04T17:11:08.169Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4828,
+      "cacheRead": 1864,
+      "cacheWrite": 0,
+      "output": 188,
+      "usd": 0.00059544
+    },
+    {
+      "at": "2026-12-04T17:11:08.169Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4550,
+      "cacheRead": 1864,
+      "cacheWrite": 0,
+      "output": 150,
+      "usd": 0.00054864
+    },
+    {
+      "at": "2026-12-04T17:11:08.169Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5986,
+      "cacheRead": 1864,
+      "cacheWrite": 0,
+      "output": 121,
+      "usd": 0.00067774
+    },
+    {
+      "at": "2026-12-04T17:11:08.169Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 2213,
+      "cacheRead": 1864,
+      "cacheWrite": 0,
+      "output": 138,
+      "usd": 0.00030894
     }
   ],
   "byKind": {
@@ -1793,12 +1853,12 @@
       "usd": 0.04023197
     },
     "read": {
-      "calls": 55,
-      "input": 183942,
-      "cacheRead": 59688,
-      "cacheWrite": 42914,
-      "output": 11141,
-      "usd": 0.02992588
+      "calls": 61,
+      "input": 209696,
+      "cacheRead": 69008,
+      "cacheWrite": 44778,
+      "output": 12278,
+      "usd": 0.03339598
     },
     "decide": {
       "calls": 21,
