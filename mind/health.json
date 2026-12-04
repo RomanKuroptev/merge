@@ -1,36 +1,37 @@
 {
-  "updatedAt": "2026-12-04T15:05:54.291Z",
+  "updatedAt": "2026-12-04T15:10:51.634Z",
   "engine": "v0.19.4",
   "date": "2026-12-04",
   "lastTick": {
-    "at": "2026-12-04T15:05:54.291Z",
+    "at": "2026-12-04T15:10:51.634Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 6/6: rest, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-04:8eedf311",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-04T15:10:48.307Z",
+      "index": 5,
+      "verb": "rest",
+      "until": "2026-12-04T16:40:51.634Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-04T11:20:40.697Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 981,
+    "ticks": 986,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
       "thought": 11,
       "read": 10,
-      "tend": 1,
+      "tend": 2,
       "decide": 4,
       "reflection": 1
     },
@@ -38,13 +39,13 @@
       "morning": 0.00416998,
       "thought": 0.006195475,
       "read": 0.00625694,
-      "tend": 0.001272625,
+      "tend": 0.0023431500000000004,
       "decide": 0.005939100000000001,
       "reflection": 0.028649
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 12,
       "buildResult": 1,
       "sparked": 1,
       "replan": 1,
@@ -57,7 +58,7 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/2026_Copa_Libertadores": 1,
       "tend workshop": 1,
-      "rest": 5,
+      "rest": 6,
       "build Dot Click Loop Test": 1,
       "wander https://en.wikipedia.org/wiki/December_4": 1,
       "wander https://www.dwitter.net/d/36814": 1,
@@ -87,11 +88,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 314
+    "minutes": 319
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.4693836,
+    "monthUsd": 0.47045413,
     "capUsd": 15,
     "paceUsd": 1.935483870967742
   },
@@ -137,6 +138,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 5 times today"
+    "started \"rest\" 6 times today"
   ]
 }
