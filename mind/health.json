@@ -1,56 +1,60 @@
 {
-  "updatedAt": "2026-12-05T19:54:08.607Z",
+  "updatedAt": "2026-12-05T20:09:19.399Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T19:54:08.607Z",
+    "at": "2026-12-05T20:09:19.399Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: write, wandered from https://www.dwitter.net/d/36816",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:ab6678e8",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36816",
-      "until": "2026-12-05T20:09:11.934Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "home",
+      "until": "2026-12-05T20:29:19.399Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T19:39:11.934Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1273,
+    "ticks": 1289,
     "decideCalls": 9,
     "callsByKind": {
       "morning": 2,
-      "thought": 20,
-      "read": 7,
+      "thought": 21,
+      "read": 8,
       "decide": 7,
       "tend": 4,
       "reflection": 2,
       "sketch": 1,
       "art": 1,
-      "goalreview": 1
+      "goalreview": 1,
+      "vision": 1
     },
     "spendByKind": {
       "morning": 0.00427914,
-      "thought": 0.01056787,
-      "read": 0.00341506,
+      "thought": 0.01111167,
+      "read": 0.003767835,
       "decide": 0.01269526,
       "tend": 0.004779725,
       "reflection": 0.055579500000000004,
       "sketch": 0.037179,
       "art": 0.000484975,
-      "goalreview": 0.014392
+      "goalreview": 0.014392,
+      "vision": 0.000251375
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 16,
+      "stepDone": 17,
       "sparked": 1,
       "replan": 2,
       "reflected": 1,
@@ -72,13 +76,14 @@
       "wander https://www.dwitter.net/d/36820": 1,
       "wander https://en.wikipedia.org/wiki/December_5": 1,
       "expand home": 1,
-      "wander https://www.dwitter.net/d/36816": 1
+      "wander https://www.dwitter.net/d/36816": 1,
+      "write home": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 7,
+      "used": 8,
       "max": 40
     }
   },
@@ -86,22 +91,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.4
+      "share": 0.395
     }
   },
   "allowance": {
-    "points": 1420,
+    "points": 1419,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 127
+    "minutes": 142
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.66833805,
+    "monthUsd": 0.66948601,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
@@ -123,14 +128,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 42,
-      "strangers": 42,
+      "trips": 43,
+      "strangers": 43,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.4,
+      "share": 0.395,
       "wouldFire": false
     },
     "draws": {

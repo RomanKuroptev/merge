@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.66833805,
+  "spentUsd": 0.66948601,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -2383,6 +2383,36 @@
       "cacheWrite": 0,
       "output": 123,
       "usd": 0.00017936000000000002
+    },
+    {
+      "at": "2026-12-05T20:09:19.399Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 484,
+      "cacheRead": 0,
+      "cacheWrite": 1883,
+      "output": 138,
+      "usd": 0.000352775
+    },
+    {
+      "at": "2026-12-05T20:09:19.399Z",
+      "kind": "vision",
+      "model": "claude-haiku-5-5",
+      "input": 435,
+      "cacheRead": 0,
+      "cacheWrite": 1007,
+      "output": 164,
+      "usd": 0.000251375
+    },
+    {
+      "at": "2026-12-05T20:09:19.399Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 603,
+      "cacheRead": 0,
+      "cacheWrite": 3616,
+      "output": 63,
+      "usd": 0.0005438
     }
   ],
   "byKind": {
@@ -2395,20 +2425,20 @@
       "usd": 0.01683417
     },
     "thought": {
-      "calls": 97,
-      "input": 66977,
+      "calls": 98,
+      "input": 67580,
       "cacheRead": 7232,
-      "cacheWrite": 341906,
-      "output": 9263,
-      "usd": 0.05413995
+      "cacheWrite": 345522,
+      "output": 9326,
+      "usd": 0.05468375
     },
     "read": {
-      "calls": 69,
-      "input": 229947,
+      "calls": 70,
+      "input": 230431,
       "cacheRead": 74619,
-      "cacheWrite": 54136,
-      "output": 14255,
-      "usd": 0.03763543
+      "cacheWrite": 56019,
+      "output": 14393,
+      "usd": 0.0379882
     },
     "decide": {
       "calls": 28,
@@ -2459,12 +2489,12 @@
       "usd": 0.028162
     },
     "vision": {
-      "calls": 2,
-      "input": 2012,
+      "calls": 3,
+      "input": 2447,
       "cacheRead": 983,
-      "cacheWrite": 983,
-      "output": 329,
-      "usd": 0.00049841
+      "cacheWrite": 1990,
+      "output": 493,
+      "usd": 0.00074979
     },
     "art": {
       "calls": 2,
