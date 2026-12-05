@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-12-05T17:31:33.623Z",
+  "updatedAt": "2026-12-05T17:47:06.366Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T17:31:33.623Z",
+    "at": "2026-12-05T17:47:06.366Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: write, wandered from https://github.com/a0s/ascii-reef",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:5feb1b45",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/a0s/ascii-reef",
-      "until": "2026-12-05T17:46:56.975Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Deadfish Face: Faints at 256",
+      "until": "2026-12-05T18:07:06.366Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T17:16:56.975Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1125,
+    "ticks": 1141,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
       "thought": 12,
-      "read": 4,
+      "read": 6,
       "decide": 4,
       "tend": 3,
       "reflection": 1,
@@ -38,7 +40,7 @@
     "spendByKind": {
       "morning": 0.00427914,
       "thought": 0.006798150000000001,
-      "read": 0.0012779800000000002,
+      "read": 0.002456685,
       "decide": 0.0070402799999999995,
       "tend": 0.0035882250000000004,
       "reflection": 0.028715,
@@ -46,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 12,
       "sparked": 1,
       "replan": 2
     },
@@ -61,13 +63,14 @@
       "tend home": 2,
       "tend workshop": 1,
       "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1,
-      "wander https://github.com/a0s/ascii-reef": 1
+      "wander https://github.com/a0s/ascii-reef": 1,
+      "write Deadfish Face: Faints at 256": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 4,
+      "used": 6,
       "max": 40
     }
   },
@@ -75,22 +78,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.402
+      "share": 0.393
     }
   },
   "allowance": {
-    "points": 1463,
+    "points": 1453,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 383
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.59242278,
+    "monthUsd": 0.59360149,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
@@ -113,14 +116,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
+      "trips": 41,
+      "strangers": 41,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.402,
+      "share": 0.393,
       "wouldFire": false
     },
     "draws": {
