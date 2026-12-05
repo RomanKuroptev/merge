@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-05T18:21:27.810Z",
+  "updatedAt": "2026-12-05T18:37:10.952Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T18:21:27.810Z",
+    "at": "2026-12-05T18:37:10.952Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/4: wander, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:5feb1b45",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-05T18:37:09.416Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36820",
+      "until": "2026-12-05T19:17:10.952Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T17:16:56.975Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1175,
+    "ticks": 1192,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
       "thought": 14,
       "read": 6,
       "decide": 4,
-      "tend": 3,
+      "tend": 4,
       "reflection": 1,
       "sketch": 1,
       "art": 1
@@ -41,14 +43,14 @@
       "thought": 0.007962950000000002,
       "read": 0.002456685,
       "decide": 0.0070402799999999995,
-      "tend": 0.0035882250000000004,
+      "tend": 0.004779725,
       "reflection": 0.028715,
       "sketch": 0.037179,
       "art": 0.000484975
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "sparked": 1,
       "replan": 2
     },
@@ -64,7 +66,8 @@
       "tend workshop": 1,
       "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1,
       "wander https://github.com/a0s/ascii-reef": 1,
-      "write Deadfish Face: Faints at 256": 1
+      "write Deadfish Face: Faints at 256": 1,
+      "wander https://www.dwitter.net/d/36820": 1
     },
     "longestGapMinutes": 4
   },
@@ -82,18 +85,18 @@
     }
   },
   "allowance": {
-    "points": 1451,
+    "points": 1448,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 34
+    "minutes": 51
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.59525127,
+    "monthUsd": 0.59644277,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
@@ -101,10 +104,9 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 7,
+      "made": 6,
       "wouldFire": 3,
       "byKind": {
-        "meme": 1,
         "art": 5,
         "game": 1
       }
@@ -127,8 +129,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 7,
-      "constraintsOffered": 7,
+      "collisionsUsed": 6,
+      "constraintsOffered": 6,
       "constraintsRefused": 0
     },
     "places": {
