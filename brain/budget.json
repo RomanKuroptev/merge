@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.62788264,
+  "spentUsd": 0.64434771,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -2303,6 +2303,46 @@
       "cacheWrite": 0,
       "output": 105,
       "usd": 0.00016146000000000002
+    },
+    {
+      "at": "2026-12-05T19:00:16.544Z",
+      "kind": "goalreview",
+      "model": "claude-sonnet-5-5",
+      "input": 1901,
+      "cacheRead": 0,
+      "cacheWrite": 3192,
+      "output": 261,
+      "usd": 0.014392
+    },
+    {
+      "at": "2026-12-05T19:02:13.264Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 758,
+      "cacheRead": 0,
+      "cacheWrite": 3616,
+      "output": 86,
+      "usd": 0.0005708
+    },
+    {
+      "at": "2026-12-05T19:08:17.560Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5695,
+      "cacheRead": 0,
+      "cacheWrite": 1883,
+      "output": 307,
+      "usd": 0.000958375
+    },
+    {
+      "at": "2026-12-05T19:08:17.560Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 594,
+      "cacheRead": 0,
+      "cacheWrite": 3616,
+      "output": 65,
+      "usd": 0.0005438999999999999
     }
   ],
   "byKind": {
@@ -2315,20 +2355,20 @@
       "usd": 0.01683417
     },
     "thought": {
-      "calls": 93,
-      "input": 64106,
+      "calls": 95,
+      "input": 65458,
       "cacheRead": 3616,
-      "cacheWrite": 331058,
-      "output": 8891,
-      "usd": 0.05227469
+      "cacheWrite": 338290,
+      "output": 9042,
+      "usd": 0.05338939
     },
     "read": {
-      "calls": 68,
-      "input": 224252,
+      "calls": 69,
+      "input": 229947,
       "cacheRead": 74619,
-      "cacheWrite": 52253,
-      "output": 13948,
-      "usd": 0.03667706
+      "cacheWrite": 54136,
+      "output": 14255,
+      "usd": 0.03763543
     },
     "decide": {
       "calls": 27,
@@ -2371,12 +2411,12 @@
       "usd": 0.169427
     },
     "goalreview": {
-      "calls": 1,
-      "input": 1945,
+      "calls": 2,
+      "input": 3846,
       "cacheRead": 0,
-      "cacheWrite": 3168,
-      "output": 196,
-      "usd": 0.01377
+      "cacheWrite": 6360,
+      "output": 457,
+      "usd": 0.028162
     },
     "vision": {
       "calls": 2,
