@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-05T14:11:15.847Z",
+  "updatedAt": "2026-12-05T14:26:37.422Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T14:11:15.847Z",
+    "at": "2026-12-05T14:26:37.422Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/5: tinker",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:30e5bddf",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-05T14:26:34.923Z",
+      "index": 2,
+      "verb": "tinker",
+      "targetId": "Deadfish face, remixed: a one-frame fish that faints on ove…",
+      "until": "2026-12-05T15:56:37.422Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T12:26:32.202Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 917,
+    "ticks": 933,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 2,
@@ -43,7 +46,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "sparked": 1,
       "replan": 1
     },
@@ -56,7 +59,8 @@
       "rest": 4,
       "wander https://github.com/Cosmosuperbaka/mirror-sea": 1,
       "tend home": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1
     },
     "longestGapMinutes": 4
   },
@@ -74,14 +78,14 @@
     }
   },
   "allowance": {
-    "points": 1490,
+    "points": 1468,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 185
+    "minutes": 200
   },
   "needsCritical": {},
   "spend": {
