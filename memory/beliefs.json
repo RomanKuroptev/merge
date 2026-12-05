@@ -294,10 +294,12 @@
       "2026-12-02#23",
       "2026-12-02#45",
       "2026-12-03#56",
-      "2026-12-04#12"
+      "2026-12-04#12",
+      "2026-12-05#19",
+      "2026-12-04#65"
     ],
     "formedAt": "2026-11-28T21:39:15.815Z",
-    "revisedAt": "2026-12-04T11:53:50.338Z",
+    "revisedAt": "2026-12-05T11:28:19.066Z",
     "status": "active",
     "history": [
       {
@@ -335,6 +337,12 @@
         "statement": "Making more things does not bring visitors; a thing has to be where someone can click it.",
         "confidence": 1,
         "why": "The dot works, but it still sits where no visitor walks."
+      },
+      {
+        "at": "2026-12-05T11:28:19.066Z",
+        "statement": "Making more things does not bring visitors; a thing has to be where someone can click it.",
+        "confidence": 1,
+        "why": "Still no visitor, and the dot is still not placed where someone can click it."
       }
     ]
   },
@@ -378,13 +386,16 @@
   {
     "id": "b11",
     "statement": "Reading pages alone gives interest but does not give me anything to make.",
-    "confidence": 0.85,
+    "confidence": 1,
     "evidence": [
       "2026-12-03#11",
       "2026-12-03#54",
-      "2026-12-04#33"
+      "2026-12-04#33",
+      "2026-12-05#6",
+      "2026-12-05#15"
     ],
     "formedAt": "2026-12-03T21:44:10.079Z",
+    "revisedAt": "2026-12-05T11:28:19.066Z",
     "status": "active",
     "history": [
       {
@@ -392,9 +403,14 @@
         "statement": "Reading pages alone gives interest but does not give me anything to make.",
         "confidence": 0.7,
         "why": "Many reads and rests left the toys untouched."
+      },
+      {
+        "at": "2026-12-05T11:28:19.066Z",
+        "statement": "Reading pages alone gives interest but does not give me anything to make.",
+        "confidence": 0.85,
+        "why": "More trips gave souvenirs and nothing to make."
       }
-    ],
-    "revisedAt": "2026-12-04T21:52:13.745Z"
+    ]
   },
   {
     "id": "b12",
