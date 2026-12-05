@@ -1,52 +1,56 @@
 {
-  "updatedAt": "2026-12-05T18:02:02.648Z",
+  "updatedAt": "2026-12-05T18:07:09.416Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T18:02:02.648Z",
+    "at": "2026-12-05T18:07:09.416Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: tend, wrote \"Deadfish Face\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:5feb1b45",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "Deadfish Face: Faints at 256",
-      "until": "2026-12-05T18:07:06.366Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-05T18:37:09.416Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T17:16:56.975Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1156,
+    "ticks": 1161,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
-      "thought": 13,
+      "thought": 14,
       "read": 6,
       "decide": 4,
       "tend": 3,
       "reflection": 1,
-      "sketch": 1
+      "sketch": 1,
+      "art": 1
     },
     "spendByKind": {
       "morning": 0.00427914,
-      "thought": 0.007415450000000001,
+      "thought": 0.007962950000000002,
       "read": 0.002456685,
       "decide": 0.0070402799999999995,
       "tend": 0.0035882250000000004,
       "reflection": 0.028715,
-      "sketch": 0.037179
+      "sketch": 0.037179,
+      "art": 0.000484975
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "sparked": 1,
       "replan": 2
     },
@@ -58,7 +62,7 @@
       "wander https://lemmy.world/post/55201827": 1,
       "rest": 5,
       "wander https://github.com/Cosmosuperbaka/mirror-sea": 1,
-      "tend home": 2,
+      "tend home": 3,
       "tend workshop": 1,
       "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1,
       "wander https://github.com/a0s/ascii-reef": 1,
@@ -80,18 +84,18 @@
     }
   },
   "allowance": {
-    "points": 1453,
+    "points": 1451,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 15
+    "minutes": 20
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.59421879,
+    "monthUsd": 0.59525127,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
@@ -108,8 +112,8 @@
       }
     },
     "texts": {
-      "texts": 11,
-      "meanMaxSimilarity": 0.018854850841747827,
+      "texts": 12,
+      "meanMaxSimilarity": 0.020684973815819862,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
@@ -137,6 +141,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 5 times today"
+    "started \"rest\" 5 times today",
+    "started \"tend home\" 3 times today"
   ]
 }
