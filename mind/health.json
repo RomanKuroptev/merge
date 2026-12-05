@@ -1,46 +1,47 @@
 {
-  "updatedAt": "2026-12-05T09:26:39.887Z",
+  "updatedAt": "2026-12-05T09:36:17.031Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T09:26:39.887Z",
+    "at": "2026-12-05T09:36:17.031Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/6: rest, wandered from https://github.com/Cosmosuperbaka/mirror-sea",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:c59fae5e",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://github.com/Cosmosuperbaka/mirror-sea",
-      "until": "2026-12-05T09:36:16.265Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-05T11:06:17.031Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T06:46:00.728Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 622,
+    "ticks": 633,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
       "thought": 3,
-      "read": 3,
+      "read": 4,
       "decide": 1
     },
     "spendByKind": {
       "morning": 0.00427914,
       "thought": 0.001681975,
-      "read": 0.00067528,
+      "read": 0.0012779800000000002,
       "decide": 0.0012387000000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2,
+      "stepDone": 3,
       "sparked": 1
     },
     "failures": 0,
@@ -49,14 +50,14 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://lemmy.world/post/55201827": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://github.com/Cosmosuperbaka/mirror-sea": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 4,
       "max": 40
     }
   },
@@ -64,7 +65,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.407
+      "share": 0.402
     }
   },
   "allowance": {
@@ -75,11 +76,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 159
+    "minutes": 169
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.51142008,
+    "monthUsd": 0.51202278,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
@@ -102,14 +103,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 39,
-      "strangers": 39,
+      "trips": 40,
+      "strangers": 40,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.407,
+      "share": 0.402,
       "wouldFire": false
     },
     "draws": {
