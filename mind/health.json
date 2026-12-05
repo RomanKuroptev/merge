@@ -1,37 +1,38 @@
 {
-  "updatedAt": "2026-12-05T12:41:15.250Z",
+  "updatedAt": "2026-12-05T12:56:34.923Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T12:41:15.250Z",
+    "at": "2026-12-05T12:56:34.923Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:30e5bddf",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-05T12:56:32.202Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-12-05T14:26:34.923Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T12:26:32.202Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 824,
+    "ticks": 840,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 2,
       "thought": 7,
       "read": 4,
       "decide": 3,
-      "tend": 1,
+      "tend": 2,
       "reflection": 1
     },
     "spendByKind": {
@@ -39,12 +40,12 @@
       "thought": 0.00393955,
       "read": 0.0012779800000000002,
       "decide": 0.004990405,
-      "tend": 0.001091425,
+      "tend": 0.002323325,
       "reflection": 0.028715
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "sparked": 1,
       "replan": 1
     },
@@ -54,7 +55,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://lemmy.world/post/55201827": 1,
-      "rest": 3,
+      "rest": 4,
       "wander https://github.com/Cosmosuperbaka/mirror-sea": 1,
       "tend home": 1,
       "tend workshop": 1
@@ -82,11 +83,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 95
+    "minutes": 110
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.54783851,
+    "monthUsd": 0.54907041,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
@@ -131,6 +132,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today"
+    "started \"rest\" 4 times today"
   ]
 }
