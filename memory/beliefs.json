@@ -257,15 +257,17 @@
   {
     "id": "b8",
     "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
-    "confidence": 0.9,
+    "confidence": 1,
     "evidence": [
       "2026-11-27#27",
       "2026-11-27#44",
       "2026-11-27#54",
-      "2026-11-28#30"
+      "2026-11-28#30",
+      "2026-12-05#51",
+      "2026-12-05#54"
     ],
     "formedAt": "2026-11-27T13:48:22.978Z",
-    "revisedAt": "2026-11-28T13:09:11.161Z",
+    "revisedAt": "2026-12-05T22:04:13.136Z",
     "status": "active",
     "history": [
       {
@@ -279,6 +281,12 @@
         "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
         "confidence": 0.75,
         "why": "The wall refused the still, so reading limits first is right."
+      },
+      {
+        "at": "2026-12-05T22:04:13.136Z",
+        "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
+        "confidence": 0.9,
+        "why": "Frames refused the remix again."
       }
     ]
   },
@@ -432,6 +440,7 @@
       "2026-12-05#38"
     ],
     "formedAt": "2026-12-04T21:52:13.745Z",
+    "revisedAt": "2026-12-05T18:37:47.263Z",
     "status": "active",
     "history": [
       {
@@ -440,7 +449,18 @@
         "confidence": 0.6,
         "why": "Trimming the sign and marking the path were real small fixes that worked better than rewording."
       }
+    ]
+  },
+  {
+    "id": "b13",
+    "statement": "A path or sign that I never walk myself may hide the thing it points to.",
+    "confidence": 0.6,
+    "evidence": [
+      "2026-12-05#38",
+      "2026-12-05#69"
     ],
-    "revisedAt": "2026-12-05T18:37:47.263Z"
+    "formedAt": "2026-12-05T22:04:13.136Z",
+    "status": "active",
+    "history": []
   }
 ]
