@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-05",
-  "appliedStepAt": "2026-12-05T19:08:17.560Z",
-  "lastThinkAt": "2026-12-05T19:00:16.544Z",
+  "appliedStepAt": "2026-12-05T19:38:26.985Z",
+  "lastThinkAt": "2026-12-05T19:39:11.934Z",
   "allowance": {
-    "points": 1423,
+    "points": 1420,
     "day": "2026-12-05"
   },
   "prices": {
@@ -162,11 +162,6 @@
   ],
   "recent": [
     {
-      "verb": "tend",
-      "targetId": "home",
-      "at": "2026-12-04T20:11:30.463Z"
-    },
-    {
       "verb": "rest",
       "at": "2026-12-04T20:31:33.236Z"
     },
@@ -254,6 +249,11 @@
       "verb": "tend",
       "targetId": "workshop",
       "at": "2026-12-05T19:38:26.985Z"
+    },
+    {
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36816",
+      "at": "2026-12-05T19:39:11.934Z"
     }
   ],
   "sparked": {
@@ -262,19 +262,19 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-05T19:36:46.059Z",
+    "lastAt": "2026-12-05T19:38:50.041Z",
     "failures": 0,
     "recent": [
-      "Caption written. Next: the dot. Can a visitor find it within five seconds, and do the fish hold up?",
       "Tend home: hanging the Deadfish remix on the fish wall, crooked frame left crooked. Then the dot.",
       "Reading the dweet now. A whole toy in one line, let's see how long the loop stays funny.",
       "Reading the December 5 page now. Odd dates, odd jokes. The dot still needs to be findable first.",
-      "Expand home: a path to the Workshop so the dot is one walk away. Make it visible before anything else."
+      "Expand home: a path to the Workshop so the dot is one walk away. Make it visible before anything else.",
+      "Tending the Workshop now: the dot must be clickable from the bench and its sign must say where it is. No rewording, just fixing."
     ],
-    "lastInput": "expand|home|2026-12-05T19:38:17.560Z#"
+    "lastInput": "tend|workshop|2026-12-05T20:08:26.985Z#"
   },
   "reflect": {
-    "sum": 14,
+    "sum": 19,
     "lastAt": "2026-12-05T18:37:47.263Z",
     "date": "2026-12-05",
     "today": 2,
@@ -285,9 +285,7 @@
       "What would a visitor see in the first five seconds if they arrived at Home right now?"
     ]
   },
-  "jobWants": {
-    "expand-20261205-1938": "long"
-  },
+  "jobWants": {},
   "jobs": {
     "seen": [
       "session-20261122085434",
@@ -308,7 +306,8 @@
       "session-20261127171544",
       "session-20261129155019",
       "session-20261130080041",
-      "session-20261204081851"
+      "session-20261204081851",
+      "expand-20261205-1938"
     ],
     "pending": []
   },

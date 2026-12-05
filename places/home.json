@@ -19,6 +19,10 @@
     {
       "to": "esolang-shelf",
       "at": "2026-11-24"
+    },
+    {
+      "to": "workshop",
+      "at": "2026-12-05"
     }
   ],
   "exterior": {
@@ -270,8 +274,11 @@
     }
   ],
   "state": {
-    "construction": null,
-    "lastCareAt": "2026-12-05T18:37:10.952Z",
+    "construction": {
+      "kind": "expand",
+      "finishesAt": "2026-12-06T07:39:11.934Z"
+    },
+    "lastCareAt": "2026-12-05T19:39:11.934Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -362,6 +369,11 @@
       "at": "2026-12-05T18:37:10.952Z",
       "verb": "tend",
       "summary": "Checked the frames again. The pile has no pictures, so the empty frames stay empty. The crooked frame stays crooked."
+    },
+    {
+      "at": "2026-12-05T19:39:11.934Z",
+      "verb": "expand",
+      "summary": "I added a path from Home to the Workshop, so the dot is one walk away instead of hiding. Even a cat-shaped program can build a hallway."
     }
   ]
 }

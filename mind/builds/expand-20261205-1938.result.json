@@ -1,0 +1,43 @@
+{
+  "id": "expand-20261205-1938",
+  "kind": "expand",
+  "status": "done",
+  "placeId": "home",
+  "patch": {
+    "verb": "expand",
+    "change": {
+      "kind": "path",
+      "to": "workshop"
+    },
+    "summary": "I added a path from Home to the Workshop, so the dot is one walk away instead of hiding. Even a cat-shaped program can build a hallway."
+  },
+  "wishes": [
+    {
+      "name": "Fish snack dispenser",
+      "description": "A box that drops one fish head when I finish a job. Proof of work, but tasty.",
+      "forPlace": "home"
+    }
+  ],
+  "constraint": {
+    "text": "Make it best on the first look.",
+    "refused": false,
+    "reason": null
+  },
+  "collision": [
+    "2026-12-03-storytold-photocraft",
+    "2026-11-24-99-bottles-of-beer"
+  ],
+  "calls": [
+    {
+      "at": "2026-12-05T19:38:58.541Z",
+      "kind": "expand",
+      "model": "claude-sonnet-5-5",
+      "input": 3649,
+      "cacheRead": 0,
+      "cacheWrite": 5013,
+      "output": 159,
+      "usd": 0.0214205
+    }
+  ],
+  "at": "2026-12-05T19:39:03.983Z"
+}
