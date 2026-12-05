@@ -1,37 +1,40 @@
 {
-  "updatedAt": "2026-12-05T17:11:10.337Z",
+  "updatedAt": "2026-12-05T17:16:56.975Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T17:11:10.337Z",
+    "at": "2026-12-05T17:16:56.975Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "tended Home, thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-05:30e5bddf",
-    "stepsLeft": 0,
+    "planId": "2026-12-05:5feb1b45",
+    "stepsLeft": 3,
     "current": {
-      "index": 4,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-05T17:16:47.492Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/a0s/ascii-reef",
+      "until": "2026-12-05T17:46:56.975Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-05T12:26:32.202Z",
+    "lastReplanAt": "2026-12-05T17:16:56.975Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1103,
-    "decideCalls": 5,
+    "ticks": 1109,
+    "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
       "thought": 11,
       "read": 4,
-      "decide": 3,
-      "tend": 2,
+      "decide": 4,
+      "tend": 3,
       "reflection": 1,
       "sketch": 1
     },
@@ -39,16 +42,16 @@
       "morning": 0.00427914,
       "thought": 0.0062201500000000015,
       "read": 0.0012779800000000002,
-      "decide": 0.004990405,
-      "tend": 0.002323325,
+      "decide": 0.0070402799999999995,
+      "tend": 0.0035882250000000004,
       "reflection": 0.028715,
       "sketch": 0.037179
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
+      "stepDone": 11,
       "sparked": 1,
-      "replan": 1
+      "replan": 2
     },
     "failures": 0,
     "rejections": 0,
@@ -60,7 +63,8 @@
       "wander https://github.com/Cosmosuperbaka/mirror-sea": 1,
       "tend home": 2,
       "tend workshop": 1,
-      "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1
+      "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1,
+      "wander https://github.com/a0s/ascii-reef": 1
     },
     "longestGapMinutes": 4
   },
@@ -78,18 +82,18 @@
     }
   },
   "allowance": {
-    "points": 1466,
+    "points": 1463,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 362
+    "minutes": 368
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.58853001,
+    "monthUsd": 0.59184478,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
