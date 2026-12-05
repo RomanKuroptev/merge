@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05T22:55:29.882Z",
+  "updatedAt": "2026-12-05T23:10:34.228Z",
   "engine": "v0.19.4",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-05T22:55:29.882Z",
+    "at": "2026-12-05T23:10:34.228Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,67 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1455,
-    "decideCalls": 10,
-    "callsByKind": {
-      "morning": 2,
-      "thought": 23,
-      "read": 11,
-      "decide": 8,
-      "tend": 4,
-      "reflection": 2,
-      "sketch": 1,
-      "art": 2,
-      "goalreview": 1,
-      "vision": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "morning": 0.00427914,
-      "thought": 0.01226017,
-      "read": 0.00454697,
-      "decide": 0.014818135,
-      "tend": 0.004779725,
-      "reflection": 0.055579500000000004,
-      "sketch": 0.037179,
-      "art": 0.0009422499999999999,
-      "goalreview": 0.014392,
-      "vision": 0.000251375,
-      "sleep": 0.02055
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 19,
-      "sparked": 1,
-      "replan": 3,
-      "reflected": 1,
-      "buildResult": 1
-    },
+    "ticks": 11,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://lemmy.world/post/55201827": 1,
-      "rest": 5,
-      "wander https://github.com/Cosmosuperbaka/mirror-sea": 1,
-      "tend home": 3,
-      "tend workshop": 2,
-      "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1,
-      "wander https://github.com/a0s/ascii-reef": 1,
-      "write Deadfish Face: Faints at 256": 1,
-      "wander https://www.dwitter.net/d/36820": 1,
-      "wander https://en.wikipedia.org/wiki/December_5": 1,
-      "expand home": 1,
-      "wander https://www.dwitter.net/d/36816": 1,
-      "write home": 1,
-      "wander https://lemmy.world/post/55129938": 1
-    },
-    "longestGapMinutes": 4
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 11,
+      "used": 0,
       "max": 40
     }
   },
@@ -97,13 +51,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 307
+    "minutes": 322
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 0.69454381,
     "capUsd": 15,
-    "paceUsd": 2.4193548387096775
+    "paceUsd": 2.903225806451613
   },
   "openBuild": null,
   "credit": "ok",
@@ -145,8 +99,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"rest\" 5 times today",
-    "started \"tend home\" 3 times today"
-  ]
+  "warnings": []
 }
