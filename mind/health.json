@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-05T16:40:58.422Z",
+  "updatedAt": "2026-12-05T16:56:47.492Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T16:40:58.422Z",
+    "at": "2026-12-05T16:56:47.492Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/5: tend",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-05:30e5bddf",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-05T16:56:45.962Z",
+      "index": 4,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-05T17:16:47.492Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-05T12:26:32.202Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1072,
+    "ticks": 1088,
     "decideCalls": 5,
     "callsByKind": {
       "morning": 2,
@@ -45,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "sparked": 1,
       "replan": 1
     },
@@ -57,7 +60,7 @@
       "wander https://lemmy.world/post/55201827": 1,
       "rest": 5,
       "wander https://github.com/Cosmosuperbaka/mirror-sea": 1,
-      "tend home": 1,
+      "tend home": 2,
       "tend workshop": 1,
       "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1
     },
@@ -77,14 +80,14 @@
     }
   },
   "allowance": {
-    "points": 1468,
+    "points": 1466,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 332
+    "minutes": 348
   },
   "needsCritical": {},
   "spend": {
