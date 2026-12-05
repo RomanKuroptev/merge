@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-05T18:37:10.952Z",
+  "updatedAt": "2026-12-05T18:38:07.590Z",
   "engine": "v0.19.4",
   "date": "2026-12-05",
   "lastTick": {
-    "at": "2026-12-05T18:37:10.952Z",
+    "at": "2026-12-05T18:38:07.590Z",
     "asleep": false,
-    "summary": "step 4/4: wander, tended Home",
-    "think": null,
+    "summary": "thought about reflected, left wander, step 1/5: wander, new plan",
+    "think": "decide",
     "triggers": [
-      "stepDone"
+      "reflected"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-05:5feb1b45",
-    "stepsLeft": 0,
+    "planId": "2026-12-05:807729c8",
+    "stepsLeft": 4,
     "current": {
-      "index": 3,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36820",
-      "until": "2026-12-05T19:17:10.952Z",
+      "targetId": "https://en.wikipedia.org/wiki/December_5",
+      "until": "2026-12-05T19:08:07.590Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-05T17:16:56.975Z",
+    "lastReplanAt": "2026-12-05T18:38:07.590Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1192,
-    "decideCalls": 6,
+    "ticks": 1194,
+    "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
-      "thought": 14,
+      "thought": 15,
       "read": 6,
-      "decide": 4,
+      "decide": 6,
       "tend": 4,
-      "reflection": 1,
+      "reflection": 2,
       "sketch": 1,
       "art": 1
     },
     "spendByKind": {
       "morning": 0.00427914,
-      "thought": 0.007962950000000002,
+      "thought": 0.00854115,
       "read": 0.002456685,
-      "decide": 0.0070402799999999995,
+      "decide": 0.010875985,
       "tend": 0.004779725,
-      "reflection": 0.028715,
+      "reflection": 0.055579500000000004,
       "sketch": 0.037179,
       "art": 0.000484975
     },
@@ -52,7 +52,8 @@
       "newDay": 1,
       "stepDone": 14,
       "sparked": 1,
-      "replan": 2
+      "replan": 2,
+      "reflected": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -67,7 +68,8 @@
       "tinker Deadfish face, remixed: a one-frame fish that faints on ove…": 1,
       "wander https://github.com/a0s/ascii-reef": 1,
       "write Deadfish Face: Faints at 256": 1,
-      "wander https://www.dwitter.net/d/36820": 1
+      "wander https://www.dwitter.net/d/36820": 1,
+      "wander https://en.wikipedia.org/wiki/December_5": 1
     },
     "longestGapMinutes": 4
   },
@@ -85,18 +87,18 @@
     }
   },
   "allowance": {
-    "points": 1448,
+    "points": 1445,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 51
+    "minutes": 52
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.59644277,
+    "monthUsd": 0.62772118,
     "capUsd": 15,
     "paceUsd": 2.4193548387096775
   },
