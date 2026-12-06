@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T22:50:20.508Z",
+  "updatedAt": "2026-12-06T23:05:28.086Z",
   "engine": "v0.19.4",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-06T22:50:20.508Z",
+    "at": "2026-12-06T23:05:28.086Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,77 +18,27 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1459,
-    "decideCalls": 13,
-    "callsByKind": {
-      "morning": 1,
-      "thought": 24,
-      "read": 14,
-      "reflection": 2,
-      "sketch": 4,
-      "tend": 7,
-      "art": 3,
-      "decide": 12,
-      "weekly": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "morning": 0.002407875,
-      "thought": 0.013473530000000003,
-      "read": 0.007862835,
-      "reflection": 0.0552975,
-      "sketch": 0.13399,
-      "tend": 0.009132475000000001,
-      "art": 0.0014953,
-      "decide": 0.0216855,
-      "weekly": 0.021057,
-      "sleep": 0.02121125
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 22,
-      "replan": 5,
-      "sparked": 1,
-      "reflected": 1,
-      "buildResult": 2
-    },
+    "ticks": 6,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
-    "rejections": 2,
+    "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://github.com/ayangabryl/asciify-engine": 1,
-      "tinker Generative dot field: one still frame, no loop": 1,
-      "tend workshop": 3,
-      "write Generative art, one frame at a time": 1,
-      "wander https://github.com/olekawaii/thorn": 1,
-      "wander https://www.dwitter.net/d/36829": 1,
-      "tinker Dot Field Picture for an Empty Home Frame": 1,
-      "tend home": 3,
-      "wander https://github.com/kay-dutch/nosignal-scr": 1,
-      "rest": 1,
-      "wander https://github.com/yuruyurau/sketch": 1,
-      "tinker Dot Grid Still, One Frame": 1,
-      "tend esolang-shelf": 1,
-      "build Dot Field Clickable Still": 1,
-      "write Dot Field, One Frame, No Loop": 2,
-      "tinker Home Frame Picture, Deadfish Remix": 1,
-      "build dot-field-clickable-still": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 0,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {},
-    "topHost": {
-      "host": "api.github.com",
-      "share": 0.35
-    }
+    "topHost": null
   },
   "allowance": {
     "points": 1301,
@@ -98,13 +48,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 449
+    "minutes": 464
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 1.03394589,
     "capUsd": 15,
-    "paceUsd": 2.903225806451613
+    "paceUsd": 3.3870967741935485
   },
   "openBuild": null,
   "credit": "ok",
@@ -129,11 +79,7 @@
       "share": 1,
       "noDoorDays": 0
     },
-    "oneHost": {
-      "host": "api.github.com",
-      "share": 0.35,
-      "wouldFire": false
-    },
+    "oneHost": null,
     "draws": {
       "collisionsUsed": 9,
       "constraintsOffered": 9,
@@ -146,8 +92,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"tend workshop\" 3 times today",
-    "started \"tend home\" 3 times today"
-  ]
+  "warnings": []
 }
