@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-12-06T10:39:19.184Z",
+  "updatedAt": "2026-12-06T10:54:34.521Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T10:39:19.184Z",
+    "at": "2026-12-06T10:54:34.521Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/6: tinker, wandered from https://www.dwitter.net/d/36829",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-06:9f27434f",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36829",
-      "until": "2026-12-06T10:54:25.392Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Dot Field Picture for an Empty Home Frame",
+      "until": "2026-12-06T12:24:34.521Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-06T10:24:25.392Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 703,
+    "ticks": 718,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
       "thought": 7,
-      "read": 6,
+      "read": 8,
       "reflection": 1,
       "sketch": 1,
       "tend": 1,
@@ -39,7 +41,7 @@
     "spendByKind": {
       "morning": 0.002407875,
       "thought": 0.0040292,
-      "read": 0.003696135,
+      "read": 0.004282235,
       "reflection": 0.0287805,
       "sketch": 0.0321935,
       "tend": 0.001316925,
@@ -48,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "replan": 1
     },
     "failures": 0,
@@ -61,13 +63,14 @@
       "tend workshop": 1,
       "write Generative art, one frame at a time": 1,
       "wander https://github.com/olekawaii/thorn": 1,
-      "wander https://www.dwitter.net/d/36829": 1
+      "wander https://www.dwitter.net/d/36829": 1,
+      "tinker Dot Field Picture for an Empty Home Frame": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 8,
       "max": 40
     }
   },
@@ -75,22 +78,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.358
+      "share": 0.351
     }
   },
   "allowance": {
-    "points": 1457,
+    "points": 1435,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 40
+    "minutes": 55
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.77146988,
+    "monthUsd": 0.77205598,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
@@ -112,14 +115,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
+      "trips": 41,
+      "strangers": 41,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.358,
+      "share": 0.351,
       "wouldFire": false
     },
     "draws": {
