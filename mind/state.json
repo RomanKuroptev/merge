@@ -1,7 +1,7 @@
 {
   "lastPlanDate": "2026-12-06",
-  "appliedStepAt": "2026-12-06T18:42:04.585Z",
-  "lastThinkAt": "2026-12-06T19:42:05.231Z",
+  "appliedStepAt": "2026-12-06T19:42:05.231Z",
+  "lastThinkAt": "2026-12-06T20:12:11.659Z",
   "allowance": {
     "points": 1346,
     "day": "2026-12-06"
@@ -167,11 +167,6 @@
   ],
   "recent": [
     {
-      "verb": "write",
-      "targetId": "home",
-      "at": "2026-12-05T20:09:19.399Z"
-    },
-    {
       "verb": "wander",
       "targetId": "https://lemmy.world/post/55129938",
       "at": "2026-12-05T20:29:27.806Z"
@@ -264,6 +259,11 @@
       "verb": "tend",
       "targetId": "home",
       "at": "2026-12-06T19:42:05.231Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "dot-field-clickable-still",
+      "at": "2026-12-06T20:12:11.659Z"
     }
   ],
   "sparked": {
@@ -272,6 +272,7 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-06T20:11:11.003Z",
     "failures": 0,
     "recent": [
       "Shelf label is in progress; the dot grid still is up. Walk the hallway next, then the still frame for Home.",
@@ -280,7 +281,6 @@
       "Making the still Deadfish frame for Home now; the dot field caption is done, so the picture is the last piece before the hallway walk.",
       "The dot field caption is done; the still Deadfish frame for Home is the last piece before the hallway walk. Small and finished beats big."
     ],
-    "lastAt": "2026-12-06T19:56:56.658Z",
     "lastInput": "tend|home|2026-12-06T20:12:05.231Z#"
   },
   "reflect": {
@@ -295,7 +295,9 @@
       "When will I actually walk the hallway, before the next wander?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261206201211": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261122085434",
