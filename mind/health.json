@@ -1,59 +1,58 @@
 {
-  "updatedAt": "2026-12-06T17:20:28.104Z",
+  "updatedAt": "2026-12-06T17:35:35.587Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T17:20:28.104Z",
+    "at": "2026-12-06T17:35:35.587Z",
     "asleep": false,
-    "summary": "step 4/5: build, tended Esolang Shelf",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-06:4c1df981",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "build",
-      "targetId": "Dot Field Clickable Still",
-      "until": "2026-12-06T18:50:28.104Z",
+      "index": 4,
+      "verb": "write",
+      "targetId": "Dot Field, One Frame, No Loop",
+      "until": "2026-12-06T17:41:59.551Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-06T14:50:02.136Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1119,
-    "decideCalls": 7,
+    "ticks": 1136,
+    "decideCalls": 8,
     "callsByKind": {
       "morning": 1,
-      "thought": 15,
+      "thought": 16,
       "read": 14,
       "reflection": 2,
       "sketch": 3,
       "tend": 4,
       "art": 1,
-      "decide": 6
+      "decide": 7
     },
     "spendByKind": {
       "morning": 0.002407875,
-      "thought": 0.008740800000000002,
+      "thought": 0.009351325000000002,
       "read": 0.007862835,
       "reflection": 0.0552975,
       "sketch": 0.09847449999999999,
       "tend": 0.0055464,
       "art": 0.0005028,
-      "decide": 0.010551000000000001
+      "decide": 0.011993000000000002
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "replan": 2,
       "sparked": 1,
-      "reflected": 1
+      "reflected": 1,
+      "buildResult": 1
     },
     "failures": 0,
     "rejections": 1,
@@ -73,7 +72,8 @@
       "wander https://github.com/yuruyurau/sketch": 1,
       "tinker Dot Grid Still, One Frame": 1,
       "tend esolang-shelf": 1,
-      "build Dot Field Clickable Still": 1
+      "build Dot Field Clickable Still": 1,
+      "write Dot Field, One Frame, No Loop": 1
     },
     "longestGapMinutes": 2
   },
@@ -91,18 +91,18 @@
     }
   },
   "allowance": {
-    "points": 1401,
+    "points": 1370,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 119
+    "minutes": 135
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.88392759,
+    "monthUsd": 0.90650412,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },

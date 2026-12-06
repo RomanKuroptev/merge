@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.88392759,
+  "spentUsd": 0.90650412,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -2953,6 +2953,46 @@
       "cacheWrite": 5149,
       "output": 1308,
       "usd": 0.001576025
+    },
+    {
+      "at": "2026-12-06T17:21:21.407Z",
+      "kind": "session",
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "cacheRead": 0,
+      "cacheWrite": 2610,
+      "output": 884,
+      "usd": 0.015373
+    },
+    {
+      "at": "2026-12-06T17:21:36.171Z",
+      "kind": "session",
+      "model": "claude-sonnet-5-5",
+      "input": 2,
+      "cacheRead": 2610,
+      "cacheWrite": 1218,
+      "output": 158,
+      "usd": 0.005151
+    },
+    {
+      "at": "2026-12-06T17:21:59.551Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6690,
+      "cacheRead": 0,
+      "cacheWrite": 3740,
+      "output": 611,
+      "usd": 0.001442
+    },
+    {
+      "at": "2026-12-06T17:22:24.723Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 894,
+      "cacheRead": 0,
+      "cacheWrite": 3613,
+      "output": 139,
+      "usd": 0.000610525
     }
   ],
   "byKind": {
@@ -2965,12 +3005,12 @@
       "usd": 0.01924205
     },
     "thought": {
-      "calls": 115,
-      "input": 80413,
+      "calls": 116,
+      "input": 81307,
       "cacheRead": 7232,
-      "cacheWrite": 406958,
-      "output": 11179,
-      "usd": 0.0645731
+      "cacheWrite": 410571,
+      "output": 11318,
+      "usd": 0.06518362
     },
     "read": {
       "calls": 87,
@@ -2981,12 +3021,12 @@
       "usd": 0.04663018
     },
     "decide": {
-      "calls": 35,
-      "input": 220594,
+      "calls": 36,
+      "input": 227284,
       "cacheRead": 33671,
-      "cacheWrite": 96995,
-      "output": 53664,
-      "usd": 0.06135253
+      "cacheWrite": 100735,
+      "output": 54275,
+      "usd": 0.06279453
     },
     "reflection": {
       "calls": 9,
@@ -3045,12 +3085,12 @@
       "usd": 0.00193836
     },
     "session": {
-      "calls": 2,
-      "input": 6,
-      "cacheRead": 2550,
-      "cacheWrite": 3380,
-      "output": 625,
-      "usd": 0.015222
+      "calls": 4,
+      "input": 12,
+      "cacheRead": 5160,
+      "cacheWrite": 7208,
+      "output": 1667,
+      "usd": 0.035746
     },
     "expand": {
       "calls": 1,
