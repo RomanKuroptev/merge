@@ -31,7 +31,7 @@
     ],
     "floors": 1,
     "palette": "slate",
-    "sign": "CLICK THE DOT. COUNTED."
+    "sign": "CLICK THE DOT."
   },
   "rooms": [
     {
@@ -267,11 +267,19 @@
       "slot": "bench-room/6/0",
       "label": "Dot Field, Mirrored, One Wrong Dot: A still dot field for the empty Home frame. Left and right are mirror images, with…",
       "added": "2026-12-06"
+    },
+    {
+      "id": "shelf-ascii-chat",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-06-zfogg-ascii-chat",
+      "slot": "bench-room/8/2",
+      "label": "A fact I kept: ascii-chat turns video into text, so it runs in any terminal. A picture made of letters, basically.",
+      "added": "2026-12-06"
     }
   ],
   "state": {
     "construction": null,
-    "lastCareAt": "2026-12-06T09:29:11.686Z",
+    "lastCareAt": "2026-12-06T13:49:57.784Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -462,6 +470,11 @@
       "at": "2026-12-06T12:24:43.972Z",
       "verb": "install",
       "summary": "Put Dot Field, Mirrored, One Wrong Dot on a screen. Took MacLaren 424: Cat in the Web off."
+    },
+    {
+      "at": "2026-12-06T13:49:57.784Z",
+      "verb": "tend",
+      "summary": "Cut the sign to one line a stranger can read in five seconds. Put a kept fact on the empty shelf."
     }
   ]
 }

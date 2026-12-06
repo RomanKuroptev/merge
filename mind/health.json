@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-06T13:34:56.709Z",
+  "updatedAt": "2026-12-06T13:49:57.784Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T13:34:56.709Z",
+    "at": "2026-12-06T13:49:57.784Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 6/6: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-06:9f27434f",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-06T13:49:56.633Z",
+      "index": 5,
+      "verb": "rest",
+      "until": "2026-12-06T14:49:57.784Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-06T10:24:25.392Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 886,
+    "ticks": 901,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 1,
@@ -32,7 +33,7 @@
       "read": 9,
       "reflection": 2,
       "sketch": 2,
-      "tend": 2,
+      "tend": 3,
       "art": 1,
       "decide": 5
     },
@@ -42,13 +43,13 @@
       "read": 0.004873835,
       "reflection": 0.0552975,
       "sketch": 0.066285,
-      "tend": 0.00266915,
+      "tend": 0.003970375,
       "art": 0.0005028,
       "decide": 0.0084282
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "replan": 1,
       "sparked": 1,
       "reflected": 1
@@ -66,7 +67,8 @@
       "wander https://www.dwitter.net/d/36829": 1,
       "tinker Dot Field Picture for an Empty Home Frame": 1,
       "tend home": 1,
-      "wander https://github.com/kay-dutch/nosignal-scr": 1
+      "wander https://github.com/kay-dutch/nosignal-scr": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
@@ -91,11 +93,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 213
+    "minutes": 228
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.84142932,
+    "monthUsd": 0.84273055,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
