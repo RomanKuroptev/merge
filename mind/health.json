@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-06T13:19:56.633Z",
+  "updatedAt": "2026-12-06T13:34:56.709Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T13:19:56.633Z",
+    "at": "2026-12-06T13:34:56.709Z",
     "asleep": false,
-    "summary": "step 5/6: tend, wandered from https://github.com/kay-dutch/nosignal-scr, reflected",
+    "summary": "sync",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,36 +24,37 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 869,
-    "decideCalls": 4,
+    "ticks": 886,
+    "decideCalls": 6,
     "callsByKind": {
       "morning": 1,
-      "thought": 10,
+      "thought": 11,
       "read": 9,
       "reflection": 2,
       "sketch": 2,
       "tend": 2,
       "art": 1,
-      "decide": 3
+      "decide": 5
     },
     "spendByKind": {
       "morning": 0.002407875,
-      "thought": 0.005766975000000001,
+      "thought": 0.006421100000000001,
       "read": 0.004873835,
       "reflection": 0.0552975,
       "sketch": 0.066285,
       "tend": 0.00266915,
       "art": 0.0005028,
-      "decide": 0.0053362
+      "decide": 0.0084282
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 9,
       "replan": 1,
-      "sparked": 1
+      "sparked": 1,
+      "reflected": 1
     },
     "failures": 0,
-    "rejections": 0,
+    "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -92,11 +91,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 199
+    "minutes": 213
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.8376832,
+    "monthUsd": 0.84142932,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
