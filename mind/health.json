@@ -1,33 +1,49 @@
 {
-  "updatedAt": "2026-12-06T06:57:57.140Z",
+  "updatedAt": "2026-12-06T06:58:59.227Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T06:57:57.140Z",
-    "asleep": true,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-06T06:58:59.227Z",
+    "asleep": false,
+    "summary": "morning plan, step 1/5: wander, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-05:ab6678e8",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-05T19:39:11.934Z",
+    "planId": "2026-12-06:3ba6d80c",
+    "stepsLeft": 4,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/ayangabryl/asciify-engine",
+      "until": "2026-12-06T07:28:59.227Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-06T06:58:59.227Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 476,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 477,
+    "decideCalls": 1,
+    "callsByKind": {
+      "morning": 1
+    },
+    "spendByKind": {
+      "morning": 0.002407875
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://github.com/ayangabryl/asciify-engine": 1
+    },
     "longestGapMinutes": 0
   },
   "quotas": {
@@ -44,18 +60,18 @@
     }
   },
   "allowance": {
-    "points": 1416,
+    "points": 1497,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 787
+    "label": "very good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.69454381,
+    "monthUsd": 0.69695169,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
