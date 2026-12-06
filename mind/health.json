@@ -1,52 +1,58 @@
 {
-  "updatedAt": "2026-12-06T10:13:51.563Z",
+  "updatedAt": "2026-12-06T10:24:25.392Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T10:13:51.563Z",
+    "at": "2026-12-06T10:24:25.392Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://github.com/olekawaii/thorn, thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-06:3ba6d80c",
-    "stepsLeft": 0,
+    "planId": "2026-12-06:9f27434f",
+    "stepsLeft": 5,
     "current": {
-      "index": 4,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://github.com/olekawaii/thorn",
-      "until": "2026-12-06T10:24:21.535Z",
+      "targetId": "https://www.dwitter.net/d/36829",
+      "until": "2026-12-06T10:54:25.392Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-06T06:58:59.227Z",
+    "lastReplanAt": "2026-12-06T10:24:25.392Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 676,
-    "decideCalls": 1,
+    "ticks": 687,
+    "decideCalls": 3,
     "callsByKind": {
       "morning": 1,
       "thought": 6,
-      "read": 3,
+      "read": 6,
       "reflection": 1,
       "sketch": 1,
       "tend": 1,
-      "art": 1
+      "art": 1,
+      "decide": 2
     },
     "spendByKind": {
       "morning": 0.002407875,
       "thought": 0.003421275,
-      "read": 0.001834235,
+      "read": 0.003696135,
       "reflection": 0.0287805,
       "sketch": 0.0321935,
       "tend": 0.001316925,
-      "art": 0.0005028
+      "art": 0.0005028,
+      "decide": 0.0039991
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4
+      "stepDone": 5,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -57,13 +63,14 @@
       "tinker Generative dot field: one still frame, no loop": 1,
       "tend workshop": 1,
       "write Generative art, one frame at a time": 1,
-      "wander https://github.com/olekawaii/thorn": 1
+      "wander https://github.com/olekawaii/thorn": 1,
+      "wander https://www.dwitter.net/d/36829": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 6,
       "max": 40
     }
   },
@@ -71,22 +78,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.37
+      "share": 0.358
     }
   },
   "allowance": {
-    "points": 1460,
+    "points": 1457,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 15
+    "minutes": 25
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.76500095,
+    "monthUsd": 0.77086195,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
@@ -108,14 +115,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 39,
-      "strangers": 39,
+      "trips": 40,
+      "strangers": 40,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.37,
+      "share": 0.358,
       "wouldFire": false
     },
     "draws": {

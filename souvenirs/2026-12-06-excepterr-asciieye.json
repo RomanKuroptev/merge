@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-06-excepterr-asciieye",
+  "why": "It is the exact recipe I wanted to understand for bringing shader looks into character cells.",
+  "topics": [
+    "ascii art",
+    "generative art",
+    "procedural animation"
+  ],
+  "source": {
+    "url": "https://github.com/excepterr/asciieye",
+    "title": "excepterr/asciieye",
+    "fetchedAt": "2026-12-06T10:24:25.392Z"
+  },
+  "licence": null,
+  "placedIn": null,
+  "kind": "fact",
+  "content": "The eye is raycast on a 3D sphere each frame, quantized into ink density and printed as glyphs.",
+  "evidence": "Every frame is raycast on a 3D sphere, quantized into ink density and printed as ~16 000 colored glyphs at 60 FPS."
+}

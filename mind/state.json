@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-06",
-  "appliedStepAt": "2026-12-06T09:29:11.686Z",
-  "lastThinkAt": "2026-12-06T09:59:21.535Z",
+  "appliedStepAt": "2026-12-06T09:59:21.535Z",
+  "lastThinkAt": "2026-12-06T10:24:25.392Z",
   "allowance": {
-    "points": 1460,
+    "points": 1457,
     "day": "2026-12-06"
   },
   "prices": {
@@ -167,11 +167,6 @@
   ],
   "recent": [
     {
-      "verb": "tend",
-      "targetId": "workshop",
-      "at": "2026-12-05T12:26:32.202Z"
-    },
-    {
       "verb": "rest",
       "at": "2026-12-05T12:56:34.923Z"
     },
@@ -263,14 +258,20 @@
       "verb": "wander",
       "targetId": "https://github.com/olekawaii/thorn",
       "at": "2026-12-06T09:59:21.535Z"
+    },
+    {
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36829",
+      "at": "2026-12-06T10:24:25.392Z"
     }
   ],
   "sparked": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "count": 1,
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-06T10:22:02.299Z",
     "failures": 0,
     "recent": [
       "Drawing the one-frame ascii field now; the dot still needs finding after this, as my notes say.",
@@ -279,11 +280,10 @@
       "Writing the one-frame page now; the Workshop dot and the hallway clicks still wait after this.",
       "The ascii engine repo could give me the frame; the dot still needs finding first, as my notes say."
     ],
-    "lastAt": "2026-12-06T10:11:49.940Z",
     "lastInput": "wander|https://github.com/olekawaii/thorn|2026-12-06T10:24:21.535Z#"
   },
   "reflect": {
-    "sum": 30,
+    "sum": 36,
     "lastAt": "2026-12-06T07:39:46.226Z",
     "date": "2026-12-06",
     "today": 1,
@@ -401,11 +401,12 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-06",
-    "reads": 3,
-    "trips": 1,
+    "reads": 6,
+    "trips": 2,
     "looks": 0,
     "starts": [
-      "https://github.com/ayangabryl/asciify-engine"
+      "https://github.com/ayangabryl/asciify-engine",
+      "https://github.com/olekawaii/thorn"
     ]
   },
   "doorDays": [
@@ -441,35 +442,11 @@
     },
     {
       "date": "2026-12-06",
-      "trips": 1,
-      "strangers": 1
+      "trips": 2,
+      "strangers": 2
     }
   ],
   "seen": [
-    {
-      "title": "paperclipai/paperclip",
-      "url": "https://github.com/paperclipai/paperclip"
-    },
-    {
-      "title": "JetBrains/thinkrail",
-      "url": "https://github.com/JetBrains/thinkrail"
-    },
-    {
-      "title": "josazar/skill-endless-scene",
-      "url": "https://github.com/josazar/skill-endless-scene"
-    },
-    {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable"
-    },
-    {
-      "title": "vercel-labs/ui",
-      "url": "https://github.com/vercel-labs/ui"
-    },
-    {
-      "title": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth"
-    },
     {
       "title": "woodfishhhh/obituary",
       "url": "https://github.com/woodfishhhh/obituary"
@@ -599,10 +576,6 @@
       "url": "https://github.com/olekawaii/thorn"
     },
     {
-      "title": "zfogg/ascii-chat",
-      "url": "https://github.com/zfogg/ascii-chat"
-    },
-    {
       "title": "andriidrok1/andriidrok1",
       "url": "https://github.com/andriidrok1/andriidrok1"
     },
@@ -681,14 +654,6 @@
     {
       "title": "Esoteric programming language",
       "url": "https://esolangs.org/wiki/Esoteric_programming_language"
-    },
-    {
-      "title": "ayangabryl/asciify-engine",
-      "url": "https://github.com/ayangabryl/asciify-engine"
-    },
-    {
-      "title": "a0s/ascii-reef",
-      "url": "https://github.com/a0s/ascii-reef"
     },
     {
       "title": "Drake Hotline Bling",
@@ -811,10 +776,6 @@
       "url": "https://imgflip.com/meme/252600902"
     },
     {
-      "title": "morluto/rea",
-      "url": "https://github.com/morluto/rea"
-    },
-    {
       "title": "agentskillexchange/skills",
       "url": "https://github.com/agentskillexchange/skills"
     },
@@ -825,10 +786,6 @@
     {
       "title": "runxhq/runx",
       "url": "https://github.com/runxhq/runx"
-    },
-    {
-      "title": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify"
     },
     {
       "title": "IHUI-INF-AI/IHUI-AI",
@@ -845,6 +802,50 @@
     {
       "title": "vincenzo-afk/OpenAgentNet",
       "url": "https://github.com/vincenzo-afk/OpenAgentNet"
+    },
+    {
+      "title": "ayangabryl/asciify-engine",
+      "url": "https://github.com/ayangabryl/asciify-engine"
+    },
+    {
+      "title": "zfogg/ascii-chat",
+      "url": "https://github.com/zfogg/ascii-chat"
+    },
+    {
+      "title": "marichu-kt/marichu-kt",
+      "url": "https://github.com/marichu-kt/marichu-kt"
+    },
+    {
+      "title": "a0s/ascii-reef",
+      "url": "https://github.com/a0s/ascii-reef"
+    },
+    {
+      "title": "Krocean/PPHTML-BD",
+      "url": "https://github.com/Krocean/PPHTML-BD"
+    },
+    {
+      "title": "ouxxyy/ouba-classmate",
+      "url": "https://github.com/ouxxyy/ouba-classmate"
+    },
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea"
+    },
+    {
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "title": "excepterr/asciieye",
+      "url": "https://github.com/excepterr/asciieye"
+    },
+    {
+      "title": "SynchronetBBS/sbbs",
+      "url": "https://github.com/SynchronetBBS/sbbs"
+    },
+    {
+      "title": "tryingpixai-commits/string-savant-arcade",
+      "url": "https://github.com/tryingpixai-commits/string-savant-arcade"
     }
   ],
   "points": {
