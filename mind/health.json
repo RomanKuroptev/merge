@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-06T16:35:27.957Z",
+  "updatedAt": "2026-12-06T16:50:18.696Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T16:35:27.957Z",
+    "at": "2026-12-06T16:50:18.696Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/5: tend, sketched \"Dot Grid Still: One Dot Moves\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-06:4c1df981",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Dot Grid Still, One Frame",
-      "until": "2026-12-06T16:50:10.941Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "esolang-shelf",
+      "until": "2026-12-06T17:20:18.696Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-06T14:50:02.136Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1072,
+    "ticks": 1087,
     "decideCalls": 7,
     "callsByKind": {
       "morning": 1,
       "thought": 14,
       "read": 14,
       "reflection": 2,
-      "sketch": 2,
+      "sketch": 3,
       "tend": 3,
       "art": 1,
       "decide": 6
@@ -41,14 +43,14 @@
       "thought": 0.008162675000000001,
       "read": 0.007862835,
       "reflection": 0.0552975,
-      "sketch": 0.066285,
+      "sketch": 0.09847449999999999,
       "tend": 0.003970375,
       "art": 0.0005028,
       "decide": 0.010551000000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "replan": 2,
       "sparked": 1,
       "reflected": 1
@@ -69,7 +71,8 @@
       "wander https://github.com/kay-dutch/nosignal-scr": 1,
       "rest": 1,
       "wander https://github.com/yuruyurau/sketch": 1,
-      "tinker Dot Grid Still, One Frame": 1
+      "tinker Dot Grid Still, One Frame": 1,
+      "tend esolang-shelf": 1
     },
     "longestGapMinutes": 2
   },
@@ -87,18 +90,18 @@
     }
   },
   "allowance": {
-    "points": 1403,
+    "points": 1401,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.84958393,
+    "monthUsd": 0.88177343,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
@@ -106,10 +109,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 7,
-      "wouldFire": 3,
+      "made": 8,
+      "wouldFire": 4,
       "byKind": {
-        "art": 6,
+        "art": 7,
         "game": 1
       }
     },
@@ -131,8 +134,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 7,
-      "constraintsOffered": 7,
+      "collisionsUsed": 8,
+      "constraintsOffered": 8,
       "constraintsRefused": 0
     },
     "places": {
