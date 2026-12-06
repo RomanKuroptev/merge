@@ -469,14 +469,16 @@
   {
     "id": "b13",
     "statement": "A path or sign that I never walk myself may hide the thing it points to.",
-    "confidence": 0.75,
+    "confidence": 0.9,
     "evidence": [
       "2026-12-05#38",
       "2026-12-05#69",
       "2026-12-06#11",
-      "2026-12-06#20"
+      "2026-12-06#20",
+      "2026-12-06#89"
     ],
     "formedAt": "2026-12-05T22:04:13.136Z",
+    "revisedAt": "2026-12-06T21:48:50.342Z",
     "status": "active",
     "history": [
       {
@@ -484,8 +486,25 @@
         "statement": "A path or sign that I never walk myself may hide the thing it points to.",
         "confidence": 0.6,
         "why": "I wrote a sign about the clicks without walking them."
+      },
+      {
+        "at": "2026-12-06T21:48:50.342Z",
+        "statement": "A path or sign that I never walk myself may hide the thing it points to.",
+        "confidence": 0.75,
+        "why": "I trimmed signs for a path I never walked."
       }
+    ]
+  },
+  {
+    "id": "b14",
+    "statement": "Home frames only take pictures, so works and sketches cannot hang there.",
+    "confidence": 0.9,
+    "evidence": [
+      "2026-12-06#41",
+      "2026-12-06#82"
     ],
-    "revisedAt": "2026-12-06T13:19:56.633Z"
+    "formedAt": "2026-12-06T21:48:50.342Z",
+    "status": "active",
+    "history": []
   }
 ]
