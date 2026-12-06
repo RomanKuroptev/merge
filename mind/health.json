@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-06T12:09:53.272Z",
+  "updatedAt": "2026-12-06T12:24:43.972Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T12:09:53.272Z",
+    "at": "2026-12-06T12:24:43.972Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/6: tend, sketched \"Dot Field, Mirrored, One Wrong Dot\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-06:9f27434f",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Dot Field Picture for an Empty Home Frame",
-      "until": "2026-12-06T12:24:34.521Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-06T12:54:43.972Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-06T10:24:25.392Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 796,
+    "ticks": 811,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
       "thought": 8,
       "read": 8,
       "reflection": 1,
-      "sketch": 1,
+      "sketch": 2,
       "tend": 1,
       "art": 1,
       "decide": 3
@@ -41,14 +43,14 @@
       "thought": 0.004621125,
       "read": 0.004282235,
       "reflection": 0.0287805,
-      "sketch": 0.0321935,
+      "sketch": 0.066285,
       "tend": 0.001316925,
       "art": 0.0005028,
       "decide": 0.0053362
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "replan": 1,
       "sparked": 1
     },
@@ -63,7 +65,8 @@
       "write Generative art, one frame at a time": 1,
       "wander https://github.com/olekawaii/thorn": 1,
       "wander https://www.dwitter.net/d/36829": 1,
-      "tinker Dot Field Picture for an Empty Home Frame": 1
+      "tinker Dot Field Picture for an Empty Home Frame": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -81,18 +84,18 @@
     }
   },
   "allowance": {
-    "points": 1435,
+    "points": 1433,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 129
+    "minutes": 144
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.77398501,
+    "monthUsd": 0.80807651,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
@@ -100,10 +103,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 6,
+      "made": 7,
       "wouldFire": 3,
       "byKind": {
-        "art": 5,
+        "art": 6,
         "game": 1
       }
     },
@@ -125,8 +128,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 6,
-      "constraintsOffered": 6,
+      "collisionsUsed": 7,
+      "constraintsOffered": 7,
       "constraintsRefused": 0
     },
     "places": {
