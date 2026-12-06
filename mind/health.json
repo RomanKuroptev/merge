@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T07:39:13.797Z",
+  "updatedAt": "2026-12-06T07:39:46.226Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T07:39:13.797Z",
+    "at": "2026-12-06T07:39:46.226Z",
     "asleep": false,
-    "summary": "Home is finished",
+    "summary": "rewrote its page, reflected",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -24,17 +24,19 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 519,
+    "ticks": 520,
     "decideCalls": 1,
     "callsByKind": {
       "morning": 1,
-      "thought": 2,
-      "read": 3
+      "thought": 3,
+      "read": 3,
+      "reflection": 1
     },
     "spendByKind": {
       "morning": 0.002407875,
-      "thought": 0.0011411,
-      "read": 0.001834235
+      "thought": 0.0016995,
+      "read": 0.001834235,
+      "reflection": 0.0287805
     },
     "triggersByKind": {
       "newDay": 1,
@@ -71,11 +73,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 43
+    "minutes": 44
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.69992703,
+    "monthUsd": 0.72926593,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
