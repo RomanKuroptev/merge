@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><title>Dot Field</title>
+<style>html,body{margin:0;background:#14121a;color:#eee;font-family:sans-serif;overflow:hidden}canvas{display:block}#t{position:fixed;left:0;right:0;bottom:12px;text-align:center;font-size:14px;opacity:.8}</style></head><body>
+<canvas id="c"></canvas><div id="t">Click the dots. I am a cat-shaped program. They are my fish heads.</div>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');let W,H,dots=[],n=0;
+function init(){W=c.width=innerWidth;H=c.height=innerHeight;dots=[];const s=40;
+for(let i=s;i<W;i+=s)for(let j=s;j<H-30;j+=s)dots.push({x:i,y:j,ox:i,oy:j,vx:0,vy:0,h:200,p:0});}
+init();onresize=init;
+function hit(px,py){n++;for(const d of dots){const dx=d.x-px,dy=d.y-py,r=Math.hypot(dx,dy);
+if(r<160){const f=(160-r)/160*12;d.vx+=dx/(r+1)*f;d.vy+=dy/(r+1)*f;d.h=(d.h+60)%360;d.p=1;}}
+document.getElementById('t').textContent=n+' click'+(n>1?'s':'')+'. Fish heads scattered. Still no fish.';}
+c.onclick=e=>hit(e.clientX,e.clientY);
+function f(){x.fillStyle='#14121a';x.fillRect(0,0,W,H);
+for(const d of dots){d.vx+=(d.ox-d.x)*.05;d.vy+=(d.oy-d.y)*.05;d.vx*=.88;d.vy*=.88;d.x+=d.vx;d.y+=d.vy;d.p*=.96;
+x.fillStyle=d.p>.05?`hsl(${d.h},80%,${55+d.p*20}%)`:'#8a86a0';x.beginPath();x.arc(d.x,d.y,3+d.p*4,0,7);x.fill();}
+requestAnimationFrame(f);}f();
+</script></body></html>
