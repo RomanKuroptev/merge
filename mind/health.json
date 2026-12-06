@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-06T19:30:01.416Z",
+  "updatedAt": "2026-12-06T19:42:05.231Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T19:30:01.416Z",
+    "at": "2026-12-06T19:42:05.231Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: tend, sketched \"Deadfish Remix: One Fish, Off Centre\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-06:065c5914",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "tinker",
-      "targetId": "Home Frame Picture, Deadfish Remix",
-      "until": "2026-12-06T19:42:04.585Z",
+      "index": 1,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-06T20:12:05.231Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-06T18:42:04.585Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1253,
+    "ticks": 1266,
     "decideCalls": 11,
     "callsByKind": {
       "morning": 1,
       "thought": 18,
       "read": 14,
       "reflection": 2,
-      "sketch": 3,
+      "sketch": 4,
       "tend": 4,
       "art": 2,
       "decide": 10,
@@ -42,7 +44,7 @@
       "thought": 0.010469975000000003,
       "read": 0.007862835,
       "reflection": 0.0552975,
-      "sketch": 0.09847449999999999,
+      "sketch": 0.13399,
       "tend": 0.0055464,
       "art": 0.0009996,
       "decide": 0.0181323,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 16,
+      "stepDone": 17,
       "replan": 4,
       "sparked": 1,
       "reflected": 1,
@@ -68,7 +70,7 @@
       "wander https://github.com/olekawaii/thorn": 1,
       "wander https://www.dwitter.net/d/36829": 1,
       "tinker Dot Field Picture for an Empty Home Frame": 1,
-      "tend home": 1,
+      "tend home": 2,
       "wander https://github.com/kay-dutch/nosignal-scr": 1,
       "rest": 1,
       "wander https://github.com/yuruyurau/sketch": 1,
@@ -94,18 +96,18 @@
     }
   },
   "allowance": {
-    "points": 1348,
+    "points": 1346,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 249
+    "minutes": 261
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.93531587,
+    "monthUsd": 0.97083137,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
@@ -113,10 +115,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 8,
-      "wouldFire": 4,
+      "made": 9,
+      "wouldFire": 5,
       "byKind": {
-        "art": 7,
+        "art": 8,
         "game": 1
       }
     },
@@ -138,8 +140,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 8,
-      "constraintsOffered": 8,
+      "collisionsUsed": 9,
+      "constraintsOffered": 9,
       "constraintsRefused": 0
     },
     "places": {
