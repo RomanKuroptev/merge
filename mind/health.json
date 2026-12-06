@@ -1,25 +1,33 @@
 {
-  "updatedAt": "2026-12-06T18:26:30.922Z",
+  "updatedAt": "2026-12-06T18:42:04.585Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T18:26:30.922Z",
+    "at": "2026-12-06T18:42:04.585Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/3: tinker, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-06:4c1df981",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-06T14:50:02.136Z",
-    "idleMinutes": 44
+    "planId": "2026-12-06:065c5914",
+    "stepsLeft": 2,
+    "current": {
+      "index": 0,
+      "verb": "tinker",
+      "targetId": "Home Frame Picture, Deadfish Remix",
+      "until": "2026-12-06T19:42:04.585Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-06T18:42:04.585Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 1187,
-    "decideCalls": 10,
+    "ticks": 1204,
+    "decideCalls": 11,
     "callsByKind": {
       "morning": 1,
       "thought": 17,
@@ -28,7 +36,7 @@
       "sketch": 3,
       "tend": 4,
       "art": 2,
-      "decide": 9
+      "decide": 10
     },
     "spendByKind": {
       "morning": 0.002407875,
@@ -38,12 +46,12 @@
       "sketch": 0.09847449999999999,
       "tend": 0.0055464,
       "art": 0.0009996,
-      "decide": 0.0159776
+      "decide": 0.0181323
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 16,
-      "replan": 3,
+      "replan": 4,
       "sparked": 1,
       "reflected": 1,
       "buildResult": 1
@@ -67,7 +75,8 @@
       "tinker Dot Grid Still, One Frame": 1,
       "tend esolang-shelf": 1,
       "build Dot Field Clickable Still": 1,
-      "write Dot Field, One Frame, No Loop": 1
+      "write Dot Field, One Frame, No Loop": 1,
+      "tinker Home Frame Picture, Deadfish Remix": 1
     },
     "longestGapMinutes": 2
   },
@@ -85,18 +94,18 @@
     }
   },
   "allowance": {
-    "points": 1370,
+    "points": 1348,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 185
+    "minutes": 201
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.91153235,
+    "monthUsd": 0.91368705,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
