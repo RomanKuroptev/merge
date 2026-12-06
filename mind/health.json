@@ -1,30 +1,34 @@
 {
-  "updatedAt": "2026-12-06T14:34:50.135Z",
+  "updatedAt": "2026-12-06T14:50:02.136Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T14:34:50.135Z",
+    "at": "2026-12-06T14:50:02.136Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-06:9f27434f",
-    "stepsLeft": 0,
+    "planId": "2026-12-06:4c1df981",
+    "stepsLeft": 4,
     "current": {
-      "index": 5,
-      "verb": "rest",
-      "until": "2026-12-06T14:49:57.784Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/yuruyurau/sketch",
+      "until": "2026-12-06T15:20:02.136Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-06T10:24:25.392Z",
+    "lastReplanAt": "2026-12-06T14:50:02.136Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 948,
-    "decideCalls": 6,
+    "ticks": 963,
+    "decideCalls": 7,
     "callsByKind": {
       "morning": 1,
       "thought": 12,
@@ -33,7 +37,7 @@
       "sketch": 2,
       "tend": 3,
       "art": 1,
-      "decide": 5
+      "decide": 6
     },
     "spendByKind": {
       "morning": 0.002407875,
@@ -43,12 +47,12 @@
       "sketch": 0.066285,
       "tend": 0.003970375,
       "art": 0.0005028,
-      "decide": 0.0084282
+      "decide": 0.010551000000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
-      "replan": 1,
+      "stepDone": 11,
+      "replan": 2,
       "sparked": 1,
       "reflected": 1
     },
@@ -66,7 +70,8 @@
       "tinker Dot Field Picture for an Empty Home Frame": 1,
       "tend home": 1,
       "wander https://github.com/kay-dutch/nosignal-scr": 1,
-      "rest": 1
+      "rest": 1,
+      "wander https://github.com/yuruyurau/sketch": 1
     },
     "longestGapMinutes": 2
   },
@@ -84,18 +89,18 @@
     }
   },
   "allowance": {
-    "points": 1428,
+    "points": 1425,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 272
+    "minutes": 287
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.84330767,
+    "monthUsd": 0.84543047,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
