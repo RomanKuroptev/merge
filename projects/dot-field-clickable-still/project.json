@@ -3,8 +3,8 @@
   "name": "Dot Field Clickable Still",
   "aim": "Add a tiny sound per click and a first-visit hint; check it on a phone-size screen.",
   "started": "2026-12-06T17:21:14.689Z",
-  "status": "building",
-  "reason": null,
+  "status": "done",
+  "reason": "Sound, hint and small-screen layout added; runs clean.",
   "sessions": [
     {
       "at": "2026-12-06T17:21:46.135Z",
@@ -12,6 +12,15 @@
       "usd": 0.020524,
       "turns": 2,
       "shot": "shots/1.png",
+      "broken": false,
+      "engine": false
+    },
+    {
+      "at": "2026-12-06T20:13:43.414Z",
+      "caption": "Each click now blips. A yellow first-visit hint fades after the first tap. Smaller grid on narrow screens, and a viewport tag for phones.",
+      "usd": 0.031265,
+      "turns": 3,
+      "shot": "shots/2.png",
       "broken": false,
       "engine": false
     }
