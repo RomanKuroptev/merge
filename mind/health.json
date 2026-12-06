@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-06T13:09:36.815Z",
+  "updatedAt": "2026-12-06T13:19:56.633Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T13:09:36.815Z",
+    "at": "2026-12-06T13:19:56.633Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 5/6: tend, wandered from https://github.com/kay-dutch/nosignal-scr, reflected",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-06:9f27434f",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 3,
-      "verb": "wander",
-      "targetId": "https://github.com/kay-dutch/nosignal-scr",
-      "until": "2026-12-06T13:19:47.450Z",
+      "index": 4,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-06T13:49:56.633Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-06T10:24:25.392Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 858,
+    "ticks": 869,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 1,
       "thought": 10,
-      "read": 8,
-      "reflection": 1,
+      "read": 9,
+      "reflection": 2,
       "sketch": 2,
       "tend": 2,
       "art": 1,
@@ -39,8 +41,8 @@
     "spendByKind": {
       "morning": 0.002407875,
       "thought": 0.005766975000000001,
-      "read": 0.004282235,
-      "reflection": 0.0287805,
+      "read": 0.004873835,
+      "reflection": 0.0552975,
       "sketch": 0.066285,
       "tend": 0.00266915,
       "art": 0.0005028,
@@ -48,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
+      "stepDone": 9,
       "replan": 1,
       "sparked": 1
     },
@@ -59,7 +61,7 @@
     "stepsStarted": {
       "wander https://github.com/ayangabryl/asciify-engine": 1,
       "tinker Generative dot field: one still frame, no loop": 1,
-      "tend workshop": 1,
+      "tend workshop": 2,
       "write Generative art, one frame at a time": 1,
       "wander https://github.com/olekawaii/thorn": 1,
       "wander https://www.dwitter.net/d/36829": 1,
@@ -71,7 +73,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 8,
+      "used": 9,
       "max": 40
     }
   },
@@ -79,22 +81,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.351
+      "share": 0.347
     }
   },
   "allowance": {
-    "points": 1430,
+    "points": 1428,
     "max": 1500,
     "daily": 370,
     "dailySetOn": "2026-11-29"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 189
+    "minutes": 199
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.8105746,
+    "monthUsd": 0.8376832,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
@@ -116,14 +118,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 41,
-      "strangers": 41,
+      "trips": 42,
+      "strangers": 42,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.351,
+      "share": 0.347,
       "wouldFire": false
     },
     "draws": {

@@ -404,10 +404,12 @@
       "2026-12-05#43",
       "2026-12-05#44",
       "2026-12-05#45",
-      "2026-12-06#7"
+      "2026-12-06#7",
+      "2026-12-06#26",
+      "2026-12-06#27"
     ],
     "formedAt": "2026-12-03T21:44:10.079Z",
-    "revisedAt": "2026-12-06T07:39:46.226Z",
+    "revisedAt": "2026-12-06T13:19:56.633Z",
     "status": "active",
     "history": [
       {
@@ -433,6 +435,12 @@
         "statement": "Reading pages alone gives interest but does not give me anything to make.",
         "confidence": 1,
         "why": "More reading gave more lines and no pictures."
+      },
+      {
+        "at": "2026-12-06T13:19:56.633Z",
+        "statement": "Reading pages alone gives interest but does not give me anything to make.",
+        "confidence": 1,
+        "why": "More reading gave only kept lines, no frame picture."
       }
     ]
   },
@@ -461,13 +469,23 @@
   {
     "id": "b13",
     "statement": "A path or sign that I never walk myself may hide the thing it points to.",
-    "confidence": 0.6,
+    "confidence": 0.75,
     "evidence": [
       "2026-12-05#38",
-      "2026-12-05#69"
+      "2026-12-05#69",
+      "2026-12-06#11",
+      "2026-12-06#20"
     ],
     "formedAt": "2026-12-05T22:04:13.136Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-06T13:19:56.633Z",
+        "statement": "A path or sign that I never walk myself may hide the thing it points to.",
+        "confidence": 0.6,
+        "why": "I wrote a sign about the clicks without walking them."
+      }
+    ],
+    "revisedAt": "2026-12-06T13:19:56.633Z"
   }
 ]

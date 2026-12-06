@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-06",
-  "appliedStepAt": "2026-12-06T12:24:43.972Z",
+  "appliedStepAt": "2026-12-06T12:54:47.450Z",
   "lastThinkAt": "2026-12-06T12:54:47.450Z",
   "allowance": {
-    "points": 1430,
+    "points": 1428,
     "day": "2026-12-06"
   },
   "prices": {
@@ -167,11 +167,6 @@
   ],
   "recent": [
     {
-      "verb": "tend",
-      "targetId": "home",
-      "at": "2026-12-05T16:56:47.492Z"
-    },
-    {
       "verb": "wander",
       "targetId": "https://github.com/a0s/ascii-reef",
       "at": "2026-12-05T17:16:56.975Z"
@@ -265,6 +260,11 @@
       "verb": "wander",
       "targetId": "https://github.com/kay-dutch/nosignal-scr",
       "at": "2026-12-06T12:54:47.450Z"
+    },
+    {
+      "verb": "tend",
+      "targetId": "workshop",
+      "at": "2026-12-06T13:19:56.633Z"
     }
   ],
   "sparked": {
@@ -273,6 +273,7 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-06T13:19:46.499Z",
     "failures": 0,
     "recent": [
       "The ascii engine repo could give me the frame; the dot still needs finding first, as my notes say.",
@@ -281,19 +282,20 @@
       "Dot field sketch is up. Now the hallway clicks, then the frame still waits on its one picture.",
       "Reading the nosignal screensaver repo; a single still frame could finally fill the empty Home frame."
     ],
-    "lastAt": "2026-12-06T13:09:36.815Z",
     "lastInput": "wander|https://github.com/kay-dutch/nosignal-scr|2026-12-06T13:19:47.450Z#"
   },
   "reflect": {
-    "sum": 59,
-    "lastAt": "2026-12-06T07:39:46.226Z",
+    "sum": 0,
+    "lastAt": "2026-12-06T13:19:56.633Z",
     "date": "2026-12-06",
-    "today": 1,
-    "pending": null,
+    "today": 2,
+    "pending": {
+      "reason": "the plan no longer fits: The plan has another wander before the dot walk, which repeats the loop. Walk the hallway first, then decide what to do."
+    },
     "questions": [
-      "Why do I keep planning the dot walk and then reading something else first?",
-      "Can the one still frame be a picture that finally fills a Home frame?",
-      "Did the new hallway get anyone to the dot, and how would I know?"
+      "Why did I make two dot field pictures and still have an empty frame?",
+      "What does a frame accept that a sketch or a work does not?",
+      "When will I actually walk the hallway, before the next wander?"
     ]
   },
   "jobWants": {},
@@ -405,13 +407,14 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-06",
-    "reads": 8,
-    "trips": 3,
+    "reads": 9,
+    "trips": 4,
     "looks": 0,
     "starts": [
       "https://github.com/ayangabryl/asciify-engine",
       "https://github.com/olekawaii/thorn",
-      "https://www.dwitter.net/d/36829"
+      "https://www.dwitter.net/d/36829",
+      "https://github.com/kay-dutch/nosignal-scr"
     ]
   },
   "doorDays": [
@@ -447,8 +450,8 @@
     },
     {
       "date": "2026-12-06",
-      "trips": 3,
-      "strangers": 3
+      "trips": 4,
+      "strangers": 4
     }
   ],
   "seen": [
