@@ -1,62 +1,64 @@
 {
-  "updatedAt": "2026-12-06T20:12:11.659Z",
+  "updatedAt": "2026-12-06T20:13:52.104Z",
   "engine": "v0.19.4",
   "date": "2026-12-06",
   "lastTick": {
-    "at": "2026-12-06T20:12:11.659Z",
+    "at": "2026-12-06T20:13:52.104Z",
     "asleep": false,
-    "summary": "step 3/3: build, tended Home",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/3: tend, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
+      "replan",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-06:065c5914",
-    "stepsLeft": 0,
+    "planId": "2026-12-06:cfde351a",
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "build",
-      "targetId": "dot-field-clickable-still",
-      "until": "2026-12-06T21:42:11.659Z",
+      "index": 0,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-06T20:33:52.104Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-06T18:42:04.585Z",
+    "lastReplanAt": "2026-12-06T20:13:52.104Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1296,
-    "decideCalls": 11,
+    "ticks": 1298,
+    "decideCalls": 13,
     "callsByKind": {
       "morning": 1,
-      "thought": 19,
+      "thought": 20,
       "read": 14,
       "reflection": 2,
       "sketch": 4,
       "tend": 5,
       "art": 2,
-      "decide": 10,
+      "decide": 12,
       "weekly": 1
     },
     "spendByKind": {
       "morning": 0.002407875,
-      "thought": 0.011049400000000003,
+      "thought": 0.011618525000000003,
       "read": 0.007862835,
       "reflection": 0.0552975,
       "sketch": 0.13399,
       "tend": 0.006719025,
       "art": 0.0009996,
-      "decide": 0.0181323,
+      "decide": 0.0216855,
       "weekly": 0.021057
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
-      "replan": 4,
+      "stepDone": 19,
+      "replan": 5,
       "sparked": 1,
       "reflected": 1,
-      "buildResult": 1
+      "buildResult": 2
     },
     "failures": 0,
     "rejections": 2,
@@ -70,7 +72,7 @@
       "wander https://github.com/olekawaii/thorn": 1,
       "wander https://www.dwitter.net/d/36829": 1,
       "tinker Dot Field Picture for an Empty Home Frame": 1,
-      "tend home": 2,
+      "tend home": 3,
       "wander https://github.com/kay-dutch/nosignal-scr": 1,
       "rest": 1,
       "wander https://github.com/yuruyurau/sketch": 1,
@@ -97,18 +99,18 @@
     }
   },
   "allowance": {
-    "points": 1346,
+    "points": 1313,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 291
+    "minutes": 293
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 0.97258343,
+    "monthUsd": 1.00797046,
     "capUsd": 15,
     "paceUsd": 2.903225806451613
   },
@@ -152,5 +154,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "started \"tend home\" 3 times today"
+  ]
 }

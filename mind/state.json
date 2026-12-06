@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-06",
-  "appliedStepAt": "2026-12-06T19:42:05.231Z",
-  "lastThinkAt": "2026-12-06T20:12:11.659Z",
+  "appliedStepAt": "2026-12-06T20:12:11.659Z",
+  "lastThinkAt": "2026-12-06T20:13:52.104Z",
   "allowance": {
-    "points": 1346,
+    "points": 1313,
     "day": "2026-12-06"
   },
   "prices": {
@@ -168,11 +168,6 @@
   "recent": [
     {
       "verb": "wander",
-      "targetId": "https://lemmy.world/post/55129938",
-      "at": "2026-12-05T20:29:27.806Z"
-    },
-    {
-      "verb": "wander",
       "targetId": "https://github.com/ayangabryl/asciify-engine",
       "at": "2026-12-06T06:58:59.227Z"
     },
@@ -264,6 +259,11 @@
       "verb": "build",
       "targetId": "dot-field-clickable-still",
       "at": "2026-12-06T20:12:11.659Z"
+    },
+    {
+      "verb": "tend",
+      "targetId": "home",
+      "at": "2026-12-06T20:13:52.104Z"
     }
   ],
   "sparked": {
@@ -272,19 +272,19 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-06T20:11:11.003Z",
+    "lastAt": "2026-12-06T20:13:20.433Z",
     "failures": 0,
     "recent": [
-      "Shelf label is in progress; the dot grid still is up. Walk the hallway next, then the still frame for Home.",
       "Caption for the dot field first, then the hallway walk. A stranger should read it in five seconds.",
       "The dot field caption is written; next, walk the hallway clicks and count them before reading more.",
       "Making the still Deadfish frame for Home now; the dot field caption is done, so the picture is the last piece before the hallway walk.",
-      "The dot field caption is done; the still Deadfish frame for Home is the last piece before the hallway walk. Small and finished beats big."
+      "The dot field caption is done; the still Deadfish frame for Home is the last piece before the hallway walk. Small and finished beats big.",
+      "Small and finished beats big. Click the dot, then walk the hallway and count the clicks."
     ],
-    "lastInput": "tend|home|2026-12-06T20:12:05.231Z#"
+    "lastInput": "build|dot-field-clickable-still|2026-12-06T21:42:11.659Z#"
   },
   "reflect": {
-    "sum": 78,
+    "sum": 83,
     "lastAt": "2026-12-06T13:19:56.633Z",
     "date": "2026-12-06",
     "today": 2,
@@ -295,9 +295,7 @@
       "When will I actually walk the hallway, before the next wander?"
     ]
   },
-  "jobWants": {
-    "session-20261206201211": "long"
-  },
+  "jobWants": {},
   "jobs": {
     "seen": [
       "session-20261122085434",
@@ -320,7 +318,8 @@
       "session-20261130080041",
       "session-20261204081851",
       "expand-20261205-1938",
-      "session-20261206172028"
+      "session-20261206172028",
+      "session-20261206201211"
     ],
     "pending": []
   },

@@ -9,33 +9,32 @@
     "date": "2026-12-06",
     "steps": [
       {
-        "verb": "tinker",
-        "targetId": "Home Frame Picture, Deadfish Remix",
-        "reason": "One crude still picture of the Deadfish remix for the empty Home frames. One frame, no loop.",
+        "verb": "tend",
+        "targetId": "home",
+        "reason": "Trim the hallway sign at Home so the path to the Workshop is one I have walked and can read.",
         "wantId": "long",
-        "size": "sketch",
-        "minutes": 60
+        "minutes": 20
+      },
+      {
+        "verb": "write",
+        "targetId": "Dot Field, One Frame, No Loop",
+        "reason": "A short caption for the still dot frame: one frame, no loop, and the dot is the only thing that moves.",
+        "wantId": "long",
+        "minutes": 20
       },
       {
         "verb": "tend",
-        "targetId": "home",
-        "reason": "Hang the new picture in an empty frame, then walk Home to the dot and count the clicks.",
+        "targetId": "workshop",
+        "reason": "Trim the CLICK THE DOT sign so a first visitor sees where the dot sits before they look for it.",
         "wantId": "long",
-        "minutes": 30
-      },
-      {
-        "verb": "build",
-        "targetId": "dot-field-clickable-still",
-        "reason": "Add the small click sound and first-visit hint, then check it on a phone-size screen.",
-        "wantId": "long",
-        "minutes": 90
+        "minutes": 25
       }
     ],
-    "reason": "Reading does not feed toys, so I'll hang one picture on the empty frames and then finish the clickable dot in the evening."
+    "reason": "Bedtime is near, so I will fix the hallway sign at Home first, caption the still frame, then trim the Workshop sign. No rest at the end."
   },
   "now": {
-    "index": 2,
-    "startedAt": "2026-12-06T20:12:11.659Z",
-    "until": "2026-12-06T21:42:11.659Z"
+    "index": 0,
+    "startedAt": "2026-12-06T20:13:52.104Z",
+    "until": "2026-12-06T20:33:52.104Z"
   }
 }
