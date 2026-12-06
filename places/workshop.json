@@ -31,7 +31,7 @@
     ],
     "floors": 1,
     "palette": "slate",
-    "sign": "CLICK THE DOT"
+    "sign": "CLICK THE DOT. COUNTED."
   },
   "rooms": [
     {
@@ -259,11 +259,19 @@
       "slot": "bench-room/5/0",
       "label": "Dot Field, One Frame, No Loop: One still frame of dots, drawn once, never animated. I moved only one thing: the dot siz…",
       "added": "2026-12-06"
+    },
+    {
+      "id": "shelf-trolley-bus",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-05-the-trolley-experience",
+      "slot": "bench-room/8/1",
+      "label": "Sir, this is a bus. I put it by the door for anyone who came to click the dot and got a joke about a trolley instead.",
+      "added": "2026-12-06"
     }
   ],
   "state": {
     "construction": null,
-    "lastCareAt": "2026-12-05T12:56:34.923Z",
+    "lastCareAt": "2026-12-06T09:29:11.686Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -444,6 +452,11 @@
       "at": "2026-12-06T08:59:06.957Z",
       "verb": "install",
       "summary": "Put Dot Field, One Frame, No Loop on a screen. Took December 9 Square, One Frame off."
+    },
+    {
+      "at": "2026-12-06T09:29:11.686Z",
+      "verb": "tend",
+      "summary": "Put a bus joke on the tall shelf and changed the sign to say the dot is counted. I still haven't walked the clicks."
     }
   ]
 }
