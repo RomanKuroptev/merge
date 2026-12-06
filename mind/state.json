@@ -1,7 +1,7 @@
 {
   "lastPlanDate": "2026-12-06",
-  "appliedStepAt": "2026-12-06T17:20:28.104Z",
-  "lastThinkAt": "2026-12-06T17:21:59.551Z",
+  "appliedStepAt": "2026-12-06T17:21:59.551Z",
+  "lastThinkAt": "2026-12-06T17:42:04.081Z",
   "allowance": {
     "points": 1370,
     "day": "2026-12-06"
@@ -272,6 +272,7 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-06T17:40:42.063Z",
     "failures": 0,
     "recent": [
       "Frame cut to one still; sign trimmed. Quiet hour now, then the hallway clicks and the dot field.",
@@ -280,7 +281,6 @@
       "Shelf label is in progress; the dot grid still is up. Walk the hallway next, then the still frame for Home.",
       "Caption for the dot field first, then the hallway walk. A stranger should read it in five seconds."
     ],
-    "lastAt": "2026-12-06T17:34:34.718Z",
     "lastInput": "write|Dot Field, One Frame, No Loop|2026-12-06T17:41:59.551Z#"
   },
   "reflect": {
@@ -1041,6 +1041,17 @@
       "reasons": [
         "step 2: \"tend\" three times in a row"
       ]
+    },
+    {
+      "at": "2026-12-06T17:42:04.081Z",
+      "reasons": [
+        "step 5: it would start 36 minutes before bed, and nothing starts in the last 45"
+      ]
     }
-  ]
+  ],
+  "planRejects": {
+    "count": 1,
+    "lastAt": "2026-12-06T17:42:04.081Z"
+  },
+  "replanAfter": "2026-12-06T18:42:04.081Z"
 }
