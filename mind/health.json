@@ -1,61 +1,67 @@
 {
-  "updatedAt": "2026-12-07T09:02:41.870Z",
+  "updatedAt": "2026-12-07T09:18:30.332Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T09:02:41.870Z",
+    "at": "2026-12-07T09:18:30.332Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: tinker, wandered from https://www.dwitter.net/d/36833",
     "think": null,
-    "triggers": [],
-    "callsFailed": 0
+    "triggers": [
+      "stepDone"
+    ],
+    "callsFailed": 1
   },
   "plan": {
     "planId": "2026-12-07:88f3cd31",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36833",
-      "until": "2026-12-07T09:18:23.440Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Generative Grid, One Frame",
+      "until": "2026-12-07T10:18:30.332Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-07T08:48:23.440Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 602,
+    "ticks": 618,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
       "thought": 2,
-      "decide": 6
+      "decide": 6,
+      "read": 3
     },
     "spendByKind": {
       "reflection": 0.029037,
       "morning": 0.0044994,
       "goalreview": 0.0151225,
       "thought": 0.00111525,
-      "decide": 0.011225240000000001
+      "decide": 0.011225240000000001,
+      "read": 0.00067656
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 3
+      "replan": 3,
+      "stepDone": 1
     },
-    "failures": 0,
+    "failures": 1,
     "rejections": 3,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
-      "wander https://www.dwitter.net/d/36833": 1
+      "wander https://www.dwitter.net/d/36833": 1,
+      "tinker Generative Grid, One Frame": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 0,
+      "used": 3,
       "max": 40
     }
   },
@@ -64,18 +70,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1496,
+    "points": 1475,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 193
+    "minutes": 209
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.09494528,
+    "monthUsd": 1.09562184,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
@@ -97,8 +103,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 43,
-      "strangers": 43,
+      "trips": 38,
+      "strangers": 38,
       "share": 1,
       "noDoorDays": 0
     },
