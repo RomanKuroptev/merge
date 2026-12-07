@@ -1,30 +1,26 @@
 {
-  "updatedAt": "2026-12-07T20:42:35.606Z",
+  "updatedAt": "2026-12-07T20:57:35.417Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T20:42:35.606Z",
+    "at": "2026-12-07T20:57:35.417Z",
     "asleep": false,
-    "summary": "",
+    "summary": "tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-07:fa16d282",
     "stepsLeft": 0,
-    "current": {
-      "index": 3,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-07T20:57:28.260Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-07T18:37:13.596Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 1328,
+    "ticks": 1343,
     "decideCalls": 17,
     "callsByKind": {
       "reflection": 2,
@@ -34,7 +30,7 @@
       "decide": 15,
       "read": 19,
       "sketch": 5,
-      "tend": 4,
+      "tend": 5,
       "found": 1,
       "art": 3
     },
@@ -46,14 +42,14 @@
       "decide": 0.02732138,
       "read": 0.00848664,
       "sketch": 0.1835455,
-      "tend": 0.0058341,
+      "tend": 0.007068225,
       "found": 0.00168325,
       "art": 0.0014665
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 24,
+      "stepDone": 25,
       "buildResult": 4
     },
     "failures": 1,
@@ -106,11 +102,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 175
+    "minutes": 190
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.45743784,
+    "monthUsd": 1.45867197,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
