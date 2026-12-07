@@ -1,48 +1,58 @@
 {
-  "updatedAt": "2026-12-07T08:34:07.456Z",
+  "updatedAt": "2026-12-07T08:48:23.440Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T08:34:07.456Z",
+    "at": "2026-12-07T08:48:23.440Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": null,
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-06T20:13:52.104Z",
-    "idleMinutes": 165
+    "planId": "2026-12-07:88f3cd31",
+    "stepsLeft": 4,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36833",
+      "until": "2026-12-07T09:18:23.440Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-07T08:48:23.440Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 573,
-    "decideCalls": 6,
+    "ticks": 587,
+    "decideCalls": 8,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
       "thought": 1,
-      "decide": 4
+      "decide": 6
     },
     "spendByKind": {
       "reflection": 0.029037,
       "morning": 0.0044994,
       "goalreview": 0.0151225,
       "thought": 0.000555225,
-      "decide": 0.00729966
+      "decide": 0.011225240000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 2
+      "replan": 3
     },
     "failures": 0,
     "rejections": 3,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://www.dwitter.net/d/36833": 1
+    },
     "longestGapMinutes": 2
   },
   "quotas": {
@@ -56,18 +66,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1500,
+    "points": 1496,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 164
+    "minutes": 178
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.09045968,
+    "monthUsd": 1.09438526,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
@@ -108,7 +118,6 @@
     }
   },
   "warnings": [
-    "no step in progress for 165 minutes while awake",
     "3 plans turned down today"
   ]
 }
