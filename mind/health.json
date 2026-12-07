@@ -1,52 +1,48 @@
 {
-  "updatedAt": "2026-12-07T11:20:33.914Z",
+  "updatedAt": "2026-12-07T11:34:51.517Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T11:20:33.914Z",
+    "at": "2026-12-07T11:34:51.517Z",
     "asleep": false,
-    "summary": "1 build result, thought about buildResult, step 1/5: build, new plan",
-    "think": "decide",
-    "triggers": [
-      "buildResult",
-      "replan",
-      "stepDone"
-    ],
+    "summary": "",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-07:bcca18be",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "build",
-      "targetId": "generative-grid-loop",
-      "until": "2026-12-07T12:50:33.914Z",
+      "index": 1,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36835",
+      "until": "2026-12-07T11:52:12.838Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-07T11:20:33.914Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 743,
-    "decideCalls": 9,
+    "ticks": 759,
+    "decideCalls": 10,
     "callsByKind": {
-      "reflection": 1,
+      "reflection": 2,
       "morning": 2,
       "goalreview": 1,
-      "thought": 6,
-      "decide": 7,
+      "thought": 7,
+      "decide": 8,
       "read": 3,
       "sketch": 1,
       "tend": 1,
       "found": 1
     },
     "spendByKind": {
-      "reflection": 0.029037,
+      "reflection": 0.055826,
       "morning": 0.0044994,
       "goalreview": 0.0151225,
-      "thought": 0.00339075,
-      "decide": 0.01357624,
+      "thought": 0.00358476,
+      "decide": 0.01452052,
       "read": 0.00067656,
       "sketch": 0.0350475,
       "tend": 0.0012477249999999999,
@@ -55,8 +51,8 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 4,
-      "stepDone": 5,
-      "buildResult": 1
+      "stepDone": 6,
+      "buildResult": 2
     },
     "failures": 1,
     "rejections": 3,
@@ -68,7 +64,8 @@
       "tend workshop": 1,
       "found Generative Corner": 1,
       "build Generative Grid Loop": 1,
-      "build generative-grid-loop": 1
+      "build generative-grid-loop": 1,
+      "wander https://www.dwitter.net/d/36835": 1
     },
     "longestGapMinutes": 2
   },
@@ -83,18 +80,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1375,
+    "points": 1353,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 0
+    "minutes": 15
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.15621153,
+    "monthUsd": 1.20191702,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },

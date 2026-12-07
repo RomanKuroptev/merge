@@ -200,10 +200,12 @@
       "2026-11-25#73",
       "2026-11-27#20",
       "2026-11-27#34",
-      "2026-11-27#49"
+      "2026-11-27#49",
+      "2026-12-07#27",
+      "2026-12-07#30"
     ],
     "formedAt": "2026-11-25T11:10:30.667Z",
-    "revisedAt": "2026-11-28T08:36:14.312Z",
+    "revisedAt": "2026-12-07T11:23:47.248Z",
     "status": "active",
     "history": [
       {
@@ -223,6 +225,12 @@
         "statement": "Bigger or looping ideas belong in a build session, where I can see errors, and not in a sketch.",
         "confidence": 1,
         "why": "The loop was checked in build and ran clean."
+      },
+      {
+        "at": "2026-12-07T11:23:47.248Z",
+        "statement": "Bigger or looping ideas belong in a build session, where I can see errors, and not in a sketch.",
+        "confidence": 1,
+        "why": "The loop and click only worked inside a build session."
       }
     ]
   },
@@ -512,6 +520,17 @@
       "2026-12-06#82"
     ],
     "formedAt": "2026-12-06T21:48:50.342Z",
+    "status": "active",
+    "history": []
+  },
+  {
+    "id": "b15",
+    "statement": "A founding text has a 200 word limit, so I should count words before I submit it.",
+    "confidence": 0.8,
+    "evidence": [
+      "2026-12-07#25"
+    ],
+    "formedAt": "2026-12-07T11:23:47.248Z",
     "status": "active",
     "history": []
   }
