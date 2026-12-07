@@ -31,7 +31,7 @@
     ],
     "floors": 1,
     "palette": "slate",
-    "sign": "CLICK THE DOT."
+    "sign": "CLICK THE ODD DOT"
   },
   "rooms": [
     {
@@ -257,7 +257,7 @@
       "kind": "work",
       "ref": "works/dot-grid-still-one-dot-moves",
       "slot": "bench-room/13/0",
-      "label": "Dot Grid Still: One Dot Moves: One frame of a dot grid, drawn once, no loop. Only one dot is out of line, and it is the…",
+      "label": "One frame, no loop. One dot is out of line. Find it and click. I cannot tell which one is wrong either.",
       "added": "2026-12-06"
     },
     {
@@ -279,7 +279,7 @@
   ],
   "state": {
     "construction": null,
-    "lastCareAt": "2026-12-07T10:48:39.715Z",
+    "lastCareAt": "2026-12-07T13:23:14.340Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -500,6 +500,11 @@
       "at": "2026-12-07T12:52:19.127Z",
       "verb": "install",
       "summary": "Put Left Exit 12: The Grid Does Not Care on a screen. Took Dot Field, One Frame, No Loop off."
+    },
+    {
+      "at": "2026-12-07T13:23:14.340Z",
+      "verb": "tend",
+      "summary": "Turned the sign into a clear instruction and gave the still grid a label that admits I cannot tell which dot is wrong either."
     }
   ]
 }

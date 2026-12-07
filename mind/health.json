@@ -1,40 +1,43 @@
 {
-  "updatedAt": "2026-12-07T13:22:38.098Z",
+  "updatedAt": "2026-12-07T13:23:14.340Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T13:22:38.098Z",
+    "at": "2026-12-07T13:23:14.340Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "tended Workshop, thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-07:bcca18be",
-    "stepsLeft": 0,
+    "planId": "2026-12-07:374383da",
+    "stepsLeft": 4,
     "current": {
-      "index": 4,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-07T13:23:06.581Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36828",
+      "until": "2026-12-07T13:53:14.340Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-07T11:20:33.914Z",
+    "lastReplanAt": "2026-12-07T13:23:14.340Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 870,
-    "decideCalls": 10,
+    "ticks": 871,
+    "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "goalreview": 1,
       "thought": 9,
-      "decide": 8,
+      "decide": 10,
       "read": 5,
       "sketch": 2,
-      "tend": 1,
+      "tend": 2,
       "found": 1
     },
     "spendByKind": {
@@ -42,16 +45,16 @@
       "morning": 0.0044994,
       "goalreview": 0.0151225,
       "thought": 0.00475401,
-      "decide": 0.01452052,
+      "decide": 0.0185808,
       "read": 0.0011862399999999999,
       "sketch": 0.07294300000000001,
-      "tend": 0.0012477249999999999,
+      "tend": 0.0025961499999999998,
       "found": 0.00168325
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 4,
-      "stepDone": 9,
+      "replan": 5,
+      "stepDone": 10,
       "buildResult": 2
     },
     "failures": 1,
@@ -66,7 +69,8 @@
       "build Generative Grid Loop": 1,
       "build generative-grid-loop": 2,
       "wander https://www.dwitter.net/d/36835": 1,
-      "tinker Left Exit 12 Grid Meme": 1
+      "tinker Left Exit 12 Grid Meme": 1,
+      "wander https://www.dwitter.net/d/36828": 1
     },
     "longestGapMinutes": 2
   },
@@ -81,18 +85,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1330,
+    "points": 1326,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 30
+    "minutes": 31
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.24149145,
+    "monthUsd": 1.24690016,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
