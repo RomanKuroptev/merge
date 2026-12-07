@@ -1,39 +1,37 @@
 {
-  "updatedAt": "2026-12-07T18:05:54.895Z",
+  "updatedAt": "2026-12-07T18:20:37.346Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T18:05:54.895Z",
+    "at": "2026-12-07T18:20:37.346Z",
     "asleep": false,
-    "summary": "step 5/6: build, wrote \"Odd Corners Pay Better\"",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-07:2074526c",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "build",
-      "targetId": "max-swap-grid-loop",
-      "until": "2026-12-07T19:35:54.895Z",
+      "index": 5,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Map",
+      "until": "2026-12-07T18:37:12.200Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-07T15:45:36.899Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1164,
-    "decideCalls": 15,
+    "ticks": 1180,
+    "decideCalls": 16,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "goalreview": 1,
-      "thought": 17,
-      "decide": 13,
+      "thought": 18,
+      "decide": 14,
       "read": 9,
       "sketch": 4,
       "tend": 4,
@@ -44,8 +42,8 @@
       "reflection": 0.055826,
       "morning": 0.0044994,
       "goalreview": 0.0151225,
-      "thought": 0.009392210000000002,
-      "decide": 0.023914480000000002,
+      "thought": 0.009995535000000002,
+      "decide": 0.02524488,
       "read": 0.0022492999999999997,
       "sketch": 0.149916,
       "tend": 0.0058341,
@@ -55,8 +53,8 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 19,
-      "buildResult": 3
+      "stepDone": 20,
+      "buildResult": 4
     },
     "failures": 1,
     "rejections": 3,
@@ -79,7 +77,8 @@
       "tinker Always Has Been: The Fish Was Always Fainting": 1,
       "tend esolang-shelf": 1,
       "write esolang-shelf": 1,
-      "build max-swap-grid-loop": 1
+      "build max-swap-grid-loop": 1,
+      "wander https://en.wikipedia.org/wiki/Map": 1
     },
     "longestGapMinutes": 2
   },
@@ -94,18 +93,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1225,
+    "points": 1189,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 20
+    "minutes": 34
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.37891256,
+    "monthUsd": 1.41264109,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
@@ -148,6 +147,7 @@
   },
   "warnings": [
     "started \"tend workshop\" 3 times today",
+    "16 decide calls today (more than 15)",
     "3 plans turned down today"
   ]
 }
