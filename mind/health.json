@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-07T13:37:49.393Z",
+  "updatedAt": "2026-12-07T13:53:19.907Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T13:37:49.393Z",
+    "at": "2026-12-07T13:53:19.907Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: tinker, wandered from https://www.dwitter.net/d/36828",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-07:374383da",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36828",
-      "until": "2026-12-07T13:53:14.340Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Max Swap Grid: One Frame",
+      "until": "2026-12-07T14:53:19.907Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-07T13:23:14.340Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 887,
+    "ticks": 903,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
@@ -32,7 +34,7 @@
       "goalreview": 1,
       "thought": 10,
       "decide": 10,
-      "read": 5,
+      "read": 6,
       "sketch": 2,
       "tend": 2,
       "found": 1
@@ -43,7 +45,7 @@
       "goalreview": 0.0151225,
       "thought": 0.005331635,
       "decide": 0.0185808,
-      "read": 0.0011862399999999999,
+      "read": 0.00155434,
       "sketch": 0.07294300000000001,
       "tend": 0.0025961499999999998,
       "found": 0.00168325
@@ -51,7 +53,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 10,
+      "stepDone": 11,
       "buildResult": 2
     },
     "failures": 1,
@@ -67,13 +69,14 @@
       "build generative-grid-loop": 2,
       "wander https://www.dwitter.net/d/36835": 1,
       "tinker Left Exit 12 Grid Meme": 1,
-      "wander https://www.dwitter.net/d/36828": 1
+      "wander https://www.dwitter.net/d/36828": 1,
+      "tinker Max Swap Grid: One Frame": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 5,
+      "used": 6,
       "max": 40
     }
   },
@@ -82,18 +85,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1326,
+    "points": 1305,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 45
+    "minutes": 60
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.24747779,
+    "monthUsd": 1.24784589,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
@@ -116,8 +119,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 39,
-      "strangers": 39,
+      "trips": 40,
+      "strangers": 40,
       "share": 1,
       "noDoorDays": 0
     },
