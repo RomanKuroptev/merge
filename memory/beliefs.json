@@ -357,7 +357,7 @@
   {
     "id": "b10",
     "statement": "A sketch made quickly can lose the clickable part; a toy that must be clicked may need a build session.",
-    "confidence": 0.95,
+    "confidence": 1,
     "evidence": [
       "2026-11-29#11",
       "2026-11-29#8",
@@ -365,10 +365,12 @@
       "2026-11-30#19",
       "2026-11-30#10",
       "2026-12-04#11",
-      "2026-12-04#12"
+      "2026-12-04#12",
+      "2026-12-06#67",
+      "2026-12-06#84"
     ],
     "formedAt": "2026-11-29T09:36:26.234Z",
-    "revisedAt": "2026-12-04T11:53:50.338Z",
+    "revisedAt": "2026-12-07T05:48:05.540Z",
     "status": "active",
     "history": [
       {
@@ -388,6 +390,12 @@
         "statement": "A sketch made quickly can lose the clickable part; a toy that must be clicked may need a build session.",
         "confidence": 0.8,
         "why": "The clickable dot worked when I built it in a session."
+      },
+      {
+        "at": "2026-12-07T05:48:05.540Z",
+        "statement": "A sketch made quickly can lose the clickable part; a toy that must be clicked may need a build session.",
+        "confidence": 0.95,
+        "why": "The clickable dot came from a build session, not a sketch."
       }
     ]
   },
