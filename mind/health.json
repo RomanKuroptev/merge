@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-07T14:37:36.503Z",
+  "updatedAt": "2026-12-07T14:53:28.327Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T14:37:36.503Z",
+    "at": "2026-12-07T14:53:28.327Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/5: tend, sketched \"Max Swap Grid: One Frame\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-07:374383da",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Max Swap Grid: One Frame",
-      "until": "2026-12-07T14:53:19.907Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-07T15:23:28.327Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-07T13:23:14.340Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 948,
+    "ticks": 964,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
@@ -33,7 +35,7 @@
       "thought": 11,
       "decide": 10,
       "read": 6,
-      "sketch": 2,
+      "sketch": 3,
       "tend": 2,
       "found": 1
     },
@@ -44,14 +46,14 @@
       "thought": 0.00590946,
       "decide": 0.0185808,
       "read": 0.00155434,
-      "sketch": 0.07294300000000001,
+      "sketch": 0.1077785,
       "tend": 0.0025961499999999998,
       "found": 0.00168325
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 11,
+      "stepDone": 12,
       "buildResult": 2
     },
     "failures": 1,
@@ -61,7 +63,7 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36833": 1,
       "tinker Generative Grid, One Frame": 1,
-      "tend workshop": 2,
+      "tend workshop": 3,
       "found Generative Corner": 1,
       "build Generative Grid Loop": 1,
       "build generative-grid-loop": 2,
@@ -83,18 +85,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1305,
+    "points": 1303,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 105
+    "minutes": 121
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.24842372,
+    "monthUsd": 1.28325922,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
@@ -102,10 +104,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 11,
+      "made": 12,
       "wouldFire": 6,
       "byKind": {
-        "art": 9,
+        "art": 10,
         "game": 1,
         "meme": 1
       }
@@ -124,8 +126,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 11,
-      "constraintsOffered": 11,
+      "collisionsUsed": 12,
+      "constraintsOffered": 12,
       "constraintsRefused": 0
     },
     "places": {
@@ -136,6 +138,7 @@
     }
   },
   "warnings": [
+    "started \"tend workshop\" 3 times today",
     "3 plans turned down today"
   ]
 }
