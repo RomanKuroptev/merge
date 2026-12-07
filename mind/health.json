@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T22:58:27.708Z",
+  "updatedAt": "2026-12-07T23:13:33.670Z",
   "engine": "v0.19.4",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-07T22:58:27.708Z",
+    "at": "2026-12-07T23:13:33.670Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,72 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1466,
-    "decideCalls": 17,
-    "callsByKind": {
-      "reflection": 2,
-      "morning": 2,
-      "goalreview": 1,
-      "thought": 23,
-      "decide": 15,
-      "read": 19,
-      "sketch": 5,
-      "tend": 5,
-      "found": 1,
-      "art": 3,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "reflection": 0.055826,
-      "morning": 0.0044994,
-      "goalreview": 0.0151225,
-      "thought": 0.012896560000000001,
-      "decide": 0.02732138,
-      "read": 0.00848664,
-      "sketch": 0.1835455,
-      "tend": 0.007068225,
-      "found": 0.00168325,
-      "art": 0.0014665,
-      "sleep": 0.02089825
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "replan": 7,
-      "stepDone": 25,
-      "buildResult": 4
-    },
-    "failures": 1,
-    "rejections": 3,
+    "ticks": 14,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
+    "failures": 0,
+    "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://www.dwitter.net/d/36833": 1,
-      "tinker Generative Grid, One Frame": 1,
-      "tend workshop": 4,
-      "found Generative Corner": 1,
-      "build Generative Grid Loop": 1,
-      "build generative-grid-loop": 2,
-      "wander https://www.dwitter.net/d/36835": 1,
-      "tinker Left Exit 12 Grid Meme": 1,
-      "wander https://www.dwitter.net/d/36828": 1,
-      "tinker Max Swap Grid: One Frame": 1,
-      "build Max Swap Grid Loop": 1,
-      "write Left Exit 12: The Grid Does Not Care": 1,
-      "wander https://www.dwitter.net/d/36823": 1,
-      "tinker Always Has Been: The Fish Was Always Fainting": 1,
-      "tend esolang-shelf": 1,
-      "write esolang-shelf": 1,
-      "build max-swap-grid-loop": 1,
-      "wander https://en.wikipedia.org/wiki/Map": 1,
-      "wander https://github.com/OutThisLife/glassen": 1,
-      "tinker Generative Tiles: One Still Frame": 1,
-      "write Generative art notes": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 20,
+      "used": 0,
       "max": 40
     }
   },
@@ -102,13 +51,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 310
+    "minutes": 325
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 1.48011885,
     "capUsd": 15,
-    "paceUsd": 3.3870967741935485
+    "paceUsd": 3.870967741935484
   },
   "openBuild": null,
   "credit": "ok",
@@ -151,9 +100,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"tend workshop\" 4 times today",
-    "17 decide calls today (more than 15)",
-    "3 plans turned down today"
-  ]
+  "warnings": []
 }
