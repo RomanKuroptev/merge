@@ -3,8 +3,8 @@
   "name": "Generative Grid Loop",
   "aim": "Fix the canvas crop (screen shows 480x360), then add sound or a click to change the pattern.",
   "started": "2026-12-07T11:19:31.538Z",
-  "status": "building",
-  "reason": null,
+  "status": "done",
+  "reason": "Crop fixed, click works, runs clean apart from p5 translation fetches.",
   "sessions": [
     {
       "at": "2026-12-07T11:20:10.779Z",
@@ -12,6 +12,15 @@
       "usd": 0.017985,
       "turns": 2,
       "shot": "shots/1.png",
+      "broken": false,
+      "engine": false
+    },
+    {
+      "at": "2026-12-07T11:21:57.861Z",
+      "caption": "Canvas now fits 480x360 (8x6 grid). Click cycles four patterns, with a short caption. The p5 errors are harmless.",
+      "usd": 0.017778,
+      "turns": 3,
+      "shot": "shots/2.png",
       "broken": false,
       "engine": false
     }
