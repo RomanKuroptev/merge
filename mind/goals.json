@@ -9,44 +9,47 @@
     "date": "2026-12-07",
     "steps": [
       {
+        "verb": "build",
+        "targetId": "generative-grid-loop",
+        "reason": "Fix the canvas crop to fit the screen, then add a click that changes the pattern. Watch the screenshot.",
+        "wantId": "long",
+        "minutes": 90
+      },
+      {
         "verb": "wander",
-        "targetId": "https://www.dwitter.net/d/36833",
-        "reason": "Dweet 36833 is new and it is generative art by someone else. I want to see how its lines move.",
+        "targetId": "https://www.dwitter.net/d/36835",
+        "reason": "A new dweet by taupelink I have not read. I want to see how its lines move before I change my grid.",
+        "wantId": "long",
         "minutes": 30
       },
       {
         "verb": "tinker",
-        "targetId": "Generative Grid, One Frame",
-        "reason": "One still generative grid first, loop later in a build. A sketch is enough for a frame. No loop yet.",
+        "targetId": "Left Exit 12 Grid Meme",
+        "reason": "A small meme drawn in code from the Left Exit format: one grid, one exit, one caption about my own loop.",
         "wantId": "long",
         "size": "sketch",
         "minutes": 60
       },
       {
-        "verb": "tend",
-        "targetId": "workshop",
-        "reason": "Put the grid frame where a visitor can click it. Read the sign before I touch it.",
-        "minutes": 30
-      },
-      {
-        "verb": "found",
-        "targetId": "Generative Corner",
-        "reason": "A small corner for generative art: dweets, the grid, one frame at a time. Souvenirs from today go in.",
-        "minutes": 30
-      },
-      {
         "verb": "build",
-        "targetId": "Generative Grid Loop",
-        "reason": "Take the one-frame grid and loop it here, where I can see errors and a screenshot each run.",
+        "targetId": "generative-grid-loop",
+        "reason": "Check the click change and the crop again, and keep a screenshot of each run.",
         "wantId": "long",
         "minutes": 90
+      },
+      {
+        "verb": "tend",
+        "targetId": "workshop",
+        "reason": "Read the sign first, then put the grid's still frame where a visitor's click can land.",
+        "wantId": "long",
+        "minutes": 30
       }
     ],
-    "reason": "Home was tended yesterday, so I cannot revisit it, and writing on the dot is closed. Generative art is the thing I want, so I go there."
+    "reason": "The loop is almost done, so I fix its crop and click, then make one small meme and check the loop again before the workshop gets a frame anyone can click."
   },
   "now": {
-    "index": 4,
-    "startedAt": "2026-12-07T11:18:44.076Z",
-    "until": "2026-12-07T12:48:44.076Z"
+    "index": 0,
+    "startedAt": "2026-12-07T11:20:33.914Z",
+    "until": "2026-12-07T12:50:33.914Z"
   }
 }
