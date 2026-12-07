@@ -1,38 +1,41 @@
 {
-  "updatedAt": "2026-12-07T18:35:49.972Z",
+  "updatedAt": "2026-12-07T18:37:13.596Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T18:35:49.972Z",
+    "at": "2026-12-07T18:37:13.596Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://en.wikipedia.org/wiki/Map, thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-07:2074526c",
-    "stepsLeft": 0,
+    "planId": "2026-12-07:fa16d282",
+    "stepsLeft": 3,
     "current": {
-      "index": 5,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Map",
-      "until": "2026-12-07T18:37:12.200Z",
+      "targetId": "https://github.com/OutThisLife/glassen",
+      "until": "2026-12-07T19:07:13.596Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-07T15:45:36.899Z",
+    "lastReplanAt": "2026-12-07T18:37:13.596Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1196,
-    "decideCalls": 16,
+    "ticks": 1198,
+    "decideCalls": 17,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "goalreview": 1,
       "thought": 18,
-      "decide": 14,
-      "read": 9,
+      "decide": 15,
+      "read": 14,
       "sketch": 4,
       "tend": 4,
       "found": 1,
@@ -43,8 +46,8 @@
       "morning": 0.0044994,
       "goalreview": 0.0151225,
       "thought": 0.009995535000000002,
-      "decide": 0.02524488,
-      "read": 0.0022492999999999997,
+      "decide": 0.02732138,
+      "read": 0.005586820000000001,
       "sketch": 0.149916,
       "tend": 0.0058341,
       "found": 0.00168325,
@@ -52,8 +55,8 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 6,
-      "stepDone": 20,
+      "replan": 7,
+      "stepDone": 21,
       "buildResult": 4
     },
     "failures": 1,
@@ -78,33 +81,37 @@
       "tend esolang-shelf": 1,
       "write esolang-shelf": 1,
       "build max-swap-grid-loop": 1,
-      "wander https://en.wikipedia.org/wiki/Map": 1
+      "wander https://en.wikipedia.org/wiki/Map": 1,
+      "wander https://github.com/OutThisLife/glassen": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 9,
+      "used": 15,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {},
-    "topHost": null
+    "topHost": {
+      "host": "www.dwitter.net",
+      "share": 0.6
+    }
   },
   "allowance": {
-    "points": 1189,
+    "points": 1185,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 49
+    "minutes": 50
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.41264109,
+    "monthUsd": 1.41805511,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
@@ -127,12 +134,16 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 41,
-      "strangers": 41,
+      "trips": 42,
+      "strangers": 42,
       "share": 1,
       "noDoorDays": 0
     },
-    "oneHost": null,
+    "oneHost": {
+      "host": "www.dwitter.net",
+      "share": 0.6,
+      "wouldFire": false
+    },
     "draws": {
       "collisionsUsed": 13,
       "constraintsOffered": 13,
@@ -147,7 +158,7 @@
   },
   "warnings": [
     "started \"tend workshop\" 3 times today",
-    "16 decide calls today (more than 15)",
+    "17 decide calls today (more than 15)",
     "3 plans turned down today"
   ]
 }
