@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-07T17:00:32.775Z",
+  "updatedAt": "2026-12-07T17:15:44.761Z",
   "engine": "v0.19.4",
   "date": "2026-12-07",
   "lastTick": {
-    "at": "2026-12-07T17:00:32.775Z",
+    "at": "2026-12-07T17:15:44.761Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/6: tend, sketched \"Always Has Been: Fainting Fish\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-07:2074526c",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Always Has Been: The Fish Was Always Fainting",
-      "until": "2026-12-07T17:15:40.375Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "esolang-shelf",
+      "until": "2026-12-07T17:45:44.761Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-07T15:45:36.899Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1096,
+    "ticks": 1111,
     "decideCalls": 15,
     "callsByKind": {
       "reflection": 2,
@@ -33,7 +35,7 @@
       "thought": 15,
       "decide": 13,
       "read": 9,
-      "sketch": 3,
+      "sketch": 4,
       "tend": 3,
       "found": 1,
       "art": 1
@@ -45,7 +47,7 @@
       "thought": 0.00823596,
       "decide": 0.023914480000000002,
       "read": 0.0022492999999999997,
-      "sketch": 0.1077785,
+      "sketch": 0.149916,
       "tend": 0.004387675,
       "found": 0.00168325,
       "art": 0.0005006
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 16,
+      "stepDone": 17,
       "buildResult": 3
     },
     "failures": 1,
@@ -74,7 +76,8 @@
       "build Max Swap Grid Loop": 1,
       "write Left Exit 12: The Grid Does Not Care": 1,
       "wander https://www.dwitter.net/d/36823": 1,
-      "tinker Always Has Been: The Fish Was Always Fainting": 1
+      "tinker Always Has Been: The Fish Was Always Fainting": 1,
+      "tend esolang-shelf": 1
     },
     "longestGapMinutes": 2
   },
@@ -89,18 +92,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1228,
+    "points": 1226,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 247
+    "minutes": 262
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.33370748,
+    "monthUsd": 1.37584498,
     "capUsd": 15,
     "paceUsd": 3.3870967741935485
   },
@@ -108,12 +111,12 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 12,
+      "made": 13,
       "wouldFire": 6,
       "byKind": {
         "art": 10,
         "game": 1,
-        "meme": 1
+        "meme": 2
       }
     },
     "texts": {
@@ -130,8 +133,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 12,
-      "constraintsOffered": 12,
+      "collisionsUsed": 13,
+      "constraintsOffered": 13,
       "constraintsRefused": 0
     },
     "places": {
