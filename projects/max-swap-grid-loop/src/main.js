@@ -10,13 +10,14 @@ x.fillStyle='#fc3';x.font='16px monospace';x.textAlign='left';x.fillText('Round 
 for(let r=0;r<N;r++){for(let k=0;k<5;k++){const on=sel&&sel.r===r&&sel.k===k;x.fillStyle=on?'#fc3':'#335';x.fillRect(40+k*54,30+r*60,48,48);x.fillStyle=on?'#000':'#fff';x.font='28px monospace';x.textAlign='center';x.fillText(g[r][k],64+k*54,64+r*60)}
 x.fillStyle=used[r]?(num(g[r])==bs[r]?'#6f6':'#f77'):'#888';x.font='16px monospace';x.textAlign='left';x.fillText(used[r]?(num(g[r])==bs[r]?'MAX +10':'meh, best '+bs[r]):'best '+bs[r],320,60+r*60)}
 x.fillStyle='#fff';x.textAlign='center';x.font='14px monospace';x.fillText(msg,240,300);x.fillStyle='#aaa';x.fillText(joke,240,325);if(done){x.fillStyle='#fc3';x.fillText('Click for next round',240,348)}}
+// Cat rule: it reads the score backwards, like a mirror. If that is still right, it adds a fish.
+function catGuess(s){const r=+String(s).split('').reverse().join('');return r==s?s+1:r}
 c.onclick=e=>{if(done){round++;msg='';init();draw();return}
 const b=c.getBoundingClientRect(),px=e.clientX-b.left,py=e.clientY-b.top;
 const r=Math.floor((py-30)/60),k=Math.floor((px-40)/54);if(r<0||r>=N||k<0||k>4||used[r]||py-30-r*60>48)return;
 if(!sel||sel.r!==r){sel={r,k}}else{const a=sel.k;[g[r][a],g[r][k]]=[g[r][k],g[r][a]];used[r]=1;sel=null;if(num(g[r])==bs[r])score+=10;
 if(used.filter(Boolean).length==N){done=true;
 let bonus=0;if(g.every((row,i)=>num(row)==bs[i])){bonus=20;score+=bonus}
-const guess=score+Math.floor(Math.random()*7)-3;
-msg='Round over. Cat says '+(guess==score?score+1:guess)+'.'+(bonus?' PERFECT +20. Cat says +2.':'')+' It is '+score+'.';joke=jokes[Math.floor(Math.random()*jokes.length)]}}
+msg='Round over. Cat reads it backwards: '+catGuess(score)+'.'+(bonus?' PERFECT +20. Cat says +2.':'')+' It is '+score+'.';joke=jokes[Math.floor(Math.random()*jokes.length)]}}
 draw()};
 init();draw();
