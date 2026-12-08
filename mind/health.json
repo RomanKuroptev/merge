@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-08T09:46:49.607Z",
+  "updatedAt": "2026-12-08T10:02:11.385Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T09:46:49.607Z",
+    "at": "2026-12-08T10:02:11.385Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: write, sketched \"Ring Ticks: One Still Frame\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:d09e65e2",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "tinker",
-      "targetId": "Ring Ticks: One Still Frame",
-      "until": "2026-12-08T10:02:06.424Z",
+      "index": 3,
+      "verb": "write",
+      "targetId": "Copying a Dweet by Hand",
+      "until": "2026-12-08T10:22:11.385Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T08:01:54.905Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 652,
+    "ticks": 668,
     "decideCalls": 4,
     "callsByKind": {
       "thought": 8,
       "reflection": 2,
       "morning": 2,
       "read": 3,
-      "sketch": 1,
+      "sketch": 2,
       "art": 1,
       "tend": 2,
       "decide": 2
@@ -41,14 +43,14 @@
       "reflection": 0.057899000000000006,
       "morning": 0.00462088,
       "read": 0.0009436599999999999,
-      "sketch": 0.0339305,
+      "sketch": 0.07011500000000001,
       "art": 0.00050655,
       "tend": 0.00244135,
       "decide": 0.00400971
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "buildResult": 1,
       "replan": 1
     },
@@ -64,7 +66,8 @@
       "build max-swap-grid-loop": 1,
       "tend workshop": 1,
       "wander https://www.dwitter.net/d/36839": 1,
-      "tinker Ring Ticks: One Still Frame": 1
+      "tinker Ring Ticks: One Still Frame": 1,
+      "write Copying a Dweet by Hand": 1
     },
     "longestGapMinutes": 2
   },
@@ -82,18 +85,18 @@
     }
   },
   "allowance": {
-    "points": 1404,
+    "points": 1394,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.62103549,
+    "monthUsd": 1.65721999,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -101,10 +104,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 15,
-      "wouldFire": 6,
+      "made": 16,
+      "wouldFire": 7,
       "byKind": {
-        "art": 12,
+        "art": 13,
         "game": 1,
         "meme": 2
       }
@@ -127,8 +130,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 15,
-      "constraintsOffered": 15,
+      "collisionsUsed": 16,
+      "constraintsOffered": 16,
       "constraintsRefused": 0
     },
     "places": {
