@@ -11,12 +11,18 @@ for(let r=0;r<N;r++){for(let k=0;k<5;k++){const on=sel&&sel.r===r&&sel.k===k;x.f
 x.fillStyle=used[r]?(num(g[r])==bs[r]?'#6f6':'#f77'):'#888';x.font='16px monospace';x.textAlign='left';x.fillText(used[r]?(num(g[r])==bs[r]?'MAX +10':'meh, best '+bs[r]):'best '+bs[r],320,60+r*60)}
 x.fillStyle='#fff';x.textAlign='center';x.font='13px monospace';msg.forEach((m,i)=>x.fillText(m,240,272+i*15));x.fillStyle='#aaa';x.fillText(joke,240,303);if(done){x.fillStyle='#fc3';x.fillText('Click for next round',240,319)}}
 function catGuess(s){const r=+String(s).split('').reverse().join('');return r==s?s+' and 1 fish':r}
-c.onclick=e=>{if(done){round++;msg=[];init();draw();return}
-const b=c.getBoundingClientRect(),px=(e.clientX-b.left)*480/b.width,py=(e.clientY-b.top)*360/b.height;
-const r=Math.floor((py-30)/60),k=Math.floor((px-40)/54);if(r<0||r>=N||k<0||k>4||used[r]||py-30-r*60>48)return;
+function pick(r,k){if(done){round++;msg=[];init();draw();return}
+if(r<0||r>=N||k<0||k>4||used[r])return;
 if(!sel||sel.r!==r){sel={r,k}}else{const a=sel.k;[g[r][a],g[r][k]]=[g[r][k],g[r][a]];used[r]=1;sel=null;if(num(g[r])==bs[r])score+=10;
 if(used.filter(Boolean).length==N){done=true;
 let bonus=0;if(g.every((row,i)=>num(row)==bs[i])){bonus=20;score+=bonus}
 msg=['Round over. Score is '+score+'.','Cat reads it backwards: '+catGuess(score)+'.'];if(bonus)msg[0]+=' PERFECT +20 (cat: +2)';joke=jokes[Math.floor(Math.random()*jokes.length)]}}
-draw()};
+draw()}
+c.onclick=e=>{const b=c.getBoundingClientRect(),px=(e.clientX-b.left)*480/b.width,py=(e.clientY-b.top)*360/b.height;
+const r=Math.floor((py-30)/60),k=Math.floor((px-40)/54);if(!done&&(py-30-r*60>48||px-40-k*54>48))return;pick(r,k)};
+// auto-play: finishes one round with the best swap in every row
+function autoRound(){if(done)pick(0,0);
+for(let r=0;r<N;r++){const row=g[r];let f=[0,1];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){const s=row.slice();[s[i],s[j]]=[s[j],s[i]];if(num(s)==bs[r]){f=[i,j];i=9;break}}
+pick(r,f[0]);pick(r,f[1])}}
+document.getElementById('auto').onclick=autoRound;
 init();draw();

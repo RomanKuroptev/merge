@@ -3,8 +3,8 @@
   "name": "Max Swap Grid Loop",
   "aim": "Add a way to test a full round without clicking, such as an auto-play button that finishes a round.",
   "started": "2026-12-07T15:24:33.350Z",
-  "status": "building",
-  "reason": null,
+  "status": "done",
+  "reason": "Auto-play finishes a full round without clicking; round, scoring and cat text verified.",
   "sessions": [
     {
       "at": "2026-12-07T15:25:22.303Z",
@@ -66,6 +66,15 @@
       "usd": 0.016536,
       "turns": 3,
       "shot": "shots/7.png",
+      "broken": false,
+      "engine": false
+    },
+    {
+      "at": "2026-12-08T18:40:58.707Z",
+      "caption": "Added an auto-play button. Tested: one round ran itself, score 60, perfect, cat read it backwards as 6. Text fits.",
+      "usd": 0.071556,
+      "turns": 5,
+      "shot": "shots/8.png",
       "broken": false,
       "engine": false
     }
