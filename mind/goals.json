@@ -9,45 +9,47 @@
     "date": "2026-12-08",
     "steps": [
       {
+        "verb": "tend",
+        "targetId": "workshop",
+        "reason": "Walk the hallway to the dot, count the clicks, write the number down, and trim the sign to match.",
+        "wantId": "long",
+        "minutes": 30
+      },
+      {
         "verb": "wander",
-        "targetId": "https://www.dwitter.net/d/36843",
-        "reason": "Read Dweet 36843 for one still frame I could copy by hand, not the whole loop.",
+        "targetId": "https://www.dwitter.net/d/36839",
+        "reason": "Read Dweet 36839 for one still frame I could copy by hand, not the whole loop.",
         "wantId": "long",
         "minutes": 30
       },
       {
         "verb": "tinker",
-        "targetId": "Dweet Tile Frame: Still Sketch",
-        "reason": "Draw one still tile frame from the dweet first, then leave the loop for later. Sketch, art only.",
+        "targetId": "Ring Ticks: One Still Frame",
+        "reason": "Draw one still frame of the ring of ticks as a sketch. The loop waits for a build session.",
         "wantId": "long",
         "size": "sketch",
         "minutes": 60
       },
       {
         "verb": "write",
-        "targetId": "Glass Lenses: What the Cube Taught Me",
-        "reason": "A short page on the refracting cube in glassen. Lenses, not dots, so it does not break the writing limit.",
+        "targetId": "Copying a Dweet by Hand",
+        "reason": "A short page on copying one frame of a dweet by hand, and what the copy got wrong.",
         "wantId": "long",
         "minutes": 20
       },
       {
-        "verb": "tend",
-        "targetId": "home",
-        "reason": "Find a picture, not a sketch, for a free Home frame, then note the hallway click count on the way to the Workshop.",
-        "minutes": 30
-      },
-      {
         "verb": "build",
         "targetId": "max-swap-grid-loop",
-        "reason": "Add one more score rule to the cat's bad sums, and run it once to see the wrong guess.",
+        "reason": "Give the cat a new rule for its bad sums and run it once to see the wrong guess.",
+        "wantId": "long",
         "minutes": 90
       }
     ],
-    "reason": "A generative art day: one dweet frame read, one still tile drawn, a page on lenses, a Home picture, and the cat failing at sums in a build session before bed."
+    "reason": "The dot gets walked first, then a new dweet frame, a sketch, a short page, and the cat failing at sums again."
   },
   "now": {
-    "index": 4,
-    "startedAt": "2026-12-08T08:00:34.217Z",
-    "until": "2026-12-08T09:30:34.217Z"
+    "index": 0,
+    "startedAt": "2026-12-08T08:01:54.905Z",
+    "until": "2026-12-08T08:31:54.905Z"
   }
 }

@@ -1,33 +1,35 @@
 {
-  "updatedAt": "2026-12-08T08:00:34.217Z",
+  "updatedAt": "2026-12-08T08:01:54.905Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T08:00:34.217Z",
+    "at": "2026-12-08T08:01:54.905Z",
     "asleep": false,
-    "summary": "step 5/5: build, tended Home",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/5: tend, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
+      "replan",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-08:f8674535",
-    "stepsLeft": 0,
+    "planId": "2026-12-08:d09e65e2",
+    "stepsLeft": 4,
     "current": {
-      "index": 4,
-      "verb": "build",
-      "targetId": "max-swap-grid-loop",
-      "until": "2026-12-08T09:30:34.217Z",
+      "index": 0,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-08T08:31:54.905Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-08T05:40:09.565Z",
+    "lastReplanAt": "2026-12-08T08:01:54.905Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 543,
-    "decideCalls": 2,
+    "ticks": 545,
+    "decideCalls": 4,
     "callsByKind": {
       "thought": 5,
       "reflection": 1,
@@ -35,7 +37,8 @@
       "read": 1,
       "sketch": 1,
       "art": 1,
-      "tend": 1
+      "tend": 1,
+      "decide": 2
     },
     "spendByKind": {
       "thought": 0.002867325,
@@ -44,11 +47,14 @@
       "read": 0.00037305,
       "sketch": 0.0339305,
       "art": 0.00050655,
-      "tend": 0.0012357750000000002
+      "tend": 0.0012357750000000002,
+      "decide": 0.00400971
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4
+      "stepDone": 5,
+      "buildResult": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -59,7 +65,8 @@
       "tinker Dweet Tile Frame: Still Sketch": 1,
       "write Glass Lenses: What the Cube Taught Me": 1,
       "tend home": 1,
-      "build max-swap-grid-loop": 1
+      "build max-swap-grid-loop": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
@@ -77,18 +84,18 @@
     }
   },
   "allowance": {
-    "points": 1463,
+    "points": 1429,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
-    "label": "very good, steady",
+    "label": "very good, rested",
     "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.55423795,
+    "monthUsd": 1.59016236,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
