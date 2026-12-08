@@ -1,33 +1,34 @@
 {
-  "updatedAt": "2026-12-08T14:53:57.161Z",
+  "updatedAt": "2026-12-08T14:55:56.115Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T14:53:57.161Z",
+    "at": "2026-12-08T14:55:56.115Z",
     "asleep": false,
-    "summary": "step 3/4: build, sketched \"Dec 10: One Tile, Half a Date\", installed works in Workshop",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/3: write, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-08:2787257b",
-    "stepsLeft": 1,
+    "planId": "2026-12-08:513440c4",
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "build",
-      "targetId": "max-swap-grid-loop",
-      "until": "2026-12-08T16:23:57.161Z",
+      "index": 0,
+      "verb": "write",
+      "targetId": "Lovelace on December 10",
+      "until": "2026-12-08T15:15:56.115Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-08T13:23:43.897Z",
+    "lastReplanAt": "2026-12-08T14:55:56.115Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 971,
-    "decideCalls": 11,
+    "ticks": 973,
+    "decideCalls": 12,
     "callsByKind": {
       "thought": 12,
       "reflection": 2,
@@ -36,7 +37,7 @@
       "sketch": 3,
       "art": 2,
       "tend": 2,
-      "decide": 9,
+      "decide": 10,
       "goalreview": 1
     },
     "spendByKind": {
@@ -47,13 +48,13 @@
       "sketch": 0.1057555,
       "art": 0.0010199,
       "tend": 0.00244135,
-      "decide": 0.018136489999999998,
+      "decide": 0.02012864,
       "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
-      "buildResult": 2,
+      "stepDone": 13,
+      "buildResult": 3,
       "replan": 5
     },
     "failures": 0,
@@ -71,7 +72,8 @@
       "tinker Ring Ticks: One Still Frame": 1,
       "write Copying a Dweet by Hand": 1,
       "wander https://www.dwitter.net/d/36840": 1,
-      "tinker Lovelace Dec 10 Calendar Tile": 1
+      "tinker Lovelace Dec 10 Calendar Tile": 1,
+      "write Lovelace on December 10": 1
     },
     "longestGapMinutes": 2
   },
@@ -89,18 +91,18 @@
     }
   },
   "allowance": {
-    "points": 1335,
+    "points": 1274,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 378
+    "minutes": 380
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.76000715,
+    "monthUsd": 1.8134207,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },

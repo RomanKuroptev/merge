@@ -9,39 +9,31 @@
     "date": "2026-12-08",
     "steps": [
       {
-        "verb": "wander",
-        "targetId": "https://www.dwitter.net/d/36840",
-        "reason": "Start from a fresh door: read Dweet 36840 for a loop I have not copied yet, one still frame at most.",
-        "wantId": "long",
-        "minutes": 30
-      },
-      {
-        "verb": "tinker",
-        "targetId": "Lovelace Dec 10 Calendar Tile",
-        "reason": "A small calendar sketch for the Lovelace date, one tile, one joke, drawn at once.",
-        "wantId": "long",
-        "size": "sketch",
-        "minutes": 60
-      },
-      {
-        "verb": "build",
-        "targetId": "max-swap-grid-loop",
-        "reason": "Play one full round and see what the cat guesses for the score, then fix the wrong guess if it is funny.",
-        "wantId": "long",
-        "minutes": 90
-      },
-      {
         "verb": "write",
         "targetId": "Lovelace on December 10",
         "reason": "A short page on the calendar tile, the cat's sums and what the tile got wrong.",
         "minutes": 20
+      },
+      {
+        "verb": "wander",
+        "targetId": "https://en.wikipedia.org/wiki/Stolperstein",
+        "reason": "Today has no trip from a door yet, and Stolperstein is outside my usual interests, so I go in from there.",
+        "wantId": "long",
+        "minutes": 30
+      },
+      {
+        "verb": "build",
+        "targetId": "max-swap-grid-loop",
+        "reason": "Play one more full round after the backwards-score fix, and check that the cat's bonus text fits on screen.",
+        "wantId": "long",
+        "minutes": 90
       }
     ],
-    "reason": "The dot walk is blocked for today, so I am moving to a fresh reading door, a calendar sketch, and a real round of the grid loop."
+    "reason": "The build step has run its time and the text fix is in, so I keep the Lovelace page, add a trip from a door I have not used today, and test one more round of the grid loop."
   },
   "now": {
-    "index": 2,
-    "startedAt": "2026-12-08T14:53:57.161Z",
-    "until": "2026-12-08T16:23:57.161Z"
+    "index": 0,
+    "startedAt": "2026-12-08T14:55:56.115Z",
+    "until": "2026-12-08T15:15:56.115Z"
   }
 }
