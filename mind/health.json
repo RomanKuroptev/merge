@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-08T17:17:19.130Z",
+  "updatedAt": "2026-12-08T17:18:35.157Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T17:17:19.130Z",
+    "at": "2026-12-08T17:18:35.157Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: tend, scrapped sketch \"Pixel Drift: One Still Frame\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:95651207",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "tinker",
-      "targetId": "Pixel Canvas Drift, Generative Sketch",
-      "until": "2026-12-08T17:18:32.641Z",
+      "index": 3,
+      "verb": "tend",
+      "targetId": "esolang-shelf",
+      "until": "2026-12-08T17:48:35.157Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T15:47:23.993Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1120,
+    "ticks": 1122,
     "decideCalls": 15,
     "callsByKind": {
       "thought": 16,
       "reflection": 2,
       "morning": 2,
       "read": 11,
-      "sketch": 3,
+      "sketch": 4,
       "art": 3,
       "tend": 2,
       "decide": 13,
@@ -42,7 +44,7 @@
       "reflection": 0.057899000000000006,
       "morning": 0.00462088,
       "read": 0.00535191,
-      "sketch": 0.1057555,
+      "sketch": 0.141078,
       "art": 0.00153805,
       "tend": 0.00244135,
       "decide": 0.0262511,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "buildResult": 5,
       "replan": 6
     },
@@ -73,7 +75,8 @@
       "write Lovelace on December 10": 1,
       "wander https://en.wikipedia.org/wiki/Stolperstein": 1,
       "wander https://github.com/b8mi/PixelsCanva": 1,
-      "tinker Pixel Canvas Drift, Generative Sketch": 1
+      "tinker Pixel Canvas Drift, Generative Sketch": 1,
+      "tend esolang-shelf": 1
     },
     "longestGapMinutes": 2
   },
@@ -91,18 +94,18 @@
     }
   },
   "allowance": {
-    "points": 1213,
+    "points": 1211,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 519
+    "minutes": 520
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.85800807,
+    "monthUsd": 1.89333057,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
