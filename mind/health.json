@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-08T08:16:39.500Z",
+  "updatedAt": "2026-12-08T08:32:03.040Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T08:16:39.500Z",
+    "at": "2026-12-08T08:32:03.040Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: wander, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:d09e65e2",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-08T08:31:54.905Z",
+      "index": 1,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36839",
+      "until": "2026-12-08T09:02:03.040Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T08:01:54.905Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 560,
+    "ticks": 576,
     "decideCalls": 4,
     "callsByKind": {
       "thought": 6,
@@ -33,7 +35,7 @@
       "read": 1,
       "sketch": 1,
       "art": 1,
-      "tend": 1,
+      "tend": 2,
       "decide": 2
     },
     "spendByKind": {
@@ -43,12 +45,12 @@
       "read": 0.00037305,
       "sketch": 0.0339305,
       "art": 0.00050655,
-      "tend": 0.0012357750000000002,
+      "tend": 0.00244135,
       "decide": 0.00400971
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "buildResult": 1,
       "replan": 1
     },
@@ -62,7 +64,8 @@
       "write Glass Lenses: What the Cube Taught Me": 1,
       "tend home": 1,
       "build max-swap-grid-loop": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "wander https://www.dwitter.net/d/36839": 1
     },
     "longestGapMinutes": 2
   },
@@ -80,18 +83,18 @@
     }
   },
   "allowance": {
-    "points": 1429,
+    "points": 1425,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 15
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.59077904,
+    "monthUsd": 1.59198462,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
