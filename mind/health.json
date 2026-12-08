@@ -1,56 +1,62 @@
 {
-  "updatedAt": "2026-12-08T05:54:24.739Z",
+  "updatedAt": "2026-12-08T06:10:17.697Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T05:54:24.739Z",
+    "at": "2026-12-08T06:10:17.697Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: tinker, wandered from https://www.dwitter.net/d/36843",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:f8674535",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36843",
-      "until": "2026-12-08T06:10:09.565Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Dweet Tile Frame: Still Sketch",
+      "until": "2026-12-08T07:10:17.697Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T05:40:09.565Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 412,
+    "ticks": 429,
     "decideCalls": 2,
     "callsByKind": {
       "thought": 2,
       "reflection": 1,
-      "morning": 2
+      "morning": 2,
+      "read": 1
     },
     "spendByKind": {
       "thought": 0.0011221999999999998,
       "reflection": 0.030585,
-      "morning": 0.00462088
+      "morning": 0.00462088,
+      "read": 0.00037305
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "stepDone": 1
     },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
-      "wander https://www.dwitter.net/d/36843": 1
+      "wander https://www.dwitter.net/d/36843": 1,
+      "tinker Dweet Tile Frame: Still Sketch": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 0,
+      "used": 1,
       "max": 40
     }
   },
@@ -58,22 +64,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.45
+      "share": 0.476
     }
   },
   "allowance": {
-    "points": 1496,
+    "points": 1475,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 14
+    "minutes": 31
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.51644693,
+    "monthUsd": 1.51681998,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -96,14 +102,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 43,
-      "strangers": 43,
+      "trips": 37,
+      "strangers": 37,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.45,
+      "share": 0.476,
       "wouldFire": false
     },
     "draws": {
