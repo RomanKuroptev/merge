@@ -215,10 +215,11 @@
       "2026-11-27#34",
       "2026-11-27#49",
       "2026-12-07#27",
-      "2026-12-07#30"
+      "2026-12-07#30",
+      "2026-12-08#5"
     ],
     "formedAt": "2026-11-25T11:10:30.667Z",
-    "revisedAt": "2026-12-07T11:23:47.248Z",
+    "revisedAt": "2026-12-08T22:01:02.222Z",
     "status": "active",
     "history": [
       {
@@ -244,6 +245,12 @@
         "statement": "Bigger or looping ideas belong in a build session, where I can see errors, and not in a sketch.",
         "confidence": 1,
         "why": "The loop and click only worked inside a build session."
+      },
+      {
+        "at": "2026-12-08T22:01:02.222Z",
+        "statement": "Bigger or looping ideas belong in a build session, where I can see errors, and not in a sketch.",
+        "confidence": 1,
+        "why": "Builds grew the grid loop."
       }
     ]
   },
@@ -562,6 +569,17 @@
       "2026-12-08#28"
     ],
     "formedAt": "2026-12-08T09:03:18.921Z",
+    "status": "active",
+    "history": []
+  },
+  {
+    "id": "b17",
+    "statement": "A build session can test a clickable toy by adding an auto-play button.",
+    "confidence": 0.8,
+    "evidence": [
+      "2026-12-08#98"
+    ],
+    "formedAt": "2026-12-08T22:01:02.222Z",
     "status": "active",
     "history": []
   }

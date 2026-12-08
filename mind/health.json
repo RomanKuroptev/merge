@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T21:46:40.195Z",
+  "updatedAt": "2026-12-08T22:02:03.519Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T21:46:40.195Z",
-    "asleep": false,
+    "at": "2026-12-08T22:02:03.519Z",
+    "asleep": true,
     "summary": "",
     "think": null,
     "triggers": [],
@@ -15,10 +15,10 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-08T18:41:18.369Z",
-    "idleMinutes": 75
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 1399,
+    "ticks": 1415,
     "decideCalls": 20,
     "callsByKind": {
       "thought": 24,
@@ -29,7 +29,8 @@
       "art": 5,
       "tend": 4,
       "decide": 18,
-      "goalreview": 1
+      "goalreview": 1,
+      "sleep": 1
     },
     "spendByKind": {
       "thought": 0.013736965,
@@ -40,7 +41,8 @@
       "art": 0.00253235,
       "tend": 0.0050317,
       "decide": 0.03604617,
-      "goalreview": 0.0153475
+      "goalreview": 0.0153475,
+      "sleep": 0.02201475
     },
     "triggersByKind": {
       "newDay": 1,
@@ -98,11 +100,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 123
+    "minutes": 138
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.021182,
+    "monthUsd": 2.04319675,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -119,8 +121,8 @@
       }
     },
     "texts": {
-      "texts": 20,
-      "meanMaxSimilarity": 0.019813690978394694,
+      "texts": 21,
+      "meanMaxSimilarity": 0.018870181884185423,
       "repeatedWriting": 2,
       "repeatedDiary": 0
     },
@@ -148,7 +150,6 @@
     }
   },
   "warnings": [
-    "no step in progress for 75 minutes while awake",
     "started \"build max-swap-grid-loop\" 6 times today",
     "20 decide calls today (more than 15)",
     "3 plans turned down today"
