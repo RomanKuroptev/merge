@@ -1,59 +1,57 @@
 {
-  "updatedAt": "2026-12-08T16:17:30.019Z",
+  "updatedAt": "2026-12-08T16:32:28.640Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T16:17:30.019Z",
+    "at": "2026-12-08T16:32:28.640Z",
     "asleep": false,
-    "summary": "step 2/5: build, wandered from https://github.com/b8mi/PixelsCanva",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:95651207",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "build",
-      "targetId": "max-swap-grid-loop",
-      "until": "2026-12-08T17:47:30.019Z",
+      "index": 2,
+      "verb": "tinker",
+      "targetId": "Pixel Canvas Drift, Generative Sketch",
+      "until": "2026-12-08T17:18:32.641Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T15:47:23.993Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1059,
-    "decideCalls": 14,
+    "ticks": 1075,
+    "decideCalls": 15,
     "callsByKind": {
-      "thought": 15,
+      "thought": 16,
       "reflection": 2,
       "morning": 2,
       "read": 11,
       "sketch": 3,
       "art": 3,
       "tend": 2,
-      "decide": 12,
+      "decide": 13,
       "goalreview": 1
     },
     "spendByKind": {
-      "thought": 0.008867275,
+      "thought": 0.00949135,
       "reflection": 0.057899000000000006,
       "morning": 0.00462088,
       "read": 0.00535191,
       "sketch": 0.1057555,
       "art": 0.00153805,
       "tend": 0.00244135,
-      "decide": 0.02442925,
+      "decide": 0.0262511,
       "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
-      "buildResult": 4,
+      "stepDone": 18,
+      "buildResult": 5,
       "replan": 6
     },
     "failures": 0,
@@ -74,7 +72,8 @@
       "tinker Lovelace Dec 10 Calendar Tile": 1,
       "write Lovelace on December 10": 1,
       "wander https://en.wikipedia.org/wiki/Stolperstein": 1,
-      "wander https://github.com/b8mi/PixelsCanva": 1
+      "wander https://github.com/b8mi/PixelsCanva": 1,
+      "tinker Pixel Canvas Drift, Generative Sketch": 1
     },
     "longestGapMinutes": 2
   },
@@ -92,18 +91,18 @@
     }
   },
   "allowance": {
-    "points": 1251,
+    "points": 1213,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 460
+    "minutes": 475
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.83902614,
+    "monthUsd": 1.85800807,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
