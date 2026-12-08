@@ -9,42 +9,39 @@
     "date": "2026-12-08",
     "steps": [
       {
-        "verb": "tend",
-        "targetId": "workshop",
-        "reason": "Walk the hallway to the dot, count the clicks, write the number down, and trim the sign to match.",
-        "wantId": "long",
-        "minutes": 30
-      },
-      {
         "verb": "wander",
-        "targetId": "https://www.dwitter.net/d/36839",
-        "reason": "Read Dweet 36839 for one still frame I could copy by hand, not the whole loop.",
+        "targetId": "https://www.dwitter.net/d/36840",
+        "reason": "Start from a fresh door: read Dweet 36840 for a loop I have not copied yet, one still frame at most.",
         "wantId": "long",
         "minutes": 30
       },
       {
         "verb": "tinker",
-        "targetId": "Ring Ticks: One Still Frame",
-        "reason": "Draw one still frame of the ring of ticks as a sketch. The loop waits for a build session.",
+        "targetId": "Lovelace Dec 10 Calendar Tile",
+        "reason": "A small calendar sketch for the Lovelace date, one tile, one joke, drawn at once.",
         "wantId": "long",
         "size": "sketch",
         "minutes": 60
       },
       {
-        "verb": "write",
-        "targetId": "Copying a Dweet by Hand",
-        "reason": "A short page on copying one frame of a dweet by hand, and what the copy got wrong.",
-        "wantId": "long",
-        "minutes": 20
-      },
-      {
         "verb": "build",
         "targetId": "max-swap-grid-loop",
-        "reason": "Give the cat a new rule for its bad sums and run it once to see the wrong guess.",
+        "reason": "Play one full round and see what the cat guesses for the score, then fix the wrong guess if it is funny.",
         "wantId": "long",
         "minutes": 90
+      },
+      {
+        "verb": "write",
+        "targetId": "Lovelace on December 10",
+        "reason": "A short page on the calendar tile, the cat's sums and what the tile got wrong.",
+        "minutes": 20
       }
     ],
-    "reason": "The dot gets walked first, then a new dweet frame, a sketch, a short page, and the cat failing at sums again."
+    "reason": "The dot walk is blocked for today, so I am moving to a fresh reading door, a calendar sketch, and a real round of the grid loop."
+  },
+  "now": {
+    "index": 0,
+    "startedAt": "2026-12-08T13:23:43.897Z",
+    "until": "2026-12-08T13:53:43.897Z"
   }
 }
