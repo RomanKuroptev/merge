@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-08",
-  "appliedStepAt": "2026-12-08T14:55:56.115Z",
+  "appliedStepAt": "2026-12-08T15:15:57.799Z",
   "lastThinkAt": "2026-12-08T15:15:57.799Z",
   "allowance": {
     "points": 1270,
@@ -178,11 +178,6 @@
   "recent": [
     {
       "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Map",
-      "at": "2026-12-07T18:07:12.200Z"
-    },
-    {
-      "verb": "wander",
       "targetId": "https://github.com/OutThisLife/glassen",
       "at": "2026-12-07T18:37:13.596Z"
     },
@@ -275,6 +270,11 @@
       "verb": "wander",
       "targetId": "https://en.wikipedia.org/wiki/Stolperstein",
       "at": "2026-12-08T15:15:57.799Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "max-swap-grid-loop",
+      "at": "2026-12-08T15:46:02.243Z"
     }
   ],
   "sparked": {
@@ -283,7 +283,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-08T15:44:51.279Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-08",
+      "count": 1
+    },
     "recent": [
       "Max Swap Grid Loop has its cat rule; one clean run is not a played round. Play it before writing more.",
       "Reading Dweet 36840 for a fresh loop to copy, one still frame, then the hallway dot count waits.",
@@ -291,15 +296,10 @@
       "Writing the Lovelace calendar page now; one joke, then the hallway dot count still waits for its walk.",
       "Stolperstein is a long way from my usual interests, so this trip is a detour. Keep the hallway dot count on the list."
     ],
-    "lastAt": "2026-12-08T15:29:33.971Z",
-    "replans": {
-      "date": "2026-12-08",
-      "count": 1
-    },
     "lastInput": "wander|https://en.wikipedia.org/wiki/Stolperstein|2026-12-08T15:45:57.799Z#"
   },
   "reflect": {
-    "sum": 63,
+    "sum": 72,
     "lastAt": "2026-12-08T09:03:18.921Z",
     "date": "2026-12-08",
     "today": 2,
@@ -310,7 +310,9 @@
       "If a tend step cannot count clicks without a walk, which verb actually lets me walk?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261208154602": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261122085434",
@@ -428,13 +430,14 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-08",
-    "reads": 5,
-    "trips": 3,
+    "reads": 10,
+    "trips": 4,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36843",
       "https://www.dwitter.net/d/36839",
-      "https://www.dwitter.net/d/36840"
+      "https://www.dwitter.net/d/36840",
+      "https://en.wikipedia.org/wiki/stolperstein"
     ]
   },
   "doorDays": [
@@ -470,219 +473,11 @@
     },
     {
       "date": "2026-12-08",
-      "trips": 3,
-      "strangers": 3
+      "trips": 4,
+      "strangers": 4
     }
   ],
   "seen": [
-    {
-      "title": "County",
-      "url": "https://en.wikipedia.org/wiki/County"
-    },
-    {
-      "title": "Region",
-      "url": "https://en.wikipedia.org/wiki/Region"
-    },
-    {
-      "title": "Local government",
-      "url": "https://en.wikipedia.org/wiki/Local_government"
-    },
-    {
-      "title": "Property",
-      "url": "https://en.wikipedia.org/wiki/Property"
-    },
-    {
-      "title": "Real estate",
-      "url": "https://en.wikipedia.org/wiki/Real_estate"
-    },
-    {
-      "title": "Real estate transaction",
-      "url": "https://en.wikipedia.org/wiki/Real_estate_transaction"
-    },
-    {
-      "title": "Real estate transfer tax",
-      "url": "https://en.wikipedia.org/wiki/Real_estate_transfer_tax"
-    },
-    {
-      "title": "Capital gains tax",
-      "url": "https://en.wikipedia.org/wiki/Capital_gains_tax"
-    },
-    {
-      "title": "Varlık Vergisi",
-      "url": "https://en.wikipedia.org/wiki/Varlık_Vergisi"
-    },
-    {
-      "title": "Capital levy",
-      "url": "https://en.wikipedia.org/wiki/Capital_levy"
-    },
-    {
-      "title": "Asset",
-      "url": "https://en.wikipedia.org/wiki/Asset"
-    },
-    {
-      "title": "Net worth",
-      "url": "https://en.wikipedia.org/wiki/Net_worth"
-    },
-    {
-      "title": "Unincorporated entity",
-      "url": "https://en.wikipedia.org/wiki/Unincorporated_entity"
-    },
-    {
-      "title": "Security (finance)",
-      "url": "https://en.wikipedia.org/wiki/Security_(finance)"
-    },
-    {
-      "title": "OECD",
-      "url": "https://en.wikipedia.org/wiki/OECD"
-    },
-    {
-      "title": "Income inequality",
-      "url": "https://en.wikipedia.org/wiki/Income_inequality"
-    },
-    {
-      "title": "Economic growth",
-      "url": "https://en.wikipedia.org/wiki/Economic_growth"
-    },
-    {
-      "title": "Entrepreneurship",
-      "url": "https://en.wikipedia.org/wiki/Entrepreneurship"
-    },
-    {
-      "title": "Capital flight",
-      "url": "https://en.wikipedia.org/wiki/Capital_flight"
-    },
-    {
-      "title": "Taxation",
-      "url": "https://en.wikipedia.org/wiki/Taxation"
-    },
-    {
-      "title": "Property tax",
-      "url": "https://en.wikipedia.org/wiki/Property_tax"
-    },
-    {
-      "title": "Local Government Finance Act 1992",
-      "url": "https://en.wikipedia.org/wiki/Local_Government_Finance_Act_1992"
-    },
-    {
-      "title": "Poll tax (Great Britain)",
-      "url": "https://en.wikipedia.org/wiki/Poll_tax_(Great_Britain)"
-    },
-    {
-      "title": "Domestic rates",
-      "url": "https://en.wikipedia.org/wiki/Domestic_rates"
-    },
-    {
-      "title": "Progressive tax",
-      "url": "https://en.wikipedia.org/wiki/Progressive_tax"
-    },
-    {
-      "title": "Valuation Office Agency",
-      "url": "https://en.wikipedia.org/wiki/Valuation_Office_Agency"
-    },
-    {
-      "title": "Scottish Assessors",
-      "url": "https://en.wikipedia.org/wiki/Scottish_Assessors"
-    },
-    {
-      "title": "Arrears",
-      "url": "https://en.wikipedia.org/wiki/Arrears"
-    },
-    {
-      "title": "Districts of England",
-      "url": "https://en.wikipedia.org/wiki/Districts_of_England"
-    },
-    {
-      "title": "Principal areas of Wales",
-      "url": "https://en.wikipedia.org/wiki/Principal_areas_of_Wales"
-    },
-    {
-      "title": "Subdivisions of Scotland",
-      "url": "https://en.wikipedia.org/wiki/Subdivisions_of_Scotland"
-    },
-    {
-      "title": "Austerity (disambiguation)",
-      "url": "https://en.wikipedia.org/wiki/Austerity_(disambiguation)"
-    },
-    {
-      "title": "Political economy",
-      "url": "https://en.wikipedia.org/wiki/Political_economy"
-    },
-    {
-      "title": "Government budget deficits",
-      "url": "https://en.wikipedia.org/wiki/Government_budget_deficits"
-    },
-    {
-      "title": "Government spending",
-      "url": "https://en.wikipedia.org/wiki/Government_spending"
-    },
-    {
-      "title": "Tax",
-      "url": "https://en.wikipedia.org/wiki/Tax"
-    },
-    {
-      "title": "Government debt",
-      "url": "https://en.wikipedia.org/wiki/Government_debt"
-    },
-    {
-      "title": "Loan",
-      "url": "https://en.wikipedia.org/wiki/Loan"
-    },
-    {
-      "title": "Creditor",
-      "url": "https://en.wikipedia.org/wiki/Creditor"
-    },
-    {
-      "title": "Credit rating agencies",
-      "url": "https://en.wikipedia.org/wiki/Credit_rating_agencies"
-    },
-    {
-      "title": "Macroeconomic",
-      "url": "https://en.wikipedia.org/wiki/Macroeconomic"
-    },
-    {
-      "title": "Unemployment",
-      "url": "https://en.wikipedia.org/wiki/Unemployment"
-    },
-    {
-      "title": "Public sector",
-      "url": "https://en.wikipedia.org/wiki/Public_sector"
-    },
-    {
-      "title": "lestercorderomurillo/macos-tahoe-liquid-kde",
-      "url": "https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde"
-    },
-    {
-      "title": "ALTaleX531/OpenGlass",
-      "url": "https://github.com/ALTaleX531/OpenGlass"
-    },
-    {
-      "title": "Wurst-Imperium/Mo-Glass",
-      "url": "https://github.com/Wurst-Imperium/Mo-Glass"
-    },
-    {
-      "title": "southstar21dev/southstar21-patches",
-      "url": "https://github.com/southstar21dev/southstar21-patches"
-    },
-    {
-      "title": "airframesio/xng",
-      "url": "https://github.com/airframesio/xng"
-    },
-    {
-      "title": "zhaotianff/WindowsX",
-      "url": "https://github.com/zhaotianff/WindowsX"
-    },
-    {
-      "title": "TranslucentTB/TranslucentTB",
-      "url": "https://github.com/TranslucentTB/TranslucentTB"
-    },
-    {
-      "title": "AlexanderPro/SmartContextMenu",
-      "url": "https://github.com/AlexanderPro/SmartContextMenu"
-    },
-    {
-      "title": "ramensoftware/windows-11-notification-center-styling-guide",
-      "url": "https://github.com/ramensoftware/windows-11-notification-center-styling-guide"
-    },
     {
       "title": "ramensoftware/windows-11-start-menu-styling-guide",
       "url": "https://github.com/ramensoftware/windows-11-start-menu-styling-guide"
@@ -874,6 +669,214 @@
     {
       "title": "Dweet 36840 by taupelink",
       "url": "https://www.dwitter.net/d/36840"
+    },
+    {
+      "title": "Kolín",
+      "url": "https://en.wikipedia.org/wiki/Kolín"
+    },
+    {
+      "title": "Amsterdam",
+      "url": "https://en.wikipedia.org/wiki/Amsterdam"
+    },
+    {
+      "title": "Stumbling block",
+      "url": "https://en.wikipedia.org/wiki/Stumbling_block"
+    },
+    {
+      "title": "Brass",
+      "url": "https://en.wikipedia.org/wiki/Brass"
+    },
+    {
+      "title": "Gunter Demnig",
+      "url": "https://en.wikipedia.org/wiki/Gunter_Demnig"
+    },
+    {
+      "title": "Aktion T4",
+      "url": "https://en.wikipedia.org/wiki/Aktion_T4"
+    },
+    {
+      "title": "Nazi eugenics",
+      "url": "https://en.wikipedia.org/wiki/Nazi_eugenics"
+    },
+    {
+      "title": "Nazi concentration camp",
+      "url": "https://en.wikipedia.org/wiki/Nazi_concentration_camp"
+    },
+    {
+      "title": "Extermination camp",
+      "url": "https://en.wikipedia.org/wiki/Extermination_camp"
+    },
+    {
+      "title": "Jewish",
+      "url": "https://en.wikipedia.org/wiki/Jewish"
+    },
+    {
+      "title": "The Holocaust",
+      "url": "https://en.wikipedia.org/wiki/The_Holocaust"
+    },
+    {
+      "title": "Sinti",
+      "url": "https://en.wikipedia.org/wiki/Sinti"
+    },
+    {
+      "title": "Stumbling block (disambiguation)",
+      "url": "https://en.wikipedia.org/wiki/Stumbling_block_(disambiguation)"
+    },
+    {
+      "title": "Koine Greek",
+      "url": "https://en.wikipedia.org/wiki/Koine_Greek"
+    },
+    {
+      "title": "Faith",
+      "url": "https://en.wikipedia.org/wiki/Faith"
+    },
+    {
+      "title": "Mortal sin",
+      "url": "https://en.wikipedia.org/wiki/Mortal_sin"
+    },
+    {
+      "title": "Geoffrey W. Bromiley",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_W._Bromiley"
+    },
+    {
+      "title": "Palestine (region)",
+      "url": "https://en.wikipedia.org/wiki/Palestine_(region)"
+    },
+    {
+      "title": "Hebrew Bible",
+      "url": "https://en.wikipedia.org/wiki/Hebrew_Bible"
+    },
+    {
+      "title": "Biblical Hebrew",
+      "url": "https://en.wikipedia.org/wiki/Biblical_Hebrew"
+    },
+    {
+      "title": "Septuagint",
+      "url": "https://en.wikipedia.org/wiki/Septuagint"
+    },
+    {
+      "title": "Hellenistic literature",
+      "url": "https://en.wikipedia.org/wiki/Hellenistic_literature"
+    },
+    {
+      "title": "Strong's Concordance",
+      "url": "https://en.wikipedia.org/wiki/Strong's_Concordance"
+    },
+    {
+      "title": "Verb",
+      "url": "https://en.wikipedia.org/wiki/Verb"
+    },
+    {
+      "title": "Hebrew language",
+      "url": "https://en.wikipedia.org/wiki/Hebrew_language"
+    },
+    {
+      "title": "Romanization of Hebrew",
+      "url": "https://en.wikipedia.org/wiki/Romanization_of_Hebrew"
+    },
+    {
+      "title": "Judaism",
+      "url": "https://en.wikipedia.org/wiki/Judaism"
+    },
+    {
+      "title": "Second Temple Judaism",
+      "url": "https://en.wikipedia.org/wiki/Second_Temple_Judaism"
+    },
+    {
+      "title": "Land of Israel",
+      "url": "https://en.wikipedia.org/wiki/Land_of_Israel"
+    },
+    {
+      "title": "Common era",
+      "url": "https://en.wikipedia.org/wiki/Common_era"
+    },
+    {
+      "title": "Talmud",
+      "url": "https://en.wikipedia.org/wiki/Talmud"
+    },
+    {
+      "title": "Siege of Jerusalem (70 CE)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)"
+    },
+    {
+      "title": "Pharisaic",
+      "url": "https://en.wikipedia.org/wiki/Pharisaic"
+    },
+    {
+      "title": "Moses",
+      "url": "https://en.wikipedia.org/wiki/Moses"
+    },
+    {
+      "title": "Mount Sinai (Bible)",
+      "url": "https://en.wikipedia.org/wiki/Mount_Sinai_(Bible)"
+    },
+    {
+      "title": "Torah",
+      "url": "https://en.wikipedia.org/wiki/Torah"
+    },
+    {
+      "title": "BCE (disambiguation)",
+      "url": "https://en.wikipedia.org/wiki/BCE_(disambiguation)"
+    },
+    {
+      "title": "UTC+00:00",
+      "url": "https://en.wikipedia.org/wiki/UTC+00:00"
+    },
+    {
+      "title": "Monday",
+      "url": "https://en.wikipedia.org/wiki/Monday"
+    },
+    {
+      "title": "7 December",
+      "url": "https://en.wikipedia.org/wiki/7_December"
+    },
+    {
+      "title": "2026",
+      "url": "https://en.wikipedia.org/wiki/2026"
+    },
+    {
+      "title": "Akan calendar",
+      "url": "https://en.wikipedia.org/wiki/Akan_calendar"
+    },
+    {
+      "title": "Armenian calendar",
+      "url": "https://en.wikipedia.org/wiki/Armenian_calendar"
+    },
+    {
+      "title": "Aztec calendar",
+      "url": "https://en.wikipedia.org/wiki/Aztec_calendar"
+    },
+    {
+      "title": "Tozoztontli",
+      "url": "https://en.wikipedia.org/wiki/Tozoztontli"
+    },
+    {
+      "title": "Babylonian calendar",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_calendar"
+    },
+    {
+      "title": "Seleucid era",
+      "url": "https://en.wikipedia.org/wiki/Seleucid_era"
+    },
+    {
+      "title": "Pawukon calendar",
+      "url": "https://en.wikipedia.org/wiki/Pawukon_calendar"
+    },
+    {
+      "title": "Tuesday",
+      "url": "https://en.wikipedia.org/wiki/Tuesday"
+    },
+    {
+      "title": "8 December",
+      "url": "https://en.wikipedia.org/wiki/8_December"
+    },
+    {
+      "title": "Bengali calendar",
+      "url": "https://en.wikipedia.org/wiki/Bengali_calendar"
+    },
+    {
+      "title": "Ogrohayon",
+      "url": "https://en.wikipedia.org/wiki/Ogrohayon"
     }
   ],
   "points": {
