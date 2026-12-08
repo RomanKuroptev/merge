@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-08T19:26:27.661Z",
+  "updatedAt": "2026-12-08T19:41:23.351Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T19:26:27.661Z",
+    "at": "2026-12-08T19:41:23.351Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: write, sketched \"Pawukon Rings: One Still Frame\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:cbe1d9d3",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "tinker",
-      "targetId": "Pawukon Week Ring, One Still Frame",
-      "until": "2026-12-08T19:41:18.369Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Pawukon Week Ring",
+      "until": "2026-12-08T20:01:23.351Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T18:41:18.369Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1255,
+    "ticks": 1271,
     "decideCalls": 18,
     "callsByKind": {
       "thought": 21,
       "reflection": 2,
       "morning": 2,
       "read": 17,
-      "sketch": 4,
+      "sketch": 5,
       "art": 4,
       "tend": 3,
       "decide": 16,
@@ -42,7 +44,7 @@
       "reflection": 0.057899000000000006,
       "morning": 0.00462088,
       "read": 0.00871396,
-      "sketch": 0.141078,
+      "sketch": 0.1763865,
       "art": 0.0020421,
       "tend": 0.003769725,
       "decide": 0.03134016,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 23,
+      "stepDone": 24,
       "buildResult": 6,
       "replan": 7,
       "sparked": 1
@@ -78,7 +80,8 @@
       "tend esolang-shelf": 1,
       "write Pixel Canvas Drift": 1,
       "wander Pawukon calendar": 1,
-      "tinker Pawukon Week Ring, One Still Frame": 1
+      "tinker Pawukon Week Ring, One Still Frame": 1,
+      "write Pawukon Week Ring": 1
     },
     "longestGapMinutes": 2
   },
@@ -96,18 +99,18 @@
     }
   },
   "allowance": {
-    "points": 1104,
+    "points": 1094,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 45
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.97772782,
+    "monthUsd": 2.01303632,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -115,10 +118,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 17,
-      "wouldFire": 8,
+      "made": 18,
+      "wouldFire": 9,
       "byKind": {
-        "art": 14,
+        "art": 15,
         "game": 1,
         "meme": 2
       }
@@ -141,8 +144,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 17,
-      "constraintsOffered": 17,
+      "collisionsUsed": 18,
+      "constraintsOffered": 18,
       "constraintsRefused": 0
     },
     "places": {
