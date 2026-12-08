@@ -1,48 +1,52 @@
 {
-  "updatedAt": "2026-12-08T07:24:38.941Z",
+  "updatedAt": "2026-12-08T07:30:25.166Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T07:24:38.941Z",
+    "at": "2026-12-08T07:30:25.166Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: tend, wrote \"Glass Lenses: What the Cube Taught Me\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:f8674535",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "write",
-      "targetId": "Glass Lenses: What the Cube Taught Me",
-      "until": "2026-12-08T07:30:24.625Z",
+      "index": 3,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-08T08:00:25.166Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T05:40:09.565Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 505,
+    "ticks": 512,
     "decideCalls": 2,
     "callsByKind": {
       "thought": 4,
       "reflection": 1,
       "morning": 2,
       "read": 1,
-      "sketch": 1
+      "sketch": 1,
+      "art": 1
     },
     "spendByKind": {
       "thought": 0.00228635,
       "reflection": 0.030585,
       "morning": 0.00462088,
       "read": 0.00037305,
-      "sketch": 0.0339305
+      "sketch": 0.0339305,
+      "art": 0.00050655
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2
+      "stepDone": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -51,7 +55,8 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36843": 1,
       "tinker Dweet Tile Frame: Still Sketch": 1,
-      "write Glass Lenses: What the Cube Taught Me": 1
+      "write Glass Lenses: What the Cube Taught Me": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -69,18 +74,18 @@
     }
   },
   "allowance": {
-    "points": 1465,
+    "points": 1463,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 104
+    "minutes": 109
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.55191464,
+    "monthUsd": 1.55242119,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -97,8 +102,8 @@
       }
     },
     "texts": {
-      "texts": 15,
-      "meanMaxSimilarity": 0.01948858362956014,
+      "texts": 16,
+      "meanMaxSimilarity": 0.01983304715271263,
       "repeatedWriting": 1,
       "repeatedDiary": 0
     },
