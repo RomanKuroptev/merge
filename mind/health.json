@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-08T19:56:02.354Z",
+  "updatedAt": "2026-12-08T20:01:31.578Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T19:56:02.354Z",
+    "at": "2026-12-08T20:01:31.578Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/3: tend, wrote \"Pawukon Week Ring\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:cbe1d9d3",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "Pawukon Week Ring",
-      "until": "2026-12-08T20:01:23.351Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-08T20:31:31.578Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T18:41:18.369Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1286,
+    "ticks": 1292,
     "decideCalls": 18,
     "callsByKind": {
       "thought": 22,
@@ -32,7 +34,7 @@
       "morning": 2,
       "read": 17,
       "sketch": 5,
-      "art": 4,
+      "art": 5,
       "tend": 3,
       "decide": 16,
       "goalreview": 1
@@ -43,14 +45,14 @@
       "morning": 0.00462088,
       "read": 0.00871396,
       "sketch": 0.1763865,
-      "art": 0.0020421,
+      "art": 0.00253235,
       "tend": 0.003769725,
       "decide": 0.03134016,
       "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 24,
+      "stepDone": 25,
       "buildResult": 6,
       "replan": 7,
       "sparked": 1
@@ -65,7 +67,7 @@
       "write Glass Lenses: What the Cube Taught Me": 1,
       "tend home": 1,
       "build max-swap-grid-loop": 6,
-      "tend workshop": 1,
+      "tend workshop": 2,
       "wander https://www.dwitter.net/d/36839": 1,
       "tinker Ring Ticks: One Still Frame": 1,
       "write Copying a Dweet by Hand": 1,
@@ -97,18 +99,18 @@
     }
   },
   "allowance": {
-    "points": 1094,
+    "points": 1092,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 14
+    "minutes": 19
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.0136037,
+    "monthUsd": 2.01409395,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -125,8 +127,8 @@
       }
     },
     "texts": {
-      "texts": 19,
-      "meanMaxSimilarity": 0.020539459114860614,
+      "texts": 20,
+      "meanMaxSimilarity": 0.019813690978394694,
       "repeatedWriting": 2,
       "repeatedDiary": 0
     },
