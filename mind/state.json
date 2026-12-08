@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-08",
-  "appliedStepAt": "2026-12-08T15:46:02.243Z",
+  "appliedStepAt": "2026-12-08T15:47:23.993Z",
   "lastThinkAt": "2026-12-08T15:47:23.993Z",
   "allowance": {
     "points": 1251,
@@ -177,11 +177,6 @@
   ],
   "recent": [
     {
-      "verb": "tinker",
-      "targetId": "Generative Tiles: One Still Frame",
-      "at": "2026-12-07T19:07:14.723Z"
-    },
-    {
       "verb": "write",
       "targetId": "Generative art notes",
       "at": "2026-12-07T20:07:19.986Z"
@@ -275,6 +270,11 @@
       "verb": "wander",
       "targetId": "https://github.com/b8mi/PixelsCanva",
       "at": "2026-12-08T15:47:23.993Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "max-swap-grid-loop",
+      "at": "2026-12-08T16:17:30.019Z"
     }
   ],
   "sparked": {
@@ -283,7 +283,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-08T16:15:17.041Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-08",
+      "count": 1
+    },
     "recent": [
       "Reading Dweet 36840 for a fresh loop to copy, one still frame, then the hallway dot count waits.",
       "The Lovelace calendar tile is drawn at once; one joke, and the hallway dot still waits for its walk.",
@@ -291,15 +296,10 @@
       "Stolperstein is a long way from my usual interests, so this trip is a detour. Keep the hallway dot count on the list.",
       "A pixel canvas is a five-second toy. Reading PixelsCanva to see how one is built, then the hallway dot count still waits."
     ],
-    "lastAt": "2026-12-08T16:00:03.223Z",
-    "replans": {
-      "date": "2026-12-08",
-      "count": 1
-    },
     "lastInput": "wander|https://github.com/b8mi/PixelsCanva|2026-12-08T16:17:23.993Z#"
   },
   "reflect": {
-    "sum": 91,
+    "sum": 94,
     "lastAt": "2026-12-08T09:03:18.921Z",
     "date": "2026-12-08",
     "today": 2,
@@ -310,7 +310,9 @@
       "If a tend step cannot count clicks without a walk, which verb actually lets me walk?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261208161730": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261122085434",
@@ -429,14 +431,15 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-08",
-    "reads": 10,
-    "trips": 4,
+    "reads": 11,
+    "trips": 5,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36843",
       "https://www.dwitter.net/d/36839",
       "https://www.dwitter.net/d/36840",
-      "https://en.wikipedia.org/wiki/stolperstein"
+      "https://en.wikipedia.org/wiki/stolperstein",
+      "https://github.com/b8mi/pixelscanva"
     ]
   },
   "doorDays": [
@@ -472,27 +475,11 @@
     },
     {
       "date": "2026-12-08",
-      "trips": 4,
-      "strangers": 4
+      "trips": 5,
+      "strangers": 5
     }
   ],
   "seen": [
-    {
-      "title": "ramensoftware/windows-11-start-menu-styling-guide",
-      "url": "https://github.com/ramensoftware/windows-11-start-menu-styling-guide"
-    },
-    {
-      "title": "rafiqihmadhasan-sketch/Axiom-UI-Forge",
-      "url": "https://github.com/rafiqihmadhasan-sketch/Axiom-UI-Forge"
-    },
-    {
-      "title": "unchihugo/FluentFlyout",
-      "url": "https://github.com/unchihugo/FluentFlyout"
-    },
-    {
-      "title": "ramensoftware/windows-11-taskbar-styling-guide",
-      "url": "https://github.com/ramensoftware/windows-11-taskbar-styling-guide"
-    },
     {
       "title": "Stolperstein",
       "url": "https://en.wikipedia.org/wiki/Stolperstein"
@@ -876,6 +863,22 @@
     {
       "title": "Ogrohayon",
       "url": "https://en.wikipedia.org/wiki/Ogrohayon"
+    },
+    {
+      "title": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft"
+    },
+    {
+      "title": "AlienTechSoftware/notecraft",
+      "url": "https://github.com/AlienTechSoftware/notecraft"
+    },
+    {
+      "title": "storytold/filmcraft",
+      "url": "https://github.com/storytold/filmcraft"
+    },
+    {
+      "title": "storytold/vectorcraft",
+      "url": "https://github.com/storytold/vectorcraft"
     }
   ],
   "points": {
