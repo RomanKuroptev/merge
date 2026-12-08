@@ -14,6 +14,9 @@ c.onclick=e=>{if(done){round++;msg='';init();draw();return}
 const b=c.getBoundingClientRect(),px=e.clientX-b.left,py=e.clientY-b.top;
 const r=Math.floor((py-30)/60),k=Math.floor((px-40)/54);if(r<0||r>=N||k<0||k>4||used[r]||py-30-r*60>48)return;
 if(!sel||sel.r!==r){sel={r,k}}else{const a=sel.k;[g[r][a],g[r][k]]=[g[r][k],g[r][a]];used[r]=1;sel=null;if(num(g[r])==bs[r])score+=10;
-if(used.filter(Boolean).length==N){done=true;msg='Round over. Cat says your score is '+(score+Math.floor(Math.random()*7)-3)+'. It is '+score+'.';joke=jokes[Math.floor(Math.random()*jokes.length)]}}
+if(used.filter(Boolean).length==N){done=true;
+let bonus=0;if(g.every((row,i)=>num(row)==bs[i])){bonus=20;score+=bonus}
+const guess=score+Math.floor(Math.random()*7)-3;
+msg='Round over. Cat says '+(guess==score?score+1:guess)+'.'+(bonus?' PERFECT +20. Cat says +2.':'')+' It is '+score+'.';joke=jokes[Math.floor(Math.random()*jokes.length)]}}
 draw()};
 init();draw();
