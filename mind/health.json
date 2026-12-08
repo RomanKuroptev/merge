@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T12:22:15.248Z",
+  "updatedAt": "2026-12-08T12:37:23.093Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T12:22:15.248Z",
+    "at": "2026-12-08T12:37:23.093Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -15,11 +15,11 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-08T08:01:54.905Z",
-    "idleMinutes": 118
+    "idleMinutes": 133
   },
   "today": {
-    "ticks": 813,
-    "decideCalls": 8,
+    "ticks": 830,
+    "decideCalls": 10,
     "callsByKind": {
       "thought": 10,
       "reflection": 2,
@@ -28,7 +28,7 @@
       "sketch": 2,
       "art": 2,
       "tend": 2,
-      "decide": 6,
+      "decide": 8,
       "goalreview": 1
     },
     "spendByKind": {
@@ -39,17 +39,17 @@
       "sketch": 0.07011500000000001,
       "art": 0.0010199,
       "tend": 0.00244135,
-      "decide": 0.011874929999999999,
+      "decide": 0.01588804,
       "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 10,
       "buildResult": 2,
-      "replan": 3
+      "replan": 4
     },
     "failures": 0,
-    "rejections": 2,
+    "rejections": 3,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -86,11 +86,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 229
+    "minutes": 244
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.71641942,
+    "monthUsd": 1.72043253,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -136,6 +136,7 @@
     }
   },
   "warnings": [
-    "no step in progress for 118 minutes while awake"
+    "no step in progress for 133 minutes while awake",
+    "3 plans turned down today"
   ]
 }
