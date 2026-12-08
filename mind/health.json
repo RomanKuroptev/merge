@@ -1,60 +1,62 @@
 {
-  "updatedAt": "2026-12-08T18:38:55.425Z",
+  "updatedAt": "2026-12-08T18:41:18.369Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T18:38:55.425Z",
+    "at": "2026-12-08T18:41:18.369Z",
     "asleep": false,
-    "summary": "step 2/4: build, wandered from Pawukon calendar",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/3: tinker, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-08:354fbd20",
+    "planId": "2026-12-08:cbe1d9d3",
     "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "build",
-      "targetId": "max-swap-grid-loop",
-      "until": "2026-12-08T20:08:55.425Z",
+      "index": 0,
+      "verb": "tinker",
+      "targetId": "Pawukon Week Ring, One Still Frame",
+      "until": "2026-12-08T19:41:18.369Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-08T18:08:45.990Z",
+    "lastReplanAt": "2026-12-08T18:41:18.369Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1206,
-    "decideCalls": 16,
+    "ticks": 1210,
+    "decideCalls": 18,
     "callsByKind": {
-      "thought": 19,
+      "thought": 20,
       "reflection": 2,
       "morning": 2,
       "read": 17,
       "sketch": 4,
       "art": 4,
       "tend": 3,
-      "decide": 14,
+      "decide": 16,
       "goalreview": 1
     },
     "spendByKind": {
-      "thought": 0.011238575,
+      "thought": 0.01188115,
       "reflection": 0.057899000000000006,
       "morning": 0.00462088,
       "read": 0.00871396,
       "sketch": 0.141078,
       "art": 0.0020421,
       "tend": 0.003769725,
-      "decide": 0.02846495,
+      "decide": 0.03134016,
       "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 22,
-      "buildResult": 5,
-      "replan": 7
+      "stepDone": 23,
+      "buildResult": 6,
+      "replan": 7,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 3,
@@ -78,7 +80,8 @@
       "tinker Pixel Canvas Drift, Generative Sketch": 1,
       "tend esolang-shelf": 1,
       "write Pixel Canvas Drift": 1,
-      "wander Pawukon calendar": 1
+      "wander Pawukon calendar": 1,
+      "tinker Pawukon Week Ring, One Still Frame": 1
     },
     "longestGapMinutes": 2
   },
@@ -96,18 +99,18 @@
     }
   },
   "allowance": {
-    "points": 1197,
+    "points": 1104,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
-    "label": "very good, a bit worn",
+    "label": "very good, steady",
     "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.90248614,
+    "monthUsd": 1.97755943,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -154,7 +157,7 @@
   },
   "warnings": [
     "started \"build max-swap-grid-loop\" 6 times today",
-    "16 decide calls today (more than 15)",
+    "18 decide calls today (more than 15)",
     "3 plans turned down today"
   ]
 }
