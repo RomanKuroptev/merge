@@ -1,61 +1,55 @@
 {
-  "updatedAt": "2026-12-08T10:22:14.588Z",
+  "updatedAt": "2026-12-08T10:36:37.014Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T10:22:14.588Z",
+    "at": "2026-12-08T10:36:37.014Z",
     "asleep": false,
-    "summary": "step 5/5: build, wrote \"Copying a Dweet by Hand\"",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:d09e65e2",
     "stepsLeft": 0,
-    "current": {
-      "index": 4,
-      "verb": "build",
-      "targetId": "max-swap-grid-loop",
-      "until": "2026-12-08T11:52:14.588Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-08T08:01:54.905Z",
-    "idleMinutes": 0
+    "idleMinutes": 14
   },
   "today": {
-    "ticks": 688,
-    "decideCalls": 4,
+    "ticks": 705,
+    "decideCalls": 6,
     "callsByKind": {
-      "thought": 9,
+      "thought": 10,
       "reflection": 2,
       "morning": 2,
       "read": 3,
       "sketch": 2,
       "art": 2,
       "tend": 2,
-      "decide": 2
+      "decide": 4,
+      "goalreview": 1
     },
     "spendByKind": {
-      "thought": 0.005221225000000001,
+      "thought": 0.0058324000000000015,
       "reflection": 0.057899000000000006,
       "morning": 0.00462088,
       "read": 0.0009436599999999999,
       "sketch": 0.07011500000000001,
       "art": 0.0010199,
       "tend": 0.00244135,
-      "decide": 0.00400971
+      "decide": 0.00776912,
+      "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
-      "buildResult": 1,
-      "replan": 1
+      "stepDone": 10,
+      "buildResult": 2,
+      "replan": 2
     },
     "failures": 0,
-    "rejections": 0,
+    "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -85,18 +79,18 @@
     }
   },
   "allowance": {
-    "points": 1394,
+    "points": 1360,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 110
+    "minutes": 125
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.65830432,
+    "monthUsd": 1.71231361,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
