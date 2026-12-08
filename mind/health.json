@@ -1,33 +1,35 @@
 {
-  "updatedAt": "2026-12-08T15:46:02.243Z",
+  "updatedAt": "2026-12-08T15:47:23.993Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T15:46:02.243Z",
+    "at": "2026-12-08T15:47:23.993Z",
     "asleep": false,
-    "summary": "step 3/3: build, wandered from https://en.wikipedia.org/wiki/Stolperstein",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/5: wander, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
+      "replan",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-08:513440c4",
-    "stepsLeft": 0,
+    "planId": "2026-12-08:95651207",
+    "stepsLeft": 4,
     "current": {
-      "index": 2,
-      "verb": "build",
-      "targetId": "max-swap-grid-loop",
-      "until": "2026-12-08T17:16:02.243Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/b8mi/PixelsCanva",
+      "until": "2026-12-08T16:17:23.993Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-08T14:55:56.115Z",
+    "lastReplanAt": "2026-12-08T15:47:23.993Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1026,
-    "decideCalls": 12,
+    "ticks": 1028,
+    "decideCalls": 14,
     "callsByKind": {
       "thought": 14,
       "reflection": 2,
@@ -36,7 +38,7 @@
       "sketch": 3,
       "art": 3,
       "tend": 2,
-      "decide": 10,
+      "decide": 12,
       "goalreview": 1
     },
     "spendByKind": {
@@ -47,14 +49,14 @@
       "sketch": 0.1057555,
       "art": 0.00153805,
       "tend": 0.00244135,
-      "decide": 0.02012864,
+      "decide": 0.02442925,
       "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
-      "buildResult": 3,
-      "replan": 5
+      "stepDone": 16,
+      "buildResult": 4,
+      "replan": 6
     },
     "failures": 0,
     "rejections": 3,
@@ -73,7 +75,8 @@
       "wander https://www.dwitter.net/d/36840": 1,
       "tinker Lovelace Dec 10 Calendar Tile": 1,
       "write Lovelace on December 10": 1,
-      "wander https://en.wikipedia.org/wiki/Stolperstein": 1
+      "wander https://en.wikipedia.org/wiki/Stolperstein": 1,
+      "wander https://github.com/b8mi/PixelsCanva": 1
     },
     "longestGapMinutes": 2
   },
@@ -91,18 +94,18 @@
     }
   },
   "allowance": {
-    "points": 1270,
+    "points": 1251,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 430
+    "minutes": 431
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.8185612,
+    "monthUsd": 1.83789101,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },

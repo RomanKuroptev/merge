@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 1.8185612,
+  "spentUsd": 1.83789101,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -4683,6 +4683,46 @@
       "cacheWrite": 0,
       "output": 310,
       "usd": 0.00070876
+    },
+    {
+      "at": "2026-12-08T15:46:51.581Z",
+      "kind": "session",
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "cacheRead": 0,
+      "cacheWrite": 3086,
+      "output": 49,
+      "usd": 0.008213
+    },
+    {
+      "at": "2026-12-08T15:46:54.195Z",
+      "kind": "session",
+      "model": "claude-sonnet-5-5",
+      "input": 2,
+      "cacheRead": 3086,
+      "cacheWrite": 1390,
+      "output": 272,
+      "usd": 0.0068162
+    },
+    {
+      "at": "2026-12-08T15:47:23.993Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6893,
+      "cacheRead": 0,
+      "cacheWrite": 3766,
+      "output": 2432,
+      "usd": 0.00237605
+    },
+    {
+      "at": "2026-12-08T15:47:23.993Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 7009,
+      "cacheRead": 3766,
+      "cacheWrite": 0,
+      "output": 2372,
+      "usd": 0.0019245599999999999
     }
   ],
   "byKind": {
@@ -4711,12 +4751,12 @@
       "usd": 0.06000968
     },
     "decide": {
-      "calls": 66,
-      "input": 430865,
-      "cacheRead": 78463,
-      "cacheWrite": 167923,
-      "output": 110151,
-      "usd": 0.11993705
+      "calls": 68,
+      "input": 444767,
+      "cacheRead": 82229,
+      "cacheWrite": 171689,
+      "output": 114955,
+      "usd": 0.12423766
     },
     "reflection": {
       "calls": 13,
@@ -4775,12 +4815,12 @@
       "usd": 0.00593541
     },
     "session": {
-      "calls": 28,
-      "input": 76,
-      "cacheRead": 64236,
-      "cacheWrite": 49735,
-      "output": 15466,
-      "usd": 0.2919967
+      "calls": 30,
+      "input": 82,
+      "cacheRead": 67322,
+      "cacheWrite": 54211,
+      "output": 15787,
+      "usd": 0.3070259
     },
     "expand": {
       "calls": 1,
