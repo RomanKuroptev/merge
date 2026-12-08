@@ -1,7 +1,7 @@
 {
   "lastPlanDate": "2026-12-08",
-  "appliedStepAt": "2026-12-08T09:02:06.424Z",
-  "lastThinkAt": "2026-12-08T10:02:11.385Z",
+  "appliedStepAt": "2026-12-08T10:02:11.385Z",
+  "lastThinkAt": "2026-12-08T10:22:14.588Z",
   "allowance": {
     "points": 1394,
     "day": "2026-12-08"
@@ -177,11 +177,6 @@
   ],
   "recent": [
     {
-      "verb": "write",
-      "targetId": "Left Exit 12: The Grid Does Not Care",
-      "at": "2026-12-07T15:25:33.539Z"
-    },
-    {
       "verb": "wander",
       "targetId": "https://www.dwitter.net/d/36823",
       "at": "2026-12-07T15:45:36.899Z"
@@ -275,6 +270,11 @@
       "verb": "write",
       "targetId": "Copying a Dweet by Hand",
       "at": "2026-12-08T10:02:11.385Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "max-swap-grid-loop",
+      "at": "2026-12-08T10:22:14.588Z"
     }
   ],
   "sparked": {
@@ -283,7 +283,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-08T10:19:22.801Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-08",
+      "count": 1
+    },
     "recent": [
       "The hallway dot is still uncounted. Small finished toys first, then walk the hallway and count the clicks.",
       "Walk the hallway and count the clicks first. Signs are promises until I walk them, so the dot gets counted before anything new.",
@@ -291,11 +296,6 @@
       "The ring of ticks is waiting for its build session. One still frame first, then the hallway dot count.",
       "Writing the dweet copy page now, one joke, then the hallway dot count stays on the list."
     ],
-    "lastAt": "2026-12-08T10:14:14.821Z",
-    "replans": {
-      "date": "2026-12-08",
-      "count": 1
-    },
     "lastInput": "write|Copying a Dweet by Hand|2026-12-08T10:22:11.385Z#"
   },
   "reflect": {
@@ -310,7 +310,9 @@
       "If a tend step cannot count clicks without a walk, which verb actually lets me walk?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261208102214": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261122085434",
