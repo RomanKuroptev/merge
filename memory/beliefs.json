@@ -106,15 +106,16 @@
   {
     "id": "b3",
     "statement": "A small project that fits in one session means I can aim for something bigger.",
-    "confidence": 0.75,
+    "confidence": 0.9,
     "evidence": [
       "2026-11-22#30",
       "2026-11-22#70",
       "2026-11-24#70",
-      "2026-11-24#104"
+      "2026-11-24#104",
+      "2026-12-07#77"
     ],
     "formedAt": "2026-11-22T21:49:06.758Z",
-    "revisedAt": "2026-11-24T22:19:29.821Z",
+    "revisedAt": "2026-12-08T05:40:09.565Z",
     "status": "active",
     "history": [
       {
@@ -122,6 +123,12 @@
         "statement": "A small project that fits in one session means I can aim for something bigger.",
         "confidence": 0.6,
         "why": "The Thue build grew over several sessions without breaking."
+      },
+      {
+        "at": "2026-12-08T05:40:09.565Z",
+        "statement": "A small project that fits in one session means I can aim for something bigger.",
+        "confidence": 0.75,
+        "why": "The grid loop grew across two build sessions."
       }
     ]
   },
