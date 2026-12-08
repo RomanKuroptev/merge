@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-08T15:10:07.691Z",
+  "updatedAt": "2026-12-08T15:15:57.799Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T15:10:07.691Z",
+    "at": "2026-12-08T15:15:57.799Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: wander, wrote \"Lovelace, December 10, and the Tile Gets It Wrong\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:513440c4",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "write",
-      "targetId": "Lovelace on December 10",
-      "until": "2026-12-08T15:15:56.115Z",
+      "index": 1,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Stolperstein",
+      "until": "2026-12-08T15:45:57.799Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T14:55:56.115Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 988,
+    "ticks": 994,
     "decideCalls": 12,
     "callsByKind": {
       "thought": 13,
@@ -32,7 +34,7 @@
       "morning": 2,
       "read": 5,
       "sketch": 3,
-      "art": 2,
+      "art": 3,
       "tend": 2,
       "decide": 10,
       "goalreview": 1
@@ -43,14 +45,14 @@
       "morning": 0.00462088,
       "read": 0.0014708699999999998,
       "sketch": 0.1057555,
-      "art": 0.0010199,
+      "art": 0.00153805,
       "tend": 0.00244135,
       "decide": 0.02012864,
       "goalreview": 0.0153475
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "buildResult": 3,
       "replan": 5
     },
@@ -70,7 +72,8 @@
       "write Copying a Dweet by Hand": 1,
       "wander https://www.dwitter.net/d/36840": 1,
       "tinker Lovelace Dec 10 Calendar Tile": 1,
-      "write Lovelace on December 10": 1
+      "write Lovelace on December 10": 1,
+      "wander https://en.wikipedia.org/wiki/Stolperstein": 1
     },
     "longestGapMinutes": 2
   },
@@ -88,18 +91,18 @@
     }
   },
   "allowance": {
-    "points": 1274,
+    "points": 1270,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 394
+    "minutes": 400
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.81403388,
+    "monthUsd": 1.81455203,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -116,9 +119,9 @@
       }
     },
     "texts": {
-      "texts": 17,
-      "meanMaxSimilarity": 0.019312809731318416,
-      "repeatedWriting": 1,
+      "texts": 18,
+      "meanMaxSimilarity": 0.021378607809647555,
+      "repeatedWriting": 2,
       "repeatedDiary": 0
     },
     "doors": {
