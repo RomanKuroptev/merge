@@ -2,7 +2,7 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 1.89912409,
+  "spentUsd": 1.90248614,
   "calls": [
     {
       "at": "2026-12-01T05:33:38.722Z",
@@ -4863,6 +4863,66 @@
       "cacheWrite": 3639,
       "output": 101,
       "usd": 0.0005816749999999999
+    },
+    {
+      "at": "2026-12-08T18:38:55.425Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 3480,
+      "cacheRead": 0,
+      "cacheWrite": 1906,
+      "output": 311,
+      "usd": 0.00074175
+    },
+    {
+      "at": "2026-12-08T18:38:55.425Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4409,
+      "cacheRead": 1906,
+      "cacheWrite": 0,
+      "output": 137,
+      "usd": 0.00052846
+    },
+    {
+      "at": "2026-12-08T18:38:55.425Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 2662,
+      "cacheRead": 1906,
+      "cacheWrite": 0,
+      "output": 133,
+      "usd": 0.00035176
+    },
+    {
+      "at": "2026-12-08T18:38:55.425Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 3667,
+      "cacheRead": 1906,
+      "cacheWrite": 0,
+      "output": 267,
+      "usd": 0.00051926
+    },
+    {
+      "at": "2026-12-08T18:38:55.425Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 4434,
+      "cacheRead": 1906,
+      "cacheWrite": 0,
+      "output": 242,
+      "usd": 0.0005834600000000001
+    },
+    {
+      "at": "2026-12-08T18:38:55.425Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5473,
+      "cacheRead": 1906,
+      "cacheWrite": 0,
+      "output": 142,
+      "usd": 0.00063736
     }
   ],
   "byKind": {
@@ -4883,12 +4943,12 @@
       "usd": 0.09344105
     },
     "read": {
-      "calls": 117,
-      "input": 362561,
-      "cacheRead": 130771,
-      "cacheWrite": 87923,
-      "output": 23829,
-      "usd": 0.06046873
+      "calls": 123,
+      "input": 386686,
+      "cacheRead": 140301,
+      "cacheWrite": 89829,
+      "output": 25061,
+      "usd": 0.06383078
     },
     "decide": {
       "calls": 70,

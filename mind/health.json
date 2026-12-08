@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-08T18:23:34.810Z",
+  "updatedAt": "2026-12-08T18:38:55.425Z",
   "engine": "v0.19.4",
   "date": "2026-12-08",
   "lastTick": {
-    "at": "2026-12-08T18:23:34.810Z",
+    "at": "2026-12-08T18:38:55.425Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: build, wandered from Pawukon calendar",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-08:354fbd20",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "Pawukon calendar",
-      "until": "2026-12-08T18:38:45.990Z",
+      "index": 1,
+      "verb": "build",
+      "targetId": "max-swap-grid-loop",
+      "until": "2026-12-08T20:08:55.425Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-08T18:08:45.990Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1189,
+    "ticks": 1206,
     "decideCalls": 16,
     "callsByKind": {
       "thought": 19,
       "reflection": 2,
       "morning": 2,
-      "read": 11,
+      "read": 17,
       "sketch": 4,
       "art": 4,
       "tend": 3,
@@ -41,7 +43,7 @@
       "thought": 0.011238575,
       "reflection": 0.057899000000000006,
       "morning": 0.00462088,
-      "read": 0.00535191,
+      "read": 0.00871396,
       "sketch": 0.141078,
       "art": 0.0020421,
       "tend": 0.003769725,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 21,
+      "stepDone": 22,
       "buildResult": 5,
       "replan": 7
     },
@@ -63,7 +65,7 @@
       "tinker Dweet Tile Frame: Still Sketch": 1,
       "write Glass Lenses: What the Cube Taught Me": 1,
       "tend home": 1,
-      "build max-swap-grid-loop": 5,
+      "build max-swap-grid-loop": 6,
       "tend workshop": 1,
       "wander https://www.dwitter.net/d/36839": 1,
       "tinker Ring Ticks: One Still Frame": 1,
@@ -82,15 +84,15 @@
   },
   "quotas": {
     "readings": {
-      "used": 11,
+      "used": 17,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {},
     "topHost": {
-      "host": "www.dwitter.net",
-      "share": 0.452
+      "host": "en.wikipedia.org",
+      "share": 0.459
     }
   },
   "allowance": {
@@ -100,12 +102,12 @@
     "dailySetOn": "2026-12-06"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 586
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 1.89912409,
+    "monthUsd": 1.90248614,
     "capUsd": 15,
     "paceUsd": 3.870967741935484
   },
@@ -128,14 +130,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 41,
-      "strangers": 41,
+      "trips": 42,
+      "strangers": 42,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
-      "host": "www.dwitter.net",
-      "share": 0.452,
+      "host": "en.wikipedia.org",
+      "share": 0.459,
       "wouldFire": false
     },
     "draws": {
@@ -151,7 +153,7 @@
     }
   },
   "warnings": [
-    "started \"build max-swap-grid-loop\" 5 times today",
+    "started \"build max-swap-grid-loop\" 6 times today",
     "16 decide calls today (more than 15)",
     "3 plans turned down today"
   ]
