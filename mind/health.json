@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-09T14:11:07.982Z",
+  "updatedAt": "2026-12-09T14:26:43.973Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T14:11:07.982Z",
+    "at": "2026-12-09T14:26:43.973Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: tend, sketched \"Always Has Been, Fish Shoal\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-09:0516f4b9",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Always Has Been Fish Shoal, Noise Meme",
-      "until": "2026-12-09T14:26:42.608Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-09T15:06:43.973Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-09T12:26:37.346Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 919,
+    "ticks": 935,
     "decideCalls": 8,
     "callsByKind": {
       "thought": 11,
@@ -33,7 +35,7 @@
       "goalreview": 1,
       "decide": 6,
       "read": 11,
-      "sketch": 2,
+      "sketch": 3,
       "tend": 1
     },
     "spendByKind": {
@@ -43,13 +45,13 @@
       "goalreview": 0.014846,
       "decide": 0.010740600000000001,
       "read": 0.004630324999999999,
-      "sketch": 0.07758999999999999,
+      "sketch": 0.11432499999999998,
       "tend": 0.0012564000000000002
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 3,
-      "stepDone": 8,
+      "stepDone": 9,
       "sparked": 1
     },
     "failures": 0,
@@ -62,7 +64,7 @@
       "rest": 2,
       "wander https://www.dwitter.net/d/36850": 1,
       "tinker Noise Fish, Not a Grid": 1,
-      "tend workshop": 1,
+      "tend workshop": 2,
       "wander https://en.wikipedia.org/wiki/Basilica_della_Collegiata": 1,
       "tinker Always Has Been Fish Shoal, Noise Meme": 1
     },
@@ -82,18 +84,18 @@
     }
   },
   "allowance": {
-    "points": 1375,
+    "points": 1373,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 291
+    "minutes": 306
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.19488127,
+    "monthUsd": 2.23161627,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
@@ -101,12 +103,12 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 18,
+      "made": 19,
       "wouldFire": 8,
       "byKind": {
         "art": 14,
         "game": 1,
-        "meme": 3
+        "meme": 4
       }
     },
     "texts": {
@@ -127,8 +129,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 18,
-      "constraintsOffered": 18,
+      "collisionsUsed": 19,
+      "constraintsOffered": 19,
       "constraintsRefused": 0
     },
     "places": {
