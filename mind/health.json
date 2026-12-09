@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-09T20:33:03.363Z",
+  "updatedAt": "2026-12-09T20:38:02.597Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T20:33:03.363Z",
+    "at": "2026-12-09T20:38:02.597Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: write, wandered from https://github.com/lappemic/awesome-ai-built-games",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-09:6d319dae",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/lappemic/awesome-ai-built-games",
-      "until": "2026-12-09T20:37:54.414Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Browser games built by a machine",
+      "until": "2026-12-09T20:58:02.597Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-09T20:17:54.414Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1312,
+    "ticks": 1317,
     "decideCalls": 13,
     "callsByKind": {
       "thought": 19,
@@ -32,7 +34,7 @@
       "morning": 2,
       "goalreview": 1,
       "decide": 11,
-      "read": 14,
+      "read": 15,
       "sketch": 4,
       "tend": 3
     },
@@ -42,14 +44,14 @@
       "morning": 0.0052507100000000004,
       "goalreview": 0.014846,
       "decide": 0.0196611,
-      "read": 0.007059299999999999,
+      "read": 0.007946074999999999,
       "sketch": 0.15062399999999998,
       "tend": 0.0035771000000000006
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 4,
-      "stepDone": 16,
+      "stepDone": 17,
       "sparked": 2,
       "reflected": 1
     },
@@ -69,13 +71,14 @@
       "wander https://www.dwitter.net/d/36838": 1,
       "tinker Generative Fern Walk, Not a Grid": 1,
       "wander https://github.com/fengyiqicoder/awesome-fable-5.2": 1,
-      "wander https://github.com/lappemic/awesome-ai-built-games": 1
+      "wander https://github.com/lappemic/awesome-ai-built-games": 1,
+      "write Browser games built by a machine": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 15,
+      "used": 16,
       "max": 40
     }
   },
@@ -83,22 +86,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.423
+      "share": 0.415
     }
   },
   "allowance": {
-    "points": 1338,
+    "points": 1328,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 234
+    "minutes": 239
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.31561106,
+    "monthUsd": 2.31649784,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
@@ -121,14 +124,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 41,
-      "strangers": 41,
+      "trips": 42,
+      "strangers": 42,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.423,
+      "share": 0.415,
       "wouldFire": false
     },
     "draws": {
