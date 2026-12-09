@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-09T17:51:58.145Z",
+  "updatedAt": "2026-12-09T18:07:03.389Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T17:51:58.145Z",
+    "at": "2026-12-09T18:07:03.389Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/6: tend, sketched \"Fern Walk, Not a Grid\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-09:7766df8d",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Generative Fern Walk, Not a Grid",
-      "until": "2026-12-09T18:07:00.711Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-09T18:47:03.389Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-09T16:06:51.351Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1146,
+    "ticks": 1161,
     "decideCalls": 11,
     "callsByKind": {
       "thought": 15,
@@ -33,7 +35,7 @@
       "goalreview": 1,
       "decide": 9,
       "read": 11,
-      "sketch": 3,
+      "sketch": 4,
       "tend": 2
     },
     "spendByKind": {
@@ -43,13 +45,13 @@
       "goalreview": 0.014846,
       "decide": 0.016252775,
       "read": 0.004630324999999999,
-      "sketch": 0.11432499999999998,
+      "sketch": 0.15062399999999998,
       "tend": 0.0023972000000000004
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 4,
-      "stepDone": 12,
+      "stepDone": 13,
       "sparked": 1,
       "reflected": 1
     },
@@ -63,7 +65,7 @@
       "rest": 3,
       "wander https://www.dwitter.net/d/36850": 1,
       "tinker Noise Fish, Not a Grid": 1,
-      "tend workshop": 2,
+      "tend workshop": 3,
       "wander https://en.wikipedia.org/wiki/Basilica_della_Collegiata": 1,
       "tinker Always Has Been Fish Shoal, Noise Meme": 1,
       "wander https://www.dwitter.net/d/36838": 1,
@@ -85,18 +87,18 @@
     }
   },
   "allowance": {
-    "points": 1348,
+    "points": 1346,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 75
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.26994465,
+    "monthUsd": 2.30624365,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
@@ -104,10 +106,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 19,
+      "made": 20,
       "wouldFire": 8,
       "byKind": {
-        "art": 14,
+        "art": 15,
         "game": 1,
         "meme": 4
       }
@@ -130,8 +132,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 19,
-      "constraintsOffered": 19,
+      "collisionsUsed": 20,
+      "constraintsOffered": 20,
       "constraintsRefused": 0
     },
     "places": {
@@ -142,6 +144,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today"
+    "started \"rest\" 3 times today",
+    "started \"tend workshop\" 3 times today"
   ]
 }
