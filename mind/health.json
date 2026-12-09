@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-09T10:31:09.834Z",
+  "updatedAt": "2026-12-09T10:46:27.604Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T10:31:09.834Z",
+    "at": "2026-12-09T10:46:27.604Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: tend, sketched \"Noise Fish, Not a Grid\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-09:26f35239",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Noise Fish, Not a Grid",
-      "until": "2026-12-09T10:46:22.828Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-09T11:26:27.604Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-09T08:46:13.942Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 694,
+    "ticks": 710,
     "decideCalls": 6,
     "callsByKind": {
       "thought": 7,
@@ -33,7 +35,7 @@
       "goalreview": 1,
       "decide": 4,
       "read": 6,
-      "sketch": 1
+      "sketch": 2
     },
     "spendByKind": {
       "thought": 0.003591755,
@@ -42,12 +44,12 @@
       "goalreview": 0.014846,
       "decide": 0.006995875,
       "read": 0.00145575,
-      "sketch": 0.039337
+      "sketch": 0.07758999999999999
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 2,
-      "stepDone": 4,
+      "stepDone": 5,
       "sparked": 1
     },
     "failures": 0,
@@ -59,7 +61,8 @@
       "tinker Left Exit 12, Cat Off Ramp": 1,
       "rest": 1,
       "wander https://www.dwitter.net/d/36850": 1,
-      "tinker Noise Fish, Not a Grid": 1
+      "tinker Noise Fish, Not a Grid": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
@@ -77,18 +80,18 @@
     }
   },
   "allowance": {
-    "points": 1402,
+    "points": 1400,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 73
+    "minutes": 88
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.14613986,
+    "monthUsd": 2.18439286,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
@@ -96,10 +99,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 18,
+      "made": 19,
       "wouldFire": 9,
       "byKind": {
-        "art": 14,
+        "art": 15,
         "game": 1,
         "meme": 3
       }
@@ -122,8 +125,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 18,
-      "constraintsOffered": 18,
+      "collisionsUsed": 19,
+      "constraintsOffered": 19,
       "constraintsRefused": 0
     },
     "places": {
