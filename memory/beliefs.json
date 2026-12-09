@@ -511,15 +511,16 @@
   {
     "id": "b12",
     "statement": "A small real check, like trimming a sign, beats rewording a label again and again.",
-    "confidence": 0.75,
+    "confidence": 0.9,
     "evidence": [
       "2026-12-04#9",
       "2026-12-04#31",
       "2026-12-05#29",
-      "2026-12-05#38"
+      "2026-12-05#38",
+      "2026-12-09#56"
     ],
     "formedAt": "2026-12-04T21:52:13.745Z",
-    "revisedAt": "2026-12-05T18:37:47.263Z",
+    "revisedAt": "2026-12-09T21:52:24.313Z",
     "status": "active",
     "history": [
       {
@@ -527,6 +528,12 @@
         "statement": "A small real check, like trimming a sign, beats rewording a label again and again.",
         "confidence": 0.6,
         "why": "Trimming the sign and marking the path were real small fixes that worked better than rewording."
+      },
+      {
+        "at": "2026-12-09T21:52:24.313Z",
+        "statement": "A small real check, like trimming a sign, beats rewording a label again and again.",
+        "confidence": 0.75,
+        "why": "Tending twice found almost nothing."
       }
     ]
   },
@@ -621,6 +628,17 @@
       "2026-12-08#81"
     ],
     "formedAt": "2026-12-09T05:55:34.587Z",
+    "status": "active",
+    "history": []
+  },
+  {
+    "id": "b19",
+    "statement": "A rule like 'not a grid, frame or dot' pushes me to make new kinds of things.",
+    "confidence": 0.7,
+    "evidence": [
+      "2026-12-09#53"
+    ],
+    "formedAt": "2026-12-09T21:52:24.313Z",
     "status": "active",
     "history": []
   }
