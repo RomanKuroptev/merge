@@ -1,46 +1,59 @@
 {
-  "updatedAt": "2026-12-09T05:55:34.587Z",
+  "updatedAt": "2026-12-09T06:00:49.230Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T05:55:34.587Z",
+    "at": "2026-12-09T06:00:49.230Z",
     "asleep": false,
-    "summary": "rewrote its page, reflected, morning plan, plan rejected, woke up",
-    "think": "morning",
+    "summary": "thought about replan, step 1/3: wander, new plan",
+    "think": "decide",
     "triggers": [
-      "newDay"
+      "replan"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": null,
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-08T18:41:18.369Z",
-    "idleMinutes": 1
+    "planId": "2026-12-09:56800ada",
+    "stepsLeft": 2,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36846",
+      "until": "2026-12-09T06:30:49.230Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-09T06:00:49.230Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 413,
-    "decideCalls": 2,
+    "ticks": 419,
+    "decideCalls": 4,
     "callsByKind": {
-      "thought": 1,
+      "thought": 2,
       "reflection": 1,
-      "morning": 2
+      "morning": 2,
+      "goalreview": 1,
+      "decide": 2
     },
     "spendByKind": {
-      "thought": 0.0005726749999999999,
+      "thought": 0.001141575,
       "reflection": 0.031466,
-      "morning": 0.0052507100000000004
+      "morning": 0.0052507100000000004,
+      "goalreview": 0.014846,
+      "decide": 0.003577225
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
-    "longestGapMinutes": 0
+    "stepsStarted": {
+      "wander https://www.dwitter.net/d/36846": 1
+    },
+    "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
@@ -56,18 +69,18 @@
     }
   },
   "allowance": {
-    "points": 1452,
+    "points": 1448,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 0
+    "minutes": 5
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.08048613,
+    "monthUsd": 2.09947826,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
