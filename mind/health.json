@@ -1,36 +1,40 @@
 {
-  "updatedAt": "2026-12-09T15:51:44.217Z",
+  "updatedAt": "2026-12-09T16:06:51.351Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T15:51:44.217Z",
+    "at": "2026-12-09T16:06:51.351Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-09:0516f4b9",
-    "stepsLeft": 0,
+    "planId": "2026-12-09:7766df8d",
+    "stepsLeft": 5,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-09T16:06:50.027Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36838",
+      "until": "2026-12-09T16:36:51.351Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-09T12:26:37.346Z",
+    "lastReplanAt": "2026-12-09T16:06:51.351Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1022,
-    "decideCalls": 8,
+    "ticks": 1038,
+    "decideCalls": 9,
     "callsByKind": {
       "thought": 13,
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
-      "decide": 6,
+      "decide": 7,
       "read": 11,
       "sketch": 3,
       "tend": 2
@@ -40,15 +44,15 @@
       "reflection": 0.031466,
       "morning": 0.0052507100000000004,
       "goalreview": 0.014846,
-      "decide": 0.010740600000000001,
+      "decide": 0.012895375,
       "read": 0.004630324999999999,
       "sketch": 0.11432499999999998,
       "tend": 0.0023972000000000004
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 3,
-      "stepDone": 10,
+      "replan": 4,
+      "stepDone": 11,
       "sparked": 1
     },
     "failures": 0,
@@ -63,7 +67,8 @@
       "tinker Noise Fish, Not a Grid": 1,
       "tend workshop": 2,
       "wander https://en.wikipedia.org/wiki/Basilica_della_Collegiata": 1,
-      "tinker Always Has Been Fish Shoal, Noise Meme": 1
+      "tinker Always Has Been Fish Shoal, Noise Meme": 1,
+      "wander https://www.dwitter.net/d/36838": 1
     },
     "longestGapMinutes": 2
   },
@@ -81,18 +86,18 @@
     }
   },
   "allowance": {
-    "points": 1373,
+    "points": 1369,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 390
+    "minutes": 405
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.23390887,
+    "monthUsd": 2.23606365,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
