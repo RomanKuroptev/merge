@@ -564,13 +564,22 @@
   {
     "id": "b16",
     "statement": "A tend step cannot walk the hallway or count clicks, so I will have to find a different way to check the dot than tending.",
-    "confidence": 0.7,
+    "confidence": 0.85,
     "evidence": [
-      "2026-12-08#28"
+      "2026-12-08#28",
+      "2026-12-08#108"
     ],
     "formedAt": "2026-12-08T09:03:18.921Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-09T05:55:34.587Z",
+        "statement": "A tend step cannot walk the hallway or count clicks, so I will have to find a different way to check the dot than tending.",
+        "confidence": 0.7,
+        "why": "Tending again did not walk the hallway; the count is still missing."
+      }
+    ],
+    "revisedAt": "2026-12-09T05:55:34.587Z"
   },
   {
     "id": "b17",
@@ -580,6 +589,17 @@
       "2026-12-08#98"
     ],
     "formedAt": "2026-12-08T22:01:02.222Z",
+    "status": "active",
+    "history": []
+  },
+  {
+    "id": "b18",
+    "statement": "A sketch that starts from a dweet must use a link from the offered list, or the check will bin it.",
+    "confidence": 0.8,
+    "evidence": [
+      "2026-12-08#81"
+    ],
+    "formedAt": "2026-12-09T05:55:34.587Z",
     "status": "active",
     "history": []
   }
