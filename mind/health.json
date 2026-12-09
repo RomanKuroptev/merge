@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-09T14:56:49.620Z",
+  "updatedAt": "2026-12-09T15:06:50.027Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T14:56:49.620Z",
+    "at": "2026-12-09T15:06:50.027Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-09:0516f4b9",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-09T15:06:43.973Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-09T16:06:50.027Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-09T12:26:37.346Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 966,
+    "ticks": 977,
     "decideCalls": 8,
     "callsByKind": {
       "thought": 12,
@@ -34,7 +35,7 @@
       "decide": 6,
       "read": 11,
       "sketch": 3,
-      "tend": 1
+      "tend": 2
     },
     "spendByKind": {
       "thought": 0.006480954999999999,
@@ -44,12 +45,12 @@
       "decide": 0.010740600000000001,
       "read": 0.004630324999999999,
       "sketch": 0.11432499999999998,
-      "tend": 0.0012564000000000002
+      "tend": 0.0023972000000000004
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 3,
-      "stepDone": 9,
+      "stepDone": 10,
       "sparked": 1
     },
     "failures": 0,
@@ -59,7 +60,7 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36846": 1,
       "tinker Left Exit 12, Cat Off Ramp": 1,
-      "rest": 2,
+      "rest": 3,
       "wander https://www.dwitter.net/d/36850": 1,
       "tinker Noise Fish, Not a Grid": 1,
       "tend workshop": 2,
@@ -89,11 +90,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 336
+    "minutes": 346
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.23219277,
+    "monthUsd": 2.23333357,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
@@ -138,5 +139,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "started \"rest\" 3 times today"
+  ]
 }
