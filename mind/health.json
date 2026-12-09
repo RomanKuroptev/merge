@@ -1,38 +1,39 @@
 {
-  "updatedAt": "2026-12-09T20:17:22.352Z",
+  "updatedAt": "2026-12-09T20:17:54.414Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T20:17:22.352Z",
+    "at": "2026-12-09T20:17:54.414Z",
     "asleep": false,
-    "summary": "step 6/6: rest, wandered from https://github.com/fengyiqicoder/awesome-fable-5.2",
-    "think": null,
+    "summary": "thought about sparked, left rest, step 1/3: wander, new plan",
+    "think": "decide",
     "triggers": [
-      "stepDone"
+      "sparked"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-09:7766df8d",
-    "stepsLeft": 0,
+    "planId": "2026-12-09:6d319dae",
+    "stepsLeft": 2,
     "current": {
-      "index": 5,
-      "verb": "rest",
-      "until": "2026-12-09T21:17:22.352Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/lappemic/awesome-ai-built-games",
+      "until": "2026-12-09T20:37:54.414Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-09T16:06:51.351Z",
+    "lastReplanAt": "2026-12-09T20:17:54.414Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1295,
-    "decideCalls": 11,
+    "ticks": 1296,
+    "decideCalls": 13,
     "callsByKind": {
       "thought": 18,
       "reflection": 2,
       "morning": 2,
       "goalreview": 1,
-      "decide": 9,
+      "decide": 11,
       "read": 14,
       "sketch": 4,
       "tend": 3
@@ -42,7 +43,7 @@
       "reflection": 0.060854500000000006,
       "morning": 0.0052507100000000004,
       "goalreview": 0.014846,
-      "decide": 0.016252775,
+      "decide": 0.0196611,
       "read": 0.007059299999999999,
       "sketch": 0.15062399999999998,
       "tend": 0.0035771000000000006
@@ -51,7 +52,7 @@
       "newDay": 1,
       "replan": 4,
       "stepDone": 16,
-      "sparked": 1,
+      "sparked": 2,
       "reflected": 1
     },
     "failures": 0,
@@ -69,7 +70,8 @@
       "tinker Always Has Been Fish Shoal, Noise Meme": 1,
       "wander https://www.dwitter.net/d/36838": 1,
       "tinker Generative Fern Walk, Not a Grid": 1,
-      "wander https://github.com/fengyiqicoder/awesome-fable-5.2": 1
+      "wander https://github.com/fengyiqicoder/awesome-fable-5.2": 1,
+      "wander https://github.com/lappemic/awesome-ai-built-games": 1
     },
     "longestGapMinutes": 2
   },
@@ -87,18 +89,18 @@
     }
   },
   "allowance": {
-    "points": 1342,
+    "points": 1338,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 218
+    "minutes": 219
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.31156323,
+    "monthUsd": 2.31497156,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
