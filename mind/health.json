@@ -1,36 +1,40 @@
 {
-  "updatedAt": "2026-12-09T12:11:28.493Z",
+  "updatedAt": "2026-12-09T12:26:37.346Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T12:11:28.493Z",
+    "at": "2026-12-09T12:26:37.346Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-09:26f35239",
-    "stepsLeft": 0,
+    "planId": "2026-12-09:0516f4b9",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-09T12:26:34.523Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Basilica_della_Collegiata",
+      "until": "2026-12-09T12:56:37.346Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-09T08:46:13.942Z",
+    "lastReplanAt": "2026-12-09T12:26:37.346Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 797,
-    "decideCalls": 6,
+    "ticks": 812,
+    "decideCalls": 8,
     "callsByKind": {
       "thought": 9,
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
-      "decide": 4,
+      "decide": 6,
       "read": 6,
       "sketch": 2,
       "tend": 1
@@ -40,15 +44,15 @@
       "reflection": 0.031466,
       "morning": 0.0052507100000000004,
       "goalreview": 0.014846,
-      "decide": 0.006995875,
+      "decide": 0.010740600000000001,
       "read": 0.00145575,
       "sketch": 0.07758999999999999,
       "tend": 0.0012564000000000002
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 2,
-      "stepDone": 6,
+      "replan": 3,
+      "stepDone": 7,
       "sparked": 1
     },
     "failures": 0,
@@ -61,7 +65,8 @@
       "rest": 2,
       "wander https://www.dwitter.net/d/36850": 1,
       "tinker Noise Fish, Not a Grid": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "wander https://en.wikipedia.org/wiki/Basilica_della_Collegiata": 1
     },
     "longestGapMinutes": 2
   },
@@ -79,18 +84,18 @@
     }
   },
   "allowance": {
-    "points": 1400,
+    "points": 1396,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 172
+    "minutes": 187
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.18678416,
+    "monthUsd": 2.19052889,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
