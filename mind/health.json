@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-09T11:16:32.435Z",
+  "updatedAt": "2026-12-09T11:26:34.523Z",
   "engine": "v0.19.4",
   "date": "2026-12-09",
   "lastTick": {
-    "at": "2026-12-09T11:16:32.435Z",
+    "at": "2026-12-09T11:26:34.523Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-09:26f35239",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-09T11:26:27.604Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-09T12:26:34.523Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-09T08:46:13.942Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 741,
+    "ticks": 751,
     "decideCalls": 6,
     "callsByKind": {
       "thought": 8,
@@ -33,7 +34,8 @@
       "goalreview": 1,
       "decide": 4,
       "read": 6,
-      "sketch": 2
+      "sketch": 2,
+      "tend": 1
     },
     "spendByKind": {
       "thought": 0.0041585549999999995,
@@ -42,12 +44,13 @@
       "goalreview": 0.014846,
       "decide": 0.006995875,
       "read": 0.00145575,
-      "sketch": 0.07758999999999999
+      "sketch": 0.07758999999999999,
+      "tend": 0.0012564000000000002
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 2,
-      "stepDone": 5,
+      "stepDone": 6,
       "sparked": 1
     },
     "failures": 0,
@@ -57,7 +60,7 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36846": 1,
       "tinker Left Exit 12, Cat Off Ramp": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://www.dwitter.net/d/36850": 1,
       "tinker Noise Fish, Not a Grid": 1,
       "tend workshop": 1
@@ -85,11 +88,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 118
+    "minutes": 128
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.18495966,
+    "monthUsd": 2.18621606,
     "capUsd": 15,
     "paceUsd": 4.354838709677419
   },
