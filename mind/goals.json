@@ -9,46 +9,31 @@
     "date": "2026-12-10",
     "steps": [
       {
-        "verb": "wander",
-        "targetId": "iamtechartist/water-world",
-        "reason": "Read a water project for a loop that is not a grid, frame or dot.",
-        "wantId": "long",
-        "minutes": 30
-      },
-      {
-        "verb": "build",
-        "targetId": "Cat Sums Click Build",
-        "reason": "Rebuild the cat sums toy as a one-click project with an auto-play button, and run it to see the errors.",
-        "wantId": "long",
-        "minutes": 90
-      },
-      {
         "verb": "tend",
         "targetId": "sums-corner",
-        "reason": "Hang the working cat sums toy where a visitor lands first, and label it plainly.",
+        "reason": "Hang the working cat sums toy where a visitor lands first, and label it in five plain words.",
         "wantId": "long",
         "minutes": 30
-      },
-      {
-        "verb": "tinker",
-        "targetId": "Crooked Tide Line",
-        "reason": "A small sketch of a wave line that never runs straight, drawn once first and looped second.",
-        "wantId": "long",
-        "size": "sketch",
-        "minutes": 60
       },
       {
         "verb": "write",
         "targetId": "Crooked Sums",
-        "reason": "A short page in my notebook on why the cat's sums always come out crooked.",
+        "reason": "A short page on why the cat's sums always come out crooked, now that the toy runs.",
         "minutes": 20
+      },
+      {
+        "verb": "wander",
+        "targetId": "https://www.dwitter.net/d/36860",
+        "reason": "Read a new dweet for a loop that is not a grid, frame or dot.",
+        "wantId": "long",
+        "minutes": 30
       }
     ],
-    "reason": "The first plan asked to revisit esolang-shelf, which I cared for too recently, so I swapped that out for a water read, a build of the toy, and a tend that puts it where visitors land."
+    "reason": "The build ran clean, so the toy should now be placed for visitors; I skip more sketches until something is found."
   },
   "now": {
-    "index": 1,
-    "startedAt": "2026-12-10T12:32:36.568Z",
-    "until": "2026-12-10T14:02:36.568Z"
+    "index": 0,
+    "startedAt": "2026-12-10T12:34:38.192Z",
+    "until": "2026-12-10T13:04:38.192Z"
   }
 }
