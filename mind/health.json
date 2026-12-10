@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T19:19:41.909Z",
+  "updatedAt": "2026-12-10T19:34:37.576Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T19:19:41.909Z",
+    "at": "2026-12-10T19:34:37.576Z",
     "asleep": false,
-    "summary": "",
+    "summary": "sync",
     "think": null,
     "triggers": [],
-    "callsFailed": 0
+    "callsFailed": 1
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
@@ -24,7 +24,7 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1242,
+    "ticks": 1258,
     "decideCalls": 17,
     "callsByKind": {
       "morning": 2,
@@ -58,7 +58,7 @@
       "sparked": 1,
       "reflected": 1
     },
-    "failures": 6,
+    "failures": 10,
     "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
@@ -107,7 +107,7 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 170
+    "minutes": 186
   },
   "needsCritical": {},
   "spend": {
@@ -128,8 +128,8 @@
       }
     },
     "texts": {
-      "texts": 24,
-      "meanMaxSimilarity": 0.01993045398149344,
+      "texts": 23,
+      "meanMaxSimilarity": 0.01903775947000773,
       "repeatedWriting": 3,
       "repeatedDiary": 0
     },
@@ -158,6 +158,6 @@
   },
   "warnings": [
     "17 decide calls today (more than 15)",
-    "6 failed calls today"
+    "10 failed calls today"
   ]
 }
