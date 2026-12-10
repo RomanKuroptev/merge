@@ -1,47 +1,51 @@
 {
-  "updatedAt": "2026-12-10T07:32:07.231Z",
+  "updatedAt": "2026-12-10T07:47:08.142Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T07:32:07.231Z",
+    "at": "2026-12-10T07:47:08.142Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: tinker, founded Sums Corner",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-10:54032e19",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "found",
-      "targetId": "Sums Corner",
-      "until": "2026-12-10T07:46:59.102Z",
+      "index": 2,
+      "verb": "tinker",
+      "targetId": "Drake Hotline Bling, Cat Sums",
+      "until": "2026-12-10T08:47:08.142Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-10T06:46:55.749Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 511,
+    "ticks": 527,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
       "decide": 1,
       "thought": 2,
-      "read": 3
+      "read": 3,
+      "found": 1
     },
     "spendByKind": {
       "morning": 0.005076025,
       "decide": 0.002672875,
       "thought": 0.0011375,
-      "read": 0.000738975
+      "read": 0.000738975,
+      "found": 0.0016114249999999999
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 1,
-      "stepDone": 1
+      "stepDone": 2
     },
     "failures": 0,
     "rejections": 1,
@@ -49,7 +53,8 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36858": 1,
-      "found Sums Corner": 1
+      "found Sums Corner": 1,
+      "tinker Drake Hotline Bling, Cat Sums": 1
     },
     "longestGapMinutes": 2
   },
@@ -67,18 +72,18 @@
     }
   },
   "allowance": {
-    "points": 1416,
+    "points": 1395,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 105
+    "minutes": 120
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.3487941,
+    "monthUsd": 2.35040553,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
