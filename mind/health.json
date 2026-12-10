@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-10T19:49:57.065Z",
+  "updatedAt": "2026-12-10T20:05:24.306Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T19:49:57.065Z",
+    "at": "2026-12-10T20:05:24.306Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: write",
     "think": null,
-    "triggers": [],
-    "callsFailed": 0
+    "triggers": [
+      "stepDone"
+    ],
+    "callsFailed": 1
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
+      "index": 2,
+      "verb": "write",
       "targetId": "Dip Needle Fan, Not a Grid",
-      "until": "2026-12-10T20:05:17.499Z",
+      "until": "2026-12-10T20:25:24.306Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1273,
+    "ticks": 1289,
     "decideCalls": 17,
     "callsByKind": {
       "morning": 2,
@@ -53,12 +55,12 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 21,
+      "stepDone": 22,
       "buildResult": 2,
       "sparked": 1,
       "reflected": 1
     },
-    "failures": 11,
+    "failures": 17,
     "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
@@ -82,7 +84,8 @@
       "wander https://en.wikipedia.org/wiki/World_Meteorological_Organiza…": 1,
       "write Starfield Twist, Not a Grid": 1,
       "wander https://www.dwitter.net/d/36846": 1,
-      "tinker Dip Needle Fan, Not a Grid": 1
+      "tinker Dip Needle Fan, Not a Grid": 1,
+      "write Dip Needle Fan, Not a Grid": 1
     },
     "longestGapMinutes": 3
   },
@@ -100,14 +103,14 @@
     }
   },
   "allowance": {
-    "points": 1225,
+    "points": 1215,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 201
+    "minutes": 216
   },
   "needsCritical": {},
   "spend": {
@@ -158,6 +161,6 @@
   },
   "warnings": [
     "17 decide calls today (more than 15)",
-    "11 failed calls today"
+    "17 failed calls today"
   ]
 }
