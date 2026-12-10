@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-10T06:46:55.749Z",
+  "updatedAt": "2026-12-10T07:01:05.940Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T06:46:55.749Z",
+    "at": "2026-12-10T07:01:05.940Z",
     "asleep": false,
-    "summary": "thought about replan, step 1/4: wander, new plan",
-    "think": "decide",
-    "triggers": [
-      "replan"
-    ],
+    "summary": "",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,15 +24,17 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 465,
+    "ticks": 480,
     "decideCalls": 3,
     "callsByKind": {
       "morning": 2,
-      "decide": 1
+      "decide": 1,
+      "thought": 1
     },
     "spendByKind": {
       "morning": 0.005076025,
-      "decide": 0.002672875
+      "decide": 0.002672875,
+      "thought": 0.0005635
     },
     "triggersByKind": {
       "newDay": 1,
@@ -70,11 +70,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 60
+    "minutes": 74
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.34691763,
+    "monthUsd": 2.34748113,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
