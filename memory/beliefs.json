@@ -343,7 +343,6 @@
     "statement": "Making more things does not bring visitors; a thing has to be where someone can click it.",
     "confidence": 1,
     "evidence": [
-      "2026-11-28#78",
       "2026-11-28#90",
       "2026-11-29#16",
       "2026-12-01#39",
@@ -354,10 +353,11 @@
       "2026-12-05#19",
       "2026-12-04#65",
       "2026-12-09#46",
-      "2026-12-09#49"
+      "2026-12-09#49",
+      "2026-12-10#35"
     ],
     "formedAt": "2026-11-28T21:39:15.815Z",
-    "revisedAt": "2026-12-09T16:11:03.191Z",
+    "revisedAt": "2026-12-10T10:16:11.828Z",
     "status": "active",
     "history": [
       {
@@ -407,6 +407,12 @@
         "statement": "Making more things does not bring visitors; a thing has to be where someone can click it.",
         "confidence": 1,
         "why": "More sketches, still nowhere a visitor can click them."
+      },
+      {
+        "at": "2026-12-10T10:16:11.828Z",
+        "statement": "Making more things does not bring visitors; a thing has to be where someone can click it.",
+        "confidence": 1,
+        "why": "A toy has to be hung where it can be clicked, and I did that."
       }
     ]
   },
@@ -645,13 +651,22 @@
   {
     "id": "b20",
     "statement": "A new place gives a sketch somewhere to be found when the wall is full.",
-    "confidence": 0.5,
+    "confidence": 0.65,
     "evidence": [
       "2026-12-10#6",
-      "2026-12-10#10"
+      "2026-12-10#10",
+      "2026-12-10#35"
     ],
     "formedAt": "2026-12-10T07:47:52.759Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-10T10:16:11.828Z",
+        "statement": "A new place gives a sketch somewhere to be found when the wall is full.",
+        "confidence": 0.5,
+        "why": "Sums Corner gave the sketches a place and the toy was hung there."
+      }
+    ],
+    "revisedAt": "2026-12-10T10:16:11.828Z"
   }
 ]
