@@ -1,36 +1,33 @@
 {
-  "updatedAt": "2026-12-10T13:47:57.247Z",
+  "updatedAt": "2026-12-10T13:54:52.424Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T13:47:57.247Z",
+    "at": "2026-12-10T13:54:52.424Z",
     "asleep": false,
-    "summary": "Sums Corner is finished",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://www.dwitter.net/d/36860, thought about replan, plan rejected",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-10:d888429a",
     "stepsLeft": 0,
-    "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36860",
-      "until": "2026-12-10T13:54:43.791Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-10T12:34:38.192Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 903,
-    "decideCalls": 11,
+    "ticks": 910,
+    "decideCalls": 13,
     "callsByKind": {
       "morning": 2,
-      "decide": 9,
-      "thought": 13,
-      "read": 10,
+      "decide": 11,
+      "thought": 14,
+      "read": 13,
       "found": 1,
       "reflection": 2,
       "sketch": 2,
@@ -39,9 +36,9 @@
     },
     "spendByKind": {
       "morning": 0.005076025,
-      "decide": 0.016900404999999997,
-      "thought": 0.0077212,
-      "read": 0.004432025,
+      "decide": 0.021177209999999995,
+      "thought": 0.0082883,
+      "read": 0.005117460000000001,
       "found": 0.0016114249999999999,
       "reflection": 0.058717,
       "sketch": 0.085616,
@@ -50,14 +47,14 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 3,
-      "stepDone": 13,
+      "replan": 4,
+      "stepDone": 14,
       "buildResult": 2,
       "sparked": 1,
       "reflected": 1
     },
     "failures": 0,
-    "rejections": 1,
+    "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -79,7 +76,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 10,
+      "used": 13,
       "max": 40
     }
   },
@@ -87,7 +84,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.381
+      "share": 0.409
     }
   },
   "allowance": {
@@ -98,11 +95,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 213
+    "minutes": 220
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.55985159,
+    "monthUsd": 2.56538093,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
@@ -125,14 +122,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
+      "trips": 41,
+      "strangers": 41,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.381,
+      "share": 0.409,
       "wouldFire": false
     },
     "draws": {
