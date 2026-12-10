@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 2.62057504,
+  "spentUsd": 2.6230139,
   "calls": [
-    {
-      "at": "2026-12-03T18:59:41.392Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 1111,
-      "cacheRead": 0,
-      "cacheWrite": 3561,
-      "output": 142,
-      "usd": 0.000627225
-    },
-    {
-      "at": "2026-12-03T19:28:12.079Z",
-      "kind": "art",
-      "model": "claude-haiku-5-5",
-      "input": 243,
-      "cacheRead": 0,
-      "cacheWrite": 3104,
-      "output": 162,
-      "usd": 0.0004933
-    },
     {
       "at": "2026-12-03T19:30:12.278Z",
       "kind": "thought",
@@ -5003,6 +4983,26 @@
       "cacheWrite": 3616,
       "output": 95,
       "usd": 0.0005771
+    },
+    {
+      "at": "2026-12-10T16:45:07.948Z",
+      "kind": "art",
+      "model": "claude-haiku-5-5",
+      "input": 252,
+      "cacheRead": 0,
+      "cacheWrite": 3159,
+      "output": 185,
+      "usd": 0.000512575
+    },
+    {
+      "at": "2026-12-10T16:45:07.948Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6659,
+      "cacheRead": 0,
+      "cacheWrite": 3743,
+      "output": 1585,
+      "usd": 0.001926275
     }
   ],
   "byKind": {
@@ -5031,12 +5031,12 @@
       "usd": 0.07902317
     },
     "decide": {
-      "calls": 98,
-      "input": 644893,
+      "calls": 99,
+      "input": 651552,
       "cacheRead": 123400,
-      "cacheWrite": 242818,
-      "output": 168514,
-      "usd": 0.18033263
+      "cacheWrite": 246561,
+      "output": 170099,
+      "usd": 0.18225891
     },
     "reflection": {
       "calls": 17,
@@ -5087,12 +5087,12 @@
       "usd": 0.00074979
     },
     "art": {
-      "calls": 17,
-      "input": 4245,
+      "calls": 18,
+      "input": 4497,
       "cacheRead": 0,
-      "cacheWrite": 53641,
-      "output": 2530,
-      "usd": 0.00839465
+      "cacheWrite": 56800,
+      "output": 2715,
+      "usd": 0.00890723
     },
     "session": {
       "calls": 40,
