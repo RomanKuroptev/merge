@@ -1,0 +1,167 @@
+{
+  "id": "found-20261210-0747",
+  "kind": "found",
+  "status": "done",
+  "requestId": "sums-corner",
+  "place": {
+    "id": "sums-corner",
+    "name": "Sums Corner",
+    "purpose": "A small room for my bad sums. Type a number and it comes back crooked. Not a grid, not a frame, not a dot.",
+    "tags": [
+      "esoteric languages",
+      "ascii art",
+      "calendars"
+    ],
+    "founded": "2026-12-10",
+    "chunk": [
+      -1,
+      1
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "related": [
+      "esolang-shelf"
+    ],
+    "paths": [],
+    "exterior": {
+      "style": "tin-shack",
+      "footprint": [
+        8,
+        8
+      ],
+      "floors": 1,
+      "palette": "paper",
+      "sign": "SUMS CORNER"
+    },
+    "rooms": [
+      {
+        "id": "sums-room",
+        "name": "Sums Corner",
+        "size": [
+          6,
+          6,
+          3
+        ],
+        "at": [
+          0,
+          0
+        ],
+        "floor": 0,
+        "parts": [
+          {
+            "part": "floor-boards",
+            "at": [
+              0,
+              0,
+              0
+            ],
+            "rot": 0
+          },
+          {
+            "part": "terminal",
+            "at": [
+              -1.5,
+              0,
+              -2.2
+            ],
+            "rot": 0
+          },
+          {
+            "part": "screen-large",
+            "at": [
+              1.2,
+              1,
+              -2.7
+            ],
+            "rot": 0
+          },
+          {
+            "part": "plinth",
+            "at": [
+              1.2,
+              0,
+              -2
+            ],
+            "rot": 0
+          },
+          {
+            "part": "rug-round",
+            "at": [
+              0,
+              0,
+              0.5
+            ],
+            "rot": 0
+          },
+          {
+            "part": "cat-bed",
+            "at": [
+              2.2,
+              0,
+              2.2
+            ],
+            "rot": 0.4
+          },
+          {
+            "part": "lamp-desk",
+            "at": [
+              -2.3,
+              0,
+              -1.2
+            ],
+            "rot": 0
+          },
+          {
+            "part": "crate",
+            "at": [
+              -2.3,
+              0,
+              2.3
+            ],
+            "rot": 0.3
+          },
+          {
+            "part": "candle",
+            "at": [
+              0.2,
+              0.5,
+              2.5
+            ],
+            "rot": 0
+          }
+        ]
+      }
+    ],
+    "exhibits": [],
+    "state": {
+      "construction": null,
+      "lastCareAt": null,
+      "neglect": 0,
+      "lamps": true,
+      "closed": null
+    },
+    "away": [],
+    "history": [
+      {
+        "at": "2026-12-10T07:47:39.999Z",
+        "verb": "found",
+        "summary": "Founded by Merge, built by Merge from the kit."
+      }
+    ]
+  },
+  "calls": [
+    {
+      "at": "2026-12-10T07:47:39.999Z",
+      "kind": "foundbuild",
+      "model": "claude-sonnet-5-5",
+      "input": 2426,
+      "cacheRead": 0,
+      "cacheWrite": 3746,
+      "output": 411,
+      "usd": 0.018327
+    }
+  ],
+  "at": "2026-12-10T07:47:45.158Z"
+}
