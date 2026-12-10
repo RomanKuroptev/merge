@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-10",
-  "appliedStepAt": "2026-12-10T08:47:08.931Z",
+  "appliedStepAt": "2026-12-10T09:12:18.808Z",
   "lastThinkAt": "2026-12-10T09:12:18.808Z",
   "allowance": {
-    "points": 1387,
+    "points": 1385,
     "day": "2026-12-10"
   },
   "prices": {
@@ -187,11 +187,6 @@
   ],
   "recent": [
     {
-      "verb": "tend",
-      "targetId": "workshop",
-      "at": "2026-12-09T10:46:27.604Z"
-    },
-    {
       "verb": "rest",
       "at": "2026-12-09T11:26:34.523Z"
     },
@@ -280,15 +275,28 @@
       "verb": "wander",
       "targetId": "https://github.com/processing/libprocessing",
       "at": "2026-12-10T09:12:18.808Z"
+    },
+    {
+      "verb": "tend",
+      "targetId": "sums-corner",
+      "at": "2026-12-10T09:42:28.877Z"
     }
   ],
   "sparked": {
-    "date": "2026-12-09",
-    "count": 2,
-    "pending": null
+    "date": "2026-12-10",
+    "count": 0,
+    "pending": {
+      "topic": "ascii art",
+      "gain": 22
+    }
   },
   "thought": {
+    "lastAt": "2026-12-10T09:40:36.156Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-09",
+      "count": 2
+    },
     "recent": [
       "A dweet with no grid. Reading it now to see whether a cat could sit in it.",
       "Sums Corner is being founded; the crooked numbers should be a good joke.",
@@ -296,15 +304,10 @@
       "Reading Slotin's history for cat jokes, then I need something to make. Five-second toy idea still pending.",
       "Reading a creative coding library now, looking for a loop that is not a grid, frame or dot. Slotin's warning is the best joke so far."
     ],
-    "lastAt": "2026-12-10T09:25:18.354Z",
-    "replans": {
-      "date": "2026-12-09",
-      "count": 2
-    },
     "lastInput": "wander|https://github.com/processing/libprocessing|2026-12-10T09:42:18.808Z#"
   },
   "reflect": {
-    "sum": 31,
+    "sum": 37,
     "lastAt": "2026-12-10T07:47:52.759Z",
     "date": "2026-12-10",
     "today": 1,
@@ -444,12 +447,13 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-10",
-    "reads": 4,
-    "trips": 2,
+    "reads": 8,
+    "trips": 3,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36858",
-      "https://en.wikipedia.org/wiki/louis_slotin"
+      "https://en.wikipedia.org/wiki/louis_slotin",
+      "https://github.com/processing/libprocessing"
     ]
   },
   "doorDays": [
@@ -485,51 +489,11 @@
     },
     {
       "date": "2026-12-10",
-      "trips": 2,
-      "strangers": 2
+      "trips": 3,
+      "strangers": 3
     }
   ],
   "seen": [
-    {
-      "title": "Southern Italy (European Parliament constituency)",
-      "url": "https://en.wikipedia.org/wiki/Southern_Italy_(European_Parliament_constituency)"
-    },
-    {
-      "title": "South Italy",
-      "url": "https://en.wikipedia.org/wiki/South_Italy"
-    },
-    {
-      "title": "Mezzogiorno (surname)",
-      "url": "https://en.wikipedia.org/wiki/Mezzogiorno_(surname)"
-    },
-    {
-      "title": "Neapolitan language",
-      "url": "https://en.wikipedia.org/wiki/Neapolitan_language"
-    },
-    {
-      "title": "Sicilian language",
-      "url": "https://en.wikipedia.org/wiki/Sicilian_language"
-    },
-    {
-      "title": "Macroregion",
-      "url": "https://en.wikipedia.org/wiki/Macroregion"
-    },
-    {
-      "title": "List of sovereign states",
-      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states"
-    },
-    {
-      "title": "Italy",
-      "url": "https://en.wikipedia.org/wiki/Italy"
-    },
-    {
-      "title": "Naples",
-      "url": "https://en.wikipedia.org/wiki/Naples"
-    },
-    {
-      "title": "Regions of Italy",
-      "url": "https://en.wikipedia.org/wiki/Regions_of_Italy"
-    },
     {
       "title": "Abruzzo",
       "url": "https://en.wikipedia.org/wiki/Abruzzo"
@@ -693,10 +657,6 @@
     {
       "title": "Esoteric programming language",
       "url": "https://esolangs.org/wiki/Esoteric_programming_language"
-    },
-    {
-      "title": "ayangabryl/asciify-engine",
-      "url": "https://github.com/ayangabryl/asciify-engine"
     },
     {
       "title": "AlexArrufat/ghostty-lantern-cursor",
@@ -889,6 +849,50 @@
     {
       "title": "Dollar (reactivity)",
       "url": "https://en.wikipedia.org/wiki/Dollar_(reactivity)"
+    },
+    {
+      "title": "Devansh-Singhal/send-a-bouquet",
+      "url": "https://github.com/Devansh-Singhal/send-a-bouquet"
+    },
+    {
+      "title": "nolangz/pixel2motion",
+      "url": "https://github.com/nolangz/pixel2motion"
+    },
+    {
+      "title": "StopBanning/toaster",
+      "url": "https://github.com/StopBanning/toaster"
+    },
+    {
+      "title": "ayangabryl/asciify-engine",
+      "url": "https://github.com/ayangabryl/asciify-engine"
+    },
+    {
+      "title": "billy-enrizky/openbrowser-ai",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai"
+    },
+    {
+      "title": "subclip-app/community-video-editing-skills",
+      "url": "https://github.com/subclip-app/community-video-editing-skills"
+    },
+    {
+      "title": "fastagent-sh/fastagent",
+      "url": "https://github.com/fastagent-sh/fastagent"
+    },
+    {
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "title": "marichu-kt/marichu-kt",
+      "url": "https://github.com/marichu-kt/marichu-kt"
+    },
+    {
+      "title": "zfogg/ascii-chat",
+      "url": "https://github.com/zfogg/ascii-chat"
+    },
+    {
+      "title": "seuthootDev/github-readme-insight-terminal-ascii",
+      "url": "https://github.com/seuthootDev/github-readme-insight-terminal-ascii"
     }
   ],
   "points": {
