@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-10T20:20:20.966Z",
+  "updatedAt": "2026-12-10T20:35:16.558Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T20:20:20.966Z",
+    "at": "2026-12-10T20:35:16.558Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -12,19 +12,18 @@
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "write",
-      "targetId": "Dip Needle Fan, Not a Grid",
-      "until": "2026-12-10T20:25:24.306Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-10T20:55:31.455Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1304,
+    "ticks": 1319,
     "decideCalls": 17,
     "callsByKind": {
       "morning": 2,
@@ -53,12 +52,12 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 22,
+      "stepDone": 23,
       "buildResult": 2,
       "sparked": 1,
       "reflected": 1
     },
-    "failures": 20,
+    "failures": 23,
     "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
@@ -83,7 +82,8 @@
       "write Starfield Twist, Not a Grid": 1,
       "wander https://www.dwitter.net/d/36846": 1,
       "tinker Dip Needle Fan, Not a Grid": 1,
-      "write Dip Needle Fan, Not a Grid": 1
+      "write Dip Needle Fan, Not a Grid": 1,
+      "rest": 1
     },
     "longestGapMinutes": 3
   },
@@ -108,7 +108,7 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 231
+    "minutes": 246
   },
   "needsCritical": {},
   "spend": {
@@ -159,6 +159,6 @@
   },
   "warnings": [
     "17 decide calls today (more than 15)",
-    "20 failed calls today"
+    "23 failed calls today"
   ]
 }
