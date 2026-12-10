@@ -1,28 +1,36 @@
 {
-  "updatedAt": "2026-12-10T14:39:44.350Z",
+  "updatedAt": "2026-12-10T14:54:55.496Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T14:39:44.350Z",
+    "at": "2026-12-10T14:54:55.496Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/3: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-10:d888429a",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-10T12:34:38.192Z",
-    "idleMinutes": 46
+    "planId": "2026-12-10:ccc1759b",
+    "stepsLeft": 2,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/henmedia/layerling",
+      "until": "2026-12-10T15:24:55.496Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-10T14:54:55.496Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 956,
-    "decideCalls": 13,
+    "ticks": 971,
+    "decideCalls": 15,
     "callsByKind": {
       "morning": 2,
-      "decide": 11,
+      "decide": 13,
       "thought": 15,
       "read": 13,
       "found": 1,
@@ -34,7 +42,7 @@
     },
     "spendByKind": {
       "morning": 0.005076025,
-      "decide": 0.021177209999999995,
+      "decide": 0.024816914999999995,
       "thought": 0.00845386,
       "read": 0.005117460000000001,
       "found": 0.0016114249999999999,
@@ -46,7 +54,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 4,
+      "replan": 5,
       "stepDone": 14,
       "buildResult": 2,
       "sparked": 1,
@@ -69,7 +77,8 @@
       "wander iamtechartist/water-world": 1,
       "build Cat Sums Click Build": 1,
       "write Crooked Sums": 1,
-      "wander https://www.dwitter.net/d/36860": 1
+      "wander https://www.dwitter.net/d/36860": 1,
+      "wander https://github.com/henmedia/layerling": 1
     },
     "longestGapMinutes": 3
   },
@@ -87,18 +96,18 @@
     }
   },
   "allowance": {
-    "points": 1320,
+    "points": 1316,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 265
+    "minutes": 280
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.58016449,
+    "monthUsd": 2.5838042,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
