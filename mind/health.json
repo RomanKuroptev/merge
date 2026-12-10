@@ -1,34 +1,40 @@
 {
-  "updatedAt": "2026-12-10T05:36:50.760Z",
+  "updatedAt": "2026-12-10T05:51:57.040Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T05:36:50.760Z",
-    "asleep": true,
-    "summary": "",
+    "at": "2026-12-10T05:51:57.040Z",
+    "asleep": false,
+    "summary": "sync",
     "think": null,
     "triggers": [],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-09:6d319dae",
+    "planId": null,
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-09T20:17:54.414Z",
-    "idleMinutes": 0
+    "idleMinutes": 6
   },
   "today": {
-    "ticks": 394,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 409,
+    "decideCalls": 2,
+    "callsByKind": {
+      "morning": 2
+    },
+    "spendByKind": {
+      "morning": 0.005076025
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
-    "rejections": 0,
+    "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
-    "longestGapMinutes": 0
+    "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
@@ -44,18 +50,18 @@
     }
   },
   "allowance": {
-    "points": 1328,
+    "points": 1500,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 774
+    "label": "very good, rested",
+    "minutes": 5
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.33916872,
+    "monthUsd": 2.34424475,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
