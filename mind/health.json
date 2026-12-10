@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-10T09:42:28.877Z",
+  "updatedAt": "2026-12-10T09:56:54.842Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T09:42:28.877Z",
+    "at": "2026-12-10T09:56:54.842Z",
     "asleep": false,
-    "summary": "step 2/5: tend, wandered from https://github.com/processing/libprocessing",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,12 +24,12 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 649,
-    "decideCalls": 6,
+    "ticks": 664,
+    "decideCalls": 7,
     "callsByKind": {
       "morning": 2,
-      "decide": 4,
-      "thought": 5,
+      "decide": 5,
+      "thought": 6,
       "read": 8,
       "found": 1,
       "reflection": 1,
@@ -39,8 +37,8 @@
     },
     "spendByKind": {
       "morning": 0.005076025,
-      "decide": 0.008341875,
-      "thought": 0.0029781,
+      "decide": 0.00968055,
+      "thought": 0.0035975,
       "read": 0.003364175,
       "found": 0.0016114249999999999,
       "reflection": 0.0283065,
@@ -50,7 +48,8 @@
       "newDay": 1,
       "replan": 2,
       "stepDone": 5,
-      "buildResult": 1
+      "buildResult": 1,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 1,
@@ -87,11 +86,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 233
+    "minutes": 248
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.45357484,
+    "monthUsd": 2.45553292,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },

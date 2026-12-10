@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 2.45357484,
+  "spentUsd": 2.45553292,
   "calls": [
-    {
-      "at": "2026-12-02T20:48:59.109Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 4784,
-      "cacheRead": 0,
-      "cacheWrite": 1859,
-      "output": 142,
-      "usd": 0.0007817750000000001
-    },
-    {
-      "at": "2026-12-02T20:49:17.917Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 682,
-      "cacheRead": 0,
-      "cacheWrite": 3592,
-      "output": 113,
-      "usd": 0.0005737
-    },
     {
       "at": "2026-12-02T21:50:00.792Z",
       "kind": "thought",
@@ -5003,6 +4983,26 @@
       "cacheWrite": 0,
       "output": 255,
       "usd": 0.00069725
+    },
+    {
+      "at": "2026-12-10T09:43:07.532Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6673,
+      "cacheRead": 0,
+      "cacheWrite": 3735,
+      "output": 409,
+      "usd": 0.001338675
+    },
+    {
+      "at": "2026-12-10T09:45:43.711Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 884,
+      "cacheRead": 0,
+      "cacheWrite": 3608,
+      "output": 160,
+      "usd": 0.0006194
     }
   ],
   "byKind": {
@@ -5015,12 +5015,12 @@
       "usd": 0.03868906
     },
     "thought": {
-      "calls": 198,
-      "input": 144002,
+      "calls": 199,
+      "input": 144886,
       "cacheRead": 21673,
-      "cacheWrite": 692122,
-      "output": 20010,
-      "usd": 0.11113752
+      "cacheWrite": 695730,
+      "output": 20170,
+      "usd": 0.11175692
     },
     "read": {
       "calls": 146,
@@ -5031,12 +5031,12 @@
       "usd": 0.07514104
     },
     "decide": {
-      "calls": 89,
-      "input": 584883,
+      "calls": 90,
+      "input": 591556,
       "cacheRead": 112171,
-      "cacheWrite": 220368,
-      "output": 153403,
-      "usd": 0.16385757
+      "cacheWrite": 224103,
+      "output": 153812,
+      "usd": 0.16519625
     },
     "reflection": {
       "calls": 16,
