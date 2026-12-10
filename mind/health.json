@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-10T12:49:01.354Z",
+  "updatedAt": "2026-12-10T13:04:39.848Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T12:49:01.354Z",
+    "at": "2026-12-10T13:04:39.848Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: write, tended Sums Corner",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-10:d888429a",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "tend",
-      "targetId": "sums-corner",
-      "until": "2026-12-10T13:04:38.192Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Crooked Sums",
+      "until": "2026-12-10T13:24:39.848Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-10T12:34:38.192Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 841,
+    "ticks": 858,
     "decideCalls": 11,
     "callsByKind": {
       "morning": 2,
@@ -34,7 +36,7 @@
       "found": 1,
       "reflection": 2,
       "sketch": 2,
-      "tend": 1,
+      "tend": 2,
       "art": 1
     },
     "spendByKind": {
@@ -45,13 +47,13 @@
       "found": 0.0016114249999999999,
       "reflection": 0.058717,
       "sketch": 0.085616,
-      "tend": 0.0013150999999999998,
+      "tend": 0.0026492,
       "art": 0.000455275
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 3,
-      "stepDone": 11,
+      "stepDone": 12,
       "buildResult": 2,
       "sparked": 1,
       "reflected": 1
@@ -71,7 +73,8 @@
       "write sums-corner": 1,
       "wander Modern Times": 1,
       "wander iamtechartist/water-world": 1,
-      "build Cat Sums Click Build": 1
+      "build Cat Sums Click Build": 1,
+      "write Crooked Sums": 1
     },
     "longestGapMinutes": 3
   },
@@ -89,18 +92,18 @@
     }
   },
   "allowance": {
-    "points": 1334,
+    "points": 1324,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 154
+    "minutes": 169
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.55685971,
+    "monthUsd": 2.55819381,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
