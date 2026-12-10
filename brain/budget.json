@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 2.56538093,
+  "spentUsd": 2.58016449,
   "calls": [
-    {
-      "at": "2026-12-03T16:58:01.214Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 499,
-      "cacheRead": 0,
-      "cacheWrite": 1859,
-      "output": 148,
-      "usd": 0.00035627499999999997
-    },
-    {
-      "at": "2026-12-03T16:58:01.214Z",
-      "kind": "vision",
-      "model": "claude-haiku-5-5",
-      "input": 946,
-      "cacheRead": 0,
-      "cacheWrite": 983,
-      "output": 132,
-      "usd": 0.00028347500000000005
-    },
     {
       "at": "2026-12-03T16:58:01.214Z",
       "kind": "read",
@@ -5003,6 +4983,26 @@
       "cacheWrite": 0,
       "output": 2319,
       "usd": 0.0018716300000000002
+    },
+    {
+      "at": "2026-12-10T13:55:43.432Z",
+      "kind": "goalreview",
+      "model": "claude-sonnet-5-5",
+      "input": 2189,
+      "cacheRead": 0,
+      "cacheWrite": 3192,
+      "output": 226,
+      "usd": 0.014618
+    },
+    {
+      "at": "2026-12-10T13:56:59.070Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 754,
+      "cacheRead": 3616,
+      "cacheWrite": 0,
+      "output": 108,
+      "usd": 0.00016556
     }
   ],
   "byKind": {
@@ -5015,12 +5015,12 @@
       "usd": 0.03868906
     },
     "thought": {
-      "calls": 207,
-      "input": 151099,
-      "cacheRead": 21673,
+      "calls": 208,
+      "input": 151853,
+      "cacheRead": 25289,
       "cacheWrite": 724650,
-      "output": 21079,
-      "usd": 0.11644772
+      "output": 21187,
+      "usd": 0.11661328
     },
     "read": {
       "calls": 151,
@@ -5071,12 +5071,12 @@
       "usd": 0.899589
     },
     "goalreview": {
-      "calls": 5,
-      "input": 10559,
+      "calls": 6,
+      "input": 12748,
       "cacheRead": 0,
-      "cacheWrite": 15916,
-      "output": 1257,
-      "usd": 0.073478
+      "cacheWrite": 19108,
+      "output": 1483,
+      "usd": 0.088096
     },
     "vision": {
       "calls": 3,

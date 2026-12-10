@@ -1,16 +1,13 @@
 {
-  "updatedAt": "2026-12-10T13:54:52.424Z",
+  "updatedAt": "2026-12-10T14:09:14.809Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T13:54:52.424Z",
+    "at": "2026-12-10T14:09:14.809Z",
     "asleep": false,
-    "summary": "wandered from https://www.dwitter.net/d/36860, thought about replan, plan rejected",
-    "think": "decide",
-    "triggers": [
-      "replan",
-      "stepDone"
-    ],
+    "summary": "",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -18,32 +15,34 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-10T12:34:38.192Z",
-    "idleMinutes": 1
+    "idleMinutes": 15
   },
   "today": {
-    "ticks": 910,
+    "ticks": 925,
     "decideCalls": 13,
     "callsByKind": {
       "morning": 2,
       "decide": 11,
-      "thought": 14,
+      "thought": 15,
       "read": 13,
       "found": 1,
       "reflection": 2,
       "sketch": 2,
       "tend": 2,
-      "art": 2
+      "art": 2,
+      "goalreview": 1
     },
     "spendByKind": {
       "morning": 0.005076025,
       "decide": 0.021177209999999995,
-      "thought": 0.0082883,
+      "thought": 0.00845386,
       "read": 0.005117460000000001,
       "found": 0.0016114249999999999,
       "reflection": 0.058717,
       "sketch": 0.085616,
       "tend": 0.0026492,
-      "art": 0.00094845
+      "art": 0.00094845,
+      "goalreview": 0.014618
     },
     "triggersByKind": {
       "newDay": 1,
@@ -95,11 +94,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 220
+    "minutes": 234
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.56538093,
+    "monthUsd": 2.58016449,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
