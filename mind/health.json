@@ -1,39 +1,52 @@
 {
-  "updatedAt": "2026-12-10T06:36:37.691Z",
+  "updatedAt": "2026-12-10T06:46:55.749Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T06:36:37.691Z",
+    "at": "2026-12-10T06:46:55.749Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": null,
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-09T20:17:54.414Z",
-    "idleMinutes": 51
+    "planId": "2026-12-10:54032e19",
+    "stepsLeft": 3,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36858",
+      "until": "2026-12-10T07:16:55.749Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-10T06:46:55.749Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 454,
-    "decideCalls": 2,
+    "ticks": 465,
+    "decideCalls": 3,
     "callsByKind": {
-      "morning": 2
+      "morning": 2,
+      "decide": 1
     },
     "spendByKind": {
-      "morning": 0.005076025
+      "morning": 0.005076025,
+      "decide": 0.002672875
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://www.dwitter.net/d/36858": 1
+    },
     "longestGapMinutes": 2
   },
   "quotas": {
@@ -50,18 +63,18 @@
     }
   },
   "allowance": {
-    "points": 1500,
+    "points": 1496,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 50
+    "minutes": 60
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.34424475,
+    "monthUsd": 2.34691763,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
