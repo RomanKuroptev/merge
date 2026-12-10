@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-10T17:00:02.848Z",
+  "updatedAt": "2026-12-10T17:15:08.176Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T17:00:02.848Z",
+    "at": "2026-12-10T17:15:08.176Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: tinker, wandered from https://en.wikipedia.org/wiki/World_Meteorological_Organization",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-10:46e7ec28",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/World_Meteorological_Organiza…",
-      "until": "2026-12-10T17:15:07.948Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Starfield Twist, Not a Grid",
+      "until": "2026-12-10T18:15:08.176Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-10T16:45:07.948Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1099,
+    "ticks": 1114,
     "decideCalls": 16,
     "callsByKind": {
       "morning": 2,
       "decide": 14,
       "thought": 19,
-      "read": 16,
+      "read": 20,
       "found": 1,
       "reflection": 2,
       "sketch": 3,
@@ -42,7 +44,7 @@
       "morning": 0.005076025,
       "decide": 0.026743189999999997,
       "thought": 0.010797560000000003,
-      "read": 0.007246295000000001,
+      "read": 0.00979846,
       "found": 0.0016114249999999999,
       "reflection": 0.058717,
       "sketch": 0.118499,
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 17,
+      "stepDone": 18,
       "buildResult": 2,
       "sparked": 1,
       "reflected": 1
@@ -77,7 +79,7 @@
       "write Crooked Sums": 1,
       "wander https://www.dwitter.net/d/36860": 1,
       "wander https://github.com/henmedia/layerling": 1,
-      "tinker Starfield Twist, Not a Grid": 1,
+      "tinker Starfield Twist, Not a Grid": 2,
       "write Starfield Without a Grid": 1,
       "wander https://en.wikipedia.org/wiki/World_Meteorological_Organiza…": 1
     },
@@ -85,7 +87,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 16,
+      "used": 20,
       "max": 40
     }
   },
@@ -93,22 +95,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.391
+      "share": 0.37
     }
   },
   "allowance": {
-    "points": 1281,
+    "points": 1260,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 34
+    "minutes": 49
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.6235986,
+    "monthUsd": 2.62615077,
     "capUsd": 15,
     "paceUsd": 4.838709677419355
   },
@@ -131,14 +133,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 42,
-      "strangers": 42,
+      "trips": 43,
+      "strangers": 43,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.391,
+      "share": 0.37,
       "wouldFire": false
     },
     "draws": {
