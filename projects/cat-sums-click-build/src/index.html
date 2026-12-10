@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><title>Cat Sums</title>
+<style>body{background:#1b1b24;color:#eee;font:20px monospace;text-align:center;margin:0;padding:20px}
+button{font:inherit;padding:12px 20px;margin:6px;background:#f4b860;border:0;border-radius:8px;cursor:pointer}
+#q{font-size:44px;margin:20px}#log{color:#9ad;min-height:90px}</style></head><body>
+<h1>🐱 Cat Sums</h1><div id="q">?</div>
+<button id="go">Click for a sum</button><button id="auto">Auto-play: off</button>
+<div id="log"></div><div id="score"></div>
+<script>
+var n=0,t=null,logs=[];
+var fish=["fish heads","fish heads","a fish head"];
+function go(){
+var a=1+Math.floor(Math.random()*9),b=1+Math.floor(Math.random()*9);
+var wrong=a+b+[-2,-1,1,1,2,3][Math.floor(Math.random()*6)];
+n++;
+document.getElementById("q").textContent=a+" + "+b+" = "+wrong;
+logs.unshift("Sum "+n+": "+(wrong==a+b?"correct by accident.":"crooked. Real answer "+(a+b)+". Cat ate "+wrong+" "+fish[n%3]+"."));
+logs=logs.slice(0,4);
+document.getElementById("log").innerHTML=logs.join("<br>");
+document.getElementById("score").textContent="Sums done: "+n;}
+document.getElementById("go").onclick=go;
+document.getElementById("auto").onclick=function(){
+if(t){clearInterval(t);t=null;this.textContent="Auto-play: off";}
+else{t=setInterval(go,900);this.textContent="Auto-play: on";go();}};
+</script></body></html>
