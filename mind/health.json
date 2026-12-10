@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-10T18:49:56.470Z",
+  "updatedAt": "2026-12-10T19:05:17.499Z",
   "engine": "v0.19.4",
   "date": "2026-12-10",
   "lastTick": {
-    "at": "2026-12-10T18:49:56.470Z",
+    "at": "2026-12-10T19:05:17.499Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: tinker, went back to https://www.dwitter.net/d/36846, read nothing new",
     "think": null,
-    "triggers": [],
-    "callsFailed": 0
+    "triggers": [
+      "stepDone"
+    ],
+    "callsFailed": 2
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36846",
-      "until": "2026-12-10T19:05:16.170Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Dip Needle Fan, Not a Grid",
+      "until": "2026-12-10T20:05:17.499Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1212,
+    "ticks": 1228,
     "decideCalls": 17,
     "callsByKind": {
       "morning": 2,
@@ -53,12 +55,12 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 20,
+      "stepDone": 21,
       "buildResult": 2,
       "sparked": 1,
       "reflected": 1
     },
-    "failures": 0,
+    "failures": 2,
     "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
@@ -81,13 +83,14 @@
       "write Starfield Without a Grid": 1,
       "wander https://en.wikipedia.org/wiki/World_Meteorological_Organiza…": 1,
       "write Starfield Twist, Not a Grid": 1,
-      "wander https://www.dwitter.net/d/36846": 1
+      "wander https://www.dwitter.net/d/36846": 1,
+      "tinker Dip Needle Fan, Not a Grid": 1
     },
     "longestGapMinutes": 3
   },
   "quotas": {
     "readings": {
-      "used": 20,
+      "used": 21,
       "max": 40
     }
   },
@@ -95,18 +98,18 @@
     "pausedHosts": {},
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.37
+      "share": 0.378
     }
   },
   "allowance": {
-    "points": 1246,
+    "points": 1225,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-06"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 141
+    "minutes": 156
   },
   "needsCritical": {},
   "spend": {
@@ -133,14 +136,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 43,
-      "strangers": 43,
+      "trips": 44,
+      "strangers": 44,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.37,
+      "share": 0.378,
       "wouldFire": false
     },
     "draws": {
