@@ -1,34 +1,38 @@
 {
-  "updatedAt": "2026-12-12T06:34:11.966Z",
+  "updatedAt": "2026-12-12T06:50:11.683Z",
   "engine": "v0.19.4",
   "date": "2026-12-12",
   "lastTick": {
-    "at": "2026-12-12T06:34:11.966Z",
-    "asleep": true,
-    "summary": "",
-    "think": null,
-    "triggers": [],
-    "callsFailed": 0
+    "at": "2026-12-12T06:50:11.683Z",
+    "asleep": false,
+    "summary": "sync",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
+    "callsFailed": 1
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
-    "idleMinutes": 0
+    "idleMinutes": 12
   },
   "today": {
-    "ticks": 450,
+    "ticks": 463,
     "decideCalls": 0,
     "callsByKind": {},
     "spendByKind": {},
-    "triggersByKind": {},
-    "failures": 0,
+    "triggersByKind": {
+      "newDay": 12
+    },
+    "failures": 16,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
-    "longestGapMinutes": 0
+    "longestGapMinutes": 1
   },
   "quotas": {
     "readings": {
@@ -51,7 +55,7 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 1300
+    "minutes": 1313
   },
   "needsCritical": {},
   "spend": {
@@ -100,5 +104,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "16 failed calls today"
+  ]
 }
