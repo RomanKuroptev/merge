@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T22:54:04.907Z",
+  "updatedAt": "2026-12-13T23:09:13.605Z",
   "engine": "v0.19.4",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "lastTick": {
-    "at": "2026-12-13T22:54:04.907Z",
+    "at": "2026-12-13T23:09:13.605Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,19 +18,17 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1255,
+    "ticks": 10,
     "decideCalls": 0,
     "callsByKind": {},
     "spendByKind": {},
-    "triggersByKind": {
-      "newDay": 739
-    },
-    "failures": 906,
+    "triggersByKind": {},
+    "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
-    "longestGapMinutes": 1
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
@@ -40,10 +38,7 @@
   },
   "web": {
     "pausedHosts": {},
-    "topHost": {
-      "host": "www.dwitter.net",
-      "share": 0.378
-    }
+    "topHost": null
   },
   "allowance": {
     "points": 1500,
@@ -53,13 +48,13 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 775
+    "minutes": 790
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 2.66506893,
     "capUsd": 15,
-    "paceUsd": 6.290322580645161
+    "paceUsd": 6.774193548387097
   },
   "openBuild": null,
   "credit": "ok",
@@ -84,25 +79,20 @@
       "share": 1,
       "noDoorDays": 0
     },
-    "oneHost": {
-      "host": "www.dwitter.net",
-      "share": 0.378,
-      "wouldFire": false
-    },
+    "oneHost": null,
     "draws": {
       "collisionsUsed": 16,
       "constraintsOffered": 16,
       "constraintsRefused": 1
     },
     "places": {
-      "wouldFire": 1,
+      "wouldFire": 0,
       "repeatedPlace": 0,
-      "stuckInOnePlace": 1,
+      "stuckInOnePlace": 0,
       "weekendRevisit": 0
     }
   },
   "warnings": [
-    "906 failed calls today",
     "no tend, expand, found, tinker or write in 3 days"
   ]
 }
