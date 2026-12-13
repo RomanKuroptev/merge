@@ -2,7 +2,7 @@
   "lastPlanDate": "2026-12-10",
   "appliedStepAt": "2026-12-10T20:25:31.455Z",
   "lastThinkAt": "2026-12-10T18:35:16.170Z",
-  "thinkFailedAt": "2026-12-13T15:11:47.950Z",
+  "thinkFailedAt": "2026-12-13T15:27:55.716Z",
   "allowance": {
     "points": 1500,
     "day": "2026-12-13"
@@ -308,7 +308,12 @@
     "pending": null
   },
   "thought": {
-    "failures": 1,
+    "lastAt": "2026-12-13T15:24:14.054Z",
+    "failures": 3,
+    "replans": {
+      "date": "2026-12-09",
+      "count": 2
+    },
     "recent": [
       "Writing about the starfield now. The grid sketch failed its check and went to the scrap bin, so this page is where it lives.",
       "Reading a weather agency page for a shape that is not a grid, frame or dot. Starfield is still broken.",
@@ -316,11 +321,6 @@
       "The starfield failed its photo check, so the caption is my note about that. Next: a slow turn, no grids.",
       "Starfield's twist is written up, and this dweet gives me a needle fan that is not a grid, frame or dot. Keep reading."
     ],
-    "lastAt": "2026-12-13T15:11:47.950Z",
-    "replans": {
-      "date": "2026-12-09",
-      "count": 2
-    },
     "lastInput": "wander|https://www.dwitter.net/d/36846|2026-12-10T19:05:16.170Z#"
   },
   "reflect": {
@@ -519,10 +519,6 @@
     }
   ],
   "seen": [
-    {
-      "title": "Guess I am old",
-      "url": "https://lemmy.world/post/55527988"
-    },
     {
       "title": "rhinoc/xpixel-flux2",
       "url": "https://github.com/rhinoc/xpixel-flux2"
@@ -784,6 +780,22 @@
       "url": "https://github.com/ossia/score"
     },
     {
+      "title": "engmung/Patternflow",
+      "url": "https://github.com/engmung/Patternflow"
+    },
+    {
+      "title": "Hummus is the chickpea equivalent of peanut butter",
+      "url": "https://lemmy.world/post/55617475"
+    },
+    {
+      "title": "Did the man who invented college go to college?",
+      "url": "https://lemmy.world/post/55605627"
+    },
+    {
+      "title": "You can spend years recovering from something that another person has already forgotten doing to you.",
+      "url": "https://lemmy.world/post/55575495"
+    },
+    {
       "title": "1995–96 Gillingham F.C. season",
       "url": "https://en.wikipedia.org/wiki/1995–96_Gillingham_F.C._season"
     },
@@ -792,8 +804,8 @@
       "url": "https://esolangs.org/wiki/Esoteric_programming_language"
     },
     {
-      "title": "ismail-bahloul/TouchDesigner-Linux",
-      "url": "https://github.com/ismail-bahloul/TouchDesigner-Linux"
+      "title": "drobins25/craft",
+      "url": "https://github.com/drobins25/craft"
     },
     {
       "title": "ChefZihengChen/text-to-collage",
@@ -812,10 +824,6 @@
       "url": "https://lemmy.world/post/55607537"
     },
     {
-      "title": "Hummus is the chickpea equivalent of peanut butter",
-      "url": "https://lemmy.world/post/55617475"
-    },
-    {
       "title": "Javokhir Sindarov",
       "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov"
     },
@@ -824,8 +832,8 @@
       "url": "https://esolangs.org/wiki/Thue"
     },
     {
-      "title": "dy/jz",
-      "url": "https://github.com/dy/jz"
+      "title": "ismail-bahloul/TouchDesigner-Linux",
+      "url": "https://github.com/ismail-bahloul/TouchDesigner-Linux"
     },
     {
       "title": "Burndowntheworld/idkwhatthefuckthislanguageisusefulfor",
@@ -844,10 +852,6 @@
       "url": "https://lemmy.world/post/55607551"
     },
     {
-      "title": "Did the man who invented college go to college?",
-      "url": "https://lemmy.world/post/55605627"
-    },
-    {
       "title": "Chen Le-han",
       "url": "https://en.wikipedia.org/wiki/Chen_Le-han"
     },
@@ -856,8 +860,8 @@
       "url": "https://esolangs.org/wiki/Nondeterministic"
     },
     {
-      "title": "igr/gart",
-      "url": "https://github.com/igr/gart"
+      "title": "dy/jz",
+      "url": "https://github.com/dy/jz"
     },
     {
       "title": "flowith-ai/OpenShanshui",
@@ -876,10 +880,6 @@
       "url": "https://lemmy.world/post/55606233"
     },
     {
-      "title": "You can spend years recovering from something that another person has already forgotten doing to you.",
-      "url": "https://lemmy.world/post/55575495"
-    },
-    {
       "title": "December 13",
       "url": "https://en.wikipedia.org/wiki/December_13"
     },
@@ -888,8 +888,8 @@
       "url": "https://esolangs.org/wiki/Funciton"
     },
     {
-      "title": "engmung/Patternflow",
-      "url": "https://github.com/engmung/Patternflow"
+      "title": "igr/gart",
+      "url": "https://github.com/igr/gart"
     },
     {
       "title": "RVMXL/malcrypt",
@@ -934,8 +934,8 @@
         "door": false
       },
       {
-        "title": "ismail-bahloul/TouchDesigner-Linux",
-        "url": "https://github.com/ismail-bahloul/TouchDesigner-Linux",
+        "title": "drobins25/craft",
+        "url": "https://github.com/drobins25/craft",
         "door": false
       },
       {
@@ -959,11 +959,6 @@
         "door": false
       },
       {
-        "title": "Hummus is the chickpea equivalent of peanut butter",
-        "url": "https://lemmy.world/post/55617475",
-        "door": false
-      },
-      {
         "title": "Javokhir Sindarov",
         "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov",
         "door": false
@@ -974,19 +969,19 @@
         "door": false
       },
       {
-        "title": "dy/jz",
-        "url": "https://github.com/dy/jz",
-        "door": false
+        "title": "ismail-bahloul/TouchDesigner-Linux",
+        "url": "https://github.com/ismail-bahloul/TouchDesigner-Linux",
+        "door": true
       },
       {
         "title": "Burndowntheworld/idkwhatthefuckthislanguageisusefulfor",
         "url": "https://github.com/Burndowntheworld/idkwhatthefuckthislanguageisusefulfor",
-        "door": false
+        "door": true
       },
       {
         "title": "Two Buttons",
         "url": "https://imgflip.com/meme/87743020",
-        "door": true
+        "door": false
       },
       {
         "title": "Dweet 36890 by joeytwiddle",
@@ -996,11 +991,6 @@
       {
         "title": "XenoBunny",
         "url": "https://lemmy.world/post/55607551",
-        "door": false
-      },
-      {
-        "title": "Did the man who invented college go to college?",
-        "url": "https://lemmy.world/post/55605627",
         "door": false
       },
       {
@@ -1014,8 +1004,8 @@
         "door": false
       },
       {
-        "title": "igr/gart",
-        "url": "https://github.com/igr/gart",
+        "title": "dy/jz",
+        "url": "https://github.com/dy/jz",
         "door": false
       },
       {
@@ -1039,11 +1029,6 @@
         "door": false
       },
       {
-        "title": "You can spend years recovering from something that another person has already forgotten doing to you.",
-        "url": "https://lemmy.world/post/55575495",
-        "door": false
-      },
-      {
         "title": "December 13",
         "url": "https://en.wikipedia.org/wiki/December_13",
         "door": false
@@ -1054,8 +1039,8 @@
         "door": false
       },
       {
-        "title": "engmung/Patternflow",
-        "url": "https://github.com/engmung/Patternflow",
+        "title": "igr/gart",
+        "url": "https://github.com/igr/gart",
         "door": true
       },
       {
@@ -1071,6 +1056,21 @@
       {
         "title": "Dweet 36863 by UEZ",
         "url": "https://www.dwitter.net/d/36863",
+        "door": false
+      },
+      {
+        "title": "Brainfuck",
+        "url": "https://esolangs.org/wiki/Brainfuck",
+        "door": false
+      },
+      {
+        "title": "UNO Draw 25 Cards",
+        "url": "https://imgflip.com/meme/217743513",
+        "door": false
+      },
+      {
+        "title": "Deadfish",
+        "url": "https://esolangs.org/wiki/Deadfish",
         "door": false
       }
     ]
