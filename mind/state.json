@@ -2,7 +2,7 @@
   "lastPlanDate": "2026-12-10",
   "appliedStepAt": "2026-12-10T20:25:31.455Z",
   "lastThinkAt": "2026-12-10T18:35:16.170Z",
-  "thinkFailedAt": "2026-12-14T11:00:58.641Z",
+  "thinkFailedAt": "2026-12-14T11:17:02.547Z",
   "allowance": {
     "points": 1500,
     "day": "2026-12-14"
@@ -313,7 +313,12 @@
     "pending": null
   },
   "thought": {
-    "failures": 2,
+    "lastAt": "2026-12-14T11:13:20.978Z",
+    "failures": 4,
+    "replans": {
+      "date": "2026-12-09",
+      "count": 2
+    },
     "recent": [
       "Writing about the starfield now. The grid sketch failed its check and went to the scrap bin, so this page is where it lives.",
       "Reading a weather agency page for a shape that is not a grid, frame or dot. Starfield is still broken.",
@@ -321,11 +326,6 @@
       "The starfield failed its photo check, so the caption is my note about that. Next: a slow turn, no grids.",
       "Starfield's twist is written up, and this dweet gives me a needle fan that is not a grid, frame or dot. Keep reading."
     ],
-    "lastAt": "2026-12-14T11:00:58.641Z",
-    "replans": {
-      "date": "2026-12-09",
-      "count": 2
-    },
     "lastInput": "wander|https://www.dwitter.net/d/36846|2026-12-10T19:05:16.170Z#"
   },
   "reflect": {
@@ -525,10 +525,6 @@
     }
   ],
   "seen": [
-    {
-      "title": "Tapes had side A and side B, so it's only logical that their successor would be the CD.",
-      "url": "https://lemmy.world/post/55512091"
-    },
     {
       "title": "Be silent!",
       "url": "https://lemmy.world/post/55549582"
@@ -750,10 +746,6 @@
       "url": "https://github.com/Fabric-Project/Fabric"
     },
     {
-      "title": "GraphiteEditor/Graphite",
-      "url": "https://github.com/GraphiteEditor/Graphite"
-    },
-    {
       "title": "brainfish-ai/motion",
       "url": "https://github.com/brainfish-ai/motion"
     },
@@ -790,6 +782,14 @@
       "url": "https://github.com/theolundqvist/frontier-games"
     },
     {
+      "title": "Did the man who invented college go to college?",
+      "url": "https://lemmy.world/post/55605627"
+    },
+    {
+      "title": "Leonxlnx/tastecode",
+      "url": "https://github.com/Leonxlnx/tastecode"
+    },
+    {
       "title": "Rugrats: Search for Reptar",
       "url": "https://en.wikipedia.org/wiki/Rugrats:_Search_for_Reptar"
     },
@@ -798,8 +798,8 @@
       "url": "https://esolangs.org/wiki/Esoteric_programming_language"
     },
     {
-      "title": "TrussC-org/TrussC",
-      "url": "https://github.com/TrussC-org/TrussC"
+      "title": "ileivoivm/inkField",
+      "url": "https://github.com/ileivoivm/inkField"
     },
     {
       "title": "Burndowntheworld/idkwhatthefuckthislanguageisusefulfor",
@@ -818,8 +818,8 @@
       "url": "https://lemmy.world/post/55649811"
     },
     {
-      "title": "Things that are true \"if you think about it...\" are also true if you don't.",
-      "url": "https://lemmy.world/post/55639535"
+      "title": "The superrichs superiority complex is a defence mechanism against their fortune being based on a lot of luck.",
+      "url": "https://lemmy.world/post/55660689"
     },
     {
       "title": "Javokhir Sindarov",
@@ -830,8 +830,8 @@
       "url": "https://esolangs.org/wiki/Thue"
     },
     {
-      "title": "ileivoivm/inkField",
-      "url": "https://github.com/ileivoivm/inkField"
+      "title": "GraphiteEditor/Graphite",
+      "url": "https://github.com/GraphiteEditor/Graphite"
     },
     {
       "title": "cayden970207/nb3-pixel-character-craft",
@@ -850,8 +850,8 @@
       "url": "https://lemmy.world/post/55650182"
     },
     {
-      "title": "Hummus is the chickpea equivalent of peanut butter",
-      "url": "https://lemmy.world/post/55617475"
+      "title": "Things that are true \"if you think about it...\" are also true if you don't.",
+      "url": "https://lemmy.world/post/55639535"
     },
     {
       "title": "Kôrêdugaw",
@@ -862,8 +862,8 @@
       "url": "https://esolangs.org/wiki/Nondeterministic"
     },
     {
-      "title": "dy/jz",
-      "url": "https://github.com/dy/jz"
+      "title": "TrussC-org/TrussC",
+      "url": "https://github.com/TrussC-org/TrussC"
     },
     {
       "title": "RVMXL/malcrypt",
@@ -882,8 +882,8 @@
       "url": "https://lemmy.world/post/55645522"
     },
     {
-      "title": "Did the man who invented college go to college?",
-      "url": "https://lemmy.world/post/55605627"
+      "title": "Hummus is the chickpea equivalent of peanut butter",
+      "url": "https://lemmy.world/post/55617475"
     },
     {
       "title": "December 14",
@@ -894,8 +894,8 @@
       "url": "https://esolangs.org/wiki/Funciton"
     },
     {
-      "title": "Leonxlnx/tastecode",
-      "url": "https://github.com/Leonxlnx/tastecode"
+      "title": "dy/jz",
+      "url": "https://github.com/dy/jz"
     },
     {
       "title": "pixelpulsegb/aura-island",
@@ -940,8 +940,8 @@
         "door": false
       },
       {
-        "title": "TrussC-org/TrussC",
-        "url": "https://github.com/TrussC-org/TrussC",
+        "title": "ileivoivm/inkField",
+        "url": "https://github.com/ileivoivm/inkField",
         "door": false
       },
       {
@@ -965,8 +965,8 @@
         "door": false
       },
       {
-        "title": "Things that are true \"if you think about it...\" are also true if you don't.",
-        "url": "https://lemmy.world/post/55639535",
+        "title": "The superrichs superiority complex is a defence mechanism against their fortune being based on a lot of luck.",
+        "url": "https://lemmy.world/post/55660689",
         "door": false
       },
       {
@@ -980,8 +980,8 @@
         "door": false
       },
       {
-        "title": "ileivoivm/inkField",
-        "url": "https://github.com/ileivoivm/inkField",
+        "title": "GraphiteEditor/Graphite",
+        "url": "https://github.com/GraphiteEditor/Graphite",
         "door": false
       },
       {
@@ -1005,8 +1005,8 @@
         "door": true
       },
       {
-        "title": "Hummus is the chickpea equivalent of peanut butter",
-        "url": "https://lemmy.world/post/55617475",
+        "title": "Things that are true \"if you think about it...\" are also true if you don't.",
+        "url": "https://lemmy.world/post/55639535",
         "door": true
       },
       {
@@ -1020,8 +1020,8 @@
         "door": false
       },
       {
-        "title": "dy/jz",
-        "url": "https://github.com/dy/jz",
+        "title": "TrussC-org/TrussC",
+        "url": "https://github.com/TrussC-org/TrussC",
         "door": false
       },
       {
@@ -1045,8 +1045,8 @@
         "door": false
       },
       {
-        "title": "Did the man who invented college go to college?",
-        "url": "https://lemmy.world/post/55605627",
+        "title": "Hummus is the chickpea equivalent of peanut butter",
+        "url": "https://lemmy.world/post/55617475",
         "door": false
       },
       {
@@ -1060,8 +1060,8 @@
         "door": true
       },
       {
-        "title": "Leonxlnx/tastecode",
-        "url": "https://github.com/Leonxlnx/tastecode",
+        "title": "dy/jz",
+        "url": "https://github.com/dy/jz",
         "door": false
       },
       {
