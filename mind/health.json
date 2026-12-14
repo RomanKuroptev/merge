@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-14T19:50:57.761Z",
+  "updatedAt": "2026-12-14T20:07:03.027Z",
   "engine": "v0.19.4",
   "date": "2026-12-14",
   "lastTick": {
-    "at": "2026-12-14T19:50:57.761Z",
+    "at": "2026-12-14T20:07:03.027Z",
     "asleep": false,
     "summary": "sync",
     "think": "morning",
     "triggers": [
       "newDay"
     ],
-    "callsFailed": 1
+    "callsFailed": 2
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
-    "idleMinutes": 657
+    "idleMinutes": 670
   },
   "today": {
-    "ticks": 1091,
+    "ticks": 1104,
     "decideCalls": 0,
     "callsByKind": {},
     "spendByKind": {},
     "triggersByKind": {
-      "newDay": 657
+      "newDay": 670
     },
-    "failures": 806,
+    "failures": 823,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
@@ -52,7 +52,7 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 1871
+    "minutes": 1884
   },
   "needsCritical": {},
   "spend": {
@@ -97,8 +97,8 @@
     }
   },
   "warnings": [
-    "no step in progress for 657 minutes while awake",
-    "806 failed calls today",
-    "no tend, expand, found, tinker or write in 3 days"
+    "no step in progress for 670 minutes while awake",
+    "823 failed calls today",
+    "no tend, expand, found, tinker or write in 4 days"
   ]
 }
