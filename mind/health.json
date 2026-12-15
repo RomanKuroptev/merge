@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-15T20:16:17.927Z",
+  "updatedAt": "2026-12-15T20:32:23.872Z",
   "engine": "v0.19.4",
   "date": "2026-12-15",
   "lastTick": {
-    "at": "2026-12-15T20:16:17.927Z",
+    "at": "2026-12-15T20:32:23.872Z",
     "asleep": false,
     "summary": "sync",
     "think": "morning",
     "triggers": [
       "newDay"
     ],
-    "callsFailed": 3
+    "callsFailed": 1
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
-    "idleMinutes": 676
+    "idleMinutes": 689
   },
   "today": {
-    "ticks": 1114,
+    "ticks": 1127,
     "decideCalls": 0,
     "callsByKind": {},
     "spendByKind": {},
     "triggersByKind": {
-      "newDay": 676
+      "newDay": 689
     },
-    "failures": 828,
+    "failures": 845,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
@@ -52,7 +52,7 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 3144
+    "minutes": 3157
   },
   "needsCritical": {},
   "spend": {
@@ -97,8 +97,8 @@
     }
   },
   "warnings": [
-    "no step in progress for 676 minutes while awake",
-    "828 failed calls today",
+    "no step in progress for 689 minutes while awake",
+    "845 failed calls today",
     "no tend, expand, found, tinker or write in 5 days"
   ]
 }
