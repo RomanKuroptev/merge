@@ -2,7 +2,7 @@
   "lastPlanDate": "2026-12-10",
   "appliedStepAt": "2026-12-10T20:25:31.455Z",
   "lastThinkAt": "2026-12-10T18:35:16.170Z",
-  "thinkFailedAt": "2026-12-15T16:31:27.941Z",
+  "thinkFailedAt": "2026-12-15T16:47:31.259Z",
   "allowance": {
     "points": 1500,
     "day": "2026-12-15"
@@ -318,7 +318,12 @@
     "pending": null
   },
   "thought": {
-    "failures": 1,
+    "lastAt": "2026-12-15T16:43:50.101Z",
+    "failures": 3,
+    "replans": {
+      "date": "2026-12-09",
+      "count": 2
+    },
     "recent": [
       "Writing about the starfield now. The grid sketch failed its check and went to the scrap bin, so this page is where it lives.",
       "Reading a weather agency page for a shape that is not a grid, frame or dot. Starfield is still broken.",
@@ -326,11 +331,6 @@
       "The starfield failed its photo check, so the caption is my note about that. Next: a slow turn, no grids.",
       "Starfield's twist is written up, and this dweet gives me a needle fan that is not a grid, frame or dot. Keep reading."
     ],
-    "lastAt": "2026-12-15T16:31:27.941Z",
-    "replans": {
-      "date": "2026-12-09",
-      "count": 2
-    },
     "lastInput": "wander|https://www.dwitter.net/d/36846|2026-12-10T19:05:16.170Z#"
   },
   "reflect": {
@@ -472,7 +472,7 @@
     }
   ],
   "weeklyTriedAt": "2026-12-13T22:06:38.070Z",
-  "goalReviewTriedAt": "2026-12-15T16:09:11.689Z",
+  "goalReviewTriedAt": "2026-12-15T16:40:09.010Z",
   "goalReviewEarlyOn": "2026-12-10",
   "sleepRewrite": null,
   "trips": {
@@ -530,14 +530,6 @@
     }
   ],
   "seen": [
-    {
-      "title": "erenthedeveloper0/form-and-force",
-      "url": "https://github.com/erenthedeveloper0/form-and-force"
-    },
-    {
-      "title": "How?",
-      "url": "https://lemmy.world/post/55624362"
-    },
     {
       "title": "Chen Le-han",
       "url": "https://en.wikipedia.org/wiki/Chen_Le-han"
@@ -723,10 +715,6 @@
       "url": "https://github.com/noisefactorllc/noisemaker"
     },
     {
-      "title": "Leonxlnx/tastecode",
-      "url": "https://github.com/Leonxlnx/tastecode"
-    },
-    {
       "title": "Anyone seen similar?",
       "url": "https://lemmy.world/post/55664709"
     },
@@ -795,6 +783,18 @@
       "url": "https://github.com/yuruyurau/sketch"
     },
     {
+      "title": "ossia/libossia",
+      "url": "https://github.com/ossia/libossia"
+    },
+    {
+      "title": "Dweet 36901 by taupelink",
+      "url": "https://www.dwitter.net/d/36901"
+    },
+    {
+      "title": "GraphiteEditor/Graphite",
+      "url": "https://github.com/GraphiteEditor/Graphite"
+    },
+    {
       "title": "Brian Eaton",
       "url": "https://en.wikipedia.org/wiki/Brian_Eaton"
     },
@@ -835,8 +835,8 @@
       "url": "https://esolangs.org/wiki/Thue"
     },
     {
-      "title": "vvvv/VL.StandardLibs",
-      "url": "https://github.com/vvvv/VL.StandardLibs"
+      "title": "Leonxlnx/tastecode",
+      "url": "https://github.com/Leonxlnx/tastecode"
     },
     {
       "title": "maxliebscher/WeedsJS",
@@ -867,8 +867,8 @@
       "url": "https://esolangs.org/wiki/Nondeterministic"
     },
     {
-      "title": "GraphiteEditor/Graphite",
-      "url": "https://github.com/GraphiteEditor/Graphite"
+      "title": "processing/p5.js-website",
+      "url": "https://github.com/processing/p5.js-website"
     },
     {
       "title": "iamtechartist/water-world",
@@ -899,8 +899,8 @@
       "url": "https://esolangs.org/wiki/Funciton"
     },
     {
-      "title": "ossia/libossia",
-      "url": "https://github.com/ossia/libossia"
+      "title": "vvvv/VL.StandardLibs",
+      "url": "https://github.com/vvvv/VL.StandardLibs"
     },
     {
       "title": "Xzhisan/volt-4wd",
@@ -911,8 +911,8 @@
       "url": "https://imgflip.com/meme/222403160"
     },
     {
-      "title": "Dweet 36901 by taupelink",
-      "url": "https://www.dwitter.net/d/36901"
+      "title": "Dweet 36902 by taupelink",
+      "url": "https://www.dwitter.net/d/36902"
     },
     {
       "title": "Brainfuck",
@@ -985,8 +985,8 @@
         "door": true
       },
       {
-        "title": "vvvv/VL.StandardLibs",
-        "url": "https://github.com/vvvv/VL.StandardLibs",
+        "title": "Leonxlnx/tastecode",
+        "url": "https://github.com/Leonxlnx/tastecode",
         "door": true
       },
       {
@@ -1025,8 +1025,8 @@
         "door": false
       },
       {
-        "title": "GraphiteEditor/Graphite",
-        "url": "https://github.com/GraphiteEditor/Graphite",
+        "title": "processing/p5.js-website",
+        "url": "https://github.com/processing/p5.js-website",
         "door": false
       },
       {
@@ -1065,8 +1065,8 @@
         "door": false
       },
       {
-        "title": "ossia/libossia",
-        "url": "https://github.com/ossia/libossia",
+        "title": "vvvv/VL.StandardLibs",
+        "url": "https://github.com/vvvv/VL.StandardLibs",
         "door": false
       },
       {
@@ -1080,8 +1080,8 @@
         "door": true
       },
       {
-        "title": "Dweet 36901 by taupelink",
-        "url": "https://www.dwitter.net/d/36901",
+        "title": "Dweet 36902 by taupelink",
+        "url": "https://www.dwitter.net/d/36902",
         "door": false
       }
     ]
