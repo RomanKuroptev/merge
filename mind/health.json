@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-15T20:00:12.226Z",
+  "updatedAt": "2026-12-15T20:16:17.927Z",
   "engine": "v0.19.4",
   "date": "2026-12-15",
   "lastTick": {
-    "at": "2026-12-15T20:00:12.226Z",
+    "at": "2026-12-15T20:16:17.927Z",
     "asleep": false,
     "summary": "sync",
     "think": "morning",
     "triggers": [
       "newDay"
     ],
-    "callsFailed": 1
+    "callsFailed": 3
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
-    "idleMinutes": 663
+    "idleMinutes": 676
   },
   "today": {
-    "ticks": 1101,
+    "ticks": 1114,
     "decideCalls": 0,
     "callsByKind": {},
     "spendByKind": {},
     "triggersByKind": {
-      "newDay": 663
+      "newDay": 676
     },
-    "failures": 812,
+    "failures": 828,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
@@ -52,7 +52,7 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 3131
+    "minutes": 3144
   },
   "needsCritical": {},
   "spend": {
@@ -72,8 +72,8 @@
       }
     },
     "texts": {
-      "texts": 6,
-      "meanMaxSimilarity": 0.021411008062158118,
+      "texts": 5,
+      "meanMaxSimilarity": 0.024488390397481307,
       "repeatedWriting": 1,
       "repeatedDiary": 0
     },
@@ -97,8 +97,8 @@
     }
   },
   "warnings": [
-    "no step in progress for 663 minutes while awake",
-    "812 failed calls today",
-    "no tend, expand, found, tinker or write in 4 days"
+    "no step in progress for 676 minutes while awake",
+    "828 failed calls today",
+    "no tend, expand, found, tinker or write in 5 days"
   ]
 }
