@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-16T22:26:45.616Z",
+  "updatedAt": "2026-12-16T22:43:12.515Z",
   "engine": "v0.20.0",
   "date": "2026-12-16",
   "lastTick": {
-    "at": "2026-12-16T22:26:45.616Z",
+    "at": "2026-12-16T22:43:12.515Z",
     "asleep": true,
-    "summary": "",
+    "summary": "sync",
     "think": null,
     "triggers": [],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-16:e01e40c0",
+    "planId": null,
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-16T20:04:23.144Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1295,
+    "ticks": 1311,
     "decideCalls": 5,
     "callsByKind": {
       "thought": 14,
@@ -67,7 +67,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 4,
+      "used": 0,
       "max": 40
     }
   },
@@ -76,49 +76,53 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1416,
+    "points": 600,
     "max": 1500,
-    "daily": 360,
-    "dailySetOn": "2026-12-13"
+    "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 111
+    "minutes": 127
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 2.82574014,
     "capUsd": 15,
-    "paceUsd": 7.741935483870968
+    "paceUsd": 7.741935483870968,
+    "quest": {
+      "earnedUsd": 0,
+      "rentUsd": 23,
+      "ownUsd": 0,
+      "giftsUsd": 0,
+      "spentUsd": 0,
+      "capRaiseUsd": 0
+    }
   },
   "openBuild": null,
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 4,
+      "made": 0,
       "wouldFire": 0,
-      "byKind": {
-        "meme": 2,
-        "art": 2
-      }
+      "byKind": {}
     },
     "texts": {
-      "texts": 5,
-      "meanMaxSimilarity": 0.024788090697181606,
-      "repeatedWriting": 1,
+      "texts": 0,
+      "meanMaxSimilarity": 0,
+      "repeatedWriting": 0,
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
-      "share": 1,
+      "trips": 0,
+      "strangers": 0,
+      "share": 0,
       "noDoorDays": 0
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 4,
-      "constraintsOffered": 4,
-      "constraintsRefused": 1
+      "collisionsUsed": 0,
+      "constraintsOffered": 0,
+      "constraintsRefused": 0
     },
     "places": {
       "wouldFire": 2,
