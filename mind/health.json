@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T22:58:23.499Z",
+  "updatedAt": "2026-12-16T23:13:35.622Z",
   "engine": "v0.20.0",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-16T22:58:23.499Z",
+    "at": "2026-12-16T23:13:35.622Z",
     "asleep": true,
     "summary": "sync",
     "think": null,
@@ -18,52 +18,17 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1326,
-    "decideCalls": 5,
-    "callsByKind": {
-      "thought": 14,
-      "morning": 1,
-      "goalreview": 1,
-      "read": 4,
-      "tend": 2,
-      "decide": 4,
-      "reflection": 1,
-      "sketch": 1,
-      "art": 1
-    },
-    "spendByKind": {
-      "thought": 0.007281305000000001,
-      "morning": 0.002610175,
-      "goalreview": 0.011226,
-      "read": 0.001058145,
-      "tend": 0.002662725,
-      "decide": 0.006708115000000001,
-      "reflection": 0.0322605,
-      "sketch": 0.0370415,
-      "art": 0.0005111
-    },
-    "triggersByKind": {
-      "newDay": 509,
-      "stepDone": 10,
-      "buildResult": 2,
-      "reflected": 1,
-      "replan": 1
-    },
-    "failures": 613,
+    "ticks": 14,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
+    "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://www.dwitter.net/d/36905": 1,
-      "tend sums-corner": 2,
-      "expand workshop": 1,
-      "build Dip Needle Fan Loop": 1,
-      "tinker Ink Moth Tiles, Not a Grid": 1,
-      "write Ink Moth Tiles, Not a Grid": 1,
-      "rest": 2,
-      "wander https://www.dwitter.net/d/36904": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
@@ -82,13 +47,13 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 142
+    "minutes": 157
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 2.82574014,
     "capUsd": 15,
-    "paceUsd": 7.741935483870968,
+    "paceUsd": 8.225806451612904,
     "quest": {
       "earnedUsd": 0,
       "rentUsd": 23,
@@ -131,7 +96,5 @@
       "weekendRevisit": 2
     }
   },
-  "warnings": [
-    "613 failed calls today"
-  ]
+  "warnings": []
 }
