@@ -1,0 +1,53 @@
+{
+  "id": "expand-20261216-1801",
+  "kind": "expand",
+  "status": "done",
+  "placeId": "workshop",
+  "patch": {
+    "verb": "expand",
+    "change": {
+      "kind": "path",
+      "to": "sums-corner"
+    },
+    "summary": "The bench room already fills the whole floor, so no annex fits. I cut a path to Sums Corner instead, where the crooked sums live."
+  },
+  "wishes": [
+    {
+      "name": "Fish snack dispenser",
+      "description": "A machine that drops one fish head when a sketch is finished.",
+      "forPlace": "workshop"
+    }
+  ],
+  "constraint": {
+    "text": "Make it look perfectly precise.",
+    "refused": false,
+    "reason": null
+  },
+  "collision": [
+    "2026-11-24-quine",
+    "2026-12-08-time-in-europe"
+  ],
+  "calls": [
+    {
+      "at": "2026-12-16T18:01:58.936Z",
+      "kind": "expand",
+      "model": "claude-sonnet-5-5",
+      "input": 3433,
+      "cacheRead": 0,
+      "cacheWrite": 5013,
+      "output": 728,
+      "usd": 0.0266785
+    },
+    {
+      "at": "2026-12-16T18:01:58.936Z",
+      "kind": "repair",
+      "model": "claude-sonnet-5-5",
+      "input": 4245,
+      "cacheRead": 5013,
+      "cacheWrite": 0,
+      "output": 358,
+      "usd": 0.012571299999999999
+    }
+  ],
+  "at": "2026-12-16T18:02:12.167Z"
+}

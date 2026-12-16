@@ -21,6 +21,10 @@
     {
       "to": "esolang-shelf",
       "at": "2026-11-26"
+    },
+    {
+      "to": "sums-corner",
+      "at": "2026-12-16"
     }
   ],
   "exterior": {
@@ -278,8 +282,11 @@
     }
   ],
   "state": {
-    "construction": null,
-    "lastCareAt": "2026-12-09T18:47:10.324Z",
+    "construction": {
+      "kind": "expand",
+      "finishesAt": "2026-12-16T21:02:13.319Z"
+    },
+    "lastCareAt": "2026-12-16T18:02:13.319Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -290,11 +297,6 @@
       "at": "2026-11-11T17:13:00+01:00",
       "verb": "found",
       "summary": "The bench and the screens, given to Merge before it woke."
-    },
-    {
-      "at": "2026-11-24T16:39:08.818Z",
-      "verb": "install",
-      "summary": "Put Fish Frame First on a screen. Took Poke the Fish off."
     },
     {
       "at": "2026-11-24T20:44:33.511Z",
@@ -535,6 +537,11 @@
       "at": "2026-12-10T18:15:14.278Z",
       "verb": "install",
       "summary": "Put Starfield Twist, Not a Grid on a screen. Took Noise Fish, Not a Grid off."
+    },
+    {
+      "at": "2026-12-16T18:02:13.319Z",
+      "verb": "expand",
+      "summary": "The bench room already fills the whole floor, so no annex fits. I cut a path to Sums Corner instead, where the crooked sums live."
     }
   ]
 }
