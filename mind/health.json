@@ -1,38 +1,42 @@
 {
-  "updatedAt": "2026-12-16T18:03:32.516Z",
+  "updatedAt": "2026-12-16T18:03:54.764Z",
   "engine": "v0.20.0",
   "date": "2026-12-16",
   "lastTick": {
-    "at": "2026-12-16T18:03:32.516Z",
+    "at": "2026-12-16T18:03:54.764Z",
     "asleep": false,
-    "summary": "rewrote its page, reflected",
-    "think": null,
-    "triggers": [],
+    "summary": "1 build result, thought about buildResult, step 1/3: tinker, new plan",
+    "think": "decide",
+    "triggers": [
+      "buildResult",
+      "reflected",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-16:daa70a44",
-    "stepsLeft": 3,
+    "planId": "2026-12-16:148c3a8a",
+    "stepsLeft": 2,
     "current": {
-      "index": 3,
-      "verb": "build",
-      "targetId": "Dip Needle Fan Loop",
-      "until": "2026-12-16T19:31:19.991Z",
+      "index": 0,
+      "verb": "tinker",
+      "targetId": "Ink Moth Tiles, Not a Grid",
+      "until": "2026-12-16T19:03:54.764Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-16T16:30:58.452Z",
+    "lastReplanAt": "2026-12-16T18:03:54.764Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1023,
-    "decideCalls": 2,
+    "ticks": 1024,
+    "decideCalls": 3,
     "callsByKind": {
       "thought": 6,
       "morning": 1,
       "goalreview": 1,
       "read": 2,
       "tend": 1,
-      "decide": 1,
+      "decide": 2,
       "reflection": 1
     },
     "spendByKind": {
@@ -41,13 +45,14 @@
       "goalreview": 0.011226,
       "read": 0.000536005,
       "tend": 0.0013555,
-      "decide": 0.001378275,
+      "decide": 0.003114375,
       "reflection": 0.0322605
     },
     "triggersByKind": {
       "newDay": 509,
-      "stepDone": 3,
-      "buildResult": 1
+      "stepDone": 4,
+      "buildResult": 2,
+      "reflected": 1
     },
     "failures": 613,
     "rejections": 0,
@@ -57,7 +62,8 @@
       "wander https://www.dwitter.net/d/36905": 1,
       "tend sums-corner": 1,
       "expand workshop": 1,
-      "build Dip Needle Fan Loop": 1
+      "build Dip Needle Fan Loop": 1,
+      "tinker Ink Moth Tiles, Not a Grid": 1
     },
     "longestGapMinutes": 2
   },
@@ -72,18 +78,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1474,
+    "points": 1432,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-13"
   },
   "mood": {
-    "label": "good, rested",
-    "minutes": 4307
+    "label": "very good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.75670626,
+    "monthUsd": 2.77850416,
     "capUsd": 15,
     "paceUsd": 7.741935483870968
   },
