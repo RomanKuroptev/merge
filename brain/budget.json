@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 2.77918558,
+  "spentUsd": 2.81678401,
   "calls": [
-    {
-      "at": "2026-12-04T13:25:26.709Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 703,
-      "cacheRead": 0,
-      "cacheWrite": 3597,
-      "output": 83,
-      "usd": 0.0005614249999999999
-    },
-    {
-      "at": "2026-12-04T13:50:46.966Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 6032,
-      "cacheRead": 0,
-      "cacheWrite": 1864,
-      "output": 263,
-      "usd": 0.0009677
-    },
     {
       "at": "2026-12-04T13:50:46.966Z",
       "kind": "read",
@@ -5003,6 +4983,26 @@
       "cacheWrite": 3657,
       "output": 230,
       "usd": 0.0006814249999999999
+    },
+    {
+      "at": "2026-12-16T19:04:04.482Z",
+      "kind": "sketch",
+      "model": "claude-sonnet-5-5",
+      "input": 8012,
+      "cacheRead": 0,
+      "cacheWrite": 3903,
+      "output": 1126,
+      "usd": 0.0370415
+    },
+    {
+      "at": "2026-12-16T19:04:04.482Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 648,
+      "cacheRead": 0,
+      "cacheWrite": 3657,
+      "output": 70,
+      "usd": 0.000556925
     }
   ],
   "byKind": {
@@ -5015,12 +5015,12 @@
       "usd": 0.04129923
     },
     "thought": {
-      "calls": 222,
-      "input": 163135,
+      "calls": 223,
+      "input": 163783,
       "cacheRead": 28905,
-      "cacheWrite": 771699,
-      "output": 22768,
-      "usd": 0.12444927
+      "cacheWrite": 775356,
+      "output": 22838,
+      "usd": 0.1250062
     },
     "read": {
       "calls": 160,
@@ -5063,12 +5063,12 @@
       "usd": 0.1817725
     },
     "sketch": {
-      "calls": 27,
-      "input": 222946,
+      "calls": 28,
+      "input": 230958,
       "cacheRead": 0,
-      "cacheWrite": 104066,
-      "output": 26078,
-      "usd": 0.966837
+      "cacheWrite": 107969,
+      "output": 27204,
+      "usd": 1.0038785
     },
     "goalreview": {
       "calls": 7,

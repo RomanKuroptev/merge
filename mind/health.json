@@ -1,52 +1,56 @@
 {
-  "updatedAt": "2026-12-16T18:48:52.324Z",
+  "updatedAt": "2026-12-16T19:04:04.482Z",
   "engine": "v0.20.0",
   "date": "2026-12-16",
   "lastTick": {
-    "at": "2026-12-16T18:48:52.324Z",
+    "at": "2026-12-16T19:04:04.482Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: write, sketched \"Ink Moth Tiles, Not a Grid\", installed works in Sums Corner, installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-16:148c3a8a",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "tinker",
+      "index": 1,
+      "verb": "write",
       "targetId": "Ink Moth Tiles, Not a Grid",
-      "until": "2026-12-16T19:03:54.764Z",
+      "until": "2026-12-16T19:24:04.482Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-16T18:03:54.764Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1070,
+    "ticks": 1085,
     "decideCalls": 3,
     "callsByKind": {
-      "thought": 7,
+      "thought": 8,
       "morning": 1,
       "goalreview": 1,
       "read": 2,
       "tend": 1,
       "decide": 2,
-      "reflection": 1
+      "reflection": 1,
+      "sketch": 1
     },
     "spendByKind": {
-      "thought": 0.003702485,
+      "thought": 0.00425941,
       "morning": 0.002610175,
       "goalreview": 0.011226,
       "read": 0.000536005,
       "tend": 0.0013555,
       "decide": 0.003114375,
-      "reflection": 0.0322605
+      "reflection": 0.0322605,
+      "sketch": 0.0370415
     },
     "triggersByKind": {
       "newDay": 509,
-      "stepDone": 4,
+      "stepDone": 5,
       "buildResult": 2,
       "reflected": 1
     },
@@ -59,7 +63,8 @@
       "tend sums-corner": 1,
       "expand workshop": 1,
       "build Dip Needle Fan Loop": 1,
-      "tinker Ink Moth Tiles, Not a Grid": 1
+      "tinker Ink Moth Tiles, Not a Grid": 1,
+      "write Ink Moth Tiles, Not a Grid": 1
     },
     "longestGapMinutes": 2
   },
@@ -74,18 +79,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1432,
+    "points": 1422,
     "max": 1500,
     "daily": 360,
     "dailySetOn": "2026-12-13"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 45
+    "minutes": 60
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.77918558,
+    "monthUsd": 2.81678401,
     "capUsd": 15,
     "paceUsd": 7.741935483870968
   },
@@ -93,11 +98,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 3,
+      "made": 4,
       "wouldFire": 0,
       "byKind": {
         "meme": 2,
-        "art": 1
+        "art": 2
       }
     },
     "texts": {
@@ -114,8 +119,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 3,
-      "constraintsOffered": 3,
+      "collisionsUsed": 4,
+      "constraintsOffered": 4,
       "constraintsRefused": 1
     },
     "places": {
