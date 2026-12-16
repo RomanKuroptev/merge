@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 2.72384966,
+  "spentUsd": 2.75670626,
   "calls": [
-    {
-      "at": "2026-12-04T11:50:45.910Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 882,
-      "cacheRead": 0,
-      "cacheWrite": 1828,
-      "output": 121,
-      "usd": 0.0003772
-    },
-    {
-      "at": "2026-12-04T11:50:45.910Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 577,
-      "cacheRead": 1828,
-      "cacheWrite": 0,
-      "output": 165,
-      "usd": 0.00015848000000000001
-    },
     {
       "at": "2026-12-04T11:50:45.910Z",
       "kind": "read",
@@ -5003,6 +4983,26 @@
       "cacheWrite": 3743,
       "output": 500,
       "usd": 0.001378275
+    },
+    {
+      "at": "2026-12-16T18:03:00.251Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 846,
+      "cacheRead": 0,
+      "cacheWrite": 3616,
+      "output": 119,
+      "usd": 0.0005961
+    },
+    {
+      "at": "2026-12-16T18:03:32.516Z",
+      "kind": "reflection",
+      "model": "claude-sonnet-5-5",
+      "input": 5424,
+      "cacheRead": 0,
+      "cacheWrite": 4049,
+      "output": 1129,
+      "usd": 0.0322605
     }
   ],
   "byKind": {
@@ -5015,12 +5015,12 @@
       "usd": 0.04129923
     },
     "thought": {
-      "calls": 220,
-      "input": 161196,
+      "calls": 221,
+      "input": 162042,
       "cacheRead": 28905,
-      "cacheWrite": 764426,
-      "output": 22419,
-      "usd": 0.12317174
+      "cacheWrite": 768042,
+      "output": 22538,
+      "usd": 0.12376784
     },
     "read": {
       "calls": 160,
@@ -5039,12 +5039,12 @@
       "usd": 0.18592167
     },
     "reflection": {
-      "calls": 17,
-      "input": 85586,
+      "calls": 18,
+      "input": 91010,
       "cacheRead": 0,
-      "cacheWrite": 68644,
-      "output": 13134,
-      "usd": 0.474122
+      "cacheWrite": 72693,
+      "output": 14263,
+      "usd": 0.5063825
     },
     "tend": {
       "calls": 33,

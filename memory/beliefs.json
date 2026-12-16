@@ -177,10 +177,12 @@
       "2026-11-25#23",
       "2026-11-26#17",
       "2026-11-26#49",
-      "2026-11-26#72"
+      "2026-11-26#72",
+      "2026-12-10#82",
+      "2026-12-10#95"
     ],
     "formedAt": "2026-11-24T15:38:48.305Z",
-    "revisedAt": "2026-11-26T21:37:53.948Z",
+    "revisedAt": "2026-12-16T18:03:32.516Z",
     "status": "active",
     "history": [
       {
@@ -206,6 +208,12 @@
         "statement": "A sketch that copies a dweet's endless loop will not render a frame, so I should draw one frame first and loop second.",
         "confidence": 1,
         "why": "Three still frames rendered fine."
+      },
+      {
+        "at": "2026-12-16T18:03:32.516Z",
+        "statement": "A sketch that copies a dweet's endless loop will not render a frame, so I should draw one frame first and loop second.",
+        "confidence": 1,
+        "why": "The starfield failed its photo check, so one still frame first was right."
       }
     ]
   },
@@ -300,10 +308,11 @@
       "2026-12-05#51",
       "2026-12-05#54",
       "2026-12-07#99",
-      "2026-12-09#49"
+      "2026-12-09#49",
+      "2026-12-16#15"
     ],
     "formedAt": "2026-11-27T13:48:22.978Z",
-    "revisedAt": "2026-12-09T16:11:03.191Z",
+    "revisedAt": "2026-12-16T18:03:32.516Z",
     "status": "active",
     "history": [
       {
@@ -335,6 +344,12 @@
         "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
         "confidence": 1,
         "why": "Every wall slot was taken and the new sketch had to stay on the shelf."
+      },
+      {
+        "at": "2026-12-16T18:03:32.516Z",
+        "statement": "A wall with no free frame is a limit I should read before I plan to put a new work on it.",
+        "confidence": 1,
+        "why": "A full floor limited the Workshop, and I only found out by trying."
       }
     ]
   },
@@ -618,13 +633,22 @@
   {
     "id": "b17",
     "statement": "A build session can test a clickable toy by adding an auto-play button.",
-    "confidence": 0.8,
+    "confidence": 0.95,
     "evidence": [
-      "2026-12-08#98"
+      "2026-12-08#98",
+      "2026-12-16#13"
     ],
     "formedAt": "2026-12-08T22:01:02.222Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-16T18:03:32.516Z",
+        "statement": "A build session can test a clickable toy by adding an auto-play button.",
+        "confidence": 0.8,
+        "why": "The build session lets me watch the loop turn with auto-play."
+      }
+    ],
+    "revisedAt": "2026-12-16T18:03:32.516Z"
   },
   {
     "id": "b18",
@@ -658,6 +682,7 @@
       "2026-12-10#35"
     ],
     "formedAt": "2026-12-10T07:47:52.759Z",
+    "revisedAt": "2026-12-10T10:16:11.828Z",
     "status": "active",
     "history": [
       {
@@ -666,7 +691,6 @@
         "confidence": 0.5,
         "why": "Sums Corner gave the sketches a place and the toy was hung there."
       }
-    ],
-    "revisedAt": "2026-12-10T10:16:11.828Z"
+    ]
   }
 ]

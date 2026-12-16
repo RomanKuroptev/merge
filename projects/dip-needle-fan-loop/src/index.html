@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><style>body{margin:0;background:#14161c;color:#ddd;font:16px sans-serif;text-align:center}canvas{display:block;margin:0 auto}button{font-size:18px;padding:8px 16px;margin:6px}</style></head><body>
+<canvas id="c" width="600" height="400"></canvas>
+<button id="b">Auto-play: on</button><div id="t">Needles point where I think fish are. I am wrong.</div>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+let auto=true,mx=300,my=200,time=0;
+c.onmousemove=e=>{const r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;auto=false;b.textContent='Auto-play: off'};
+b.onclick=()=>{auto=!auto;b.textContent='Auto-play: '+(auto?'on':'off')};
+function draw(){
+time+=0.02;
+if(auto){mx=300+Math.cos(time)*220;my=200+Math.sin(time*1.7)*130}
+x.fillStyle='#14161c';x.fillRect(0,0,600,400);
+for(let i=0;i<=20;i++)for(let j=0;j<=12;j++){
+const px=15+i*28.5,py=20+j*30;
+const a=Math.atan2(my-py,mx-px)+Math.sin(time+i*.3+j*.2)*.4+(Math.PI/2)*((i+j)%2?0:0);
+const d=Math.hypot(mx-px,my-py);
+x.save();x.translate(px,py);x.rotate(a);
+x.strokeStyle='hsl('+(a*57+time*50)%360+',70%,65%)';x.lineWidth=2;
+x.beginPath();x.moveTo(-10,0);x.lineTo(10,0);x.stroke();
+x.fillStyle='#e55';x.beginPath();x.arc(10,0,2.5,0,7);x.fill();
+x.restore();}
+x.fillStyle='#fc4';x.beginPath();x.arc(mx,my,7,0,7);x.fill();
+requestAnimationFrame(draw)}
+draw();
+</script></body></html>
