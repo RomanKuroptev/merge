@@ -1,36 +1,37 @@
 {
-  "updatedAt": "2026-12-16T21:02:16.481Z",
+  "updatedAt": "2026-12-16T21:04:32.308Z",
   "engine": "v0.20.0",
   "date": "2026-12-16",
   "lastTick": {
-    "at": "2026-12-16T21:02:16.481Z",
+    "at": "2026-12-16T21:04:32.308Z",
     "asleep": false,
-    "summary": "Workshop is finished",
+    "summary": "step 3/3: rest, wandered from https://www.dwitter.net/d/36904",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-16:e01e40c0",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36904",
-      "until": "2026-12-16T21:04:24.777Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-16T21:44:32.308Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-16T20:04:23.144Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1208,
+    "ticks": 1211,
     "decideCalls": 5,
     "callsByKind": {
-      "thought": 11,
+      "thought": 12,
       "morning": 1,
       "goalreview": 1,
-      "read": 2,
+      "read": 4,
       "tend": 2,
       "decide": 4,
       "reflection": 1,
@@ -38,10 +39,10 @@
       "art": 1
     },
     "spendByKind": {
-      "thought": 0.006010685000000001,
+      "thought": 0.006584810000000001,
       "morning": 0.002610175,
       "goalreview": 0.011226,
-      "read": 0.000536005,
+      "read": 0.001058145,
       "tend": 0.002662725,
       "decide": 0.006708115000000001,
       "reflection": 0.0322605,
@@ -50,7 +51,7 @@
     },
     "triggersByKind": {
       "newDay": 509,
-      "stepDone": 8,
+      "stepDone": 9,
       "buildResult": 2,
       "reflected": 1,
       "replan": 1
@@ -66,14 +67,14 @@
       "build Dip Needle Fan Loop": 1,
       "tinker Ink Moth Tiles, Not a Grid": 1,
       "write Ink Moth Tiles, Not a Grid": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://www.dwitter.net/d/36904": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 2,
+      "used": 4,
       "max": 40
     }
   },
@@ -89,11 +90,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 27
+    "minutes": 29
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.82394737,
+    "monthUsd": 2.82504364,
     "capUsd": 15,
     "paceUsd": 7.741935483870968
   },
@@ -115,8 +116,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 39,
-      "strangers": 39,
+      "trips": 40,
+      "strangers": 40,
       "share": 1,
       "noDoorDays": 0
     },
