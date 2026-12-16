@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-16T07:48:23.185Z",
+  "updatedAt": "2026-12-16T08:04:26.135Z",
   "engine": "v0.19.4",
   "date": "2026-12-16",
   "lastTick": {
-    "at": "2026-12-16T07:48:23.185Z",
+    "at": "2026-12-16T08:04:26.135Z",
     "asleep": false,
     "summary": "sync",
     "think": "morning",
     "triggers": [
       "newDay"
     ],
-    "callsFailed": 1
+    "callsFailed": 2
   },
   "plan": {
     "planId": "2026-12-10:a8302021",
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-10T18:35:16.170Z",
-    "idleMinutes": 88
+    "idleMinutes": 101
   },
   "today": {
-    "ticks": 505,
+    "ticks": 518,
     "decideCalls": 0,
     "callsByKind": {},
     "spendByKind": {},
     "triggersByKind": {
-      "newDay": 88
+      "newDay": 101
     },
-    "failures": 106,
+    "failures": 124,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
@@ -52,7 +52,7 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 3792
+    "minutes": 3805
   },
   "needsCritical": {},
   "spend": {
@@ -64,11 +64,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 7,
+      "made": 6,
       "wouldFire": 0,
       "byKind": {
-        "meme": 4,
-        "art": 3
+        "art": 3,
+        "meme": 3
       }
     },
     "texts": {
@@ -85,8 +85,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 7,
-      "constraintsOffered": 7,
+      "collisionsUsed": 6,
+      "constraintsOffered": 6,
       "constraintsRefused": 1
     },
     "places": {
@@ -97,8 +97,8 @@
     }
   },
   "warnings": [
-    "no step in progress for 88 minutes while awake",
-    "106 failed calls today",
+    "no step in progress for 101 minutes while awake",
+    "124 failed calls today",
     "no tend, expand, found, tinker or write in 5 days"
   ]
 }
