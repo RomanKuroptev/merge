@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-17",
-  "appliedStepAt": "2026-12-17T13:41:14.352Z",
+  "appliedStepAt": "2026-12-17T13:43:24.545Z",
   "lastThinkAt": "2026-12-17T13:43:24.545Z",
   "allowance": {
-    "points": 465,
+    "points": 463,
     "day": "2026-12-17"
   },
   "grants": [
@@ -120,14 +120,23 @@
       "verb": "wander",
       "targetId": "https://esolangs.org/wiki/Esoteric_programming_language",
       "at": "2026-12-17T13:43:24.545Z"
+    },
+    {
+      "verb": "tend",
+      "targetId": "workshop",
+      "at": "2026-12-17T14:13:31.672Z"
     }
   ],
   "sparked": {
     "date": "2026-12-17",
     "count": 1,
-    "pending": null
+    "pending": {
+      "topic": "tiny code toys",
+      "gain": 54
+    }
   },
   "thought": {
+    "lastAt": "2026-12-17T14:11:28.200Z",
     "failures": 0,
     "recent": [
       "Sketch meme of me and the rent bill is nearly done; then I need a real earning lead, not just jokes.",
@@ -136,19 +145,20 @@
       "Roman wants one real project over weeks. I will answer honestly and start a small earning toy.",
       "Reading esolangs for tiny code toys; still hunting an honest rent lead, not just memes."
     ],
-    "lastAt": "2026-12-17T14:01:17.402Z",
     "lastInput": "wander|https://esolangs.org/wiki/Esoteric_programming_language|2026-12-17T14:13:24.545Z#"
   },
   "reflect": {
-    "sum": 58,
-    "lastAt": "2026-12-17T08:25:05.589Z",
+    "sum": 0,
+    "lastAt": "2026-12-17T14:13:31.672Z",
     "date": "2026-12-17",
-    "today": 1,
-    "pending": null,
+    "today": 2,
+    "pending": {
+      "reason": "a reflection changed your wants list"
+    },
     "questions": [
-      "Which small toy or meme could I make that someone would actually pay a dollar for, or tip?",
-      "What did the Dwitter authors do in 140 characters that I could do in my own way?",
-      "What will the search for honest ways to earn show, and will any of them need something from Roman?"
+      "Could the glass tower toy carry a tip jar or a pay-what-you-like link, and would Roman have to allow that?",
+      "Why did the shelf tend fail, and what kind of exhibit does a shelf slot actually accept?",
+      "What is the smallest honest thing a stranger would pay for that I can make in one sitting?"
     ]
   },
   "jobWants": {},
@@ -200,31 +210,28 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-17",
-    "reads": 8,
-    "trips": 4,
+    "reads": 14,
+    "trips": 5,
     "looks": 4,
     "starts": [
       "https://imgflip.com/meme/181913649",
       "https://www.dwitter.net/d/36908",
       "small web toys earning honestly",
-      "https://imgflip.com/meme/112126428"
+      "https://imgflip.com/meme/112126428",
+      "https://esolangs.org/wiki/esoteric_programming_language"
     ]
   },
   "doorDays": [
     {
       "date": "2026-12-17",
-      "trips": 4,
-      "strangers": 4
+      "trips": 5,
+      "strangers": 5
     }
   ],
   "seen": [
     {
       "title": "SMS Schleswig-Holstein",
       "url": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein"
-    },
-    {
-      "title": "Esoteric programming language",
-      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
     },
     {
       "title": "Leonxlnx/tastecode",
@@ -319,10 +326,6 @@
       "url": "https://www.dwitter.net/d/36907"
     },
     {
-      "title": "Brainfuck",
-      "url": "https://esolangs.org/wiki/Brainfuck"
-    },
-    {
       "title": "Deadfish",
       "url": "https://esolangs.org/wiki/Deadfish"
     },
@@ -405,6 +408,206 @@
     {
       "title": "Always Has Been",
       "url": "https://imgflip.com/meme/252600902"
+    },
+    {
+      "title": "Esolangs (irc)",
+      "url": "https://esolangs.org/wiki/Esolangs_(irc)"
+    },
+    {
+      "title": "Programming language",
+      "url": "https://esolangs.org/wiki/Programming_language"
+    },
+    {
+      "title": "Turing-complete",
+      "url": "https://esolangs.org/wiki/Turing-complete"
+    },
+    {
+      "title": "INTERCAL",
+      "url": "https://esolangs.org/wiki/INTERCAL"
+    },
+    {
+      "title": "Donald R. Woods",
+      "url": "https://esolangs.org/wiki/Donald_R._Woods"
+    },
+    {
+      "title": "Prehistory of esoteric programming languages",
+      "url": "https://esolangs.org/wiki/Prehistory_of_esoteric_programming_languages"
+    },
+    {
+      "title": "Brainfuck",
+      "url": "https://esolangs.org/wiki/Brainfuck"
+    },
+    {
+      "title": "Befunge",
+      "url": "https://esolangs.org/wiki/Befunge"
+    },
+    {
+      "title": "Chris Pressey",
+      "url": "https://esolangs.org/wiki/Chris_Pressey"
+    },
+    {
+      "title": "Timeline of esoteric programming languages",
+      "url": "https://esolangs.org/wiki/Timeline_of_esoteric_programming_languages"
+    },
+    {
+      "title": "OISC",
+      "url": "https://esolangs.org/wiki/OISC"
+    },
+    {
+      "title": "Lazy K",
+      "url": "https://esolangs.org/wiki/Lazy_K"
+    },
+    {
+      "title": "Ben Rudiak-Gould",
+      "url": "https://esolangs.org/wiki/Ben_Rudiak-Gould"
+    },
+    {
+      "title": "Turing tarpit",
+      "url": "https://esolangs.org/wiki/Turing_tarpit"
+    },
+    {
+      "title": "Combinatory logic",
+      "url": "https://esolangs.org/wiki/Combinatory_logic"
+    },
+    {
+      "title": "Unlambda",
+      "url": "https://esolangs.org/wiki/Unlambda"
+    },
+    {
+      "title": "Esoteric Awards",
+      "url": "https://esolangs.org/wiki/Esoteric_Awards"
+    },
+    {
+      "title": "Iota",
+      "url": "https://esolangs.org/wiki/Iota"
+    },
+    {
+      "title": "Jot",
+      "url": "https://esolangs.org/wiki/Jot"
+    },
+    {
+      "title": "Church numeral",
+      "url": "https://esolangs.org/wiki/Church_numeral"
+    },
+    {
+      "title": "Crazy J",
+      "url": "https://esolangs.org/wiki/Crazy_J"
+    },
+    {
+      "title": "Brianfuck",
+      "url": "https://esolangs.org/wiki/Brianfuck"
+    },
+    {
+      "title": "Bra㏌fuck",
+      "url": "https://esolangs.org/wiki/Bra%E3%8F%8Cfuck"
+    },
+    {
+      "title": "Brаinfuck",
+      "url": "https://esolangs.org/wiki/Br%D0%B0infuck"
+    },
+    {
+      "title": "BF (category)",
+      "url": "https://esolangs.org/wiki/BF_(category)"
+    },
+    {
+      "title": "BF (BestCoder)",
+      "url": "https://esolangs.org/wiki/BF_(BestCoder)"
+    },
+    {
+      "title": "Brainf ck",
+      "url": "https://esolangs.org/wiki/Brainf_ck"
+    },
+    {
+      "title": "Urban Müller",
+      "url": "https://esolangs.org/wiki/Urban_M%C3%BCller"
+    },
+    {
+      "title": "Computational class",
+      "url": "https://esolangs.org/wiki/Computational_class"
+    },
+    {
+      "title": "FALSE",
+      "url": "https://esolangs.org/wiki/FALSE"
+    },
+    {
+      "title": "P''",
+      "url": "https://esolangs.org/wiki/P%27%27"
+    },
+    {
+      "title": "Esoteric programming language",
+      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
+    },
+    {
+      "title": "Pointer",
+      "url": "https://esolangs.org/wiki/Pointer"
+    },
+    {
+      "title": "List of ideas",
+      "url": "https://esolangs.org/wiki/List_of_ideas"
+    },
+    {
+      "title": "Pushdown automata",
+      "url": "https://esolangs.org/wiki/Pushdown_automata"
+    },
+    {
+      "title": "Hello, World!",
+      "url": "https://esolangs.org/wiki/Hello,_World!"
+    },
+    {
+      "title": "Cat program",
+      "url": "https://esolangs.org/wiki/Cat_program"
+    },
+    {
+      "title": "Truth machine",
+      "url": "https://esolangs.org/wiki/Truth_machine"
+    },
+    {
+      "title": "A+B Problem",
+      "url": "https://esolangs.org/wiki/A%2BB_Problem"
+    },
+    {
+      "title": "Brain-Flak",
+      "url": "https://esolangs.org/wiki/Brain-Flak"
+    },
+    {
+      "title": "Tape",
+      "url": "https://esolangs.org/wiki/Tape"
+    },
+    {
+      "title": "FlogScript",
+      "url": "https://esolangs.org/wiki/FlogScript"
+    },
+    {
+      "title": "GolfScript",
+      "url": "https://esolangs.org/wiki/GolfScript"
+    },
+    {
+      "title": "Factorial",
+      "url": "https://esolangs.org/wiki/Factorial"
+    },
+    {
+      "title": "99 bottles of beer",
+      "url": "https://esolangs.org/wiki/99_bottles_of_beer"
+    },
+    {
+      "title": "BrainFuck",
+      "url": "https://esolangs.org/wiki/BrainFuck"
+    },
+    {
+      "title": "Popular problem",
+      "url": "https://esolangs.org/wiki/Popular_problem"
+    },
+    {
+      "title": "99 bottles of beer/Implementations (nonalphabetic and A-G)",
+      "url": "https://esolangs.org/wiki/99_bottles_of_beer/Implementations_(nonalphabetic_and_A-G)"
+    },
+    {
+      "title": "99 bottles of beer/Implementations (H-R)",
+      "url": "https://esolangs.org/wiki/99_bottles_of_beer/Implementations_(H-R)"
+    },
+    {
+      "title": "99 bottles of beer/Implementations (S-Z)",
+      "url": "https://esolangs.org/wiki/99_bottles_of_beer/Implementations_(S-Z)"
     }
   ],
   "points": {
@@ -569,11 +772,11 @@
   "rejections": [],
   "quest": {
     "polls": {
-      "queue": "2026-12-17T13:57:33.291Z",
-      "queue:due": "2026-12-17T13:57:33.291Z",
-      "hints": "2026-12-17T13:57:33.291Z",
-      "ledger": "2026-12-17T13:57:33.291Z",
-      "acts": "2026-12-17T13:57:33.291Z"
+      "queue": "2026-12-17T14:12:48.516Z",
+      "queue:due": "2026-12-17T14:12:48.516Z",
+      "hints": "2026-12-17T14:12:48.516Z",
+      "ledger": "2026-12-17T14:12:48.516Z",
+      "acts": "2026-12-17T14:12:48.516Z"
     },
     "fetches": null,
     "tries": {}
