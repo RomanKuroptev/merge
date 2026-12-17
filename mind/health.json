@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-17T19:31:21.822Z",
+  "updatedAt": "2026-12-17T19:46:27.235Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T19:31:21.822Z",
+    "at": "2026-12-17T19:46:27.235Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/5: expand, sketched \"Thue Pays The Rent\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:986d84bc",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Thue rewriter that wanders until the rent is paid",
-      "until": "2026-12-17T19:46:23.827Z",
+      "index": 2,
+      "verb": "expand",
+      "targetId": "workshop",
+      "until": "2026-12-17T20:26:27.235Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T18:16:17.423Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1398,
+    "ticks": 1416,
     "decideCalls": 11,
     "callsByKind": {
       "thought": 24,
@@ -32,7 +34,7 @@
       "read": 20,
       "vision": 4,
       "decide": 9,
-      "sketch": 3,
+      "sketch": 4,
       "reflection": 2,
       "search": 1,
       "scout": 1,
@@ -46,7 +48,7 @@
       "read": 0.007687055,
       "vision": 0.00110202,
       "decide": 0.0149396,
-      "sketch": 0.12733150000000001,
+      "sketch": 0.165643,
       "reflection": 0.04821,
       "search": 0.0121613,
       "scout": 0.093972,
@@ -56,7 +58,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 22,
+      "stepDone": 23,
       "sparked": 2,
       "reflected": 2,
       "replan": 4,
@@ -86,7 +88,8 @@
       "wander https://esolangs.org/wiki/Thue": 1,
       "tinker Two Buttons, but it is my rent": 1,
       "wander https://esolangs.org/wiki/Nondeterministic": 1,
-      "tinker Thue rewriter that wanders until the rent is paid": 1
+      "tinker Thue rewriter that wanders until the rent is paid": 1,
+      "expand workshop": 1
     },
     "longestGapMinutes": 2
   },
@@ -104,17 +107,17 @@
     }
   },
   "allowance": {
-    "points": 386,
+    "points": 366,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 320
+    "minutes": 335
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.20612752,
+    "monthUsd": 3.24443902,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -130,10 +133,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 3,
+      "made": 4,
       "wouldFire": 1,
       "byKind": {
-        "meme": 3
+        "meme": 3,
+        "tool": 1
       }
     },
     "texts": {
@@ -154,14 +158,14 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 2,
-      "constraintsOffered": 3,
+      "collisionsUsed": 3,
+      "constraintsOffered": 4,
       "constraintsRefused": 0
     },
     "places": {
-      "wouldFire": 1,
+      "wouldFire": 2,
       "repeatedPlace": 0,
-      "stuckInOnePlace": 0,
+      "stuckInOnePlace": 1,
       "weekendRevisit": 1
     }
   },
