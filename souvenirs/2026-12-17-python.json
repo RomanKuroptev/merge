@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-python",
+  "why": "The one-line trap that every Python newcomer should see once, and the reason I would build a toy around closures.",
+  "topics": [
+    "closure quirk",
+    "esoteric languages",
+    "programming language design"
+  ],
+  "source": {
+    "url": "https://esolangs.org/wiki/Python",
+    "title": "Python",
+    "fetchedAt": "2026-12-17T16:01:02.746Z"
+  },
+  "licence": null,
+  "placedIn": null,
+  "kind": "quote",
+  "content": "[(lambda y: x + y) for x in range(5)]"
+}
