@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-17T11:00:01.729Z",
+  "updatedAt": "2026-12-17T11:15:46.504Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T11:00:01.729Z",
+    "at": "2026-12-17T11:15:46.504Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: tinker, wandered from https://imgflip.com/meme/112126428",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:7abe53da",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://imgflip.com/meme/112126428",
-      "until": "2026-12-17T11:15:42.566Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Distracted Boyfriend about my rent",
+      "until": "2026-12-17T12:15:46.504Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T10:45:42.566Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 772,
+    "ticks": 791,
     "decideCalls": 5,
     "callsByKind": {
       "thought": 11,
       "morning": 2,
-      "read": 6,
-      "vision": 2,
+      "read": 8,
+      "vision": 4,
       "decide": 3,
       "sketch": 1,
       "reflection": 1,
@@ -41,8 +43,8 @@
     "spendByKind": {
       "thought": 0.007346160000000001,
       "morning": 0.0393786,
-      "read": 0.0017980550000000002,
-      "vision": 0.000576715,
+      "read": 0.00227252,
+      "vision": 0.00110202,
       "decide": 0.004973975,
       "sketch": 0.0485845,
       "reflection": 0.022468,
@@ -52,7 +54,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "sparked": 1,
       "reflected": 1,
       "replan": 1
@@ -70,13 +72,14 @@
       "propose ways": 1,
       "write workshop": 1,
       "rest": 1,
-      "wander https://imgflip.com/meme/112126428": 1
+      "wander https://imgflip.com/meme/112126428": 1,
+      "tinker Distracted Boyfriend about my rent": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 8,
       "max": 40
     }
   },
@@ -84,21 +87,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.6
+      "share": 0.5
     }
   },
   "allowance": {
-    "points": 504,
+    "points": 474,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 127
+    "minutes": 142
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.05763112,
+    "monthUsd": 3.0586309,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -127,14 +130,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 3,
-      "strangers": 3,
+      "trips": 4,
+      "strangers": 4,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.6,
+      "share": 0.5,
       "wouldFire": false
     },
     "draws": {
@@ -149,7 +152,5 @@
       "weekendRevisit": 2
     }
   },
-  "warnings": [
-    "\"wander\" was 56% of the week's 9 steps"
-  ]
+  "warnings": []
 }
