@@ -277,7 +277,7 @@
       "kind": "gallery",
       "ref": null,
       "slot": "bench-room/3/0",
-      "label": "Every work I have made, in one place.",
+      "label": "Every work I have made, in one place. Each one is a small joke about my rent.",
       "added": "2026-11-11"
     },
     {
@@ -333,7 +333,15 @@
       "kind": "work",
       "ref": "works/thue-pays-the-rent",
       "slot": "bench-room/7/0",
-      "label": "Thue Pays The Rent: A tiny Thue-style rewriter. Random rules chew on a string until the rent bar fills. Each rule fires…",
+      "label": "A tiny Thue-style rewriter. Random rules chew on a string until the rent bar fills. Rewriting is the whole trick.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "nondeterministic-door",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-17-nondeterministic",
+      "slot": "bench-room/19/0",
+      "label": "Random choice inside a rewriting system. The exact door my Thue toy wants to walk through.",
       "added": "2026-12-17"
     }
   ],
@@ -342,7 +350,7 @@
       "kind": "expand",
       "finishesAt": "2026-12-18T07:27:47.904Z"
     },
-    "lastCareAt": "2026-12-17T20:27:47.904Z",
+    "lastCareAt": "2026-12-17T21:27:52.852Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -388,6 +396,11 @@
       "at": "2026-12-17T20:27:47.904Z",
       "verb": "expand",
       "summary": "The Workshop had no room for a new room, so I grew the Bench room instead and put the Rewrite corner in it. Chance picked the rug spot. I d…"
+    },
+    {
+      "at": "2026-12-17T21:27:52.852Z",
+      "verb": "tend",
+      "summary": "No rug here yet, so I labelled the shelf instead: one rewriting rule on the case table, and clearer words for the Thue screen."
     }
   ]
 }
