@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-17T07:23:26.775Z",
+  "updatedAt": "2026-12-17T07:37:55.014Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T07:23:26.775Z",
+    "at": "2026-12-17T07:37:55.014Z",
     "asleep": false,
-    "summary": "step 3/6: tinker, wandered from https://www.dwitter.net/d/36908",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,23 +24,26 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 510,
-    "decideCalls": 2,
+    "ticks": 528,
+    "decideCalls": 3,
     "callsByKind": {
-      "thought": 3,
+      "thought": 4,
       "morning": 2,
       "read": 4,
-      "vision": 2
+      "vision": 2,
+      "decide": 1
     },
     "spendByKind": {
-      "thought": 0.00146966,
+      "thought": 0.002212335,
       "morning": 0.0393786,
       "read": 0.00099635,
-      "vision": 0.000576715
+      "vision": 0.000576715,
+      "decide": 0.001176125
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2
+      "stepDone": 2,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -72,11 +73,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 0
+    "minutes": 16
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.86816149,
+    "monthUsd": 2.8700803,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
