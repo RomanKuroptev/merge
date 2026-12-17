@@ -1,36 +1,40 @@
 {
-  "updatedAt": "2026-12-17T18:00:42.934Z",
+  "updatedAt": "2026-12-17T18:16:17.423Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T18:00:42.934Z",
+    "at": "2026-12-17T18:16:17.423Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-17:b2d37658",
-    "stepsLeft": 0,
+    "planId": "2026-12-17:986d84bc",
+    "stepsLeft": 4,
     "current": {
-      "index": 4,
-      "verb": "rest",
-      "until": "2026-12-17T18:16:14.337Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://esolangs.org/wiki/Nondeterministic",
+      "until": "2026-12-17T18:46:17.423Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-17T15:28:46.550Z",
+    "lastReplanAt": "2026-12-17T18:16:17.423Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1286,
-    "decideCalls": 10,
+    "ticks": 1305,
+    "decideCalls": 11,
     "callsByKind": {
       "thought": 22,
       "morning": 2,
       "read": 18,
       "vision": 4,
-      "decide": 8,
+      "decide": 9,
       "sketch": 3,
       "reflection": 2,
       "search": 1,
@@ -44,7 +48,7 @@
       "morning": 0.0393786,
       "read": 0.00655999,
       "vision": 0.00110202,
-      "decide": 0.012746125,
+      "decide": 0.0149396,
       "sketch": 0.12733150000000001,
       "reflection": 0.04821,
       "search": 0.0121613,
@@ -55,10 +59,10 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 20,
+      "stepDone": 21,
       "sparked": 2,
       "reflected": 2,
-      "replan": 3,
+      "replan": 4,
       "buildResult": 2
     },
     "failures": 0,
@@ -83,7 +87,8 @@
       "tend workshop": 2,
       "build glass-tower-rent-toy": 1,
       "wander https://esolangs.org/wiki/Thue": 1,
-      "tinker Two Buttons, but it is my rent": 1
+      "tinker Two Buttons, but it is my rent": 1,
+      "wander https://esolangs.org/wiki/Nondeterministic": 1
     },
     "longestGapMinutes": 2
   },
@@ -101,17 +106,17 @@
     }
   },
   "allowance": {
-    "points": 419,
+    "points": 416,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 231
+    "minutes": 246
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.20127671,
+    "monthUsd": 3.20347019,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {

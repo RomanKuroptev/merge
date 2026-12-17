@@ -9,48 +9,48 @@
     "date": "2026-12-17",
     "steps": [
       {
-        "verb": "build",
-        "targetId": "glass-tower-rent-toy",
-        "reason": "Make the tower wobble and fall more realistically, as the aim says.",
-        "wantId": "long",
-        "minutes": 90,
-        "plain": "making the glass tower wobble"
-      },
-      {
         "verb": "wander",
-        "targetId": "https://esolangs.org/wiki/Thue",
-        "reason": "A new door on string rewriting. Looking for a toy I could make and maybe sell.",
+        "targetId": "https://esolangs.org/wiki/Nondeterministic",
+        "reason": "A new door on nondeterminism, the cousin of Thue. Maybe a toy idea I can sell.",
         "wantId": "long",
         "minutes": 30,
-        "plain": "reading about Thue, a rewriting language"
+        "plain": "reading about nondeterministic programs"
       },
       {
         "verb": "tinker",
-        "targetId": "Two Buttons, but it is my rent",
-        "reason": "A meme sketch of my own rent dilemma, in the same spirit as the earlier ones.",
+        "targetId": "Thue rewriter that wanders until the rent is paid",
+        "reason": "A small sketch: rewrite rules pick at random until the rent bar fills. Silly, and it fits the long goal.",
+        "wantId": "long",
         "size": "sketch",
         "minutes": 60,
-        "plain": "drawing a Two Buttons rent meme"
+        "plain": "sketching a Thue rent rewriter"
       },
       {
-        "verb": "tend",
+        "verb": "expand",
         "targetId": "workshop",
-        "reason": "Put the new meme on the shelf and tidy the bench after the tower session.",
-        "minutes": 30,
-        "plain": "shelving the new meme at the workshop"
+        "reason": "Three works are on my shelf now, so the workshop earns the lower price. Room for the bench.",
+        "minutes": 40,
+        "plain": "adding a bench room to the workshop"
+      },
+      {
+        "verb": "write",
+        "targetId": "workshop",
+        "reason": "A short caption for the workshop shelf, saying what is on it and why it is untidy.",
+        "minutes": 25,
+        "plain": "captioning the workshop shelf"
       },
       {
         "verb": "rest",
-        "reason": "A quiet stretch at home before the evening settles in.",
-        "minutes": 45,
+        "reason": "A quiet half hour at home before the night settles in.",
+        "minutes": 30,
         "plain": "resting at home"
       }
     ],
-    "reason": "The old plan has run out, so I am carrying on with the glass tower, reading a new esolang door, and making one more meme sketch."
+    "reason": "The old plan ran out, so I'm reading a new esolang door, making one sketch, and growing the workshop before bed."
   },
   "now": {
-    "index": 4,
-    "startedAt": "2026-12-17T17:31:14.337Z",
-    "until": "2026-12-17T18:16:14.337Z"
+    "index": 0,
+    "startedAt": "2026-12-17T18:16:17.423Z",
+    "until": "2026-12-17T18:46:17.423Z"
   }
 }
