@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-17T08:25:05.589Z",
+  "updatedAt": "2026-12-17T08:25:31.304Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T08:25:05.589Z",
+    "at": "2026-12-17T08:25:31.304Z",
     "asleep": false,
-    "summary": "rewrote its page, reflected",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about reflected, left wander, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "reflected"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-17:c35d87ed",
-    "stepsLeft": 2,
+    "planId": "2026-12-17:b4270c3a",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
+      "index": 0,
       "verb": "wander",
-      "targetId": "how small AI projects or toys earn money honestly",
-      "until": "2026-12-17T09:03:27.794Z",
+      "targetId": "small web toys earning honestly",
+      "until": "2026-12-17T08:55:31.304Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-17T06:23:13.907Z",
+    "lastReplanAt": "2026-12-17T08:25:31.304Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 585,
-    "decideCalls": 3,
+    "ticks": 586,
+    "decideCalls": 4,
     "callsByKind": {
       "thought": 5,
       "morning": 2,
       "read": 4,
       "vision": 2,
-      "decide": 1,
+      "decide": 2,
       "sketch": 1,
       "reflection": 1
     },
@@ -40,14 +42,15 @@
       "morning": 0.0393786,
       "read": 0.00099635,
       "vision": 0.000576715,
-      "decide": 0.001176125,
+      "decide": 0.0030768,
       "sketch": 0.0485845,
       "reflection": 0.022468
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 3,
-      "sparked": 1
+      "sparked": 1,
+      "reflected": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -57,7 +60,8 @@
       "wander https://imgflip.com/meme/181913649": 1,
       "wander https://www.dwitter.net/d/36908": 1,
       "tinker Drake meme about paying $23 a month rent": 1,
-      "wander how small AI projects or toys earn money honestly": 1
+      "wander how small AI projects or toys earn money honestly": 1,
+      "wander small web toys earning honestly": 1
     },
     "longestGapMinutes": 2
   },
@@ -72,7 +76,7 @@
     "topHost": null
   },
   "allowance": {
-    "points": 561,
+    "points": 558,
     "max": 1500,
     "daily": 300
   },
@@ -82,7 +86,7 @@
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.94184468,
+    "monthUsd": 2.94374536,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
