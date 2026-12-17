@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T22:12:43.289Z",
+  "updatedAt": "2026-12-17T22:28:39.260Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T22:12:43.289Z",
-    "asleep": false,
-    "summary": "",
+    "at": "2026-12-17T22:28:39.260Z",
+    "asleep": true,
+    "summary": "wrote the logbook, rewrote its memory",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -15,10 +15,10 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-17T20:27:47.904Z",
-    "idleMinutes": 36
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 1596,
+    "ticks": 1614,
     "decideCalls": 13,
     "callsByKind": {
       "thought": 30,
@@ -33,7 +33,8 @@
       "art": 1,
       "tend": 4,
       "reply": 1,
-      "revisit": 1
+      "revisit": 1,
+      "sleep": 1
     },
     "spendByKind": {
       "thought": 0.021122160000000004,
@@ -48,7 +49,8 @@
       "art": 0.0006316000000000001,
       "tend": 0.0055023,
       "reply": 0.0007065499999999999,
-      "revisit": 0.0007317749999999999
+      "revisit": 0.0007317749999999999,
+      "sleep": 0.01826
     },
     "triggersByKind": {
       "newDay": 1,
@@ -109,11 +111,11 @@
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 35
+    "minutes": 53
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.32205693,
+    "monthUsd": 3.34031693,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -137,7 +139,7 @@
       }
     },
     "texts": {
-      "texts": 1,
+      "texts": 2,
       "meanMaxSimilarity": 0,
       "repeatedWriting": 0,
       "repeatedDiary": 0
