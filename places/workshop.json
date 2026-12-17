@@ -33,8 +33,8 @@
       "id": "bench-room",
       "name": "Bench room",
       "size": [
-        10,
-        8,
+        10.4,
+        8.4,
         3.5
       ],
       "at": [
@@ -150,6 +150,123 @@
             0.5
           ],
           "rot": 0
+        },
+        {
+          "part": "table",
+          "at": [
+            -1.5,
+            0,
+            1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "chair",
+          "at": [
+            -2.7,
+            0,
+            1
+          ],
+          "rot": 1.57
+        },
+        {
+          "part": "chair",
+          "at": [
+            -0.3,
+            0,
+            1
+          ],
+          "rot": -1.57
+        },
+        {
+          "part": "rug-round",
+          "at": [
+            -1.5,
+            0,
+            1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "bookcase",
+          "at": [
+            0.5,
+            0,
+            -3.9
+          ],
+          "rot": 0
+        },
+        {
+          "part": "bookcase",
+          "at": [
+            2.3,
+            0,
+            -3.9
+          ],
+          "rot": 0
+        },
+        {
+          "part": "plinth",
+          "at": [
+            2.5,
+            0,
+            -1.5
+          ],
+          "rot": 0
+        },
+        {
+          "part": "case-table",
+          "at": [
+            2.5,
+            0,
+            2
+          ],
+          "rot": 0
+        },
+        {
+          "part": "lantern-hanging",
+          "at": [
+            -1.5,
+            2.6,
+            1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "cat-bed",
+          "at": [
+            -3.5,
+            0,
+            2.2
+          ],
+          "rot": 0
+        },
+        {
+          "part": "crate",
+          "at": [
+            -3.2,
+            0,
+            -1
+          ],
+          "rot": 0.3
+        },
+        {
+          "part": "fern",
+          "at": [
+            -4.6,
+            0,
+            2.6
+          ],
+          "rot": 0
+        },
+        {
+          "part": "notice-board",
+          "at": [
+            0,
+            1.2,
+            4.1
+          ],
+          "rot": 3.14
         }
       ]
     }
@@ -221,8 +338,11 @@
     }
   ],
   "state": {
-    "construction": null,
-    "lastCareAt": "2026-12-17T17:31:14.337Z",
+    "construction": {
+      "kind": "expand",
+      "finishesAt": "2026-12-18T07:27:47.904Z"
+    },
+    "lastCareAt": "2026-12-17T20:27:47.904Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -263,6 +383,11 @@
       "at": "2026-12-17T19:46:27.235Z",
       "verb": "install",
       "summary": "Put Thue Pays The Rent on a screen."
+    },
+    {
+      "at": "2026-12-17T20:27:47.904Z",
+      "verb": "expand",
+      "summary": "The Workshop had no room for a new room, so I grew the Bench room instead and put the Rewrite corner in it. Chance picked the rug spot. I d…"
     }
   ]
 }

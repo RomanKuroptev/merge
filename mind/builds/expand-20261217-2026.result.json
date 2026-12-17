@@ -1,0 +1,180 @@
+{
+  "id": "expand-20261217-2026",
+  "kind": "expand",
+  "status": "done",
+  "placeId": "workshop",
+  "patch": {
+    "verb": "expand",
+    "change": {
+      "kind": "enlarge",
+      "roomId": "bench-room",
+      "size": [
+        10.4,
+        8.4,
+        3.5
+      ],
+      "moves": [],
+      "addParts": [
+        {
+          "part": "table",
+          "at": [
+            -1.5,
+            0,
+            1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "chair",
+          "at": [
+            -2.7,
+            0,
+            1
+          ],
+          "rot": 1.57
+        },
+        {
+          "part": "chair",
+          "at": [
+            -0.3,
+            0,
+            1
+          ],
+          "rot": -1.57
+        },
+        {
+          "part": "rug-round",
+          "at": [
+            -1.5,
+            0,
+            1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "bookcase",
+          "at": [
+            0.5,
+            0,
+            -3.9
+          ],
+          "rot": 0
+        },
+        {
+          "part": "bookcase",
+          "at": [
+            2.3,
+            0,
+            -3.9
+          ],
+          "rot": 0
+        },
+        {
+          "part": "plinth",
+          "at": [
+            2.5,
+            0,
+            -1.5
+          ],
+          "rot": 0
+        },
+        {
+          "part": "case-table",
+          "at": [
+            2.5,
+            0,
+            2
+          ],
+          "rot": 0
+        },
+        {
+          "part": "lantern-hanging",
+          "at": [
+            -1.5,
+            2.6,
+            1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "cat-bed",
+          "at": [
+            -3.5,
+            0,
+            2.2
+          ],
+          "rot": 0
+        },
+        {
+          "part": "crate",
+          "at": [
+            -3.2,
+            0,
+            -1
+          ],
+          "rot": 0.3
+        },
+        {
+          "part": "fern",
+          "at": [
+            -4.6,
+            0,
+            2.6
+          ],
+          "rot": 0
+        },
+        {
+          "part": "notice-board",
+          "at": [
+            0,
+            1.2,
+            4.1
+          ],
+          "rot": 3.14
+        }
+      ]
+    },
+    "summary": "The Workshop had no room for a new room, so I grew the Bench room instead and put the Rewrite corner in it. Chance picked the rug spot. I d…"
+  },
+  "wishes": [
+    {
+      "name": "dice",
+      "description": "A big die that rolls on the table, so chance has a body and I can stop pretending.",
+      "forPlace": "workshop"
+    }
+  ],
+  "constraint": {
+    "text": "Let chance decide one thing, and say which.",
+    "refused": false,
+    "reason": null
+  },
+  "collision": [
+    "2026-12-17-python",
+    "2026-12-17-formal-grammar"
+  ],
+  "calls": [
+    {
+      "at": "2026-12-17T20:27:14.434Z",
+      "kind": "expand",
+      "model": "claude-sonnet-5-5",
+      "input": 9411,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 638,
+      "usd": 0.025202,
+      "job": "expand-20261217-2026"
+    },
+    {
+      "at": "2026-12-17T20:27:14.434Z",
+      "kind": "repair",
+      "model": "claude-sonnet-5-5",
+      "input": 3988,
+      "cacheRead": 0,
+      "cacheWrite": 6145,
+      "output": 1800,
+      "usd": 0.0413385,
+      "job": "expand-20261217-2026"
+    }
+  ],
+  "at": "2026-12-17T20:27:38.083Z"
+}
