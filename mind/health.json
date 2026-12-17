@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-17T17:16:09.367Z",
+  "updatedAt": "2026-12-17T17:31:14.337Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T17:16:09.367Z",
+    "at": "2026-12-17T17:31:14.337Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 5/5: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:b2d37658",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-17T17:31:12.016Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-12-17T18:16:14.337Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T15:28:46.550Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1232,
+    "ticks": 1250,
     "decideCalls": 10,
     "callsByKind": {
       "thought": 21,
@@ -37,7 +38,7 @@
       "search": 1,
       "scout": 1,
       "art": 1,
-      "tend": 2,
+      "tend": 3,
       "reply": 1
     },
     "spendByKind": {
@@ -51,12 +52,12 @@
       "search": 0.0121613,
       "scout": 0.093972,
       "art": 0.0006316000000000001,
-      "tend": 0.00248665,
+      "tend": 0.003931575,
       "reply": 0.0007065499999999999
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 19,
+      "stepDone": 20,
       "sparked": 2,
       "reflected": 2,
       "replan": 3,
@@ -74,7 +75,7 @@
       "wander small web toys earning honestly": 1,
       "propose ways": 1,
       "write workshop": 1,
-      "rest": 3,
+      "rest": 4,
       "wander https://imgflip.com/meme/112126428": 1,
       "tinker Distracted Boyfriend about my rent": 1,
       "tend home": 1,
@@ -108,11 +109,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 187
+    "minutes": 202
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.19908165,
+    "monthUsd": 3.20052658,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -164,6 +165,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today"
+    "started \"rest\" 4 times today"
   ]
 }
