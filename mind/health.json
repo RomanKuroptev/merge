@@ -1,54 +1,62 @@
 {
-  "updatedAt": "2026-12-17T06:38:23.563Z",
+  "updatedAt": "2026-12-17T06:53:16.981Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T06:38:23.563Z",
+    "at": "2026-12-17T06:53:16.981Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/6: wander, wandered from https://imgflip.com/meme/181913649",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:c35d87ed",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 0,
+      "index": 1,
       "verb": "wander",
-      "targetId": "https://imgflip.com/meme/181913649",
-      "until": "2026-12-17T06:53:13.907Z",
+      "targetId": "https://www.dwitter.net/d/36908",
+      "until": "2026-12-17T07:23:16.981Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T06:23:13.907Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 456,
+    "ticks": 473,
     "decideCalls": 2,
     "callsByKind": {
       "thought": 2,
-      "morning": 2
+      "morning": 2,
+      "read": 2,
+      "vision": 2
     },
     "spendByKind": {
       "thought": 0.000768585,
-      "morning": 0.0393786
+      "morning": 0.0393786,
+      "read": 0.00046227499999999995,
+      "vision": 0.000576715
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "stepDone": 1
     },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
-      "wander https://imgflip.com/meme/181913649": 1
+      "wander https://imgflip.com/meme/181913649": 1,
+      "wander https://www.dwitter.net/d/36908": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 0,
+      "used": 2,
       "max": 40
     }
   },
@@ -57,17 +65,17 @@
     "topHost": null
   },
   "allowance": {
-    "points": 597,
+    "points": 594,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 15
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.86588733,
+    "monthUsd": 2.86692633,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -94,9 +102,9 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 0,
-      "strangers": 0,
-      "share": 0,
+      "trips": 1,
+      "strangers": 1,
+      "share": 1,
       "noDoorDays": 0
     },
     "oneHost": null,
