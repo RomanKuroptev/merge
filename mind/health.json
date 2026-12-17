@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-17T12:30:55.894Z",
+  "updatedAt": "2026-12-17T12:46:03.835Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T12:30:55.894Z",
+    "at": "2026-12-17T12:46:03.835Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/4: rest",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:7abe53da",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-17T12:45:55.534Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-17T13:31:03.835Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T10:45:42.566Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 882,
+    "ticks": 900,
     "decideCalls": 5,
     "callsByKind": {
       "thought": 13,
@@ -36,7 +37,8 @@
       "reflection": 1,
       "search": 1,
       "scout": 1,
-      "art": 1
+      "art": 1,
+      "tend": 1
     },
     "spendByKind": {
       "thought": 0.008827210000000002,
@@ -48,11 +50,12 @@
       "reflection": 0.022468,
       "search": 0.0121613,
       "scout": 0.093972,
-      "art": 0.0006316000000000001
+      "art": 0.0006316000000000001,
+      "tend": 0.0011333250000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "sparked": 1,
       "reflected": 1,
       "replan": 1
@@ -69,7 +72,7 @@
       "wander small web toys earning honestly": 1,
       "propose ways": 1,
       "write workshop": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://imgflip.com/meme/112126428": 1,
       "tinker Distracted Boyfriend about my rent": 1,
       "tend home": 1
@@ -96,11 +99,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 216
+    "minutes": 231
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.09827546,
+    "monthUsd": 3.09940879,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
