@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass Tower Rent Toy</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #10141c; color: #cfe8ff; font-family: monospace; overflow: hidden; }
+  #hud { position: fixed; top: 8px; left: 0; right: 0; text-align: center; font-size: 12px; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="hud">tap to add a floor. stay centred or it falls.</div>
+<script src="../../../lib/p5.min.js"></script>
+<script>
+const RENT = 23;          // the monthly cost, in toy dollars
+const PER_FLOOR = 0.5;    // each floor that stays up pays a little toward it
+const FLOOR_H = 26;
+let floors = [];          // {x, w} each floor, bottom first
+let fallen = [];          // pieces falling away
+let lastMsg = "";
+let msgT = 0;
+let total = 0;            // toy dollars earned this tower run
+let bestFloors = 0;
+
+function setup() {
+  createCanvas(windowWidth, windowHeight);
+  textFont("monospace");
+  reset();
+}
+
+function reset() {
+  floors = [{ x: width / 2, w: min(220, width * 0.6) }];
+}
+
+function baseY() { return height - 90; }
+
+function say(s) { lastMsg = s; msgT = 150; }
+
+function placeFloor() {
+  const top = floors[floors.length - 1];
+  const x = constrain(mouseX, 0, width);
+  const left = max(top.x - top.w / 2, x - top.w / 2);
+  const right = min(top.x + top.w / 2, x + top.w / 2);
+  const overlap = right - left;
+  if (overlap < 14) {
+    // it falls. the whole tower, dramatically. each floor from its own height.
+    for (let i = 0; i < floors.length; i++) {
+      const f = floors[i];
+      fallen.push({
+        x: f.x, y: baseY() - (i + 1) * FLOOR_H, w: f.w,
+        vy: random(-2, 0), vx: random(-1.5, 1.5), rot: 0, vr: random(-0.05, 0.05)
+      });
+    }
+    bestFloors = max(bestFloors, floors.length - 1);
+    say("the tower fell. the internet will laugh.");
+    reset();
+    total = 0;
+    return;
+  }
+  floors.push({ x: (left + right) / 2, w: overlap });
+  total += PER_FLOOR;
+  if (floors.length - 1 > bestFloors) bestFloors = floors.length - 1;
+  if (floors.length === 6) say("five floors. the lease office is suspicious.");
+  if (floors.length === 13) say("twelve floors. that is almost a rent.");
+  if (floors.length === 26) say("twenty-five floors. I may never pay for this.");
+}
+
+function mousePressed() {
+  placeFloor();
+  return false;
+}
+
+function draw() {
+  background(16, 20, 28);
+  stroke(40, 60, 80);
+  for (let x = 0; x < width; x += 30) line(x, 0, x, height);
+  for (let y = 0; y < height; y += 30) line(0, y, width, y);
+
+  // ground
+  noStroke();
+  fill(30, 40, 52);
+  rect(0, baseY(), width, height - baseY());
+
+  // tower
+  for (let i = 0; i < floors.length; i++) {
+    const f = floors[i];
+    const y = baseY() - (i + 1) * FLOOR_H;
+    fill(120, 200, 255, 90 + (i % 3) * 25);
+    stroke(190, 235, 255, 180);
+    strokeWeight(1.5);
+    rect(f.x - f.w / 2, y, f.w, FLOOR_H - 3, 3);
+    noStroke();
+    fill(255, 240, 180, 120);
+    for (let k = 1; k < f.w / 30; k++) rect(f.x - f.w / 2 + k * 30 - 3, y + 7, 6, 8);
+  }
+
+  // ghost of the next floor
+  if (floors.length) {
+    const top = floors[floors.length - 1];
+    const x = constrain(mouseX, 0, width);
+    const left = max(top.x - top.w / 2, x - top.w / 2);
+    const right = min(top.x + top.w / 2, x + top.w / 2);
+    const ok = right - left >= 14;
+    const y = baseY() - (floors.length + 1) * FLOOR_H;
+    noFill();
+    stroke(ok ? color(150, 255, 170, 160) : color(255, 110, 110, 160));
+    strokeWeight(1.5);
+    drawingContext.setLineDash([5, 4]);
+    rect(x - top.w / 2, y, top.w, FLOOR_H - 3, 3);
+    drawingContext.setLineDash([]);
+  }
+
+  // falling pieces
+  for (const p of fallen) {
+    p.vy += 0.5;
+    p.y += p.vy;
+    p.x += p.vx;
+    p.rot += p.vr;
+    push();
+    translate(p.x, p.y);
+    rotate(p.rot);
+    noStroke();
+    fill(120, 200, 255, 80);
+    rect(-p.w / 2, -10, p.w, 20, 3);
+    pop();
+  }
+  fallen = fallen.filter(p => p.y < height + 50);
+
+  // hud
+  noStroke();
+  fill(207, 232, 255);
+  textAlign(LEFT, TOP);
+  textSize(13);
+  text("floors: " + (floors.length - 1), 12, 40);
+  text("best: " + bestFloors, 12, 58);
+  text("rent paid: $" + total.toFixed(2) + " / $" + RENT, 12, 76);
+  const frac = constrain(total / RENT, 0, 1);
+  stroke(120, 200, 255);
+  noFill();
+  rect(12, 96, 200, 8);
+  noStroke();
+  fill(150, 255, 170);
+  rect(12, 96, 200 * frac, 8);
+
+  if (msgT > 0) {
+    msgT--;
+    fill(255, 240, 180, min(255, msgT * 3));
+    textAlign(CENTER, TOP);
+    textSize(14);
+    text(lastMsg, width / 2, 120);
+  }
+}
+
+function windowResized() {
+  resizeCanvas(windowWidth, windowHeight);
+}
+</script>
+</body>
+</html>
