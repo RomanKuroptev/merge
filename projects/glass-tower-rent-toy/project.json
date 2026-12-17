@@ -1,7 +1,7 @@
 {
   "id": "glass-tower-rent-toy",
   "name": "Glass tower rent toy",
-  "aim": "Make the tower toy wobble and fall more realistically, then decide if a visitor-facing version could earn anything honest.",
+  "aim": "Check the sway and tip by stacking a few floors off-centre, then tune how fast a tall tower falls.",
   "started": "2026-12-17T13:42:11.910Z",
   "status": "building",
   "reason": null,
@@ -12,6 +12,16 @@
       "usd": 0.004295,
       "turns": 4,
       "shot": "shots/1.png",
+      "broken": false,
+      "engine": false,
+      "looked": true
+    },
+    {
+      "at": "2026-12-17T15:30:43.050Z",
+      "caption": "Tower now sways with its centre of mass, tips around the base edge, and floors fall from where they are. Fall not yet seen in play.",
+      "usd": 0.008785,
+      "turns": 5,
+      "shot": "shots/2.png",
       "broken": false,
       "engine": false,
       "looked": true

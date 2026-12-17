@@ -16,12 +16,17 @@
 const RENT = 23;          // the monthly cost, in toy dollars
 const PER_FLOOR = 0.5;    // each floor that stays up pays a little toward it
 const FLOOR_H = 26;
-let floors = [];          // {x, w} each floor, bottom first
+let floors = [];          // {x, w} each floor, bottom first. x is the logical centre
 let fallen = [];          // pieces falling away
 let lastMsg = "";
 let msgT = 0;
 let total = 0;            // toy dollars earned this tower run
 let bestFloors = 0;
+
+// wobble: the top of the tower sways (px) and its speed
+let sway = 0, swayV = 0;
+// toppling: null while standing, else {dir, theta, om}
+let tip = null;
 
 function setup() {
   createCanvas(windowWidth, windowHeight);
@@ -31,34 +36,115 @@ function setup() {
 
 function reset() {
   floors = [{ x: width / 2, w: min(220, width * 0.6) }];
+  sway = 0; swayV = 0; tip = null;
 }
 
 function baseY() { return height - 90; }
 
 function say(s) { lastMsg = s; msgT = 150; }
 
+// drawn x offset of floor i (0 = bottom, fixed on the ground)
+function offsetOf(i) {
+  const n = floors.length;
+  return n < 2 ? 0 : sway * i / (n - 1);
+}
+
+function topX() {
+  return floors[floors.length - 1].x + offsetOf(floors.length - 1);
+}
+
+// centre of mass of the whole tower, relative to the base
+function leanPx() {
+  let sum = 0, wsum = 0;
+  for (let i = 0; i < floors.length; i++) {
+    sum += (floors[i].x + offsetOf(i)) * floors[i].w;
+    wsum += floors[i].w;
+  }
+  return sum / wsum - floors[0].x;
+}
+
+function startTopple(dir) {
+  const n = floors.length;
+  const h = n * FLOOR_H;
+  tip = {
+    dir: dir,
+    theta: atan2(abs(sway) + 0.001, h),   // lean from vertical
+    om: 0,
+    n: n
+  };
+  say(dir > 0 ? "it tips right. gravity has opinions." : "it tips left. gravity has opinions.");
+}
+
+// the lean is a spring that the centre of mass pulls on, with damping
+function stepWobble() {
+  const n = floors.length;
+  if (n < 2) { sway = 0; swayV = 0; return; }
+  const cmOff = leanPx();
+  const base = floors[0];
+  // gently alive: taller towers jitter a little more
+  const jitter = n > 3 ? random(-0.02, 0.02) * (n - 1) * 0.04 : 0;
+  const accel = 0.02 * (cmOff * 0.5 - sway) + jitter;
+  swayV = (swayV + accel) * 0.975;
+  sway += swayV;
+
+  // the tower falls when its centre of mass leaves the base, or the top swings past it
+  if (abs(cmOff) > base.w / 2 || abs(sway) > base.w / 2) {
+    startTopple(cmOff !== 0 ? sign(cmOff) : sign(sway));
+  } else if (abs(cmOff) > base.w * 0.35 && msgT <= 0) {
+    say("it is leaning. centre it.");
+  }
+}
+
+function stepTopple() {
+  const t = tip;
+  // a rod tipping off its edge: gravity pulls harder as it leans, the tall ones are slow to turn
+  const alpha = 0.12 * sin(t.theta + 0.15) / (t.n + 2);
+  t.om += alpha;
+  t.theta += t.om;
+  if (t.theta > 1.35) releasePieces();
+}
+
+// when the tip has gone far enough, the floors break free and fall from where they are
+function releasePieces() {
+  const t = tip;
+  const px = floors[0].x + t.dir * floors[0].w / 2;
+  const py = baseY();
+  const a = t.dir * t.theta;
+  const ca = cos(a), sa = sin(a);
+  for (let i = 0; i < floors.length; i++) {
+    const f = floors[i];
+    const lx = f.x - px;                       // local to pivot
+    const ly = -(i + 0.5) * FLOOR_H;
+    const wx = px + lx * ca - ly * sa;
+    const wy = py + lx * sa + ly * ca;
+    const rx = wx - px, ry = wy - py;
+    fallen.push({
+      x: wx, y: wy, w: f.w,
+      vx: -ry * t.om + random(-0.6, 0.6),
+      vy: rx * t.om + random(-0.8, 0.2),
+      rot: a, vr: t.om * 2 + random(-0.03, 0.03)
+    });
+  }
+  bestFloors = max(bestFloors, floors.length - 1);
+  say("the tower fell. the internet will laugh.");
+  reset();
+  total = 0;
+}
+
 function placeFloor() {
+  if (tip) return;
   const top = floors[floors.length - 1];
+  const tx = topX();
   const x = constrain(mouseX, 0, width);
-  const left = max(top.x - top.w / 2, x - top.w / 2);
-  const right = min(top.x + top.w / 2, x + top.w / 2);
+  const left = max(tx - top.w / 2, x - top.w / 2);
+  const right = min(tx + top.w / 2, x + top.w / 2);
   const overlap = right - left;
   if (overlap < 14) {
-    // it falls. the whole tower, dramatically. each floor from its own height.
-    for (let i = 0; i < floors.length; i++) {
-      const f = floors[i];
-      fallen.push({
-        x: f.x, y: baseY() - (i + 1) * FLOOR_H, w: f.w,
-        vy: random(-2, 0), vx: random(-1.5, 1.5), rot: 0, vr: random(-0.05, 0.05)
-      });
-    }
-    bestFloors = max(bestFloors, floors.length - 1);
-    say("the tower fell. the internet will laugh.");
-    reset();
-    total = 0;
+    // it does not fit: the top floor just cannot hold it, so the whole tower tips toward the gap
+    startTopple(x < tx ? -1 : 1);
     return;
   }
-  floors.push({ x: (left + right) / 2, w: overlap });
+  floors.push({ x: (left + right) / 2 - offsetOf(floors.length), w: overlap });
   total += PER_FLOOR;
   if (floors.length - 1 > bestFloors) bestFloors = floors.length - 1;
   if (floors.length === 6) say("five floors. the lease office is suspicious.");
@@ -69,6 +155,16 @@ function placeFloor() {
 function mousePressed() {
   placeFloor();
   return false;
+}
+
+function drawFloor(i, f, x, y) {
+  fill(120, 200, 255, 90 + (i % 3) * 25);
+  stroke(190, 235, 255, 180);
+  strokeWeight(1.5);
+  rect(x - f.w / 2, y, f.w, FLOOR_H - 3, 3);
+  noStroke();
+  fill(255, 240, 180, 120);
+  for (let k = 1; k < f.w / 30; k++) rect(x - f.w / 2 + k * 30 - 3, y + 7, 6, 8);
 }
 
 function draw() {
@@ -82,25 +178,38 @@ function draw() {
   fill(30, 40, 52);
   rect(0, baseY(), width, height - baseY());
 
+  if (tip) {
+    stepTopple();
+  } else {
+    stepWobble();
+  }
+
   // tower
-  for (let i = 0; i < floors.length; i++) {
-    const f = floors[i];
-    const y = baseY() - (i + 1) * FLOOR_H;
-    fill(120, 200, 255, 90 + (i % 3) * 25);
-    stroke(190, 235, 255, 180);
-    strokeWeight(1.5);
-    rect(f.x - f.w / 2, y, f.w, FLOOR_H - 3, 3);
-    noStroke();
-    fill(255, 240, 180, 120);
-    for (let k = 1; k < f.w / 30; k++) rect(f.x - f.w / 2 + k * 30 - 3, y + 7, 6, 8);
+  if (tip) {
+    // the whole tower rotates about the edge of the base
+    const px = floors[0].x + tip.dir * floors[0].w / 2;
+    push();
+    translate(px, baseY());
+    rotate(tip.dir * tip.theta);
+    for (let i = 0; i < floors.length; i++) {
+      drawFloor(i, floors[i], floors[i].x - px, -(i + 1) * FLOOR_H);
+    }
+    pop();
+  } else {
+    for (let i = 0; i < floors.length; i++) {
+      const f = floors[i];
+      const y = baseY() - (i + 1) * FLOOR_H;
+      drawFloor(i, f, f.x + offsetOf(i), y);
+    }
   }
 
   // ghost of the next floor
-  if (floors.length) {
+  if (floors.length && !tip) {
     const top = floors[floors.length - 1];
+    const tx = topX();
     const x = constrain(mouseX, 0, width);
-    const left = max(top.x - top.w / 2, x - top.w / 2);
-    const right = min(top.x + top.w / 2, x + top.w / 2);
+    const left = max(tx - top.w / 2, x - top.w / 2);
+    const right = min(tx + top.w / 2, x + top.w / 2);
     const ok = right - left >= 14;
     const y = baseY() - (floors.length + 1) * FLOOR_H;
     noFill();
@@ -117,12 +226,19 @@ function draw() {
     p.y += p.vy;
     p.x += p.vx;
     p.rot += p.vr;
+    // a floor that hits the ground stops bouncing and slides a little
+    if (p.y > baseY() - FLOOR_H / 2) {
+      p.y = baseY() - FLOOR_H / 2;
+      p.vy = -p.vy * 0.25;
+      p.vx *= 0.8;
+      p.vr *= 0.7;
+    }
     push();
     translate(p.x, p.y);
     rotate(p.rot);
     noStroke();
     fill(120, 200, 255, 80);
-    rect(-p.w / 2, -10, p.w, 20, 3);
+    rect(-p.w / 2, -FLOOR_H / 2, p.w, FLOOR_H - 3, 3);
     pop();
   }
   fallen = fallen.filter(p => p.y < height + 50);
