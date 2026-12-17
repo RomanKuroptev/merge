@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-17T12:00:25.981Z",
+  "updatedAt": "2026-12-17T12:15:55.534Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T12:00:25.981Z",
+    "at": "2026-12-17T12:15:55.534Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: tend, sketched \"Distracted Boyfriend, but it's my rent\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:7abe53da",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Distracted Boyfriend about my rent",
-      "until": "2026-12-17T12:15:46.504Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-17T12:45:55.534Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T10:45:42.566Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 845,
+    "ticks": 864,
     "decideCalls": 5,
     "callsByKind": {
       "thought": 12,
@@ -32,7 +34,7 @@
       "read": 8,
       "vision": 4,
       "decide": 3,
-      "sketch": 1,
+      "sketch": 2,
       "reflection": 1,
       "search": 1,
       "scout": 1,
@@ -44,7 +46,7 @@
       "read": 0.00227252,
       "vision": 0.00110202,
       "decide": 0.004973975,
-      "sketch": 0.0485845,
+      "sketch": 0.086748,
       "reflection": 0.022468,
       "search": 0.0121613,
       "scout": 0.093972,
@@ -52,7 +54,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
+      "stepDone": 9,
       "sparked": 1,
       "reflected": 1,
       "replan": 1
@@ -71,7 +73,8 @@
       "write workshop": 1,
       "rest": 1,
       "wander https://imgflip.com/meme/112126428": 1,
-      "tinker Distracted Boyfriend about my rent": 1
+      "tinker Distracted Boyfriend about my rent": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -89,17 +92,17 @@
     }
   },
   "allowance": {
-    "points": 474,
+    "points": 472,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 186
+    "minutes": 201
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.05937693,
+    "monthUsd": 3.09754043,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -115,10 +118,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 1,
+      "made": 2,
       "wouldFire": 0,
       "byKind": {
-        "meme": 1
+        "meme": 2
       }
     },
     "texts": {
@@ -140,7 +143,7 @@
     },
     "draws": {
       "collisionsUsed": 1,
-      "constraintsOffered": 1,
+      "constraintsOffered": 2,
       "constraintsRefused": 0
     },
     "places": {
