@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-12-17T18:31:16.869Z",
+  "updatedAt": "2026-12-17T18:46:23.827Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T18:31:16.869Z",
+    "at": "2026-12-17T18:46:23.827Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/5: tinker, wandered from https://esolangs.org/wiki/Nondeterministic",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:986d84bc",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://esolangs.org/wiki/Nondeterministic",
-      "until": "2026-12-17T18:46:17.423Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Thue rewriter that wanders until the rent is paid",
+      "until": "2026-12-17T19:46:23.827Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T18:16:17.423Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1324,
+    "ticks": 1342,
     "decideCalls": 11,
     "callsByKind": {
       "thought": 23,
       "morning": 2,
-      "read": 18,
+      "read": 20,
       "vision": 4,
       "decide": 9,
       "sketch": 3,
@@ -43,7 +45,7 @@
     "spendByKind": {
       "thought": 0.016467860000000004,
       "morning": 0.0393786,
-      "read": 0.00655999,
+      "read": 0.007687055,
       "vision": 0.00110202,
       "decide": 0.0149396,
       "sketch": 0.12733150000000001,
@@ -56,7 +58,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 21,
+      "stepDone": 22,
       "sparked": 2,
       "reflected": 2,
       "replan": 4,
@@ -85,13 +87,14 @@
       "build glass-tower-rent-toy": 1,
       "wander https://esolangs.org/wiki/Thue": 1,
       "tinker Two Buttons, but it is my rent": 1,
-      "wander https://esolangs.org/wiki/Nondeterministic": 1
+      "wander https://esolangs.org/wiki/Nondeterministic": 1,
+      "tinker Thue rewriter that wanders until the rent is paid": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 18,
+      "used": 20,
       "max": 40
     }
   },
@@ -99,21 +102,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.455
+      "share": 0.5
     }
   },
   "allowance": {
-    "points": 416,
+    "points": 386,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 261
+    "minutes": 276
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.20421272,
+    "monthUsd": 3.20533979,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -142,14 +145,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 6,
-      "strangers": 6,
+      "trips": 7,
+      "strangers": 7,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.455,
+      "share": 0.5,
       "wouldFire": false
     },
     "draws": {
