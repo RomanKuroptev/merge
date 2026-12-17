@@ -1,33 +1,51 @@
 {
-  "updatedAt": "2026-12-17T06:19:07.375Z",
+  "updatedAt": "2026-12-17T06:23:13.907Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T06:19:07.375Z",
-    "asleep": true,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-17T06:23:13.907Z",
+    "asleep": false,
+    "summary": "morning plan, new long goal, step 1/6: wander, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": null,
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-16T20:04:23.144Z",
+    "planId": "2026-12-17:c35d87ed",
+    "stepsLeft": 5,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://imgflip.com/meme/181913649",
+      "until": "2026-12-17T06:53:13.907Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-17T06:23:13.907Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 434,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 438,
+    "decideCalls": 2,
+    "callsByKind": {
+      "thought": 1,
+      "morning": 2
+    },
+    "spendByKind": {
+      "thought": 0.000662475,
+      "morning": 0.0393786
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://imgflip.com/meme/181913649": 1
+    },
     "longestGapMinutes": 0
   },
   "quotas": {
@@ -41,17 +59,17 @@
     "topHost": null
   },
   "allowance": {
-    "points": 600,
+    "points": 597,
     "max": 1500,
     "daily": 300
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 577
+    "label": "good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 2.82574014,
+    "monthUsd": 2.86578122,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
