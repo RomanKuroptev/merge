@@ -1,66 +1,66 @@
 {
-  "updatedAt": "2026-12-17T13:31:10.619Z",
+  "updatedAt": "2026-12-17T13:45:59.492Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T13:31:10.619Z",
+    "at": "2026-12-17T13:45:59.492Z",
     "asleep": false,
-    "summary": "thought about replan, step 1/5: reply, new plan",
-    "think": "decide",
-    "triggers": [
-      "replan",
-      "stepDone"
-    ],
+    "summary": "sync",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:f9d96658",
-    "stepsLeft": 4,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "reply",
-      "targetId": "hint:7803485649",
-      "until": "2026-12-17T13:41:10.619Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://esolangs.org/wiki/Esoteric_programming_language",
+      "until": "2026-12-17T14:13:24.545Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T13:31:10.619Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 954,
-    "decideCalls": 6,
+    "ticks": 974,
+    "decideCalls": 7,
     "callsByKind": {
-      "thought": 14,
+      "thought": 16,
       "morning": 2,
       "read": 8,
       "vision": 4,
-      "decide": 4,
+      "decide": 5,
       "sketch": 2,
       "reflection": 1,
       "search": 1,
       "scout": 1,
       "art": 1,
-      "tend": 1
+      "tend": 1,
+      "reply": 1
     },
     "spendByKind": {
-      "thought": 0.009573535000000003,
+      "thought": 0.011087285000000002,
       "morning": 0.0393786,
       "read": 0.00227252,
       "vision": 0.00110202,
-      "decide": 0.00710615,
+      "decide": 0.008524725,
       "sketch": 0.086748,
       "reflection": 0.022468,
       "search": 0.0121613,
       "scout": 0.093972,
       "art": 0.0006316000000000001,
-      "tend": 0.0011333250000000001
+      "tend": 0.0011333250000000001,
+      "reply": 0.0007065499999999999
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
+      "stepDone": 13,
       "sparked": 1,
       "reflected": 1,
-      "replan": 2
+      "replan": 2,
+      "buildResult": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -78,7 +78,9 @@
       "wander https://imgflip.com/meme/112126428": 1,
       "tinker Distracted Boyfriend about my rent": 1,
       "tend home": 1,
-      "reply hint:7803485649": 1
+      "reply hint:7803485649": 1,
+      "build Glass tower rent toy": 1,
+      "wander https://esolangs.org/wiki/Esoteric_programming_language": 1
     },
     "longestGapMinutes": 2
   },
@@ -96,17 +98,17 @@
     }
   },
   "allowance": {
-    "points": 472,
+    "points": 465,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 284
+    "minutes": 3
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.1022873,
+    "monthUsd": 3.11022111,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
