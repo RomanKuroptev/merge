@@ -2,78 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 3.14500089,
+  "spentUsd": 3.15544845,
   "calls": [
-    {
-      "at": "2026-12-05T20:09:19.399Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 603,
-      "cacheRead": 0,
-      "cacheWrite": 3616,
-      "output": 63,
-      "usd": 0.0005438
-    },
-    {
-      "at": "2026-12-05T20:29:27.806Z",
-      "kind": "art",
-      "model": "claude-haiku-5-5",
-      "input": 194,
-      "cacheRead": 0,
-      "cacheWrite": 3159,
-      "output": 86,
-      "usd": 0.000457275
-    },
-    {
-      "at": "2026-12-05T20:29:41.904Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 727,
-      "cacheRead": 0,
-      "cacheWrite": 3616,
-      "output": 102,
-      "usd": 0.0005757000000000001
-    },
-    {
-      "at": "2026-12-05T20:54:30.225Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 818,
-      "cacheRead": 0,
-      "cacheWrite": 1883,
-      "output": 130,
-      "usd": 0.000382175
-    },
-    {
-      "at": "2026-12-05T20:54:30.225Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 622,
-      "cacheRead": 1883,
-      "cacheWrite": 0,
-      "output": 232,
-      "usd": 0.00019703
-    },
-    {
-      "at": "2026-12-05T20:54:30.225Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 1121,
-      "cacheRead": 1883,
-      "cacheWrite": 0,
-      "output": 138,
-      "usd": 0.00019993000000000002
-    },
-    {
-      "at": "2026-12-05T20:54:30.225Z",
-      "kind": "decide",
-      "model": "claude-haiku-5-5",
-      "input": 6315,
-      "cacheRead": 0,
-      "cacheWrite": 3743,
-      "output": 2047,
-      "usd": 0.002122875
-    },
     {
       "at": "2026-12-05T20:58:56.109Z",
       "kind": "thought",
@@ -5007,6 +4937,81 @@
       "cacheWrite": 5515,
       "output": 1614,
       "usd": 0.001979875
+    },
+    {
+      "at": "2026-12-17T15:29:13.549Z",
+      "kind": "session",
+      "model": "claude-haiku-5-5",
+      "input": 4,
+      "cacheRead": 0,
+      "cacheWrite": 3163,
+      "output": 63,
+      "usd": 0.00042727499999999996,
+      "job": "session-20261217152846"
+    },
+    {
+      "at": "2026-12-17T15:29:57.635Z",
+      "kind": "session",
+      "model": "claude-haiku-5-5",
+      "input": 2,
+      "cacheRead": 3163,
+      "cacheWrite": 2413,
+      "output": 8000,
+      "usd": 0.004333455,
+      "job": "session-20261217152846"
+    },
+    {
+      "at": "2026-12-17T15:30:12.506Z",
+      "kind": "session",
+      "model": "claude-haiku-5-5",
+      "input": 2,
+      "cacheRead": 5576,
+      "cacheWrite": 6596,
+      "output": 4052,
+      "usd": 0.00290646,
+      "job": "session-20261217152846"
+    },
+    {
+      "at": "2026-12-17T15:30:14.013Z",
+      "kind": "session",
+      "model": "claude-haiku-5-5",
+      "input": 2,
+      "cacheRead": 12172,
+      "cacheWrite": 4071,
+      "output": 130,
+      "usd": 0.0006957949999999999,
+      "job": "session-20261217152846"
+    },
+    {
+      "at": "2026-12-17T15:30:32.641Z",
+      "kind": "session",
+      "model": "claude-haiku-5-5",
+      "input": 2,
+      "cacheRead": 16243,
+      "cacheWrite": 898,
+      "output": 294,
+      "usd": 0.00042188,
+      "job": "session-20261217152846"
+    },
+    {
+      "at": "2026-12-17T15:30:54.251Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 4871,
+      "cacheRead": 5515,
+      "cacheWrite": 0,
+      "output": 720,
+      "usd": 0.00090225
+    },
+    {
+      "at": "2026-12-17T15:33:00.946Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 718,
+      "cacheRead": 0,
+      "cacheWrite": 5085,
+      "output": 106,
+      "usd": 0.0007604249999999999
     }
   ],
   "byKind": {
@@ -5019,12 +5024,12 @@
       "usd": 0.08067783
     },
     "thought": {
-      "calls": 247,
-      "input": 178165,
+      "calls": 248,
+      "input": 178883,
       "cacheRead": 37413,
-      "cacheWrite": 879150,
-      "output": 25266,
-      "usd": 0.14071783
+      "cacheWrite": 884235,
+      "output": 25372,
+      "usd": 0.14147826
     },
     "read": {
       "calls": 176,
@@ -5035,12 +5040,12 @@
       "usd": 0.08766895
     },
     "decide": {
-      "calls": 111,
-      "input": 716177,
-      "cacheRead": 127184,
+      "calls": 112,
+      "input": 721048,
+      "cacheRead": 132699,
       "cacheWrite": 299986,
-      "output": 185415,
-      "usd": 0.20309542
+      "output": 186135,
+      "usd": 0.20399767
     },
     "reflection": {
       "calls": 20,
@@ -5099,12 +5104,12 @@
       "usd": 0.01052881
     },
     "session": {
-      "calls": 46,
-      "input": 124,
-      "cacheRead": 114504,
-      "cacheWrite": 85718,
-      "output": 28258,
-      "usd": 0.43815821
+      "calls": 51,
+      "input": 136,
+      "cacheRead": 151658,
+      "cacheWrite": 102859,
+      "output": 40797,
+      "usd": 0.44694309
     },
     "expand": {
       "calls": 2,
@@ -5188,5 +5193,5 @@
       "calls": 500
     }
   ],
-  "journalN": 59
+  "journalN": 66
 }
