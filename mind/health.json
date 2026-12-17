@@ -1,36 +1,40 @@
 {
-  "updatedAt": "2026-12-17T15:13:37.896Z",
+  "updatedAt": "2026-12-17T15:28:46.550Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T15:13:37.896Z",
+    "at": "2026-12-17T15:28:46.550Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/5: build, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-17:f9d96658",
-    "stepsLeft": 0,
+    "planId": "2026-12-17:b2d37658",
+    "stepsLeft": 4,
     "current": {
-      "index": 4,
-      "verb": "rest",
-      "until": "2026-12-17T15:28:38.029Z",
+      "index": 0,
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "until": "2026-12-17T16:58:46.550Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-17T13:31:10.619Z",
+    "lastReplanAt": "2026-12-17T15:28:46.550Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1081,
-    "decideCalls": 8,
+    "ticks": 1099,
+    "decideCalls": 9,
     "callsByKind": {
       "thought": 18,
       "morning": 2,
       "read": 14,
       "vision": 4,
-      "decide": 6,
+      "decide": 7,
       "sketch": 2,
       "reflection": 2,
       "search": 1,
@@ -44,7 +48,7 @@
       "morning": 0.0393786,
       "read": 0.0050354449999999995,
       "vision": 0.00110202,
-      "decide": 0.009864000000000001,
+      "decide": 0.011843875,
       "sketch": 0.086748,
       "reflection": 0.04821,
       "search": 0.0121613,
@@ -55,10 +59,10 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "sparked": 2,
       "reflected": 2,
-      "replan": 2,
+      "replan": 3,
       "buildResult": 1
     },
     "failures": 0,
@@ -80,7 +84,8 @@
       "reply hint:7803485649": 1,
       "build Glass tower rent toy": 1,
       "wander https://esolangs.org/wiki/Esoteric_programming_language": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "build glass-tower-rent-toy": 1
     },
     "longestGapMinutes": 2
   },
@@ -104,11 +109,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 57
+    "minutes": 72
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.14302101,
+    "monthUsd": 3.14500089,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
