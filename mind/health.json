@@ -1,35 +1,37 @@
 {
-  "updatedAt": "2026-12-17T20:42:02.453Z",
+  "updatedAt": "2026-12-17T20:57:49.117Z",
   "engine": "v0.20.0",
   "date": "2026-12-17",
   "lastTick": {
-    "at": "2026-12-17T20:42:02.453Z",
+    "at": "2026-12-17T20:57:49.117Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: tend, wandered from https://esolangs.org/wiki/Funciton",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-17:e6d426ed",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://esolangs.org/wiki/Funciton",
-      "until": "2026-12-17T20:57:47.904Z",
+      "index": 1,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-17T21:27:49.117Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-17T20:27:47.904Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1486,
+    "ticks": 1505,
     "decideCalls": 13,
     "callsByKind": {
       "thought": 27,
       "morning": 2,
-      "read": 20,
+      "read": 22,
       "vision": 4,
       "decide": 11,
       "sketch": 4,
@@ -43,7 +45,7 @@
     "spendByKind": {
       "thought": 0.018879585000000004,
       "morning": 0.0393786,
-      "read": 0.007687055,
+      "read": 0.00958552,
       "vision": 0.00110202,
       "decide": 0.017949424999999998,
       "sketch": 0.165643,
@@ -56,7 +58,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 24,
+      "stepDone": 25,
       "sparked": 2,
       "reflected": 2,
       "replan": 4,
@@ -81,7 +83,7 @@
       "reply hint:7803485649": 1,
       "build Glass tower rent toy": 1,
       "wander https://esolangs.org/wiki/Esoteric_programming_language": 1,
-      "tend workshop": 2,
+      "tend workshop": 3,
       "build glass-tower-rent-toy": 1,
       "wander https://esolangs.org/wiki/Thue": 1,
       "tinker Two Buttons, but it is my rent": 1,
@@ -94,7 +96,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 20,
+      "used": 22,
       "max": 40
     }
   },
@@ -102,21 +104,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.5
+      "share": 0.538
     }
   },
   "allowance": {
-    "points": 362,
+    "points": 360,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 389
+    "minutes": 405
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.31561336,
+    "monthUsd": 3.31751183,
     "capUsd": 15,
     "paceUsd": 8.225806451612904,
     "quest": {
@@ -146,14 +148,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 7,
-      "strangers": 7,
+      "trips": 8,
+      "strangers": 8,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.5,
+      "share": 0.538,
       "wouldFire": false
     },
     "draws": {
@@ -169,6 +171,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 4 times today"
+    "started \"rest\" 4 times today",
+    "started \"tend workshop\" 3 times today"
   ]
 }
