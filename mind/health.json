@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-18T18:25:43.899Z",
+  "updatedAt": "2026-12-18T18:41:01.745Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T18:25:43.899Z",
+    "at": "2026-12-18T18:41:01.745Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/5: tend, wandered from https://github.com/Yhmx6/YHMX",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-18:3d3cdb90",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://github.com/Yhmx6/YHMX",
-      "until": "2026-12-18T18:41:00.634Z",
+      "index": 3,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-18T19:11:01.745Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-18T16:50:49.885Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1215,
+    "ticks": 1233,
     "decideCalls": 14,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 20,
-      "read": 17,
+      "read": 23,
       "decide": 13,
       "search": 2,
       "sketch": 5,
@@ -41,7 +43,7 @@
       "reflection": 0.053362,
       "morning": 0.0334435,
       "thought": 0.014122130000000002,
-      "read": 0.007724840000000002,
+      "read": 0.010562015000000003,
       "decide": 0.023036514999999997,
       "search": 0.0236446,
       "sketch": 0.2150725,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 20,
+      "stepDone": 21,
       "sparked": 2,
       "buildResult": 4,
       "replan": 4
@@ -76,13 +78,14 @@
       "wander https://github.com/dfox288/stochastic-sardine": 1,
       "tinker Nondeterministic Rent Picker: a sketch where the bills rewr…": 1,
       "tinker Funciton Rent Folder: a sketch where each fold of the rent…": 1,
-      "wander https://github.com/Yhmx6/YHMX": 1
+      "wander https://github.com/Yhmx6/YHMX": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 15,
+      "used": 21,
       "max": 40
     }
   },
@@ -90,21 +93,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.341
+      "share": 0.298
     }
   },
   "allowance": {
-    "points": 355,
+    "points": 353,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 15
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.90055587,
+    "monthUsd": 3.90339305,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
@@ -135,14 +138,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 14,
-      "strangers": 14,
+      "trips": 15,
+      "strangers": 15,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.341,
+      "share": 0.298,
       "wouldFire": false
     },
     "draws": {
