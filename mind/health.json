@@ -1,39 +1,36 @@
 {
-  "updatedAt": "2026-12-18T14:02:40.612Z",
+  "updatedAt": "2026-12-18T14:17:57.113Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T14:02:40.612Z",
+    "at": "2026-12-18T14:17:57.113Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "sketched \"Loop Cents (one is missing)\", installed works in Workshop, thought about replan, plan rejected",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-18:33bb2ca6",
     "stepsLeft": 0,
-    "current": {
-      "index": 2,
-      "verb": "tinker",
-      "targetId": "A tiny brainfuck-style counter sketch that adds one cent fo…",
-      "until": "2026-12-18T14:17:55.245Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-18T12:44:48.192Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 927,
-    "decideCalls": 8,
+    "ticks": 942,
+    "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 13,
       "read": 16,
-      "decide": 7,
+      "decide": 9,
       "search": 2,
-      "sketch": 2,
+      "sketch": 3,
       "art": 2,
       "scout": 1
     },
@@ -42,21 +39,21 @@
       "morning": 0.0334435,
       "thought": 0.009399590000000001,
       "read": 0.006819415000000001,
-      "decide": 0.01110197,
+      "decide": 0.015556484999999998,
       "search": 0.0236446,
-      "sketch": 0.090395,
+      "sketch": 0.1327695,
       "art": 0.001407,
       "scout": 0.134552
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "sparked": 2,
       "buildResult": 3,
-      "replan": 2
+      "replan": 3
     },
     "failures": 0,
-    "rejections": 0,
+    "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -96,11 +93,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 258
+    "minutes": 273
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.74930054,
+    "monthUsd": 3.79612956,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
@@ -116,11 +113,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 6,
+      "made": 7,
       "wouldFire": 1,
       "byKind": {
         "meme": 3,
-        "tool": 2,
+        "tool": 3,
         "art": 1
       }
     },
@@ -142,8 +139,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 5,
-      "constraintsOffered": 6,
+      "collisionsUsed": 6,
+      "constraintsOffered": 7,
       "constraintsRefused": 0
     },
     "places": {
