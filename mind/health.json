@@ -1,36 +1,40 @@
 {
-  "updatedAt": "2026-12-18T09:26:54.851Z",
+  "updatedAt": "2026-12-18T09:42:21.088Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T09:26:54.851Z",
+    "at": "2026-12-18T09:42:21.088Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-18:cb1722ce",
-    "stepsLeft": 0,
+    "planId": "2026-12-18:908f954b",
+    "stepsLeft": 4,
     "current": {
-      "index": 5,
-      "verb": "rest",
-      "until": "2026-12-18T09:42:20.995Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36914",
+      "until": "2026-12-18T10:12:21.088Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-18T06:22:47.261Z",
+    "lastReplanAt": "2026-12-18T09:42:21.088Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 634,
-    "decideCalls": 3,
+    "ticks": 651,
+    "decideCalls": 4,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
       "thought": 6,
       "read": 7,
-      "decide": 2,
+      "decide": 3,
       "search": 1,
       "sketch": 1,
       "art": 1
@@ -40,16 +44,17 @@
       "morning": 0.0334435,
       "thought": 0.003928965,
       "read": 0.0021363800000000002,
-      "decide": 0.002343515,
+      "decide": 0.0047455399999999995,
       "search": 0.0116358,
       "sketch": 0.0503445,
       "art": 0.0007384500000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "sparked": 1,
-      "buildResult": 1
+      "buildResult": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -61,7 +66,8 @@
       "wander Which esoteric programming languages or tiny code toys have…": 1,
       "tinker A tiny esolang where every program is a rent bill that rewr…": 1,
       "write esoteric languages": 1,
-      "rest": 1
+      "rest": 1,
+      "wander https://www.dwitter.net/d/36914": 1
     },
     "longestGapMinutes": 2
   },
@@ -79,17 +85,17 @@
     }
   },
   "allowance": {
-    "points": 590,
+    "points": 587,
     "max": 1500,
     "daily": 300
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 182
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.49528718,
+    "monthUsd": 3.49768921,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
