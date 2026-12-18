@@ -1,33 +1,51 @@
 {
-  "updatedAt": "2026-12-18T06:19:43.628Z",
+  "updatedAt": "2026-12-18T06:22:47.261Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T06:19:43.628Z",
-    "asleep": true,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-18T06:22:47.261Z",
+    "asleep": false,
+    "summary": "rewrote its page, reflected, morning plan, step 1/6: wander, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-17:e6d426ed",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-17T20:27:47.904Z",
+    "planId": "2026-12-18:cb1722ce",
+    "stepsLeft": 5,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36913",
+      "until": "2026-12-18T06:52:47.261Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-18T06:22:47.261Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 435,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 438,
+    "decideCalls": 1,
+    "callsByKind": {
+      "reflection": 1,
+      "morning": 1
+    },
+    "spendByKind": {
+      "reflection": 0.027764,
+      "morning": 0.0334435
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "wander https://www.dwitter.net/d/36913": 1
+    },
     "longestGapMinutes": 0
   },
   "quotas": {
@@ -44,17 +62,17 @@
     }
   },
   "allowance": {
-    "points": 359,
+    "points": 656,
     "max": 1500,
     "daily": 300
   },
   "mood": {
-    "label": "very good, tired",
-    "minutes": 518
+    "label": "very good, rested",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.34031693,
+    "monthUsd": 3.40152443,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
