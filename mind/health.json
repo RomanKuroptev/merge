@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T22:47:32.124Z",
+  "updatedAt": "2026-12-18T23:02:43.467Z",
   "engine": "v0.20.0",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-18T22:47:32.124Z",
+    "at": "2026-12-18T23:02:43.467Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,73 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1508,
-    "decideCalls": 16,
-    "callsByKind": {
-      "reflection": 2,
-      "morning": 1,
-      "thought": 26,
-      "read": 24,
-      "decide": 15,
-      "search": 2,
-      "sketch": 6,
-      "art": 4,
-      "scout": 1,
-      "tend": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "reflection": 0.053362,
-      "morning": 0.0334435,
-      "thought": 0.018632680000000002,
-      "read": 0.011275440000000003,
-      "decide": 0.027475129999999997,
-      "search": 0.0236446,
-      "sketch": 0.257837,
-      "art": 0.0028202,
-      "scout": 0.134552,
-      "tend": 0.0014952750000000001,
-      "sleep": 0.019353
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 26,
-      "sparked": 2,
-      "buildResult": 4,
-      "replan": 5
-    },
+    "ticks": 3,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
-    "rejections": 1,
+    "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://www.dwitter.net/d/36913": 1,
-      "build glass-tower-rent-toy": 4,
-      "wander Which esoteric programming languages or tiny code toys have…": 1,
-      "tinker A tiny esolang where every program is a rent bill that rewr…": 1,
-      "write esoteric languages": 1,
-      "rest": 2,
-      "wander https://www.dwitter.net/d/36914": 1,
-      "wander Honest ways a tiny browser toy could earn a little money": 1,
-      "propose ways": 1,
-      "tinker A tiny Funciton-style sketch where the rent is a box diagra…": 1,
-      "write glass-tower-rent-toy": 2,
-      "wander https://github.com/Leonxlnx/tastecode": 1,
-      "tinker A tiny brainfuck-style counter sketch that adds one cent fo…": 1,
-      "wander https://github.com/dfox288/stochastic-sardine": 1,
-      "tinker Nondeterministic Rent Picker: a sketch where the bills rewr…": 1,
-      "tinker Funciton Rent Folder: a sketch where each fold of the rent…": 1,
-      "wander https://github.com/Yhmx6/YHMX": 1,
-      "tend home": 1,
-      "write Thue Pays The Rent": 1,
-      "wander https://github.com/ovidiuvio/worldsmith": 1,
-      "tinker Brainfuck Cat Meow: a sketch where eight cells count cat-sh…": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 22,
+      "used": 0,
       "max": 40
     }
   },
@@ -102,13 +50,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 273
+    "minutes": 288
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 3.97738571,
     "capUsd": 15,
-    "paceUsd": 8.709677419354838,
+    "paceUsd": 9.193548387096774,
     "quest": {
       "earnedUsd": 0,
       "rentUsd": 23,
@@ -159,8 +107,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"build glass-tower-rent-toy\" 4 times today",
-    "16 decide calls today (more than 15)"
-  ]
+  "warnings": []
 }
