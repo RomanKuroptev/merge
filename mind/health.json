@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-18T09:57:25.873Z",
+  "updatedAt": "2026-12-18T10:12:30.840Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T09:57:25.873Z",
+    "at": "2026-12-18T10:12:30.840Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: build, wandered from https://www.dwitter.net/d/36914",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-18:908f954b",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36914",
-      "until": "2026-12-18T10:12:21.088Z",
+      "index": 1,
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "until": "2026-12-18T11:42:30.840Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-18T09:42:21.088Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 666,
+    "ticks": 682,
     "decideCalls": 4,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 7,
-      "read": 7,
+      "read": 9,
       "decide": 3,
       "search": 1,
       "sketch": 1,
@@ -40,7 +42,7 @@
       "reflection": 0.053362,
       "morning": 0.0334435,
       "thought": 0.0046761400000000005,
-      "read": 0.0021363800000000002,
+      "read": 0.0027238350000000004,
       "decide": 0.0047455399999999995,
       "search": 0.0116358,
       "sketch": 0.0503445,
@@ -48,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "sparked": 1,
       "buildResult": 1,
       "replan": 1
@@ -59,7 +61,7 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36913": 1,
-      "build glass-tower-rent-toy": 1,
+      "build glass-tower-rent-toy": 2,
       "wander Which esoteric programming languages or tiny code toys have…": 1,
       "tinker A tiny esolang where every program is a rent bill that rewr…": 1,
       "write esoteric languages": 1,
@@ -70,7 +72,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 8,
       "max": 40
     }
   },
@@ -78,7 +80,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.438
+      "share": 0.412
     }
   },
   "allowance": {
@@ -88,11 +90,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 15
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.52403439,
+    "monthUsd": 3.52462185,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
@@ -122,14 +124,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 10,
-      "strangers": 10,
+      "trips": 11,
+      "strangers": 11,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.438,
+      "share": 0.412,
       "wouldFire": false
     },
     "draws": {
