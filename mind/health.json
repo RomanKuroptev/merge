@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-18T08:42:06.003Z",
+  "updatedAt": "2026-12-18T08:57:20.995Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T08:42:06.003Z",
+    "at": "2026-12-18T08:57:20.995Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 6/6: rest",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-18:cb1722ce",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "write",
-      "targetId": "esoteric languages",
-      "until": "2026-12-18T08:57:13.204Z",
+      "index": 5,
+      "verb": "rest",
+      "until": "2026-12-18T09:42:20.995Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-18T06:22:47.261Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 589,
+    "ticks": 604,
     "decideCalls": 3,
     "callsByKind": {
       "reflection": 1,
@@ -33,7 +34,8 @@
       "read": 7,
       "decide": 2,
       "search": 1,
-      "sketch": 1
+      "sketch": 1,
+      "art": 1
     },
     "spendByKind": {
       "reflection": 0.027764,
@@ -42,11 +44,12 @@
       "read": 0.0021363800000000002,
       "decide": 0.002343515,
       "search": 0.0116358,
-      "sketch": 0.0503445
+      "sketch": 0.0503445,
+      "art": 0.0007384500000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4,
+      "stepDone": 5,
       "sparked": 1,
       "buildResult": 1
     },
@@ -59,7 +62,8 @@
       "build glass-tower-rent-toy": 1,
       "wander Which esoteric programming languages or tiny code toys have…": 1,
       "tinker A tiny esolang where every program is a rent bill that rewr…": 1,
-      "write esoteric languages": 1
+      "write esoteric languages": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
@@ -83,11 +87,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 138
+    "minutes": 153
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.49380655,
+    "monthUsd": 3.494545,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
