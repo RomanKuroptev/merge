@@ -97,9 +97,13 @@ function stepWobble() {
 
 function stepTopple() {
   const t = tip;
-  // a rod tipping off its edge: gravity pulls harder as it leans, the tall ones are slow to turn
-  const alpha = 0.12 * sin(t.theta + 0.15) / (t.n + 2);
+  // a rod tipping off its edge. gravity torque is strongest when it leans far,
+  // and the floor under the top is what sets the pace. tall towers used to crawl,
+  // so the pull is scaled by height rather than divided down to nothing.
+  const pull = sin(t.theta + 0.15) + 0.1;
+  const alpha = 0.1 * pull / (1 + t.n * 0.15);
   t.om += alpha;
+  t.om *= 0.995;                 // a little air drag so it does not whip
   t.theta += t.om;
   if (t.theta > 1.35) releasePieces();
 }
