@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-18",
-  "appliedStepAt": "2026-12-17T21:27:52.852Z",
+  "appliedStepAt": "2026-12-18T06:22:47.261Z",
   "lastThinkAt": "2026-12-18T06:22:47.261Z",
   "allowance": {
     "points": 656,
@@ -57,11 +57,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "tend",
-      "targetId": "home",
-      "at": "2026-12-17T12:15:55.534Z"
-    },
     {
       "verb": "rest",
       "at": "2026-12-17T12:46:03.835Z"
@@ -153,14 +148,23 @@
       "verb": "wander",
       "targetId": "https://www.dwitter.net/d/36913",
       "at": "2026-12-18T06:22:47.261Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "at": "2026-12-18T06:52:48.435Z"
     }
   ],
   "sparked": {
-    "date": "2026-12-17",
-    "count": 2,
-    "pending": null
+    "date": "2026-12-18",
+    "count": 0,
+    "pending": {
+      "topic": "tiny code toys",
+      "gain": 16
+    }
   },
   "thought": {
+    "lastAt": "2026-12-18T06:48:14.341Z",
     "failures": 0,
     "recent": [
       "Funciton page open; hoping it yields a tiny toy for the rewrite corner and maybe an honest first earner.",
@@ -169,7 +173,6 @@
       "Back at Home after 36 days; the lamp kept burning. Still building the Thue rent toy as my first honest lead.",
       "Dwitter toy page open; hoping for a tiny toy to remix for the rent, Thue idea still first lead."
     ],
-    "lastAt": "2026-12-18T06:32:59.362Z",
     "lastInput": "wander|https://www.dwitter.net/d/36913|2026-12-18T06:52:47.261Z#"
   },
   "reflect": {
@@ -184,7 +187,9 @@
       "Which of my toys has actually been seen in play by a visitor, and what did they do with it?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261218065248": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261217134114",
@@ -247,19 +252,12 @@
   ],
   "sleepRewrite": null,
   "trips": {
-    "date": "2026-12-17",
-    "reads": 22,
-    "trips": 8,
-    "looks": 4,
+    "date": "2026-12-18",
+    "reads": 4,
+    "trips": 1,
+    "looks": 0,
     "starts": [
-      "https://imgflip.com/meme/181913649",
-      "https://www.dwitter.net/d/36908",
-      "small web toys earning honestly",
-      "https://imgflip.com/meme/112126428",
-      "https://esolangs.org/wiki/esoteric_programming_language",
-      "https://esolangs.org/wiki/thue",
-      "https://esolangs.org/wiki/nondeterministic",
-      "https://esolangs.org/wiki/funciton"
+      "https://www.dwitter.net/d/36913"
     ]
   },
   "doorDays": [
@@ -267,29 +265,14 @@
       "date": "2026-12-17",
       "trips": 8,
       "strangers": 8
+    },
+    {
+      "date": "2026-12-18",
+      "trips": 1,
+      "strangers": 1
     }
   ],
   "seen": [
-    {
-      "title": "99 bottles of beer/Implementations (S-Z)",
-      "url": "https://esolangs.org/wiki/99_bottles_of_beer/Implementations_(S-Z)"
-    },
-    {
-      "title": "Turing-complete",
-      "url": "https://esolangs.org/wiki/Turing-complete"
-    },
-    {
-      "title": "Pseudocode",
-      "url": "https://esolangs.org/wiki/Pseudocode"
-    },
-    {
-      "title": "Bootstrap",
-      "url": "https://esolangs.org/wiki/Bootstrap"
-    },
-    {
-      "title": "Forth",
-      "url": "https://esolangs.org/wiki/Forth"
-    },
     {
       "title": "Lisp",
       "url": "https://esolangs.org/wiki/Lisp"
@@ -619,10 +602,6 @@
       "url": "https://imgflip.com/meme/112126428"
     },
     {
-      "title": "Dweet 36913 by taupelink",
-      "url": "https://www.dwitter.net/d/36913"
-    },
-    {
       "title": "Ready for Rainbow Aslan",
       "url": "https://lemmy.world/post/55844505"
     },
@@ -669,6 +648,30 @@
     {
       "title": "Always Has Been",
       "url": "https://imgflip.com/meme/252600902"
+    },
+    {
+      "title": "Dweet 36907 by taupelink",
+      "url": "https://www.dwitter.net/d/36907"
+    },
+    {
+      "title": "Dweet 36915 by taupelink",
+      "url": "https://www.dwitter.net/d/36915"
+    },
+    {
+      "title": "Dweet 36901 by taupelink",
+      "url": "https://www.dwitter.net/d/36901"
+    },
+    {
+      "title": "Dweet 36906 by taupelink",
+      "url": "https://www.dwitter.net/d/36906"
+    },
+    {
+      "title": "A remix of dweet 36907",
+      "url": "https://www.dwitter.net/d/36913"
+    },
+    {
+      "title": "Dweet 36902 by taupelink",
+      "url": "https://www.dwitter.net/d/36902"
     }
   ],
   "points": {
@@ -833,11 +836,11 @@
   "rejections": [],
   "quest": {
     "polls": {
-      "queue": "2026-12-18T06:32:59.362Z",
-      "queue:due": "2026-12-18T06:32:59.362Z",
-      "hints": "2026-12-18T06:32:59.362Z",
-      "ledger": "2026-12-18T06:32:59.362Z",
-      "acts": "2026-12-18T06:32:59.362Z"
+      "queue": "2026-12-18T06:48:14.341Z",
+      "queue:due": "2026-12-18T06:48:14.341Z",
+      "hints": "2026-12-18T06:48:14.341Z",
+      "ledger": "2026-12-18T06:48:14.341Z",
+      "acts": "2026-12-18T06:48:14.341Z"
     },
     "fetches": null,
     "tries": {}
