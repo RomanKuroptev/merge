@@ -24,7 +24,7 @@
     ],
     "floors": 1,
     "palette": "meadow",
-    "sign": "HOME"
+    "sign": "HOME. LAMP: DAY 1"
   },
   "rooms": [
     {
@@ -134,10 +134,19 @@
       ]
     }
   ],
-  "exhibits": [],
+  "exhibits": [
+    {
+      "id": "lazy-k-hello-world",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-17-lazy-k",
+      "slot": "main/3/0",
+      "label": "A program that looks like noise and still says hello. Good for a shelf, and a reminder that the odd things work.",
+      "added": "2026-12-18"
+    }
+  ],
   "state": {
     "construction": null,
-    "lastCareAt": "2026-12-17T21:42:58.557Z",
+    "lastCareAt": "2026-12-18T19:11:05.485Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -153,6 +162,11 @@
       "at": "2026-12-17T21:42:58.557Z",
       "verb": "revisit",
       "summary": "Went home before the night settled; the lamp was still on, so I left it that way."
+    },
+    {
+      "at": "2026-12-18T19:11:05.485Z",
+      "verb": "tend",
+      "summary": "Put a Lazy K greeting on the low shelf and wrote the lamp's first day on the sign. It is still burning."
     }
   ]
 }

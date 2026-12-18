@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-18T18:55:56.134Z",
+  "updatedAt": "2026-12-18T19:11:05.485Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T18:55:56.134Z",
+    "at": "2026-12-18T19:11:05.485Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 5/5: rest, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-18:3d3cdb90",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-18T19:11:01.745Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-12-18T19:41:05.485Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-18T16:50:49.885Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1250,
+    "ticks": 1268,
     "decideCalls": 14,
     "callsByKind": {
       "reflection": 2,
@@ -35,7 +36,8 @@
       "search": 2,
       "sketch": 5,
       "art": 3,
-      "scout": 1
+      "scout": 1,
+      "tend": 1
     },
     "spendByKind": {
       "reflection": 0.053362,
@@ -46,11 +48,12 @@
       "search": 0.0236446,
       "sketch": 0.2150725,
       "art": 0.00210295,
-      "scout": 0.134552
+      "scout": 0.134552,
+      "tend": 0.0014952750000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 21,
+      "stepDone": 22,
       "sparked": 2,
       "buildResult": 4,
       "replan": 4
@@ -65,7 +68,7 @@
       "wander Which esoteric programming languages or tiny code toys have…": 1,
       "tinker A tiny esolang where every program is a rent bill that rewr…": 1,
       "write esoteric languages": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://www.dwitter.net/d/36914": 1,
       "wander Honest ways a tiny browser toy could earn a little money": 1,
       "propose ways": 1,
@@ -101,11 +104,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 45
+    "minutes": 60
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.90418183,
+    "monthUsd": 3.90567711,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
