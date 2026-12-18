@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-18T17:55:09.822Z",
+  "updatedAt": "2026-12-18T18:11:00.634Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T17:55:09.822Z",
+    "at": "2026-12-18T18:11:00.634Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/5: wander, sketched \"Funciton Rent Folder\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-18:3d3cdb90",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Funciton Rent Folder: a sketch where each fold of the rent…",
-      "until": "2026-12-18T18:10:51.707Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://github.com/Yhmx6/YHMX",
+      "until": "2026-12-18T18:41:00.634Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-18T16:50:49.885Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1177,
+    "ticks": 1198,
     "decideCalls": 14,
     "callsByKind": {
       "reflection": 2,
@@ -33,7 +35,7 @@
       "read": 17,
       "decide": 13,
       "search": 2,
-      "sketch": 4,
+      "sketch": 5,
       "art": 3,
       "scout": 1
     },
@@ -44,13 +46,13 @@
       "read": 0.007724840000000002,
       "decide": 0.023036514999999997,
       "search": 0.0236446,
-      "sketch": 0.173552,
+      "sketch": 0.2150725,
       "art": 0.00210295,
       "scout": 0.134552
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 19,
+      "stepDone": 20,
       "sparked": 2,
       "buildResult": 4,
       "replan": 4
@@ -75,7 +77,8 @@
       "tinker A tiny brainfuck-style counter sketch that adds one cent fo…": 1,
       "wander https://github.com/dfox288/stochastic-sardine": 1,
       "tinker Nondeterministic Rent Picker: a sketch where the bills rewr…": 1,
-      "tinker Funciton Rent Folder: a sketch where each fold of the rent…": 1
+      "tinker Funciton Rent Folder: a sketch where each fold of the rent…": 1,
+      "wander https://github.com/Yhmx6/YHMX": 1
     },
     "longestGapMinutes": 2
   },
@@ -93,17 +96,17 @@
     }
   },
   "allowance": {
-    "points": 358,
+    "points": 355,
     "max": 1500,
     "daily": 300
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 487
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.85827209,
+    "monthUsd": 3.89979259,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
@@ -119,12 +122,12 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 8,
+      "made": 9,
       "wouldFire": 1,
       "byKind": {
         "meme": 3,
         "tool": 4,
-        "art": 1
+        "art": 2
       }
     },
     "texts": {
@@ -145,8 +148,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 7,
-      "constraintsOffered": 8,
+      "collisionsUsed": 8,
+      "constraintsOffered": 9,
       "constraintsRefused": 0
     },
     "places": {
