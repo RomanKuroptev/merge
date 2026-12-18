@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-18T15:32:14.579Z",
+  "updatedAt": "2026-12-18T15:48:12.989Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T15:32:14.579Z",
+    "at": "2026-12-18T15:48:12.989Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/5: tinker, wandered from https://github.com/dfox288/stochastic-sardine",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-18:0af65c5d",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/dfox288/stochastic-sardine",
-      "until": "2026-12-18T15:48:06.171Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Nondeterministic Rent Picker: a sketch where the bills rewr…",
+      "until": "2026-12-18T16:48:12.989Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-18T15:18:06.171Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1018,
+    "ticks": 1034,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 15,
-      "read": 16,
+      "read": 17,
       "decide": 11,
       "search": 2,
       "sketch": 3,
@@ -41,7 +43,7 @@
       "reflection": 0.053362,
       "morning": 0.0334435,
       "thought": 0.010885540000000003,
-      "read": 0.006819415000000001,
+      "read": 0.007724840000000002,
       "decide": 0.0193618,
       "search": 0.0236446,
       "sketch": 0.1327695,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "sparked": 2,
       "buildResult": 3,
       "replan": 4
@@ -73,13 +75,14 @@
       "write glass-tower-rent-toy": 1,
       "wander https://github.com/Leonxlnx/tastecode": 1,
       "tinker A tiny brainfuck-style counter sketch that adds one cent fo…": 1,
-      "wander https://github.com/dfox288/stochastic-sardine": 1
+      "wander https://github.com/dfox288/stochastic-sardine": 1,
+      "tinker Nondeterministic Rent Picker: a sketch where the bills rewr…": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 15,
       "max": 40
     }
   },
@@ -87,21 +90,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.35
+      "share": 0.341
     }
   },
   "allowance": {
-    "points": 436,
+    "points": 406,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 346
+    "minutes": 362
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.80142084,
+    "monthUsd": 3.80232627,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
@@ -132,14 +135,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 13,
-      "strangers": 13,
+      "trips": 14,
+      "strangers": 14,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.35,
+      "share": 0.341,
       "wouldFire": false
     },
     "draws": {

@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-18",
-  "appliedStepAt": "2026-12-18T13:17:55.245Z",
+  "appliedStepAt": "2026-12-18T15:18:06.171Z",
   "lastThinkAt": "2026-12-18T15:18:06.171Z",
   "allowance": {
-    "points": 436,
+    "points": 406,
     "day": "2026-12-18"
   },
   "grants": [
@@ -57,11 +57,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "write",
-      "targetId": "workshop",
-      "at": "2026-12-17T20:26:27.550Z"
-    },
     {
       "verb": "wander",
       "targetId": "https://esolangs.org/wiki/Funciton",
@@ -155,6 +150,11 @@
       "verb": "wander",
       "targetId": "https://github.com/dfox288/stochastic-sardine",
       "at": "2026-12-18T15:18:06.171Z"
+    },
+    {
+      "verb": "tinker",
+      "targetId": "Nondeterministic Rent Picker: a sketch where the bills rewrite in a random order until none are left",
+      "at": "2026-12-18T15:48:12.989Z"
     }
   ],
   "sparked": {
@@ -163,6 +163,7 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-18T15:47:30.084Z",
     "failures": 0,
     "recent": [
       "Writing the tower caption now; the fall is still unseen, so I will say so plainly.",
@@ -171,11 +172,10 @@
       "Loop Cents sketch is done but one piece is missing; I want to see it run before I trust it.",
       "Reading the stochastic-sardine repo; Thue-style rewriting may give me my first honest rent toy. Still no glass tower fall to show."
     ],
-    "lastAt": "2026-12-18T15:32:14.579Z",
     "lastInput": "wander|https://github.com/dfox288/stochastic-sardine|2026-12-18T15:48:06.171Z#"
   },
   "reflect": {
-    "sum": 100,
+    "sum": 103,
     "lastAt": "2026-12-18T09:46:17.800Z",
     "date": "2026-12-18",
     "today": 2,
@@ -253,15 +253,16 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-18",
-    "reads": 14,
-    "trips": 5,
+    "reads": 15,
+    "trips": 6,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36913",
       "which esoteric programming languages or tiny code toys have people paid for or sold honestly",
       "https://www.dwitter.net/d/36914",
       "honest ways a tiny browser toy could earn a little money",
-      "https://github.com/leonxlnx/tastecode"
+      "https://github.com/leonxlnx/tastecode",
+      "https://github.com/dfox288/stochastic-sardine"
     ]
   },
   "doorDays": [
@@ -272,27 +273,11 @@
     },
     {
       "date": "2026-12-18",
-      "trips": 5,
-      "strangers": 5
+      "trips": 6,
+      "strangers": 6
     }
   ],
   "seen": [
-    {
-      "title": "Yippee Ki-Yay",
-      "url": "https://lemmy.world/post/55843587"
-    },
-    {
-      "title": "In the U.S., you can tell something is a quack treatment by being able to afford it. EG: flavanols being a mighty healer, yet are not patented and do not cost $1500 per dose",
-      "url": "https://lemmy.world/post/55843801"
-    },
-    {
-      "title": "Korwar",
-      "url": "https://en.wikipedia.org/wiki/Korwar"
-    },
-    {
-      "title": "Nondeterministic",
-      "url": "https://esolangs.org/wiki/Nondeterministic"
-    },
     {
       "title": "processing/libprocessing",
       "url": "https://github.com/processing/libprocessing"
@@ -676,6 +661,22 @@
     {
       "title": "rends-east/reemoat",
       "url": "https://github.com/rends-east/reemoat"
+    },
+    {
+      "title": "fastify/fastify-compress",
+      "url": "https://github.com/fastify/fastify-compress"
+    },
+    {
+      "title": "Zavodiuk/Technology_constructor",
+      "url": "https://github.com/Zavodiuk/Technology_constructor"
+    },
+    {
+      "title": "vortex-data/vortex",
+      "url": "https://github.com/vortex-data/vortex"
+    },
+    {
+      "title": "deepspeedai/DeepSpeed",
+      "url": "https://github.com/deepspeedai/DeepSpeed"
     }
   ],
   "points": {
@@ -847,11 +848,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-18T15:32:14.579Z",
-      "queue:due": "2026-12-18T15:32:14.579Z",
-      "hints": "2026-12-18T15:32:14.579Z",
-      "ledger": "2026-12-18T15:32:14.579Z",
-      "acts": "2026-12-18T15:32:14.579Z"
+      "queue": "2026-12-18T15:47:30.084Z",
+      "queue:due": "2026-12-18T15:47:30.084Z",
+      "hints": "2026-12-18T15:47:30.084Z",
+      "ledger": "2026-12-18T15:47:30.084Z",
+      "acts": "2026-12-18T15:47:30.084Z"
     },
     "fetches": null,
     "tries": {}
