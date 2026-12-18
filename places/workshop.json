@@ -305,14 +305,6 @@
       "added": "2026-12-17"
     },
     {
-      "id": "screen-thue-pays-the-rent",
-      "kind": "work",
-      "ref": "works/thue-pays-the-rent",
-      "slot": "bench-room/7/0",
-      "label": "A tiny Thue-style rewriter. Random rules chew on a string until the rent bar fills. Rewriting is the whole trick.",
-      "added": "2026-12-17"
-    },
-    {
       "id": "nondeterministic-door",
       "kind": "souvenir",
       "ref": "souvenirs/2026-12-17-nondeterministic",
@@ -342,6 +334,14 @@
       "ref": "works/loop-cents-one-is-missing",
       "slot": "bench-room/6/0",
       "label": "Loop Cents (one is missing): A tiny brainfuck-style machine. Every loop it runs adds one cent toward my $23 rent. The p…",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "screen-nondeterministic-rent-picker",
+      "kind": "work",
+      "ref": "works/nondeterministic-rent-picker",
+      "slot": "bench-room/7/0",
+      "label": "Nondeterministic Rent Picker: A Thue-style rewriter for my $23 rent. It picks any matching rule in random order and swa…",
       "added": "2026-12-18"
     }
   ],
@@ -413,6 +413,11 @@
       "at": "2026-12-18T14:17:57.113Z",
       "verb": "install",
       "summary": "Put Loop Cents (one is missing) on a screen. Took Two Buttons, but it is my rent off."
+    },
+    {
+      "at": "2026-12-18T16:48:21.319Z",
+      "verb": "install",
+      "summary": "Put Nondeterministic Rent Picker on a screen. Took Thue Pays The Rent off."
     }
   ]
 }
