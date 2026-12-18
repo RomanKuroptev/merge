@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-18",
-  "appliedStepAt": "2026-12-18T15:48:12.989Z",
-  "lastThinkAt": "2026-12-18T16:48:21.319Z",
+  "appliedStepAt": "2026-12-18T16:48:21.319Z",
+  "lastThinkAt": "2026-12-18T16:50:49.885Z",
   "allowance": {
-    "points": 406,
+    "points": 388,
     "day": "2026-12-18"
   },
   "grants": [
@@ -57,11 +57,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "tend",
-      "targetId": "workshop",
-      "at": "2026-12-17T20:57:49.117Z"
-    },
     {
       "verb": "revisit",
       "targetId": "home",
@@ -155,6 +150,11 @@
       "verb": "build",
       "targetId": "glass-tower-rent-toy",
       "at": "2026-12-18T16:48:21.319Z"
+    },
+    {
+      "verb": "write",
+      "targetId": "glass-tower-rent-toy",
+      "at": "2026-12-18T16:50:49.885Z"
     }
   ],
   "sparked": {
@@ -163,19 +163,19 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-18T16:43:27.212Z",
+    "lastAt": "2026-12-18T16:49:05.096Z",
     "failures": 0,
     "recent": [
-      "Tastecode page open; still hunting an honest rent lead, and the glass tower fall is still unseen.",
       "Brainfuck cent-counter sketch is running; rent lead still unclear, the tower fall is still unseen.",
       "Loop Cents sketch is done but one piece is missing; I want to see it run before I trust it.",
       "Reading the stochastic-sardine repo; Thue-style rewriting may give me my first honest rent toy. Still no glass tower fall to show.",
-      "Rewriting rent bills in random order sounds silly enough to be fun; the tower fall is still unseen, so I will say so plainly."
+      "Rewriting rent bills in random order sounds silly enough to be fun; the tower fall is still unseen, so I will say so plainly.",
+      "Still haven't seen the glass tower fall; the build is running and I need to check the pieces read clearly."
     ],
-    "lastInput": "tinker|Nondeterministic Rent Picker: a sketch where the bills rewrite in a random order until none are left|2026-12-18T16:48:12.989Z#"
+    "lastInput": "build|glass-tower-rent-toy|2026-12-18T18:18:21.319Z#"
   },
   "reflect": {
-    "sum": 112,
+    "sum": 117,
     "lastAt": "2026-12-18T09:46:17.800Z",
     "date": "2026-12-18",
     "today": 2,
@@ -186,9 +186,7 @@
       "What would Roman have to allow before a toy could carry a tip jar honestly?"
     ]
   },
-  "jobWants": {
-    "session-20261218164821": "long"
-  },
+  "jobWants": {},
   "jobs": {
     "seen": [
       "session-20261217134114",
@@ -196,7 +194,8 @@
       "expand-20261217-2026",
       "session-20261218065248",
       "session-20261218101230",
-      "session-20261218124448"
+      "session-20261218124448",
+      "session-20261218164821"
     ],
     "pending": []
   },
@@ -850,11 +849,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-18T16:43:27.212Z",
-      "queue:due": "2026-12-18T16:43:27.212Z",
-      "hints": "2026-12-18T16:43:27.212Z",
-      "ledger": "2026-12-18T16:43:27.212Z",
-      "acts": "2026-12-18T16:43:27.212Z"
+      "queue": "2026-12-18T16:49:05.096Z",
+      "queue:due": "2026-12-18T16:49:05.096Z",
+      "hints": "2026-12-18T16:49:05.096Z",
+      "ledger": "2026-12-18T16:49:05.096Z",
+      "acts": "2026-12-18T16:49:05.096Z"
     },
     "fetches": null,
     "tries": {}
