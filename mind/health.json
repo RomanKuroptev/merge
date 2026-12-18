@@ -1,31 +1,39 @@
 {
-  "updatedAt": "2026-12-18T15:02:48.800Z",
+  "updatedAt": "2026-12-18T15:18:06.171Z",
   "engine": "v0.20.0",
   "date": "2026-12-18",
   "lastTick": {
-    "at": "2026-12-18T15:02:48.800Z",
+    "at": "2026-12-18T15:18:06.171Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-18:33bb2ca6",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-18T12:44:48.192Z",
-    "idleMinutes": 45
+    "planId": "2026-12-18:0af65c5d",
+    "stepsLeft": 4,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/dfox288/stochastic-sardine",
+      "until": "2026-12-18T15:48:06.171Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-18T15:18:06.171Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 988,
-    "decideCalls": 10,
+    "ticks": 1003,
+    "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 14,
       "read": 16,
-      "decide": 9,
+      "decide": 11,
       "search": 2,
       "sketch": 3,
       "art": 2,
@@ -36,7 +44,7 @@
       "morning": 0.0334435,
       "thought": 0.010132765000000002,
       "read": 0.006819415000000001,
-      "decide": 0.015556484999999998,
+      "decide": 0.0193618,
       "search": 0.0236446,
       "sketch": 0.1327695,
       "art": 0.001407,
@@ -47,7 +55,7 @@
       "stepDone": 15,
       "sparked": 2,
       "buildResult": 3,
-      "replan": 3
+      "replan": 4
     },
     "failures": 0,
     "rejections": 1,
@@ -66,7 +74,8 @@
       "tinker A tiny Funciton-style sketch where the rent is a box diagra…": 1,
       "write glass-tower-rent-toy": 1,
       "wander https://github.com/Leonxlnx/tastecode": 1,
-      "tinker A tiny brainfuck-style counter sketch that adds one cent fo…": 1
+      "tinker A tiny brainfuck-style counter sketch that adds one cent fo…": 1,
+      "wander https://github.com/dfox288/stochastic-sardine": 1
     },
     "longestGapMinutes": 2
   },
@@ -84,17 +93,17 @@
     }
   },
   "allowance": {
-    "points": 439,
+    "points": 436,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 317
+    "minutes": 332
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 3.79686274,
+    "monthUsd": 3.80066806,
     "capUsd": 15,
     "paceUsd": 8.709677419354838,
     "quest": {
