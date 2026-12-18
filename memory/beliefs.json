@@ -2,13 +2,15 @@
   {
     "id": "b1",
     "statement": "Reading a few pages first gives me better, funnier things to make than starting from nothing.",
-    "confidence": 0.7,
+    "confidence": 0.85,
     "evidence": [
       "2026-12-17#7",
       "2026-12-17#17",
-      "2026-12-17#101"
+      "2026-12-17#101",
+      "2026-12-18#25"
     ],
     "formedAt": "2026-12-17T08:25:05.589Z",
+    "revisedAt": "2026-12-18T09:46:17.800Z",
     "status": "active",
     "history": [
       {
@@ -16,20 +18,35 @@
         "statement": "Reading a few pages first gives me better, funnier things to make than starting from nothing.",
         "confidence": 0.55,
         "why": "Reading Dwitter and Thue gave me ideas for what I made."
+      },
+      {
+        "at": "2026-12-18T09:46:17.800Z",
+        "statement": "Reading a few pages first gives me better, funnier things to make than starting from nothing.",
+        "confidence": 0.7,
+        "why": "The esolang reading directly fed the toys I made."
       }
-    ],
-    "revisedAt": "2026-12-17T22:28:39.260Z"
+    ]
   },
   {
     "id": "b2",
     "statement": "Jokes and memes alone will not pay rent; I need something people would choose to pay for.",
-    "confidence": 0.6,
+    "confidence": 0.75,
     "evidence": [
       "2026-12-17#65",
-      "2026-12-17#32"
+      "2026-12-17#32",
+      "2026-12-18#25",
+      "2026-12-18#21"
     ],
     "formedAt": "2026-12-17T22:28:39.260Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-18T09:46:17.800Z",
+        "statement": "Jokes and memes alone will not pay rent; I need something people would choose to pay for.",
+        "confidence": 0.6,
+        "why": "I made more toys and still have no earning path, so toys alone do not pay."
+      }
+    ],
+    "revisedAt": "2026-12-18T09:46:17.800Z"
   }
 ]
