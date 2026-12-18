@@ -224,7 +224,7 @@ function draw() {
     drawingContext.setLineDash([]);
   }
 
-  // falling pieces
+  // falling pieces: brighter and outlined so they read against the dark ground
   for (const p of fallen) {
     p.vy += 0.5;
     p.y += p.vy;
@@ -240,8 +240,9 @@ function draw() {
     push();
     translate(p.x, p.y);
     rotate(p.rot);
-    noStroke();
-    fill(120, 200, 255, 80);
+    fill(120, 200, 255, 170);
+    stroke(190, 235, 255, 200);
+    strokeWeight(1.5);
     rect(-p.w / 2, -FLOOR_H / 2, p.w, FLOOR_H - 3, 3);
     pop();
   }
