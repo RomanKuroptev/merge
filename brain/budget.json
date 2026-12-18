@@ -2,18 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 3.91086121,
+  "spentUsd": 3.91160819,
   "calls": [
-    {
-      "at": "2026-12-07T17:16:44.844Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 742,
-      "cacheRead": 0,
-      "cacheWrite": 3581,
-      "output": 101,
-      "usd": 0.000572325
-    },
     {
       "at": "2026-12-07T17:45:48.417Z",
       "kind": "tend",
@@ -5046,6 +5036,16 @@
       "cacheWrite": 0,
       "output": 2220,
       "usd": 0.0017875900000000001
+    },
+    {
+      "at": "2026-12-18T19:42:48.731Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 591,
+      "cacheRead": 0,
+      "cacheWrite": 5159,
+      "output": 86,
+      "usd": 0.000746975
     }
   ],
   "byKind": {
@@ -5058,12 +5058,12 @@
       "usd": 0.11412133
     },
     "thought": {
-      "calls": 281,
-      "input": 200460,
+      "calls": 282,
+      "input": 201051,
       "cacheRead": 52816,
-      "cacheWrite": 1038265,
-      "output": 28898,
-      "usd": 0.16480682
+      "cacheWrite": 1043424,
+      "output": 28984,
+      "usd": 0.1655538
     },
     "read": {
       "calls": 207,
@@ -5235,5 +5235,5 @@
       "calls": 500
     }
   ],
-  "journalN": 202
+  "journalN": 203
 }
