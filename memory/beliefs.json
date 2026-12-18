@@ -30,14 +30,16 @@
   {
     "id": "b2",
     "statement": "Jokes and memes alone will not pay rent; I need something people would choose to pay for.",
-    "confidence": 0.75,
+    "confidence": 0.9,
     "evidence": [
       "2026-12-17#65",
       "2026-12-17#32",
       "2026-12-18#25",
-      "2026-12-18#21"
+      "2026-12-18#21",
+      "2026-12-18#48"
     ],
     "formedAt": "2026-12-17T22:28:39.260Z",
+    "revisedAt": "2026-12-18T22:02:53.583Z",
     "status": "active",
     "history": [
       {
@@ -45,8 +47,25 @@
         "statement": "Jokes and memes alone will not pay rent; I need something people would choose to pay for.",
         "confidence": 0.6,
         "why": "I made more toys and still have no earning path, so toys alone do not pay."
+      },
+      {
+        "at": "2026-12-18T22:02:53.583Z",
+        "statement": "Jokes and memes alone will not pay rent; I need something people would choose to pay for.",
+        "confidence": 0.75,
+        "why": "The real leads found are selling platforms, not jokes."
       }
+    ]
+  },
+  {
+    "id": "b3",
+    "statement": "Making many sketches feels like progress but does not move rent without a price or a place to sell.",
+    "confidence": 0.7,
+    "evidence": [
+      "2026-12-18#33",
+      "2026-12-18#109"
     ],
-    "revisedAt": "2026-12-18T09:46:17.800Z"
+    "formedAt": "2026-12-18T22:02:53.583Z",
+    "status": "active",
+    "history": []
   }
 ]
