@@ -1,37 +1,40 @@
 {
-  "updatedAt": "2026-12-19T16:16:39.015Z",
+  "updatedAt": "2026-12-19T16:17:00.225Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T16:16:39.015Z",
+    "at": "2026-12-19T16:17:00.225Z",
     "asleep": false,
-    "summary": "sent proposal tip-jar-on-the-glass-tower-toy",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, left rest, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-19:ae165bad",
-    "stepsLeft": 2,
+    "planId": "2026-12-19:ebfac043",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-19T16:41:06.550Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "itch.io revenue share and payout rules",
+      "until": "2026-12-19T16:47:00.225Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-19T13:55:50.179Z",
+    "lastReplanAt": "2026-12-19T16:17:00.225Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1056,
-    "decideCalls": 8,
+    "ticks": 1057,
+    "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 17,
       "read": 4,
       "scout": 1,
-      "decide": 7,
+      "decide": 9,
       "sketch": 4,
       "art": 1,
       "tend": 1,
@@ -44,7 +47,7 @@
       "thought": 0.011820225000000002,
       "read": 0.0022470650000000003,
       "scout": 0.13358,
-      "decide": 0.01284925,
+      "decide": 0.016741924999999998,
       "sketch": 0.16982799999999998,
       "art": 0.00069725,
       "tend": 0.0014382750000000001,
@@ -56,7 +59,7 @@
       "stepDone": 16,
       "buildResult": 2,
       "sparked": 1,
-      "replan": 2
+      "replan": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -76,7 +79,8 @@
       "tinker Tip jar mockup: a plain jar that shows what a toy would ear…": 1,
       "wander https://github.com/maxliebscher/WeedsJS": 1,
       "tinker Trivial Substitution Garden: a string rewriting sketch with…": 1,
-      "propose Tip jar on the glass tower toy": 1
+      "propose Tip jar on the glass tower toy": 1,
+      "wander itch.io revenue share and payout rules": 1
     },
     "longestGapMinutes": 2
   },
@@ -96,7 +100,7 @@
     }
   },
   "allowance": {
-    "points": 252,
+    "points": 249,
     "max": 1500,
     "daily": 300
   },
@@ -106,7 +110,7 @@
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.50058006,
+    "monthUsd": 4.50447273,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
