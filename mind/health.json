@@ -1,38 +1,41 @@
 {
-  "updatedAt": "2026-12-19T17:52:15.593Z",
+  "updatedAt": "2026-12-19T18:07:23.187Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T17:52:15.593Z",
+    "at": "2026-12-19T18:07:23.187Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from Trivial substitution, thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-19:ebfac043",
-    "stepsLeft": 0,
+    "planId": "2026-12-19:2cd92d90",
+    "stepsLeft": 4,
     "current": {
-      "index": 3,
+      "index": 0,
       "verb": "wander",
-      "targetId": "Trivial substitution",
-      "until": "2026-12-19T18:07:16.540Z",
+      "targetId": "Language list",
+      "until": "2026-12-19T18:37:23.187Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-19T16:17:00.225Z",
+    "lastReplanAt": "2026-12-19T18:07:23.187Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1154,
-    "decideCalls": 10,
+    "ticks": 1170,
+    "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 21,
-      "read": 10,
+      "read": 13,
       "scout": 1,
-      "decide": 9,
+      "decide": 11,
       "sketch": 4,
       "art": 2,
       "tend": 1,
@@ -44,9 +47,9 @@
       "reflection": 0.053486,
       "morning": 0.0349365,
       "thought": 0.014319300000000004,
-      "read": 0.00520794,
+      "read": 0.006776745000000001,
       "scout": 0.13358,
-      "decide": 0.016741924999999998,
+      "decide": 0.0210392,
       "sketch": 0.16982799999999998,
       "art": 0.0013457999999999999,
       "tend": 0.0014382750000000001,
@@ -56,10 +59,10 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 19,
+      "stepDone": 20,
       "buildResult": 2,
       "sparked": 1,
-      "replan": 3
+      "replan": 4
     },
     "failures": 0,
     "rejections": 0,
@@ -82,13 +85,14 @@
       "propose Tip jar on the glass tower toy": 1,
       "wander itch.io revenue share and payout rules": 1,
       "write workshop": 1,
-      "wander Trivial substitution": 1
+      "wander Trivial substitution": 1,
+      "wander Language list": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 11,
+      "used": 14,
       "max": 40
     }
   },
@@ -99,21 +103,21 @@
     },
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.254
+      "share": 0.29
     }
   },
   "allowance": {
-    "points": 245,
+    "points": 242,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 99
+    "minutes": 114
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.52259674,
+    "monthUsd": 4.52846283,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
@@ -144,14 +148,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 21,
-      "strangers": 21,
+      "trips": 22,
+      "strangers": 22,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.254,
+      "share": 0.29,
       "wouldFire": false
     },
     "draws": {
