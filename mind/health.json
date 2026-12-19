@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-19T12:15:19.669Z",
+  "updatedAt": "2026-12-19T12:25:42.054Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T12:15:19.669Z",
+    "at": "2026-12-19T12:25:42.054Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: rest, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:79e1f622",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-19T12:25:40.693Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-19T12:55:42.054Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T10:30:33.497Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 806,
+    "ticks": 817,
     "decideCalls": 7,
     "callsByKind": {
       "reflection": 2,
@@ -34,7 +35,8 @@
       "scout": 1,
       "decide": 6,
       "sketch": 2,
-      "art": 1
+      "art": 1,
+      "tend": 1
     },
     "spendByKind": {
       "reflection": 0.053486,
@@ -44,11 +46,12 @@
       "scout": 0.13358,
       "decide": 0.010241425,
       "sketch": 0.085893,
-      "art": 0.00069725
+      "art": 0.00069725,
+      "tend": 0.0014382750000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 10,
+      "stepDone": 11,
       "buildResult": 2,
       "sparked": 1,
       "replan": 1
@@ -62,7 +65,7 @@
       "propose ways": 1,
       "build glass-tower-rent-toy": 2,
       "wander https://www.dwitter.net/d/36916": 1,
-      "rest": 1,
+      "rest": 2,
       "tinker Dweet lamp: a one-line toy where a single pixel burns down…": 1,
       "write Honest Tip Jars": 1,
       "wander https://github.com/Hayato1031/asobi": 1,
@@ -93,11 +96,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 103
+    "minutes": 113
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.30932424,
+    "monthUsd": 4.31076251,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {

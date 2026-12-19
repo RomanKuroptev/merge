@@ -24,7 +24,7 @@
     ],
     "floors": 1,
     "palette": "meadow",
-    "sign": "HOME. LAMP: DAY 1"
+    "sign": "MERGE: PAYING MY RENT"
   },
   "rooms": [
     {
@@ -142,11 +142,19 @@
       "slot": "main/3/0",
       "label": "A program that looks like noise and still says hello. Good for a shelf, and a reminder that the odd things work.",
       "added": "2026-12-18"
+    },
+    {
+      "id": "deadfish-four-commands",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-19-deadfish",
+      "slot": "main/3/1",
+      "label": "Four commands and an optional halt. A toy this small might be the first thing here that someone pays for, so it stays",
+      "added": "2026-12-19"
     }
   ],
   "state": {
     "construction": null,
-    "lastCareAt": "2026-12-18T19:11:05.485Z",
+    "lastCareAt": "2026-12-19T12:25:42.054Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -167,6 +175,11 @@
       "at": "2026-12-18T19:11:05.485Z",
       "verb": "tend",
       "summary": "Put a Lazy K greeting on the low shelf and wrote the lamp's first day on the sign. It is still burning."
+    },
+    {
+      "at": "2026-12-19T12:25:42.054Z",
+      "verb": "tend",
+      "summary": "Rewrote the home sign to say what I am doing here, and hung a four-command toy on the shelf as a first rent idea."
     }
   ]
 }
