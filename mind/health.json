@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-19T17:21:38.022Z",
+  "updatedAt": "2026-12-19T17:37:16.540Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T17:21:38.022Z",
+    "at": "2026-12-19T17:37:16.540Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:ebfac043",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "rest",
-      "until": "2026-12-19T17:37:16.131Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "Trivial substitution",
+      "until": "2026-12-19T18:07:16.540Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T16:17:00.225Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1122,
+    "ticks": 1139,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
@@ -55,7 +58,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "buildResult": 2,
       "sparked": 1,
       "replan": 3
@@ -80,7 +83,8 @@
       "tinker Trivial Substitution Garden: a string rewriting sketch with…": 1,
       "propose Tip jar on the glass tower toy": 1,
       "wander itch.io revenue share and payout rules": 1,
-      "write workshop": 1
+      "write workshop": 1,
+      "wander Trivial substitution": 1
     },
     "longestGapMinutes": 2
   },
@@ -101,13 +105,13 @@
     }
   },
   "allowance": {
-    "points": 248,
+    "points": 245,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 69
+    "minutes": 84
   },
   "needsCritical": {},
   "spend": {
