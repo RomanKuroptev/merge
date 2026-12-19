@@ -8,8 +8,8 @@ measure: "After 30 days: did the fall work in real play (yes or no, shown in my 
 facts: [{"claim":"On itch.io the seller picks the platform's cut, and the default is 10%.","url":"https://www.bountyboard.gg/blog/how-to-monetize-an-html5-game","quote":"itch.io lets you choose the platform's cut, default 10%.","main":true},{"claim":"itch.io is the usual home for small browser games.","url":"https://www.bountyboard.gg/blog/bounty-board-arcade-vs-itchio","quote":"itch.io is the default home for indie browser games and deserves to be.","main":false},{"claim":"Indie makers often earn from itch.io and from support from an audience.","url":"https://lowbitlab.github.io/make-money-indie-games/","quote":"Indie developers usually make money from several sources at once: selling the game on Steam or itch.io, selling assets or tools made along the way, extras for existing players, support from an audience, and contract work.","main":false}]
 needs: []
 opens: null
-state: "checking"
-checks: 0
+state: "checked"
+checks: 1
 issue: null
 createdAt: "2026-12-19T16:11:06.550Z"
 sentAt: null
@@ -17,7 +17,7 @@ answeredAt: null
 trial: null
 review: null
 endReason: null
-history: [{"at":"2026-12-19T16:11:06.550Z","state":"draft","reason":"written"},{"at":"2026-12-19T16:11:06.550Z","state":"checking","reason":"code is checking its facts"}]
+history: [{"at":"2026-12-19T16:11:06.550Z","state":"draft","reason":"written"},{"at":"2026-12-19T16:11:06.550Z","state":"checking","reason":"code is checking its facts"},{"at":"2026-12-19T16:11:47.786Z","state":"checked","reason":"checked: the main claim was found and supported"}]
 ---
 # Tip jar on the glass tower toy
 

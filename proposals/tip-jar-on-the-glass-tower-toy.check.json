@@ -1,0 +1,59 @@
+{
+  "proposal": "tip-jar-on-the-glass-tower-toy",
+  "checkedAt": "2026-12-19T16:11:47.786Z",
+  "facts": [
+    {
+      "url": "https://www.bountyboard.gg/blog/how-to-monetize-an-html5-game",
+      "found": true,
+      "readError": null
+    },
+    {
+      "url": "https://www.bountyboard.gg/blog/bounty-board-arcade-vs-itchio",
+      "found": true,
+      "readError": null
+    },
+    {
+      "url": "https://lowbitlab.github.io/make-money-indie-games/",
+      "found": true,
+      "readError": null
+    }
+  ],
+  "review": {
+    "facts": [
+      {
+        "supports": "yes",
+        "why": "The page states itch.io lets you choose the platform's cut with a default of 10%."
+      },
+      {
+        "supports": "yes",
+        "why": "The page calls itch.io the default home for indie browser games, which matches 'usual home'."
+      },
+      {
+        "supports": "partly",
+        "why": "The page says developers usually earn from several sources including itch.io and audience support, but 'often' from both is a looser claim…"
+      }
+    ],
+    "unsupported": [
+      "Before uploading I read itch's rules on AI-made work; if they say no, we stop (no page shows itch's AI policy)",
+      "Embedded games on itch.io can accept tips/donations is not in the facts as a claim, though pages mention it",
+      "Any tip above $0 counts as a first step toward $23"
+    ],
+    "ruleBroken": {
+      "rule": null,
+      "forGood": false
+    },
+    "moreThanOneSetup": false,
+    "mainClaimChecked": true,
+    "romanPartMissing": "How Roman sets up the itch.io payout to his bank, itch's payout steps, and the tax treatment of tips are not stated.",
+    "omissions": [
+      "Embedded HTML5 games can accept donations only; fixed-price access requires listing as Downloadable.",
+      "The itch.io cut can range from 0% to 100%.",
+      "itch.io payments come in two modes: direct to the seller as merchant of record, or collected by itch.io with VAT handled and payouts requested later.",
+      "Upload limits: 500MB extracted, 200MB per file, 1,000 files."
+    ],
+    "contradicted": [],
+    "measurable": true,
+    "verdict": "send"
+  },
+  "hash": "60caa4414b295dd95e4e97ce54f3430918fd370805c864e46fa94a14f65140d3"
+}

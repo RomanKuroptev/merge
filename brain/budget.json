@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 4.47800913,
+  "spentUsd": 4.50041281,
   "calls": [
-    {
-      "at": "2026-12-08T09:03:18.921Z",
-      "kind": "reflection",
-      "model": "claude-sonnet-5-5",
-      "input": 5172,
-      "cacheRead": 0,
-      "cacheWrite": 4072,
-      "output": 679,
-      "usd": 0.027314
-    },
-    {
-      "at": "2026-12-08T10:02:11.385Z",
-      "kind": "sketch",
-      "model": "claude-sonnet-5-5",
-      "input": 8596,
-      "cacheRead": 0,
-      "cacheWrite": 3885,
-      "output": 928,
-      "usd": 0.0361845
-    },
     {
       "at": "2026-12-08T10:04:04.076Z",
       "kind": "thought",
@@ -5054,6 +5034,26 @@
       "cacheWrite": 0,
       "output": 1152,
       "usd": 0.07688
+    },
+    {
+      "at": "2026-12-19T16:11:33.442Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 588,
+      "cacheRead": 0,
+      "cacheWrite": 5215,
+      "output": 102,
+      "usd": 0.000761675
+    },
+    {
+      "at": "2026-12-19T16:11:47.786Z",
+      "kind": "factcheck",
+      "model": "claude-sonnet-5-5",
+      "input": 8236,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 517,
+      "usd": 0.021642
     }
   ],
   "byKind": {
@@ -5066,12 +5066,12 @@
       "usd": 0.14905783
     },
     "thought": {
-      "calls": 300,
-      "input": 212247,
+      "calls": 301,
+      "input": 212835,
       "cacheRead": 58031,
-      "cacheWrite": 1131911,
-      "output": 30760,
-      "usd": 0.17867448
+      "cacheWrite": 1137126,
+      "output": 30862,
+      "usd": 0.17943616
     },
     "read": {
       "calls": 212,
@@ -5232,6 +5232,14 @@
       "cacheWrite": 0,
       "output": 1152,
       "usd": 0.07688
+    },
+    "factcheck": {
+      "calls": 1,
+      "input": 8236,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 517,
+      "usd": 0.021642
     }
   },
   "history": [
@@ -5251,5 +5259,5 @@
       "calls": 500
     }
   ],
-  "journalN": 254
+  "journalN": 256
 }
