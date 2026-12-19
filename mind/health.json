@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T22:55:47.299Z",
+  "updatedAt": "2026-12-19T23:11:02.283Z",
   "engine": "v0.20.0",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-19T22:55:47.299Z",
+    "at": "2026-12-19T23:11:02.283Z",
     "asleep": true,
     "summary": "sync",
     "think": null,
@@ -18,77 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1497,
-    "decideCalls": 13,
-    "callsByKind": {
-      "reflection": 2,
-      "morning": 1,
-      "thought": 29,
-      "read": 15,
-      "scout": 1,
-      "decide": 12,
-      "sketch": 5,
-      "art": 2,
-      "tend": 3,
-      "propose": 1,
-      "factcheck": 1,
-      "search": 2,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "reflection": 0.053486,
-      "morning": 0.0349365,
-      "thought": 0.019851475000000004,
-      "read": 0.0078294,
-      "scout": 0.13358,
-      "decide": 0.023108125,
-      "sketch": 0.20955649999999998,
-      "art": 0.0013457999999999999,
-      "tend": 0.0042231249999999994,
-      "propose": 0.07688,
-      "factcheck": 0.021642,
-      "search": 0.0234496,
-      "sleep": 0.019465
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 26,
-      "buildResult": 2,
-      "sparked": 1,
-      "replan": 5
-    },
+    "ticks": 11,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://esolangs.org/wiki/Deadfish": 1,
-      "propose ways": 1,
-      "build glass-tower-rent-toy": 2,
-      "wander https://www.dwitter.net/d/36916": 1,
-      "rest": 5,
-      "tinker Dweet lamp: a one-line toy where a single pixel burns down…": 1,
-      "write Honest Tip Jars": 1,
-      "wander https://github.com/Hayato1031/asobi": 1,
-      "tinker Two Buttons meme: pay the rent or make one more sketch": 1,
-      "tend home": 3,
-      "tinker Tip jar mockup: a plain jar that shows what a toy would ear…": 1,
-      "wander https://github.com/maxliebscher/WeedsJS": 1,
-      "tinker Trivial Substitution Garden: a string rewriting sketch with…": 1,
-      "propose Tip jar on the glass tower toy": 1,
-      "wander itch.io revenue share and payout rules": 1,
-      "write workshop": 1,
-      "wander Trivial substitution": 1,
-      "wander Language list": 1,
-      "tinker Esolang Shelf: a sketch of a shelf of tiny languages, each…": 1,
-      "write esoteric languages": 1,
-      "wander https://www.dwitter.net/d/36908": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 16,
+      "used": 0,
       "max": 40
     }
   },
@@ -109,13 +53,13 @@
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 105
+    "minutes": 120
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 4.61052906,
     "capUsd": 15,
-    "paceUsd": 9.193548387096774,
+    "paceUsd": 9.67741935483871,
     "quest": {
       "earnedUsd": 0,
       "rentUsd": 23,
@@ -167,8 +111,6 @@
     }
   },
   "warnings": [
-    "started \"rest\" 5 times today",
-    "started \"tend home\" 3 times today",
     "itch.io is paused until 2026-12-20T16:47Z (it answered 429 or 403)",
     "api.github.com is paused until 2026-12-20T11:00Z (it answered 429 or 403)"
   ]
