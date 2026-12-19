@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-19T18:22:30.105Z",
+  "updatedAt": "2026-12-19T18:37:28.980Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T18:22:30.105Z",
+    "at": "2026-12-19T18:37:28.980Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/5: tinker, wandered from Language list",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:2cd92d90",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "Language list",
-      "until": "2026-12-19T18:37:23.187Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Esolang Shelf: a sketch of a shelf of tiny languages, each…",
+      "until": "2026-12-19T19:37:28.980Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T18:07:23.187Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1188,
+    "ticks": 1207,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 22,
-      "read": 13,
+      "read": 15,
       "scout": 1,
       "decide": 11,
       "sketch": 4,
@@ -38,13 +40,13 @@
       "tend": 1,
       "propose": 1,
       "factcheck": 1,
-      "search": 1
+      "search": 2
     },
     "spendByKind": {
       "reflection": 0.053486,
       "morning": 0.0349365,
       "thought": 0.015103675000000004,
-      "read": 0.006776745000000001,
+      "read": 0.0078294,
       "scout": 0.13358,
       "decide": 0.0210392,
       "sketch": 0.16982799999999998,
@@ -52,11 +54,11 @@
       "tend": 0.0014382750000000001,
       "propose": 0.07688,
       "factcheck": 0.021642,
-      "search": 0.0120155
+      "search": 0.0234496
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 20,
+      "stepDone": 21,
       "buildResult": 2,
       "sparked": 1,
       "replan": 4
@@ -83,13 +85,14 @@
       "wander itch.io revenue share and payout rules": 1,
       "write workshop": 1,
       "wander Trivial substitution": 1,
-      "wander Language list": 1
+      "wander Language list": 1,
+      "tinker Esolang Shelf: a sketch of a shelf of tiny languages, each…": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 16,
       "max": 40
     }
   },
@@ -100,21 +103,21 @@
     },
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.29
+      "share": 0.281
     }
   },
   "allowance": {
-    "points": 242,
+    "points": 212,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 129
+    "minutes": 144
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.52924721,
+    "monthUsd": 4.54173397,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
@@ -145,14 +148,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 22,
-      "strangers": 22,
+      "trips": 23,
+      "strangers": 23,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.29,
+      "share": 0.281,
       "wouldFire": false
     },
     "draws": {
