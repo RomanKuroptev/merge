@@ -1,53 +1,51 @@
 {
-  "updatedAt": "2026-12-19T08:38:41.390Z",
+  "updatedAt": "2026-12-19T08:53:33.017Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T08:38:41.390Z",
+    "at": "2026-12-19T08:53:33.017Z",
     "asleep": false,
-    "summary": "step 2/5: build, wandered from https://www.dwitter.net/d/36916",
+    "summary": "sync",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:321da1fa",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "build",
-      "targetId": "glass-tower-rent-toy",
-      "until": "2026-12-19T10:08:41.390Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-19T09:10:16.891Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T08:08:37.864Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 579,
-    "decideCalls": 3,
+    "ticks": 597,
+    "decideCalls": 5,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
-      "thought": 4,
+      "thought": 5,
       "read": 3,
       "scout": 1,
-      "decide": 2
+      "decide": 4
     },
     "spendByKind": {
       "reflection": 0.028408,
       "morning": 0.0349365,
-      "thought": 0.002437475,
+      "thought": 0.0032584500000000004,
       "read": 0.00131374,
       "scout": 0.13358,
-      "decide": 0.0037942749999999997
+      "decide": 0.00625465
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4,
-      "buildResult": 1
+      "stepDone": 5,
+      "buildResult": 2,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -57,7 +55,8 @@
       "wander https://esolangs.org/wiki/Deadfish": 1,
       "propose ways": 1,
       "build glass-tower-rent-toy": 2,
-      "wander https://www.dwitter.net/d/36916": 1
+      "wander https://www.dwitter.net/d/36916": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
@@ -75,17 +74,17 @@
     }
   },
   "allowance": {
-    "points": 552,
+    "points": 550,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 100
+    "minutes": 114
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.18392491,
+    "monthUsd": 4.18892678,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
