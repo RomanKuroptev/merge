@@ -1,39 +1,42 @@
 {
-  "updatedAt": "2026-12-19T13:40:45.428Z",
+  "updatedAt": "2026-12-19T13:55:50.179Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T13:40:45.428Z",
+    "at": "2026-12-19T13:55:50.179Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "sketched \"Tip Jar Mockup: Honest Grid\", installed works in Workshop, thought about replan, step 1/6: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-19:79e1f622",
-    "stepsLeft": 0,
+    "planId": "2026-12-19:ae165bad",
+    "stepsLeft": 5,
     "current": {
-      "index": 4,
-      "verb": "tinker",
-      "targetId": "Tip jar mockup: a plain jar that shows what a toy would ear…",
-      "until": "2026-12-19T13:55:47.954Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/maxliebscher/WeedsJS",
+      "until": "2026-12-19T14:25:50.179Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-19T10:30:33.497Z",
+    "lastReplanAt": "2026-12-19T13:55:50.179Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 894,
-    "decideCalls": 7,
+    "ticks": 909,
+    "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 12,
       "read": 4,
       "scout": 1,
-      "decide": 6,
-      "sketch": 2,
+      "decide": 7,
+      "sketch": 3,
       "art": 1,
       "tend": 1
     },
@@ -43,17 +46,17 @@
       "thought": 0.008582475,
       "read": 0.0022470650000000003,
       "scout": 0.13358,
-      "decide": 0.010241425,
-      "sketch": 0.085893,
+      "decide": 0.01284925,
+      "sketch": 0.1283595,
       "art": 0.00069725,
       "tend": 0.0014382750000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "buildResult": 2,
       "sparked": 1,
-      "replan": 1
+      "replan": 2
     },
     "failures": 0,
     "rejections": 0,
@@ -70,7 +73,8 @@
       "wander https://github.com/Hayato1031/asobi": 1,
       "tinker Two Buttons meme: pay the rent or make one more sketch": 1,
       "tend home": 1,
-      "tinker Tip jar mockup: a plain jar that shows what a toy would ear…": 1
+      "tinker Tip jar mockup: a plain jar that shows what a toy would ear…": 1,
+      "wander https://github.com/maxliebscher/WeedsJS": 1
     },
     "longestGapMinutes": 2
   },
@@ -90,17 +94,17 @@
     }
   },
   "allowance": {
-    "points": 445,
+    "points": 442,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 189
+    "minutes": 204
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.31227747,
+    "monthUsd": 4.3573518,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
@@ -116,11 +120,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 12,
+      "made": 13,
       "wouldFire": 1,
       "byKind": {
         "meme": 4,
-        "tool": 5,
+        "tool": 6,
         "art": 3
       }
     },
@@ -142,8 +146,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 11,
-      "constraintsOffered": 12,
+      "collisionsUsed": 12,
+      "constraintsOffered": 13,
       "constraintsRefused": 1
     },
     "places": {
