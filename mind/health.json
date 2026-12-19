@@ -1,34 +1,35 @@
 {
-  "updatedAt": "2026-12-19T09:08:48.802Z",
+  "updatedAt": "2026-12-19T09:23:06.003Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T09:08:48.802Z",
+    "at": "2026-12-19T09:23:06.003Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "",
     "think": null,
     "triggers": [],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:321da1fa",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "rest",
-      "until": "2026-12-19T09:10:16.891Z",
+      "index": 3,
+      "verb": "tinker",
+      "targetId": "Dweet lamp: a one-line toy where a single pixel burns down…",
+      "until": "2026-12-19T10:10:24.171Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T08:08:37.864Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 613,
+    "ticks": 628,
     "decideCalls": 5,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
-      "thought": 5,
+      "thought": 6,
       "read": 3,
       "scout": 1,
       "decide": 4
@@ -36,14 +37,14 @@
     "spendByKind": {
       "reflection": 0.028408,
       "morning": 0.0349365,
-      "thought": 0.0032584500000000004,
+      "thought": 0.004007125,
       "read": 0.00131374,
       "scout": 0.13358,
       "decide": 0.00625465
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "buildResult": 2,
       "sparked": 1
     },
@@ -56,7 +57,8 @@
       "propose ways": 1,
       "build glass-tower-rent-toy": 2,
       "wander https://www.dwitter.net/d/36916": 1,
-      "rest": 1
+      "rest": 1,
+      "tinker Dweet lamp: a one-line toy where a single pixel burns down…": 1
     },
     "longestGapMinutes": 2
   },
@@ -74,17 +76,17 @@
     }
   },
   "allowance": {
-    "points": 550,
+    "points": 520,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 129
+    "minutes": 144
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.18892678,
+    "monthUsd": 4.18967546,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
