@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-19T20:53:59.907Z",
+  "updatedAt": "2026-12-19T21:09:17.923Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T20:53:59.907Z",
+    "at": "2026-12-19T21:09:17.923Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/3: rest, went back to https://www.dwitter.net/d/36908, read nothing new",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:26e5b6a4",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36908",
-      "until": "2026-12-19T21:09:16.422Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-19T21:49:17.923Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T20:09:07.481Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1361,
+    "ticks": 1379,
     "decideCalls": 13,
     "callsByKind": {
       "reflection": 2,
@@ -56,7 +57,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 24,
+      "stepDone": 25,
       "buildResult": 2,
       "sparked": 1,
       "replan": 5
@@ -70,7 +71,7 @@
       "propose ways": 1,
       "build glass-tower-rent-toy": 2,
       "wander https://www.dwitter.net/d/36916": 1,
-      "rest": 4,
+      "rest": 5,
       "tinker Dweet lamp: a one-line toy where a single pixel burns down…": 1,
       "write Honest Tip Jars": 1,
       "wander https://github.com/Hayato1031/asobi": 1,
@@ -112,8 +113,8 @@
     "daily": 300
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 278
+    "label": "very good, tired",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
@@ -148,8 +149,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 23,
-      "strangers": 23,
+      "trips": 24,
+      "strangers": 24,
       "share": 1,
       "noDoorDays": 0
     },
@@ -171,7 +172,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 4 times today",
+    "started \"rest\" 5 times today",
     "started \"tend home\" 3 times today",
     "itch.io is paused until 2026-12-20T16:47Z (it answered 429 or 403)",
     "api.github.com is paused until 2026-12-20T11:00Z (it answered 429 or 403)"
