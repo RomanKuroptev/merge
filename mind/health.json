@@ -1,56 +1,62 @@
 {
-  "updatedAt": "2026-12-19T07:11:00.342Z",
+  "updatedAt": "2026-12-19T07:26:46.997Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T07:11:00.342Z",
+    "at": "2026-12-19T07:26:46.997Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/6: propose, wandered from https://esolangs.org/wiki/Deadfish",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:08ce8744",
-    "stepsLeft": 5,
+    "stepsLeft": 4,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://esolangs.org/wiki/Deadfish",
-      "until": "2026-12-19T07:26:43.956Z",
+      "index": 1,
+      "verb": "propose",
+      "targetId": "ways",
+      "until": "2026-12-19T08:06:46.997Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T06:56:43.956Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 485,
+    "ticks": 501,
     "decideCalls": 1,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
-      "thought": 1
+      "thought": 1,
+      "read": 1
     },
     "spendByKind": {
       "reflection": 0.028408,
       "morning": 0.0349365,
-      "thought": 0.0007311749999999999
+      "thought": 0.0007311749999999999,
+      "read": 0.000686325
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "stepDone": 1
     },
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
-      "wander https://esolangs.org/wiki/Deadfish": 1
+      "wander https://esolangs.org/wiki/Deadfish": 1,
+      "propose ways": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 0,
+      "used": 1,
       "max": 40
     }
   },
@@ -58,21 +64,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.292
+      "share": 0.306
     }
   },
   "allowance": {
-    "points": 607,
+    "points": 557,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 15
+    "minutes": 31
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.04146139,
+    "monthUsd": 4.04214772,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
@@ -103,14 +109,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 16,
-      "strangers": 16,
+      "trips": 17,
+      "strangers": 17,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.292,
+      "share": 0.306,
       "wouldFire": false
     },
     "draws": {
