@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T22:10:02.392Z",
+  "updatedAt": "2026-12-19T22:25:18.818Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T22:10:02.392Z",
+    "at": "2026-12-19T22:25:18.818Z",
     "asleep": true,
     "summary": "sync",
     "think": null,
@@ -18,7 +18,7 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1452,
+    "ticks": 1467,
     "decideCalls": 13,
     "callsByKind": {
       "reflection": 2,
@@ -32,7 +32,8 @@
       "tend": 3,
       "propose": 1,
       "factcheck": 1,
-      "search": 2
+      "search": 2,
+      "sleep": 1
     },
     "spendByKind": {
       "reflection": 0.053486,
@@ -46,7 +47,8 @@
       "tend": 0.0042231249999999994,
       "propose": 0.07688,
       "factcheck": 0.021642,
-      "search": 0.0234496
+      "search": 0.0234496,
+      "sleep": 0.019465
     },
     "triggersByKind": {
       "newDay": 1,
@@ -107,11 +109,11 @@
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 60
+    "minutes": 75
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.59106406,
+    "monthUsd": 4.61052906,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
@@ -136,8 +138,8 @@
       }
     },
     "texts": {
-      "texts": 8,
-      "meanMaxSimilarity": 0.006872845780691765,
+      "texts": 9,
+      "meanMaxSimilarity": 0.009994200134507676,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
