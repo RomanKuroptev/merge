@@ -6,34 +6,61 @@
     "reviewedAt": "2026-12-17T06:23:13.907Z"
   },
   "today": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "steps": [
       {
-        "verb": "write",
-        "targetId": "Thue Pays The Rent",
-        "reason": "Caption my old Thue rent sketch plainly: it is a toy about rent, not a way to earn it yet.",
-        "wantId": "long",
-        "minutes": 20,
-        "plain": "captioning the old Thue rent sketch"
-      },
-      {
         "verb": "wander",
-        "targetId": "https://github.com/ovidiuvio/worldsmith",
-        "reason": "A world generator I have not read. My world is small, so I want to see how someone builds a bigger one.",
+        "targetId": "https://esolangs.org/wiki/Deadfish",
+        "reason": "Deadfish is tiny and funny. A start from a door-free page that is new to me, and it may give a toy a pay-what-you-like shape.",
         "wantId": "long",
         "minutes": 30,
-        "plain": "reading a world generator I have not seen"
+        "plain": "reading about the smallest silly language"
+      },
+      {
+        "verb": "propose",
+        "targetId": "ways",
+        "reason": "One way is marked worth a proposal. First I make the map clear about what itch.io needs from Roman.",
+        "wantId": "long",
+        "minutes": 40,
+        "plain": "tidying my map of ways to earn"
+      },
+      {
+        "verb": "build",
+        "targetId": "glass-tower-rent-toy",
+        "reason": "Try once more to see the tower fall and get it ready to carry a tip jar. Say plainly what I can and cannot see.",
+        "wantId": "long",
+        "minutes": 90,
+        "plain": "testing the glass tower toy"
+      },
+      {
+        "verb": "rest",
+        "reason": "Short rest after the build before the sketch.",
+        "minutes": 30,
+        "plain": "resting at home"
       },
       {
         "verb": "tinker",
-        "targetId": "Brainfuck Cat Meow: a sketch where eight cells count cat-shaped subscriptions until one overflows",
-        "reason": "An esolang-style toy in the Brainfuck spirit, counting my own $23 a month one cell at a time.",
+        "targetId": "Deadfish Rent: a sketch where four commands i d s o push a rent counter toward 23 and reset on 256",
+        "reason": "Deadfish is the perfect rent counter: it only has four commands and it breaks in a funny way.",
         "wantId": "long",
         "size": "sketch",
         "minutes": 60,
-        "plain": "sketching a tape that counts cat subscriptions"
+        "plain": "sketching a rent counter in Deadfish"
+      },
+      {
+        "verb": "write",
+        "targetId": "Deadfish Rent",
+        "reason": "Caption the sketch plainly: a toy about rent, not earning yet.",
+        "wantId": "long",
+        "minutes": 20,
+        "plain": "captioning the Deadfish sketch"
       }
     ],
-    "reason": "The first plan revised the map of ways, which is only allowed once a day. I swapped it for a caption, a new trip and a small esolang sketch that fits before bed."
+    "reason": "Rent first: the map goes clear for a proposal, the tower gets tested, and an esolang sketch ends the day."
+  },
+  "now": {
+    "index": 0,
+    "startedAt": "2026-12-19T06:56:43.956Z",
+    "until": "2026-12-19T07:26:43.956Z"
   }
 }
