@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-19T10:45:33.994Z",
+  "updatedAt": "2026-12-19T11:00:39.410Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T10:45:33.994Z",
+    "at": "2026-12-19T11:00:39.410Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/5: tinker, wandered from https://github.com/Hayato1031/asobi",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:79e1f622",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/Hayato1031/asobi",
-      "until": "2026-12-19T11:00:33.497Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Two Buttons meme: pay the rent or make one more sketch",
+      "until": "2026-12-19T12:00:39.410Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T10:30:33.497Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 714,
+    "ticks": 730,
     "decideCalls": 7,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 8,
-      "read": 3,
+      "read": 4,
       "scout": 1,
       "decide": 6,
       "sketch": 1,
@@ -40,7 +42,7 @@
       "reflection": 0.053486,
       "morning": 0.0349365,
       "thought": 0.005526775,
-      "read": 0.00131374,
+      "read": 0.0022470650000000003,
       "scout": 0.13358,
       "decide": 0.010241425,
       "sketch": 0.0407545,
@@ -48,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
+      "stepDone": 9,
       "buildResult": 2,
       "sparked": 1,
       "replan": 1
@@ -65,35 +67,38 @@
       "rest": 1,
       "tinker Dweet lamp: a one-line toy where a single pixel burns down…": 1,
       "write Honest Tip Jars": 1,
-      "wander https://github.com/Hayato1031/asobi": 1
+      "wander https://github.com/Hayato1031/asobi": 1,
+      "tinker Two Buttons meme: pay the rent or make one more sketch": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 4,
       "max": 40
     }
   },
   "web": {
-    "pausedHosts": {},
+    "pausedHosts": {
+      "api.github.com": "2026-12-20T11:00:41.475Z"
+    },
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.294
+      "share": 0.288
     }
   },
   "allowance": {
-    "points": 507,
+    "points": 477,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 15
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.26171165,
+    "monthUsd": 4.26264498,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
@@ -124,14 +129,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 18,
-      "strangers": 18,
+      "trips": 19,
+      "strangers": 19,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.294,
+      "share": 0.288,
       "wouldFire": false
     },
     "draws": {
@@ -146,5 +151,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "api.github.com is paused until 2026-12-20T11:00Z (it answered 429 or 403)"
+  ]
 }
