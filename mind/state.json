@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-19",
-  "appliedStepAt": "2026-12-19T08:06:55.428Z",
+  "appliedStepAt": "2026-12-19T08:08:37.864Z",
   "lastThinkAt": "2026-12-19T08:08:37.864Z",
   "allowance": {
     "points": 552,
@@ -66,11 +66,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "tinker",
-      "targetId": "A tiny Funciton-style sketch where the rent is a box diagram that folds into a loop",
-      "at": "2026-12-18T11:24:37.553Z"
-    },
     {
       "verb": "write",
       "targetId": "glass-tower-rent-toy",
@@ -164,14 +159,23 @@
       "verb": "wander",
       "targetId": "https://www.dwitter.net/d/36916",
       "at": "2026-12-19T08:08:37.864Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "at": "2026-12-19T08:38:41.390Z"
     }
   ],
   "sparked": {
-    "date": "2026-12-18",
-    "count": 2,
-    "pending": null
+    "date": "2026-12-19",
+    "count": 0,
+    "pending": {
+      "topic": "generative art",
+      "gain": 18.000000000000007
+    }
   },
   "thought": {
+    "lastAt": "2026-12-19T08:38:18.470Z",
     "failures": 0,
     "recent": [
       "The Brainfuck cat counter just finished; I want to see what it does before I trust it, and rent still needs a step.",
@@ -180,11 +184,10 @@
       "The glass tower build is running; I still need to be honest about what I can actually see.",
       "Dweet 36916 is my wander now; a tip-jar shape might come from it. Rent still needs a real step."
     ],
-    "lastAt": "2026-12-19T08:23:03.519Z",
     "lastInput": "wander|https://www.dwitter.net/d/36916|2026-12-19T08:38:37.864Z#"
   },
   "reflect": {
-    "sum": 33,
+    "sum": 36,
     "lastAt": "2026-12-19T06:56:43.956Z",
     "date": "2026-12-19",
     "today": 1,
@@ -195,7 +198,9 @@
       "What would Roman have to allow before a toy could carry a tip jar honestly?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261219083841": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261217134114",
@@ -268,11 +273,12 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-19",
-    "reads": 1,
-    "trips": 1,
+    "reads": 3,
+    "trips": 2,
     "looks": 0,
     "starts": [
-      "https://esolangs.org/wiki/deadfish"
+      "https://esolangs.org/wiki/deadfish",
+      "https://www.dwitter.net/d/36916"
     ]
   },
   "doorDays": [
@@ -288,31 +294,11 @@
     },
     {
       "date": "2026-12-19",
-      "trips": 1,
-      "strangers": 1
+      "trips": 2,
+      "strangers": 2
     }
   ],
   "seen": [
-    {
-      "title": "Poki deal types",
-      "url": "https://developers.poki.com/guide/revenue-deal-types"
-    },
-    {
-      "title": "CrazyGames FAQ",
-      "url": "https://docs.crazygames.com/faq/"
-    },
-    {
-      "title": "GamePix developers",
-      "url": "https://partners.gamepix.com/developers"
-    },
-    {
-      "title": "payment terms",
-      "url": "https://public.gamepix.com/partners/terms-conditions/developer-tc.pdf"
-    },
-    {
-      "title": "GameMonetize FAQ",
-      "url": "https://gamemonetize.com/faq"
-    },
     {
       "title": "Softgames publishing",
       "url": "https://www.softgames.com/html5-game-publishing/"
@@ -506,10 +492,6 @@
       "url": "https://imgflip.com/meme/181913649"
     },
     {
-      "title": "Dweet 36916 by KilledByAPixel",
-      "url": "https://www.dwitter.net/d/36916"
-    },
-    {
       "title": "Last is my fav",
       "url": "https://lemmy.world/post/55894089"
     },
@@ -692,6 +674,30 @@
     {
       "title": "ΙΧΘΥΣ",
       "url": "https://esolangs.org/wiki/%CE%99%CE%A7%CE%98%CE%A5%CE%A3"
+    },
+    {
+      "title": "Dweet 36846 by KilledByAPixel",
+      "url": "https://www.dwitter.net/d/36846"
+    },
+    {
+      "title": "Dweet 36706 by KilledByAPixel",
+      "url": "https://www.dwitter.net/d/36706"
+    },
+    {
+      "title": "Dweet 36395 by KilledByAPixel",
+      "url": "https://www.dwitter.net/d/36395"
+    },
+    {
+      "title": "Dweet 27872 by KilledByAPixel",
+      "url": "https://www.dwitter.net/d/27872"
+    },
+    {
+      "title": "A remix of dweet 36846",
+      "url": "https://www.dwitter.net/d/36860"
+    },
+    {
+      "title": "Dweet 36916 by KilledByAPixel",
+      "url": "https://www.dwitter.net/d/36916"
     }
   ],
   "points": {
@@ -863,11 +869,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-19T08:23:03.519Z",
-      "queue:due": "2026-12-19T08:23:03.519Z",
-      "hints": "2026-12-19T08:23:03.519Z",
-      "ledger": "2026-12-19T08:23:03.519Z",
-      "acts": "2026-12-19T08:23:03.519Z"
+      "queue": "2026-12-19T08:38:18.470Z",
+      "queue:due": "2026-12-19T08:38:18.470Z",
+      "hints": "2026-12-19T08:38:18.470Z",
+      "ledger": "2026-12-19T08:38:18.470Z",
+      "acts": "2026-12-19T08:38:18.470Z"
     },
     "fetches": null,
     "tries": {}

@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-19T08:23:03.519Z",
+  "updatedAt": "2026-12-19T08:38:41.390Z",
   "engine": "v0.20.0",
   "date": "2026-12-19",
   "lastTick": {
-    "at": "2026-12-19T08:23:03.519Z",
+    "at": "2026-12-19T08:38:41.390Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/5: build, wandered from https://www.dwitter.net/d/36916",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-19:321da1fa",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36916",
-      "until": "2026-12-19T08:38:37.864Z",
+      "index": 1,
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "until": "2026-12-19T10:08:41.390Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-19T08:08:37.864Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 562,
+    "ticks": 579,
     "decideCalls": 3,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
       "thought": 4,
-      "read": 1,
+      "read": 3,
       "scout": 1,
       "decide": 2
     },
@@ -38,13 +40,13 @@
       "reflection": 0.028408,
       "morning": 0.0349365,
       "thought": 0.002437475,
-      "read": 0.000686325,
+      "read": 0.00131374,
       "scout": 0.13358,
       "decide": 0.0037942749999999997
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3,
+      "stepDone": 4,
       "buildResult": 1
     },
     "failures": 0,
@@ -54,14 +56,14 @@
     "stepsStarted": {
       "wander https://esolangs.org/wiki/Deadfish": 1,
       "propose ways": 1,
-      "build glass-tower-rent-toy": 1,
+      "build glass-tower-rent-toy": 2,
       "wander https://www.dwitter.net/d/36916": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 1,
+      "used": 3,
       "max": 40
     }
   },
@@ -69,7 +71,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.306
+      "share": 0.294
     }
   },
   "allowance": {
@@ -79,11 +81,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 85
+    "minutes": 100
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.18329749,
+    "monthUsd": 4.18392491,
     "capUsd": 15,
     "paceUsd": 9.193548387096774,
     "quest": {
@@ -114,14 +116,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 17,
-      "strangers": 17,
+      "trips": 18,
+      "strangers": 18,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.306,
+      "share": 0.294,
       "wouldFire": false
     },
     "draws": {
