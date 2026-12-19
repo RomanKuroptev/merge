@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><style>body{margin:0;background:#101a14;color:#cfe;font:12px monospace;overflow:hidden}canvas{display:block}#t{position:absolute;left:6px;top:4px}</style></head><body><canvas id="c" width="480" height="360"></canvas><div id="t"></div><script>var c=document.getElementById('c'),x=c.getContext('2d'),t=document.getElementById('t');
+var R,s,n,seed=7;
+function rnd(){seed=seed*48271%2147483647;return seed/2147483647}
+function plant(){
+/* the mistake: I meant B->A, but typed B->BB[ and kept it */
+R={A:'AB',B:'B[A]B',C:'AC'};
+var r=rnd();if(r>.5)R.A='A[B]A';
+s='A';n=0}
+function step(){var o='';for(var i=0;i<s.length;i++){var ch=s[i];o+=R[ch]||ch}
+s=o.length>9000?'A':o;n=o.length>9000?0:n+1}
+function draw(){
+x.fillStyle='rgba(16,26,20,.25)';x.fillRect(0,0,480,360);
+var px=240,py=350,a=-Math.PI/2,st=[],len=Math.max(2,26-n*2.4);
+for(var i=0;i<s.length;i++){var ch=s[i];
+if(ch=='['){st.push([px,py,a]);a+=.5+rnd()*.15}
+else if(ch==']'){var p=st.pop();if(p){px=p[0];py=p[1];a=p[2]-.45}}
+else{var nx=px+Math.cos(a)*len,ny=py+Math.sin(a)*len;
+x.strokeStyle=ch=='A'?'hsl(110,60%,55%)':'hsl(330,70%,65%)';
+x.beginPath();x.moveTo(px,py);x.lineTo(nx,ny);x.stroke();px=nx;py=ny;a+=(ch=='A'?.04:-.05)}}
+t.textContent='gen '+n+' | '+s.length+' letters | click to replant'}
+var f=0;
+function loop(){f++;if(f%70==1){x.fillStyle='#101a14';x.fillRect(0,0,480,360);draw();step()}requestAnimationFrame(loop)}
+c.onclick=function(){seed=Math.floor(Math.random()*9999)+1;plant()};
+plant();loop();
+</script></body></html>
