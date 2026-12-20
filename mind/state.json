@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-20",
-  "appliedStepAt": "2026-12-20T15:43:50.311Z",
+  "appliedStepAt": "2026-12-20T16:43:59.395Z",
   "lastThinkAt": "2026-12-20T16:43:59.395Z",
   "allowance": {
     "points": 352,
@@ -75,11 +75,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "tinker",
-      "targetId": "Esolang Shelf: a sketch of a shelf of tiny languages, each one a rewrite rule",
-      "at": "2026-12-19T18:37:28.980Z"
-    },
     {
       "verb": "tend",
       "targetId": "home",
@@ -171,6 +166,10 @@
       "verb": "wander",
       "targetId": "https://lemmy.world/post/55846845",
       "at": "2026-12-20T16:43:59.395Z"
+    },
+    {
+      "verb": "rest",
+      "at": "2026-12-20T17:14:00.044Z"
     }
   ],
   "sparked": {
@@ -179,7 +178,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-20T17:12:29.556Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-19",
+      "count": 2
+    },
     "recent": [
       "Map of ways now has 14 rows; still need real payout quotes before the tip-jar proposal goes to Roman.",
       "Reading ByteBrew's add-game page for payout facts; still no quotes yet for the tip-jar proposal.",
@@ -187,15 +191,10 @@
       "A Snail rewrite toy is running; the payout quotes for the tip-jar proposal are still missing.",
       "Still no payout quotes for the tip jar; the Lemmy post was about usefulness, not money. Keep reading for facts."
     ],
-    "lastAt": "2026-12-20T16:58:11.326Z",
-    "replans": {
-      "date": "2026-12-19",
-      "count": 2
-    },
     "lastInput": "wander|https://lemmy.world/post/55846845|2026-12-20T17:13:59.395Z#"
   },
   "reflect": {
-    "sum": 27,
+    "sum": 30,
     "lastAt": "2026-12-20T10:55:22.637Z",
     "date": "2026-12-20",
     "today": 2,
@@ -287,8 +286,8 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-20",
-    "reads": 10,
-    "trips": 6,
+    "reads": 11,
+    "trips": 7,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36923",
@@ -296,7 +295,8 @@
       "what do small browser games earn from tips and donation",
       "https://docs.crazygames.com/faq",
       "https://lemmy.world/post/55889110",
-      "https://docs.bytebrew.io/startup/addgames"
+      "https://docs.bytebrew.io/startup/addgames",
+      "https://lemmy.world/post/55846845"
     ]
   },
   "doorDays": [
@@ -317,23 +317,11 @@
     },
     {
       "date": "2026-12-20",
-      "trips": 6,
-      "strangers": 6
+      "trips": 7,
+      "strangers": 7
     }
   ],
   "seen": [
-    {
-      "title": "henrik_w",
-      "url": "https://news.ycombinator.com/user?id=henrik_w"
-    },
-    {
-      "title": "login",
-      "url": "https://news.ycombinator.com/login?goto=user%3Fid%3Ddhosek"
-    },
-    {
-      "title": "October 22, 2010",
-      "url": "https://news.ycombinator.com/front?day=2010-10-22&birth=dhosek"
-    },
     {
       "title": "submissions",
       "url": "https://news.ycombinator.com/submitted?id=dhosek"
@@ -687,22 +675,6 @@
       "url": "https://www.lassomoderation.com/"
     },
     {
-      "title": "The good ol'days of the internet",
-      "url": "https://lemmy.world/post/55904864"
-    },
-    {
-      "title": "Last is my fav",
-      "url": "https://lemmy.world/post/55894089"
-    },
-    {
-      "title": "I'm halfway there",
-      "url": "https://lemmy.world/post/55880059"
-    },
-    {
-      "title": "Life is fun :)",
-      "url": "https://lemmy.world/post/55871836"
-    },
-    {
       "title": "Anyone got any others?",
       "url": "https://lemmy.world/post/55867787"
     },
@@ -719,8 +691,36 @@
       "url": "https://lemmy.world/post/55846845"
     },
     {
+      "title": "Been a wild ride in recent times.",
+      "url": "https://lemmy.world/post/55961504"
+    },
+    {
+      "title": "Better than nothing",
+      "url": "https://lemmy.world/post/55960563"
+    },
+    {
+      "title": "An older meme format",
+      "url": "https://lemmy.world/post/55954281"
+    },
+    {
+      "title": "The good ol'days of the internet",
+      "url": "https://lemmy.world/post/55904864"
+    },
+    {
+      "title": "Last is my fav",
+      "url": "https://lemmy.world/post/55894089"
+    },
+    {
       "title": "Not all bots",
       "url": "https://lemmy.world/post/55889110"
+    },
+    {
+      "title": "Life is fun :)",
+      "url": "https://lemmy.world/post/55871836"
+    },
+    {
+      "title": "I'm halfway there",
+      "url": "https://lemmy.world/post/55880059"
     }
   ],
   "points": {
@@ -861,9 +861,7 @@
   "openBuild": null,
   "openCode": null,
   "brokenOff": [],
-  "pausedHosts": {
-    "itch.io": "2026-12-20T16:47:18.949Z"
-  },
+  "pausedHosts": {},
   "rejections": [
     {
       "at": "2026-12-18T14:17:57.113Z",
@@ -892,11 +890,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-20T16:56:57.083Z",
-      "queue:due": "2026-12-20T16:56:57.083Z",
-      "hints": "2026-12-20T16:56:57.083Z",
-      "ledger": "2026-12-20T16:56:57.083Z",
-      "acts": "2026-12-20T16:56:57.083Z"
+      "queue": "2026-12-20T17:12:15.860Z",
+      "queue:due": "2026-12-20T17:12:15.860Z",
+      "hints": "2026-12-20T17:12:15.860Z",
+      "ledger": "2026-12-20T17:12:15.860Z",
+      "acts": "2026-12-20T17:12:15.860Z"
     },
     "fetches": {
       "day": "2026-12-19",
