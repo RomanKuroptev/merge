@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T11:22:53.144Z",
+  "updatedAt": "2026-12-20T11:38:12.742Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T11:22:53.144Z",
+    "at": "2026-12-20T11:38:12.742Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -12,24 +12,25 @@
   },
   "plan": {
     "planId": "2026-12-20:082671cf",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-20T11:33:13.270Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://lemmy.world/post/55889110",
+      "until": "2026-12-20T12:03:15.861Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T10:23:04.455Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 750,
+    "ticks": 769,
     "decideCalls": 4,
     "callsByKind": {
       "reflection": 2,
       "goalreview": 2,
       "morning": 1,
-      "thought": 8,
+      "thought": 9,
       "read": 7,
       "decide": 3,
       "search": 1,
@@ -39,7 +40,7 @@
       "reflection": 0.0576,
       "goalreview": 0.038404,
       "morning": 0.0357885,
-      "thought": 0.005538675000000001,
+      "thought": 0.00629205,
       "read": 0.002887955,
       "decide": 0.0064849,
       "search": 0.011679700000000001,
@@ -47,7 +48,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "buildResult": 1,
       "replan": 1
     },
@@ -62,7 +63,8 @@
       "rest": 2,
       "wander what do small browser games earn from tips and donations": 1,
       "tinker A tiny rewrite toy with two rules where visitors type a wor…": 1,
-      "wander https://docs.crazygames.com/faq": 1
+      "wander https://docs.crazygames.com/faq": 1,
+      "wander https://lemmy.world/post/55889110": 1
     },
     "longestGapMinutes": 2
   },
@@ -82,17 +84,17 @@
     }
   },
   "allowance": {
-    "points": 451,
+    "points": 448,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 58
+    "minutes": 73
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.8120891,
+    "monthUsd": 4.81284248,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
