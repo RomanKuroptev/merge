@@ -1,39 +1,40 @@
 {
-  "updatedAt": "2026-12-20T20:28:38.152Z",
+  "updatedAt": "2026-12-20T20:44:17.541Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T20:28:38.152Z",
+    "at": "2026-12-20T20:44:17.541Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/5: rest, wandered from what a solo maker earns from a tip jar",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-20:54653a47",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "wander",
-      "targetId": "what a solo maker earns from a tip jar",
-      "until": "2026-12-20T20:44:15.801Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-12-20T21:24:17.541Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T18:24:00.830Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1375,
+    "ticks": 1395,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
       "goalreview": 2,
       "morning": 1,
       "thought": 21,
-      "read": 14,
+      "read": 16,
       "decide": 9,
-      "search": 1,
+      "search": 2,
       "sketch": 3,
       "scout": 1,
       "art": 2,
@@ -45,9 +46,9 @@
       "goalreview": 0.038404,
       "morning": 0.0357885,
       "thought": 0.01547065,
-      "read": 0.00595856,
+      "read": 0.006988815,
       "decide": 0.0209787,
-      "search": 0.011679700000000001,
+      "search": 0.023413500000000004,
       "sketch": 0.1210135,
       "scout": 0.115788,
       "art": 0.0014092,
@@ -56,7 +57,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 19,
+      "stepDone": 20,
       "buildResult": 1,
       "replan": 5
     },
@@ -68,7 +69,7 @@
       "wander https://www.dwitter.net/d/36923": 1,
       "build glass-tower-rent-toy": 1,
       "wander Brainfuck": 1,
-      "rest": 3,
+      "rest": 4,
       "wander what do small browser games earn from tips and donations": 1,
       "tinker A tiny rewrite toy with two rules where visitors type a wor…": 1,
       "wander https://docs.crazygames.com/faq": 1,
@@ -88,7 +89,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 16,
       "max": 40
     }
   },
@@ -96,7 +97,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.231
+      "share": 0.225
     }
   },
   "allowance": {
@@ -107,11 +108,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 191
+    "minutes": 206
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.05693667,
+    "monthUsd": 5.06970073,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -142,14 +143,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 33,
-      "strangers": 33,
+      "trips": 34,
+      "strangers": 34,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.231,
+      "share": 0.225,
       "wouldFire": false
     },
     "draws": {
@@ -165,7 +166,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today",
+    "started \"rest\" 4 times today",
     "3 plans turned down today"
   ]
 }
