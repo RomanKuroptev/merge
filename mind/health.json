@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T17:43:57.272Z",
+  "updatedAt": "2026-12-20T17:58:13.853Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T17:43:57.272Z",
+    "at": "2026-12-20T17:58:13.853Z",
     "asleep": false,
     "summary": "sync",
     "think": null,
@@ -12,24 +12,25 @@
   },
   "plan": {
     "planId": "2026-12-20:d9e1c0d2",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 4,
-      "verb": "rest",
-      "until": "2026-12-20T17:54:00.044Z",
+      "index": 5,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/December_20",
+      "until": "2026-12-20T18:24:00.529Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T14:48:44.934Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1202,
+    "ticks": 1217,
     "decideCalls": 9,
     "callsByKind": {
       "reflection": 2,
       "goalreview": 2,
       "morning": 1,
-      "thought": 16,
+      "thought": 17,
       "read": 11,
       "decide": 8,
       "search": 1,
@@ -41,7 +42,7 @@
       "reflection": 0.0576,
       "goalreview": 0.038404,
       "morning": 0.0357885,
-      "thought": 0.011627575,
+      "thought": 0.01238075,
       "read": 0.00450302,
       "decide": 0.018237075,
       "search": 0.011679700000000001,
@@ -51,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "buildResult": 1,
       "replan": 4
     },
@@ -72,7 +73,8 @@
       "wander https://docs.bytebrew.io/startup/addgames": 1,
       "write Payout facts I can quote": 1,
       "tinker Tiny Nondeterministic Snail: a rewrite that picks its own n…": 1,
-      "wander https://lemmy.world/post/55846845": 1
+      "wander https://lemmy.world/post/55846845": 1,
+      "wander https://en.wikipedia.org/wiki/December_20": 1
     },
     "longestGapMinutes": 2
   },
@@ -90,17 +92,17 @@
     }
   },
   "allowance": {
-    "points": 352,
+    "points": 349,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 29
+    "minutes": 43
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.98490403,
+    "monthUsd": 4.98565721,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
