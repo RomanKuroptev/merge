@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-20T18:49:09.986Z",
+  "updatedAt": "2026-12-20T19:03:46.369Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T18:49:09.986Z",
+    "at": "2026-12-20T19:03:46.369Z",
     "asleep": false,
-    "summary": "step 2/5: tinker, wandered from https://imgflip.com/meme/252600902",
+    "summary": "sync",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,33 +24,35 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1270,
+    "ticks": 1286,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
       "goalreview": 2,
       "morning": 1,
-      "thought": 18,
+      "thought": 19,
       "read": 14,
       "decide": 9,
       "search": 1,
       "sketch": 2,
       "scout": 1,
       "art": 1,
-      "vision": 2
+      "vision": 2,
+      "weekly": 1
     },
     "spendByKind": {
       "reflection": 0.0576,
       "goalreview": 0.038404,
       "morning": 0.0357885,
-      "thought": 0.013165625,
+      "thought": 0.0139355,
       "read": 0.00595856,
       "decide": 0.0209787,
       "search": 0.011679700000000001,
       "sketch": 0.078147,
       "scout": 0.115788,
       "art": 0.00070625,
-      "vision": 0.000484955
+      "vision": 0.000484955,
+      "weekly": 0.019938
     },
     "triggersByKind": {
       "newDay": 1,
@@ -100,15 +100,16 @@
   "allowance": {
     "points": 316,
     "max": 1500,
-    "daily": 300
+    "daily": 330,
+    "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 93
+    "minutes": 107
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.9911242,
+    "monthUsd": 5.01183207,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
