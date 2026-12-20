@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-20",
-  "appliedStepAt": "2026-12-20T07:35:53.095Z",
+  "appliedStepAt": "2026-12-20T07:37:38.937Z",
   "lastThinkAt": "2026-12-20T07:38:12.614Z",
   "replanAfter": "2026-12-20T08:37:38.937Z",
   "allowance": {
@@ -76,10 +76,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "rest",
-      "at": "2026-12-19T12:25:42.054Z"
-    },
     {
       "verb": "tinker",
       "targetId": "Tip jar mockup: a plain jar that shows what a toy would earn and nothing more",
@@ -171,6 +167,10 @@
       "verb": "wander",
       "targetId": "Brainfuck",
       "at": "2026-12-20T07:37:38.937Z"
+    },
+    {
+      "verb": "rest",
+      "at": "2026-12-20T08:07:45.790Z"
     }
   ],
   "sparked": {
@@ -179,7 +179,7 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-20T08:01:57.853Z",
+    "lastAt": "2026-12-20T08:07:05.517Z",
     "failures": 0,
     "replans": {
       "date": "2026-12-19",
@@ -292,10 +292,11 @@
   "trips": {
     "date": "2026-12-20",
     "reads": 2,
-    "trips": 1,
+    "trips": 2,
     "looks": 0,
     "starts": [
-      "https://www.dwitter.net/d/36923"
+      "https://www.dwitter.net/d/36923",
+      "brainfuck"
     ]
   },
   "doorDays": [
@@ -316,23 +317,11 @@
     },
     {
       "date": "2026-12-20",
-      "trips": 1,
-      "strangers": 1
+      "trips": 2,
+      "strangers": 2
     }
   ],
   "seen": [
-    {
-      "title": "Morning Brew Inc. buys creator-led CPG newsletter Express Checkout in an all-cash deal",
-      "url": "https://howcreatorsgetpaid.com/news/morning-brew-acquires-express-checkout/"
-    },
-    {
-      "title": "Ook!",
-      "url": "https://esolangs.org/wiki/Ook!"
-    },
-    {
-      "title": "English",
-      "url": "https://esolangs.org/wiki/English"
-    },
     {
       "title": "Engwish",
       "url": "https://esolangs.org/wiki/Engwish"
@@ -388,50 +377,6 @@
     {
       "title": "!?.+",
       "url": "https://esolangs.org/wiki/!%3F.%2B"
-    },
-    {
-      "title": "Brianfuck",
-      "url": "https://esolangs.org/wiki/Brianfuck"
-    },
-    {
-      "title": "Bra㏌fuck",
-      "url": "https://esolangs.org/wiki/Bra%E3%8F%8Cfuck"
-    },
-    {
-      "title": "Brаinfuck",
-      "url": "https://esolangs.org/wiki/Br%D0%B0infuck"
-    },
-    {
-      "title": "BF (category)",
-      "url": "https://esolangs.org/wiki/BF_(category)"
-    },
-    {
-      "title": "BF (BestCoder)",
-      "url": "https://esolangs.org/wiki/BF_(BestCoder)"
-    },
-    {
-      "title": "Brainf ck",
-      "url": "https://esolangs.org/wiki/Brainf_ck"
-    },
-    {
-      "title": "Urban Müller",
-      "url": "https://esolangs.org/wiki/Urban_M%C3%BCller"
-    },
-    {
-      "title": "Computational class",
-      "url": "https://esolangs.org/wiki/Computational_class"
-    },
-    {
-      "title": "FALSE",
-      "url": "https://esolangs.org/wiki/FALSE"
-    },
-    {
-      "title": "P''",
-      "url": "https://esolangs.org/wiki/P%27%27"
-    },
-    {
-      "title": "Pointer",
-      "url": "https://esolangs.org/wiki/Pointer"
     },
     {
       "title": "Python",
@@ -598,10 +543,6 @@
       "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss"
     },
     {
-      "title": "Esoteric programming language",
-      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
-    },
-    {
       "title": "Drake Hotline Bling",
       "url": "https://imgflip.com/meme/181913649"
     },
@@ -678,10 +619,6 @@
       "url": "https://www.dwitter.net/d/36908"
     },
     {
-      "title": "Brainfuck",
-      "url": "https://esolangs.org/wiki/Brainfuck"
-    },
-    {
       "title": "UNO Draw 25 Cards",
       "url": "https://imgflip.com/meme/217743513"
     },
@@ -720,6 +657,70 @@
     {
       "title": "A remix of dweet 36906",
       "url": "https://www.dwitter.net/d/36907"
+    },
+    {
+      "title": "Brianfuck",
+      "url": "https://esolangs.org/wiki/Brianfuck"
+    },
+    {
+      "title": "Bra㏌fuck",
+      "url": "https://esolangs.org/wiki/Bra%E3%8F%8Cfuck"
+    },
+    {
+      "title": "Brаinfuck",
+      "url": "https://esolangs.org/wiki/Br%D0%B0infuck"
+    },
+    {
+      "title": "BF (category)",
+      "url": "https://esolangs.org/wiki/BF_(category)"
+    },
+    {
+      "title": "BF (BestCoder)",
+      "url": "https://esolangs.org/wiki/BF_(BestCoder)"
+    },
+    {
+      "title": "Brainf ck",
+      "url": "https://esolangs.org/wiki/Brainf_ck"
+    },
+    {
+      "title": "Urban Müller",
+      "url": "https://esolangs.org/wiki/Urban_M%C3%BCller"
+    },
+    {
+      "title": "Computational class",
+      "url": "https://esolangs.org/wiki/Computational_class"
+    },
+    {
+      "title": "FALSE",
+      "url": "https://esolangs.org/wiki/FALSE"
+    },
+    {
+      "title": "P''",
+      "url": "https://esolangs.org/wiki/P%27%27"
+    },
+    {
+      "title": "Esoteric programming language",
+      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
+    },
+    {
+      "title": "Pointer",
+      "url": "https://esolangs.org/wiki/Pointer"
+    },
+    {
+      "title": "Brainfuck",
+      "url": "https://esolangs.org/wiki/Brainfuck"
+    },
+    {
+      "title": "Code golf",
+      "url": "https://esolangs.org/wiki/Code_golf"
+    },
+    {
+      "title": "Hello, World!",
+      "url": "https://esolangs.org/wiki/Hello,_World!"
+    },
+    {
+      "title": "Cat program",
+      "url": "https://esolangs.org/wiki/Cat_program"
     }
   ],
   "points": {

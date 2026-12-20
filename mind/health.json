@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-20T08:06:02.940Z",
+  "updatedAt": "2026-12-20T08:07:45.790Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T08:06:02.940Z",
+    "at": "2026-12-20T08:07:45.790Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/6: rest, went back to Brainfuck, read nothing new",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-20:064a9246",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "Brainfuck",
-      "until": "2026-12-20T08:07:38.937Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-20T08:47:45.790Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T07:05:46.767Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 543,
+    "ticks": 545,
     "decideCalls": 3,
     "callsByKind": {
       "reflection": 1,
@@ -44,7 +45,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2,
+      "stepDone": 3,
       "buildResult": 1
     },
     "failures": 0,
@@ -54,7 +55,8 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36923": 1,
       "build glass-tower-rent-toy": 1,
-      "wander Brainfuck": 1
+      "wander Brainfuck": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
@@ -81,7 +83,7 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 60
+    "minutes": 62
   },
   "needsCritical": {},
   "spend": {
@@ -116,8 +118,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 25,
-      "strangers": 25,
+      "trips": 26,
+      "strangers": 26,
       "share": 1,
       "noDoorDays": 0
     },
