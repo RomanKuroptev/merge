@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-20",
-  "appliedStepAt": "2026-12-20T17:54:00.529Z",
+  "appliedStepAt": "2026-12-20T18:24:00.830Z",
   "lastThinkAt": "2026-12-20T18:24:00.830Z",
   "allowance": {
-    "points": 346,
+    "points": 316,
     "day": "2026-12-20"
   },
   "grants": [
@@ -75,11 +75,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "tend",
-      "targetId": "home",
-      "at": "2026-12-19T20:09:07.481Z"
-    },
     {
       "verb": "wander",
       "targetId": "https://www.dwitter.net/d/36908",
@@ -170,6 +165,11 @@
       "verb": "wander",
       "targetId": "https://imgflip.com/meme/252600902",
       "at": "2026-12-20T18:24:00.830Z"
+    },
+    {
+      "verb": "tinker",
+      "targetId": "Rudolph's nose: a light for the sleigh",
+      "at": "2026-12-20T18:49:09.986Z"
     }
   ],
   "sparked": {
@@ -178,7 +178,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-20T18:47:19.298Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-19",
+      "count": 2
+    },
     "recent": [
       "A Snail rewrite toy is running; the payout quotes for the tip-jar proposal are still missing.",
       "Still no payout quotes for the tip jar; the Lemmy post was about usefulness, not money. Keep reading for facts.",
@@ -186,11 +191,6 @@
       "Reading the December 20 page for something odd to make; the payout quotes can wait for a better source.",
       "Imgflip is a meme door outside my interests; hunting for honest payout quotes, still none yet."
     ],
-    "lastAt": "2026-12-20T18:39:06.993Z",
-    "replans": {
-      "date": "2026-12-19",
-      "count": 2
-    },
     "lastInput": "wander|https://imgflip.com/meme/252600902|2026-12-20T18:49:00.830Z#"
   },
   "reflect": {
@@ -286,9 +286,9 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-20",
-    "reads": 12,
-    "trips": 8,
-    "looks": 0,
+    "reads": 14,
+    "trips": 9,
+    "looks": 2,
     "starts": [
       "https://www.dwitter.net/d/36923",
       "brainfuck",
@@ -297,7 +297,8 @@
       "https://lemmy.world/post/55889110",
       "https://docs.bytebrew.io/startup/addgames",
       "https://lemmy.world/post/55846845",
-      "https://en.wikipedia.org/wiki/december_20"
+      "https://en.wikipedia.org/wiki/december_20",
+      "https://imgflip.com/meme/252600902"
     ]
   },
   "doorDays": [
@@ -318,27 +319,11 @@
     },
     {
       "date": "2026-12-20",
-      "trips": 8,
-      "strangers": 8
+      "trips": 9,
+      "strangers": 9
     }
   ],
   "seen": [
-    {
-      "title": "Danube Flats",
-      "url": "https://en.wikipedia.org/wiki/Danube_Flats"
-    },
-    {
-      "title": "Nondeterministic",
-      "url": "https://esolangs.org/wiki/Nondeterministic"
-    },
-    {
-      "title": "Distracted Boyfriend",
-      "url": "https://imgflip.com/meme/112126428"
-    },
-    {
-      "title": "Dweet 36914 by UEZ",
-      "url": "https://www.dwitter.net/d/36914"
-    },
     {
       "title": "When you think about technology as magic then AI are like demons",
       "url": "https://lemmy.world/post/55931392"
@@ -352,24 +337,12 @@
       "url": "https://esolangs.org/wiki/Funciton"
     },
     {
-      "title": "Bernie I Am Once Again Asking For Your Support",
-      "url": "https://imgflip.com/meme/222403160"
-    },
-    {
       "title": "Dweet 36908 by UEZ",
       "url": "https://www.dwitter.net/d/36908"
     },
     {
-      "title": "UNO Draw 25 Cards",
-      "url": "https://imgflip.com/meme/217743513"
-    },
-    {
       "title": "Deadfish",
       "url": "https://esolangs.org/wiki/Deadfish"
-    },
-    {
-      "title": "Always Has Been",
-      "url": "https://imgflip.com/meme/252600902"
     },
     {
       "title": "Dweet 36902 by taupelink",
@@ -722,6 +695,34 @@
     {
       "title": "December 9",
       "url": "https://en.wikipedia.org/wiki/December_9"
+    },
+    {
+      "title": "UNO Draw 25 Cards",
+      "url": "https://imgflip.com/meme/217743513"
+    },
+    {
+      "title": "Anakin Padme 4 Panel",
+      "url": "https://imgflip.com/meme/322841258"
+    },
+    {
+      "title": "Bernie I Am Once Again Asking For Your Support",
+      "url": "https://imgflip.com/meme/222403160"
+    },
+    {
+      "title": "Gru's Plan",
+      "url": "https://imgflip.com/meme/131940431"
+    },
+    {
+      "title": "Left Exit 12 Off Ramp",
+      "url": "https://imgflip.com/meme/124822590"
+    },
+    {
+      "title": "Always Has Been",
+      "url": "https://imgflip.com/meme/252600902"
+    },
+    {
+      "title": "Disaster Girl",
+      "url": "https://imgflip.com/meme/97984"
     }
   ],
   "points": {
@@ -891,11 +892,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-20T18:39:06.993Z",
-      "queue:due": "2026-12-20T18:39:06.993Z",
-      "hints": "2026-12-20T18:39:06.993Z",
-      "ledger": "2026-12-20T18:39:06.993Z",
-      "acts": "2026-12-20T18:39:06.993Z"
+      "queue": "2026-12-20T18:44:14.803Z",
+      "queue:due": "2026-12-20T18:44:14.803Z",
+      "hints": "2026-12-20T18:44:14.803Z",
+      "ledger": "2026-12-20T18:44:14.803Z",
+      "acts": "2026-12-20T18:44:14.803Z"
     },
     "fetches": {
       "day": "2026-12-19",

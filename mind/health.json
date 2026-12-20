@@ -1,58 +1,62 @@
 {
-  "updatedAt": "2026-12-20T18:39:06.993Z",
+  "updatedAt": "2026-12-20T18:49:09.986Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T18:39:06.993Z",
+    "at": "2026-12-20T18:49:09.986Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/5: tinker, wandered from https://imgflip.com/meme/252600902",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-20:54653a47",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://imgflip.com/meme/252600902",
-      "until": "2026-12-20T18:49:00.830Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Rudolph's nose: a light for the sleigh",
+      "until": "2026-12-20T19:49:09.986Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T18:24:00.830Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1260,
+    "ticks": 1270,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
       "goalreview": 2,
       "morning": 1,
       "thought": 18,
-      "read": 12,
+      "read": 14,
       "decide": 9,
       "search": 1,
       "sketch": 2,
       "scout": 1,
-      "art": 1
+      "art": 1,
+      "vision": 2
     },
     "spendByKind": {
       "reflection": 0.0576,
       "goalreview": 0.038404,
       "morning": 0.0357885,
       "thought": 0.013165625,
-      "read": 0.005451745,
+      "read": 0.00595856,
       "decide": 0.0209787,
       "search": 0.011679700000000001,
       "sketch": 0.078147,
       "scout": 0.115788,
-      "art": 0.00070625
+      "art": 0.00070625,
+      "vision": 0.000484955
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 16,
+      "stepDone": 17,
       "buildResult": 1,
       "replan": 5
     },
@@ -75,13 +79,14 @@
       "tinker Tiny Nondeterministic Snail: a rewrite that picks its own n…": 1,
       "wander https://lemmy.world/post/55846845": 1,
       "wander https://en.wikipedia.org/wiki/December_20": 1,
-      "wander https://imgflip.com/meme/252600902": 1
+      "wander https://imgflip.com/meme/252600902": 1,
+      "tinker Rudolph's nose: a light for the sleigh": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 12,
+      "used": 14,
       "max": 40
     }
   },
@@ -89,21 +94,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.237
+      "share": 0.231
     }
   },
   "allowance": {
-    "points": 346,
+    "points": 316,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 83
+    "minutes": 93
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.99013243,
+    "monthUsd": 4.9911242,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -134,14 +139,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 32,
-      "strangers": 32,
+      "trips": 33,
+      "strangers": 33,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.237,
+      "share": 0.231,
       "wouldFire": false
     },
     "draws": {
