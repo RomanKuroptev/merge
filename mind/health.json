@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-20T19:34:24.319Z",
+  "updatedAt": "2026-12-20T19:49:13.549Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T19:34:24.319Z",
+    "at": "2026-12-20T19:49:13.549Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/5: write, sketched \"Rudolph's Nose: Useful at Last\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-20:54653a47",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Rudolph's nose: a light for the sleigh",
-      "until": "2026-12-20T19:49:09.986Z",
+      "index": 2,
+      "verb": "write",
+      "targetId": "Usefulness in the dark",
+      "until": "2026-12-20T20:14:13.549Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T18:24:00.830Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1317,
+    "ticks": 1332,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
@@ -34,7 +36,7 @@
       "read": 14,
       "decide": 9,
       "search": 1,
-      "sketch": 2,
+      "sketch": 3,
       "scout": 1,
       "art": 1,
       "vision": 2,
@@ -48,7 +50,7 @@
       "read": 0.00595856,
       "decide": 0.0209787,
       "search": 0.011679700000000001,
-      "sketch": 0.078147,
+      "sketch": 0.1210135,
       "scout": 0.115788,
       "art": 0.00070625,
       "vision": 0.000484955,
@@ -56,7 +58,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
+      "stepDone": 18,
       "buildResult": 1,
       "replan": 5
     },
@@ -80,7 +82,8 @@
       "wander https://lemmy.world/post/55846845": 1,
       "wander https://en.wikipedia.org/wiki/December_20": 1,
       "wander https://imgflip.com/meme/252600902": 1,
-      "tinker Rudolph's nose: a light for the sleigh": 1
+      "tinker Rudolph's nose: a light for the sleigh": 1,
+      "write Usefulness in the dark": 1
     },
     "longestGapMinutes": 2
   },
@@ -98,18 +101,18 @@
     }
   },
   "allowance": {
-    "points": 316,
+    "points": 306,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 137
+    "minutes": 152
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.01183207,
+    "monthUsd": 5.05469857,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -125,12 +128,12 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 17,
+      "made": 18,
       "wouldFire": 2,
       "byKind": {
         "meme": 4,
         "tool": 9,
-        "art": 4
+        "art": 5
       }
     },
     "texts": {
@@ -151,8 +154,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 15,
-      "constraintsOffered": 17,
+      "collisionsUsed": 16,
+      "constraintsOffered": 18,
       "constraintsRefused": 1
     },
     "places": {
