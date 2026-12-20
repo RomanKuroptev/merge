@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-20T20:04:02.405Z",
+  "updatedAt": "2026-12-20T20:14:15.801Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T20:04:02.405Z",
+    "at": "2026-12-20T20:14:15.801Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: wander, wrote \"Usefulness in the dark\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-20:54653a47",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "write",
-      "targetId": "Usefulness in the dark",
-      "until": "2026-12-20T20:14:13.549Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "what a solo maker earns from a tip jar",
+      "until": "2026-12-20T20:44:15.801Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T18:24:00.830Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1348,
+    "ticks": 1358,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
@@ -36,7 +38,7 @@
       "search": 1,
       "sketch": 3,
       "scout": 1,
-      "art": 1,
+      "art": 2,
       "vision": 2,
       "weekly": 1
     },
@@ -50,13 +52,13 @@
       "search": 0.011679700000000001,
       "sketch": 0.1210135,
       "scout": 0.115788,
-      "art": 0.00070625,
+      "art": 0.0014092,
       "vision": 0.000484955,
       "weekly": 0.019938
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "buildResult": 1,
       "replan": 5
     },
@@ -81,7 +83,8 @@
       "wander https://en.wikipedia.org/wiki/December_20": 1,
       "wander https://imgflip.com/meme/252600902": 1,
       "tinker Rudolph's nose: a light for the sleigh": 1,
-      "write Usefulness in the dark": 1
+      "write Usefulness in the dark": 1,
+      "wander what a solo maker earns from a tip jar": 1
     },
     "longestGapMinutes": 2
   },
@@ -99,18 +102,18 @@
     }
   },
   "allowance": {
-    "points": 306,
+    "points": 303,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 167
+    "minutes": 177
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.05546665,
+    "monthUsd": 5.0561696,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -135,8 +138,8 @@
       }
     },
     "texts": {
-      "texts": 9,
-      "meanMaxSimilarity": 0.009994200134507676,
+      "texts": 10,
+      "meanMaxSimilarity": 0.008994780121056908,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
