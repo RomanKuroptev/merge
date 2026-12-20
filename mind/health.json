@@ -1,39 +1,43 @@
 {
-  "updatedAt": "2026-12-20T10:07:32.013Z",
+  "updatedAt": "2026-12-20T10:23:04.455Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T10:07:32.013Z",
+    "at": "2026-12-20T10:23:04.455Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "sketched \"Two Rules, One Tip Jar (Off Centre)\", installed works in Workshop, thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-20:064a9246",
-    "stepsLeft": 0,
+    "planId": "2026-12-20:082671cf",
+    "stepsLeft": 3,
     "current": {
-      "index": 5,
-      "verb": "tinker",
-      "targetId": "A tiny rewrite toy with two rules where visitors type a wor…",
-      "until": "2026-12-20T10:22:57.427Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://docs.crazygames.com/faq",
+      "until": "2026-12-20T10:53:04.455Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-20T07:05:46.767Z",
+    "lastReplanAt": "2026-12-20T10:23:04.455Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 667,
-    "decideCalls": 3,
+    "ticks": 683,
+    "decideCalls": 4,
     "callsByKind": {
       "reflection": 1,
       "goalreview": 2,
       "morning": 1,
       "thought": 6,
       "read": 6,
-      "decide": 2,
-      "search": 1
+      "decide": 3,
+      "search": 1,
+      "sketch": 1
     },
     "spendByKind": {
       "reflection": 0.029992,
@@ -41,13 +45,15 @@
       "morning": 0.0357885,
       "thought": 0.003994725,
       "read": 0.00238353,
-      "decide": 0.004075775,
-      "search": 0.011679700000000001
+      "decide": 0.0064849,
+      "search": 0.011679700000000001,
+      "sketch": 0.0412825
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
-      "buildResult": 1
+      "stepDone": 6,
+      "buildResult": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 1,
@@ -59,7 +65,8 @@
       "wander Brainfuck": 1,
       "rest": 1,
       "wander what do small browser games earn from tips and donations": 1,
-      "tinker A tiny rewrite toy with two rules where visitors type a wor…": 1
+      "tinker A tiny rewrite toy with two rules where visitors type a wor…": 1,
+      "wander https://docs.crazygames.com/faq": 1
     },
     "longestGapMinutes": 2
   },
@@ -80,17 +87,17 @@
     }
   },
   "allowance": {
-    "points": 454,
+    "points": 451,
     "max": 1500,
     "daily": 300
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 179
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.73874108,
+    "monthUsd": 4.78243271,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -106,11 +113,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 15,
+      "made": 16,
       "wouldFire": 1,
       "byKind": {
         "meme": 4,
-        "tool": 7,
+        "tool": 8,
         "art": 4
       }
     },
@@ -132,8 +139,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 13,
-      "constraintsOffered": 15,
+      "collisionsUsed": 14,
+      "constraintsOffered": 16,
       "constraintsRefused": 1
     },
     "places": {
