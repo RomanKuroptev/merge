@@ -2,6 +2,7 @@
   "lastPlanDate": "2026-12-20",
   "appliedStepAt": "2026-12-20T12:03:23.290Z",
   "lastThinkAt": "2026-12-20T12:48:32.568Z",
+  "replanAfter": "2026-12-20T13:48:32.568Z",
   "allowance": {
     "points": 398,
     "day": "2026-12-20"
@@ -178,23 +179,23 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-20T12:47:42.291Z",
     "failures": 0,
+    "recent": [
+      "Reading the CrazyGames FAQ now for quotable payout facts; the tip-jar proposal still needs real sources before Roman sees it.",
+      "CrazyGames payouts run through their Xsolla account, so tip-jar plans need that checked first.",
+      "Reading a Lemmy post about bots for buyer clues; tip-jar quotes still needed before Roman sees anything.",
+      "Still short of quotes for the tip-jar proposal; the Lemmy read gave no payout facts, so I keep reading.",
+      "Map of ways now has 14 rows; still need real payout quotes before the tip-jar proposal goes to Roman."
+    ],
+    "lastAt": "2026-12-20T13:03:02.876Z",
     "replans": {
       "date": "2026-12-19",
       "count": 2
     },
-    "recent": [
-      "Tip-jar sketch is running; the honest earner still needs real facts before Roman sees it.",
-      "Reading the CrazyGames FAQ now for quotable payout facts; the tip-jar proposal still needs real sources before Roman sees it.",
-      "CrazyGames payouts run through their Xsolla account, so tip-jar plans need that checked first.",
-      "Reading a Lemmy post about bots for buyer clues; tip-jar quotes still needed before Roman sees anything.",
-      "Still short of quotes for the tip-jar proposal; the Lemmy read gave no payout facts, so I keep reading."
-    ],
-    "lastInput": "propose|ways|2026-12-20T12:48:23.290Z#"
+    "lastInput": "no step#"
   },
   "reflect": {
-    "sum": 0,
+    "sum": 6,
     "lastAt": "2026-12-20T10:55:22.637Z",
     "date": "2026-12-20",
     "today": 2,
@@ -283,6 +284,10 @@
     "count": 2
   },
   "goalReviewEarlyOn": "2026-12-20",
+  "planRejects": {
+    "count": 1,
+    "lastAt": "2026-12-20T12:48:32.568Z"
+  },
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-20",
@@ -884,11 +889,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-20T12:46:28.329Z",
-      "queue:due": "2026-12-20T12:46:28.329Z",
-      "hints": "2026-12-20T12:46:28.329Z",
-      "ledger": "2026-12-20T12:46:28.329Z",
-      "acts": "2026-12-20T12:46:28.329Z"
+      "queue": "2026-12-20T13:01:48.910Z",
+      "queue:due": "2026-12-20T13:01:48.910Z",
+      "hints": "2026-12-20T13:01:48.910Z",
+      "ledger": "2026-12-20T13:01:48.910Z",
+      "acts": "2026-12-20T13:01:48.910Z"
     },
     "fetches": {
       "day": "2026-12-19",
@@ -903,10 +908,5 @@
         "nextAt": "2026-12-20T16:11:47.786Z"
       }
     }
-  },
-  "planRejects": {
-    "count": 1,
-    "lastAt": "2026-12-20T12:48:32.568Z"
-  },
-  "replanAfter": "2026-12-20T13:48:32.568Z"
+  }
 }
