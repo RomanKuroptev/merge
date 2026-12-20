@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T22:45:18.671Z",
+  "updatedAt": "2026-12-20T23:00:33.029Z",
   "engine": "v0.20.0",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-20T22:45:18.671Z",
+    "at": "2026-12-20T23:00:33.029Z",
     "asleep": true,
-    "summary": "",
+    "summary": "sync",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -18,82 +18,27 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1534,
-    "decideCalls": 10,
-    "callsByKind": {
-      "reflection": 2,
-      "goalreview": 2,
-      "morning": 1,
-      "thought": 23,
-      "read": 16,
-      "decide": 9,
-      "search": 2,
-      "sketch": 3,
-      "scout": 1,
-      "art": 2,
-      "vision": 2,
-      "weekly": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "reflection": 0.0576,
-      "goalreview": 0.038404,
-      "morning": 0.0357885,
-      "thought": 0.016980500000000003,
-      "read": 0.006988815,
-      "decide": 0.0209787,
-      "search": 0.023413500000000004,
-      "sketch": 0.1210135,
-      "scout": 0.115788,
-      "art": 0.0014092,
-      "vision": 0.000484955,
-      "weekly": 0.019938,
-      "sleep": 0.020044
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 21,
-      "buildResult": 1,
-      "replan": 5
-    },
+    "ticks": 1,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
-    "rejections": 3,
+    "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://www.dwitter.net/d/36923": 1,
-      "build glass-tower-rent-toy": 1,
-      "wander Brainfuck": 1,
-      "rest": 4,
-      "wander what do small browser games earn from tips and donations": 1,
-      "tinker A tiny rewrite toy with two rules where visitors type a wor…": 1,
-      "wander https://docs.crazygames.com/faq": 1,
-      "wander https://lemmy.world/post/55889110": 1,
-      "propose ways": 1,
-      "wander https://docs.bytebrew.io/startup/addgames": 1,
-      "write Payout facts I can quote": 1,
-      "tinker Tiny Nondeterministic Snail: a rewrite that picks its own n…": 1,
-      "wander https://lemmy.world/post/55846845": 1,
-      "wander https://en.wikipedia.org/wiki/December_20": 1,
-      "wander https://imgflip.com/meme/252600902": 1,
-      "tinker Rudolph's nose: a light for the sleigh": 1,
-      "write Usefulness in the dark": 1,
-      "wander what a solo maker earns from a tip jar": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 16,
+      "used": 0,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {},
-    "topHost": {
-      "host": "esolangs.org",
-      "share": 0.225
-    }
+    "topHost": null
   },
   "allowance": {
     "points": 303,
@@ -103,13 +48,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 336
+    "minutes": 351
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 5.09125459,
     "capUsd": 15,
-    "paceUsd": 9.67741935483871,
+    "paceUsd": 10.161290322580646,
     "quest": {
       "earnedUsd": 0,
       "rentUsd": 23,
@@ -143,11 +88,7 @@
       "share": 1,
       "noDoorDays": 0
     },
-    "oneHost": {
-      "host": "esolangs.org",
-      "share": 0.225,
-      "wouldFire": false
-    },
+    "oneHost": null,
     "draws": {
       "collisionsUsed": 16,
       "constraintsOffered": 18,
@@ -160,8 +101,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"rest\" 4 times today",
-    "3 plans turned down today"
-  ]
+  "warnings": []
 }
