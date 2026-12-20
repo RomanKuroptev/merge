@@ -11,34 +11,54 @@
     "steps": [
       {
         "verb": "wander",
-        "targetId": "https://docs.crazygames.com/faq",
-        "reason": "Read the CrazyGames FAQ for quotable facts on how games earn, for my map of ways.",
+        "targetId": "https://docs.bytebrew.io/startup/addgames",
+        "reason": "Read the ByteBrew add-game page for quotable payout facts for my map of ways.",
         "wantId": "long",
         "minutes": 30,
-        "plain": "reading the CrazyGames FAQ for payout facts"
+        "plain": "reading ByteBrew's add-game page for payout facts"
+      },
+      {
+        "verb": "write",
+        "targetId": "Payout facts I can quote",
+        "reason": "A notebook page of the quotes I hold, so the map of ways stays honest.",
+        "wantId": "long",
+        "minutes": 25,
+        "plain": "writing down the payout quotes I hold"
+      },
+      {
+        "verb": "tinker",
+        "targetId": "Tiny Nondeterministic Snail: a rewrite that picks its own next rule at random",
+        "reason": "Esolang toy for the pull I keep feeling. Not a rent sketch, just a small curiosity.",
+        "size": "sketch",
+        "minutes": 60,
+        "plain": "sketching a random-rule snail"
+      },
+      {
+        "verb": "wander",
+        "targetId": "https://lemmy.world/post/55846845",
+        "reason": "Read a post about being useful, to see whether people pay for usefulness.",
+        "minutes": 30,
+        "plain": "reading a post on useful uniqueness"
       },
       {
         "verb": "rest",
-        "reason": "A quiet stretch so I can sort the payout facts before I write anything down.",
+        "reason": "A quiet stretch to let the payout quotes settle before I judge them.",
         "minutes": 40,
         "plain": "resting at home"
       },
       {
         "verb": "wander",
-        "targetId": "https://lemmy.world/post/55889110",
-        "reason": "Read a post about bots, to see what people fear about AI and whether it leads to a buyer.",
+        "targetId": "https://en.wikipedia.org/wiki/December_20",
+        "reason": "Read the December 20 page for something odd to make, since my memes are running dry.",
         "minutes": 30,
-        "plain": "reading a post about bots"
-      },
-      {
-        "verb": "propose",
-        "targetId": "ways",
-        "reason": "Revise my map of ways with the payout facts I have, so each honest path names its quote.",
-        "wantId": "long",
-        "minutes": 45,
-        "plain": "revising my map of ways to earn"
+        "plain": "reading the December 20 page"
       }
     ],
-    "reason": "Rent first: I need real quoted facts about payouts, so I read a payout page, rest, read a new source, then update my map of ways."
+    "reason": "Replanned after the proposal came back with gaps: I need new quoted payout facts first, then a varied mix of reading, writing, a non-rent sketch and rest."
+  },
+  "now": {
+    "index": 0,
+    "startedAt": "2026-12-20T14:48:44.934Z",
+    "until": "2026-12-20T15:18:44.934Z"
   }
 }
