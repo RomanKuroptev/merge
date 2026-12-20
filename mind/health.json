@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T13:33:40.219Z",
+  "updatedAt": "2026-12-20T13:49:14.955Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T13:33:40.219Z",
+    "at": "2026-12-20T13:49:14.955Z",
     "asleep": false,
     "summary": "sync",
     "think": null,
@@ -15,18 +15,18 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-20T10:23:04.455Z",
-    "idleMinutes": 45
+    "idleMinutes": 61
   },
   "today": {
-    "ticks": 907,
-    "decideCalls": 6,
+    "ticks": 925,
+    "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
       "goalreview": 2,
       "morning": 1,
       "thought": 11,
       "read": 9,
-      "decide": 5,
+      "decide": 7,
       "search": 1,
       "sketch": 1,
       "scout": 1
@@ -37,7 +37,7 @@
       "morning": 0.0357885,
       "thought": 0.0077974,
       "read": 0.0035979700000000002,
-      "decide": 0.011399375,
+      "decide": 0.01558085,
       "search": 0.011679700000000001,
       "sketch": 0.0412825,
       "scout": 0.115788
@@ -46,10 +46,10 @@
       "newDay": 1,
       "stepDone": 10,
       "buildResult": 1,
-      "replan": 2
+      "replan": 3
     },
     "failures": 0,
-    "rejections": 2,
+    "rejections": 3,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -87,11 +87,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 186
+    "minutes": 202
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.93576033,
+    "monthUsd": 4.93994181,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -145,6 +145,8 @@
     }
   },
   "warnings": [
+    "no step in progress for 61 minutes while awake",
+    "3 plans turned down today",
     "itch.io is paused until 2026-12-20T16:47Z (it answered 429 or 403)"
   ]
 }
