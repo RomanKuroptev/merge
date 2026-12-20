@@ -1,38 +1,41 @@
 {
-  "updatedAt": "2026-12-20T18:13:32.880Z",
+  "updatedAt": "2026-12-20T18:24:00.830Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T18:13:32.880Z",
+    "at": "2026-12-20T18:24:00.830Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://en.wikipedia.org/wiki/December_20, thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-20:d9e1c0d2",
-    "stepsLeft": 0,
+    "planId": "2026-12-20:54653a47",
+    "stepsLeft": 4,
     "current": {
-      "index": 5,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/December_20",
-      "until": "2026-12-20T18:24:00.529Z",
+      "targetId": "https://imgflip.com/meme/252600902",
+      "until": "2026-12-20T18:49:00.830Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-20T14:48:44.934Z",
+    "lastReplanAt": "2026-12-20T18:24:00.830Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1233,
-    "decideCalls": 9,
+    "ticks": 1244,
+    "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
       "goalreview": 2,
       "morning": 1,
       "thought": 17,
-      "read": 11,
-      "decide": 8,
+      "read": 12,
+      "decide": 9,
       "search": 1,
       "sketch": 2,
       "scout": 1,
@@ -43,8 +46,8 @@
       "goalreview": 0.038404,
       "morning": 0.0357885,
       "thought": 0.01238075,
-      "read": 0.00450302,
-      "decide": 0.018237075,
+      "read": 0.005451745,
+      "decide": 0.0209787,
       "search": 0.011679700000000001,
       "sketch": 0.078147,
       "scout": 0.115788,
@@ -52,9 +55,9 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "buildResult": 1,
-      "replan": 4
+      "replan": 5
     },
     "failures": 0,
     "rejections": 3,
@@ -74,13 +77,14 @@
       "write Payout facts I can quote": 1,
       "tinker Tiny Nondeterministic Snail: a rewrite that picks its own n…": 1,
       "wander https://lemmy.world/post/55846845": 1,
-      "wander https://en.wikipedia.org/wiki/December_20": 1
+      "wander https://en.wikipedia.org/wiki/December_20": 1,
+      "wander https://imgflip.com/meme/252600902": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 11,
+      "used": 12,
       "max": 40
     }
   },
@@ -88,21 +92,21 @@
     "pausedHosts": {},
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.24
+      "share": 0.237
     }
   },
   "allowance": {
-    "points": 349,
+    "points": 346,
     "max": 1500,
     "daily": 300
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 58
+    "minutes": 68
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.98565721,
+    "monthUsd": 4.98934756,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -133,14 +137,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 31,
-      "strangers": 31,
+      "trips": 32,
+      "strangers": 32,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.24,
+      "share": 0.237,
       "wouldFire": false
     },
     "draws": {
