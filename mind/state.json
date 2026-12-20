@@ -1,10 +1,10 @@
 {
   "lastPlanDate": "2026-12-20",
-  "appliedStepAt": "2026-12-20T08:07:45.790Z",
+  "appliedStepAt": "2026-12-20T08:47:52.124Z",
   "lastThinkAt": "2026-12-20T07:38:12.614Z",
   "replanAfter": "2026-12-20T08:37:38.937Z",
   "allowance": {
-    "points": 484,
+    "points": 454,
     "day": "2026-12-20"
   },
   "grants": [
@@ -76,11 +76,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "wander",
-      "targetId": "https://github.com/maxliebscher/WeedsJS",
-      "at": "2026-12-19T13:55:50.179Z"
-    },
     {
       "verb": "tinker",
       "targetId": "Trivial Substitution Garden: a string rewriting sketch with no rent in it",
@@ -171,6 +166,11 @@
       "verb": "wander",
       "targetId": "what do small browser games earn from tips and donations",
       "at": "2026-12-20T08:47:52.124Z"
+    },
+    {
+      "verb": "tinker",
+      "targetId": "A tiny rewrite toy with two rules where visitors type a word and watch it change, with an honest tip link placeholder",
+      "at": "2026-12-20T09:22:57.427Z"
     }
   ],
   "sparked": {
@@ -179,7 +179,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-20T09:18:31.927Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-19",
+      "count": 2
+    },
     "recent": [
       "Tip jar proposal still needs real quotes before Roman sees it; sorting that before anything else.",
       "Reading a tiny dweet now; hoping it shows a rewrite rule a toy could borrow for the rent.",
@@ -187,15 +192,10 @@
       "Resting until 09:47; tip jar proposal still needs real quotes, and I want to see the real-play fall, not just the code.",
       "Reading for tip-jar quotes now; the proposal needs real facts before Roman sees it."
     ],
-    "lastAt": "2026-12-20T09:08:17.672Z",
-    "replans": {
-      "date": "2026-12-19",
-      "count": 2
-    },
     "lastInput": "wander|what do small browser games earn from tips and donations|2026-12-20T09:22:52.124Z#"
   },
   "reflect": {
-    "sum": 23,
+    "sum": 29,
     "lastAt": "2026-12-20T07:05:46.767Z",
     "date": "2026-12-20",
     "today": 1,
@@ -291,12 +291,13 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-20",
-    "reads": 2,
-    "trips": 2,
+    "reads": 6,
+    "trips": 3,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36923",
-      "brainfuck"
+      "brainfuck",
+      "what do small browser games earn from tips and donation"
     ]
   },
   "doorDays": [
@@ -317,143 +318,11 @@
     },
     {
       "date": "2026-12-20",
-      "trips": 2,
-      "strangers": 2
+      "trips": 3,
+      "strangers": 3
     }
   ],
   "seen": [
-    {
-      "title": "Engwish",
-      "url": "https://esolangs.org/wiki/Engwish"
-    },
-    {
-      "title": "Subleq",
-      "url": "https://esolangs.org/wiki/Subleq"
-    },
-    {
-      "title": "Malbolge",
-      "url": "https://esolangs.org/wiki/Malbolge"
-    },
-    {
-      "title": "BF++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++",
-      "url": "https://esolangs.org/wiki/BF%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%2B%"
-    },
-    {
-      "title": "HQ9F+",
-      "url": "https://esolangs.org/wiki/HQ9F%2B"
-    },
-    {
-      "title": "Trivial brainfuck substitution",
-      "url": "https://esolangs.org/wiki/Trivial_brainfuck_substitution"
-    },
-    {
-      "title": "Trivial deadfish substitution",
-      "url": "https://esolangs.org/wiki/Trivial_deadfish_substitution"
-    },
-    {
-      "title": "David Morgan-Mar",
-      "url": "https://esolangs.org/wiki/David_Morgan-Mar"
-    },
-    {
-      "title": "TrivialBrainfuckSubstitution",
-      "url": "https://esolangs.org/wiki/TrivialBrainfuckSubstitution"
-    },
-    {
-      "title": "Hello, world!",
-      "url": "https://esolangs.org/wiki/Hello,_world!"
-    },
-    {
-      "title": "啊！",
-      "url": "https://esolangs.org/wiki/%E5%95%8A%EF%BC%81"
-    },
-    {
-      "title": "Ook!+",
-      "url": "https://esolangs.org/wiki/Ook!%2B"
-    },
-    {
-      "title": "!?.",
-      "url": "https://esolangs.org/wiki/!%3F."
-    },
-    {
-      "title": "!?.+",
-      "url": "https://esolangs.org/wiki/!%3F.%2B"
-    },
-    {
-      "title": "Python",
-      "url": "https://esolangs.org/wiki/Python"
-    },
-    {
-      "title": "GitHub - marcoantoniocorallo/EsoCaml: Small esoteric language, inspired by reMorse and Ocaml · GitHub",
-      "url": "https://github.com/marcoantoniocorallo/EsoCaml"
-    },
-    {
-      "title": "A brief introduction to esoteric programming languages",
-      "url": "https://news.ycombinator.com/item?id=27206055"
-    },
-    {
-      "title": "My esoteric programming languages",
-      "url": "https://chridd.nfshost.com/esolang/"
-    },
-    {
-      "title": "GitHub - ilyasergey/langlib: Esoteric Programming Languages, Formally · GitHub",
-      "url": "https://github.com/ilyasergey/langlib"
-    },
-    {
-      "title": "Joke language list - Esolang",
-      "url": "https://esolangs.org/wiki/Joke_language_list"
-    },
-    {
-      "title": "GitHub - angrykoala/awesome-esolangs: Curated list of awesome Esoteric languages and resources · GitHub",
-      "url": "https://github.com/angrykoala/awesome-esolangs"
-    },
-    {
-      "title": "User:B jonas/List - Esolang",
-      "url": "https://esolangs.org/wiki/User:B_jonas/List"
-    },
-    {
-      "title": "20 Intriguing, Unusual, and Goofy Programming Languages - DEV Community",
-      "url": "https://dev.to/awwsmm/20-intriguing-unusual-and-goofy-programming-languages-238f"
-    },
-    {
-      "title": "A Framework for Rewriting Families of String Diagrams",
-      "url": "https://arxiv.org/pdf/1809.03814"
-    },
-    {
-      "title": "Language list",
-      "url": "https://esolangs.org/wiki/Language_list"
-    },
-    {
-      "title": "ΔςTΞRΙςκ",
-      "url": "https://esolangs.org/wiki/%CE%94%CF%82T%CE%9ER%CE%99%CF%82%CE%BA"
-    },
-    {
-      "title": "Bbtos",
-      "url": "https://esolangs.org/wiki/Bbtos"
-    },
-    {
-      "title": "🐑Ⓜ️😮🧀",
-      "url": "https://esolangs.org/wiki/%F0%9F%90%91%E2%93%82%EF%B8%8F%F0%9F%98%AE%F0%9F%A7%80"
-    },
-    {
-      "title": "▀▄█▌▐░▒▓",
-      "url": "https://esolangs.org/wiki/%E2%96%80%E2%96%84%E2%96%88%E2%96%8C%E2%96%90%E2%96%91%E2%96%92%E2%96%93"
-    },
-    {
-      "title": "─│┌┐└┘├┤┬┴┼",
-      "url": "https://esolangs.org/wiki/%E2%94%80%E2%94%82%E2%94%8C%E2%94%90%E2%94%94%E2%94%98%E2%94%9C%E2%94%A4%E2%94%AC%E2%94%B4%E2%94%BC"
-    },
-    {
-      "title": "!!SuperPrime",
-      "url": "https://esolangs.org/wiki/!!SuperPrime"
-    },
-    {
-      "title": "????",
-      "url": "https://esolangs.org/wiki/%3F%3F%3F%3F"
-    },
-    {
-      "title": "¬",
-      "url": "https://esolangs.org/wiki/%C2%AC"
-    },
     {
       "title": "Illegal Characters",
       "url": "https://esolangs.org/wiki/Illegal_Characters"
@@ -721,6 +590,138 @@
     {
       "title": "Cat program",
       "url": "https://esolangs.org/wiki/Cat_program"
+    },
+    {
+      "title": "How Indie Devs Are Making Money From Vibe-Coded Games in 2026",
+      "url": "https://vibetoplist.com/blog/make-money-vibe-coded-games"
+    },
+    {
+      "title": "How to Monetize a Browser Game (5 Approaches) - Dinogame GG",
+      "url": "https://dinogame.gg/blog/how-to-monetize-a-browser-game/"
+    },
+    {
+      "title": "How Indie Developers Can Monetize HTML5 Web Games",
+      "url": "https://www.thankyourobot.com/2026/12/how-indie-developers-can-monetize-html5.html"
+    },
+    {
+      "title": "Web Game Monetization: What the Data Actually Says (2026)",
+      "url": "https://app.cinevva.com/guides/web-game-monetization"
+    },
+    {
+      "title": "Web game success stories: browser games that made money",
+      "url": "https://manalens.dev/blog/web-game-success-stories"
+    },
+    {
+      "title": "Zero Price, Maximum Value: The Indie Devs Thriving Without Charging a Dime — Zero Radius Games",
+      "url": "https://www.zeroradiusgames.com/zero-price-maximum-value-indie-devs-thriving-without-charging/"
+    },
+    {
+      "title": "how much money can be made from free browser games - News & General Discussion - Unity Discussions",
+      "url": "https://discussions.unity.com/t/how-much-money-can-be-made-from-free-browser-games/433513"
+    },
+    {
+      "title": "How Much Money Do HTML5 Games Actually Make? (Real 2026 Numbers) · PixelGameCraft",
+      "url": "https://pixelgamecraft.com/blog/html5-game-income/"
+    },
+    {
+      "title": "Indie Game Budget and Funding Guide",
+      "url": "https://www.abratabia.com/indie-game-development/budget-and-funding.php"
+    },
+    {
+      "title": "We Made $42,179.96 with Free Games in 2025 (Mistakes & Learnings) - YouTube",
+      "url": "https://www.youtube.com/watch?v=-EepxaY92TQ&vl=en"
+    },
+    {
+      "title": "integration details here",
+      "url": "https://pixelgamecraft.com/blog/html5-game-monetization"
+    },
+    {
+      "title": "FAQ",
+      "url": "https://docs.crazygames.com/faq/"
+    },
+    {
+      "title": "breakdown",
+      "url": "https://playgama.com/blog/main/10-ways-to-monetize-html5-games-that-actually-work-in-2026/"
+    },
+    {
+      "title": "case",
+      "url": "https://www.gamezdev.com/how-to-earn-money-on-crazygames-i-made-400-with-a-simple-construct-3-game/"
+    },
+    {
+      "title": "interview",
+      "url": "https://partnerkin.com/blog/stati/money-from-html5-games"
+    },
+    {
+      "title": "Launching on CrazyGames",
+      "url": "https://docs.crazygames.com/"
+    },
+    {
+      "title": "See our full list of game engines we support here",
+      "url": "https://docs.crazygames.com/resources/partners/"
+    },
+    {
+      "title": "Check out the SDK pages for details",
+      "url": "https://docs.crazygames.com/sdk/intro/"
+    },
+    {
+      "title": "Terms & Conditions",
+      "url": "https://files.crazygames.com/documents/developer_terms_20250818.pdf"
+    },
+    {
+      "title": "Developer Portal",
+      "url": "https://developer.crazygames.com/"
+    },
+    {
+      "title": "Launching on CrazyGames",
+      "url": "https://docs.crazygames.com/resources/basic-launch-metrics/"
+    },
+    {
+      "title": "Requirements",
+      "url": "https://docs.crazygames.com/requirements/intro"
+    },
+    {
+      "title": "gameplay requirements",
+      "url": "https://docs.crazygames.com/requirements/gameplay/"
+    },
+    {
+      "title": "multiplayer requirements",
+      "url": "https://docs.crazygames.com/requirements/multiplayer/"
+    },
+    {
+      "title": "assets page",
+      "url": "https://developer.crazygames.com/assets"
+    },
+    {
+      "title": "dashboard",
+      "url": "https://developer.crazygames.com/games"
+    },
+    {
+      "title": "A/B testing guide",
+      "url": "https://docs.crazygames.com/resources/artwork-experiments/"
+    },
+    {
+      "title": "games",
+      "url": "https://www.crazygames.com/"
+    },
+    {
+      "title": "GDevelop ↗",
+      "url": "https://wiki.gdevelop.io/gdevelop5/extensions/crazy-games-ad-api/details/"
+    },
+    {
+      "title": "Defold ↗",
+      "url": "https://defold.com/extension-crazygames/"
+    },
+    {
+      "title": "Wonderland ↗",
+      "url": "https://wonderlandengine.com/tutorials/upsdk-crazygames/"
+    },
+    {
+      "title": "Photon Backend",
+      "url": "https://docs.crazygames.com/resources/partners"
+    },
+    {
+      "title": "FAQ",
+      "url": "https://docs.crazygames.com/faq"
     }
   ],
   "points": {
@@ -881,11 +882,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-20T09:06:13.452Z",
-      "queue:due": "2026-12-20T09:06:13.452Z",
-      "hints": "2026-12-20T09:06:13.452Z",
-      "ledger": "2026-12-20T09:06:13.452Z",
-      "acts": "2026-12-20T09:06:13.452Z"
+      "queue": "2026-12-20T09:21:33.043Z",
+      "queue:due": "2026-12-20T09:21:33.043Z",
+      "hints": "2026-12-20T09:21:33.043Z",
+      "ledger": "2026-12-20T09:21:33.043Z",
+      "acts": "2026-12-20T09:21:33.043Z"
     },
     "fetches": {
       "day": "2026-12-19",
