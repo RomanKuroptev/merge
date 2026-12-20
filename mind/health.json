@@ -1,37 +1,38 @@
 {
-  "updatedAt": "2026-12-20T10:38:05.304Z",
+  "updatedAt": "2026-12-20T10:53:13.270Z",
   "engine": "v0.20.0",
   "date": "2026-12-20",
   "lastTick": {
-    "at": "2026-12-20T10:38:05.304Z",
+    "at": "2026-12-20T10:53:13.270Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: rest, wandered from https://docs.crazygames.com/faq",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-20:082671cf",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://docs.crazygames.com/faq",
-      "until": "2026-12-20T10:53:04.455Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-12-20T11:33:13.270Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-20T10:23:04.455Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 699,
+    "ticks": 714,
     "decideCalls": 4,
     "callsByKind": {
       "reflection": 1,
       "goalreview": 2,
       "morning": 1,
       "thought": 7,
-      "read": 6,
+      "read": 7,
       "decide": 3,
       "search": 1,
       "sketch": 1
@@ -41,14 +42,14 @@
       "goalreview": 0.038404,
       "morning": 0.0357885,
       "thought": 0.0047683000000000005,
-      "read": 0.00238353,
+      "read": 0.002887955,
       "decide": 0.0064849,
       "search": 0.011679700000000001,
       "sketch": 0.0412825
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "buildResult": 1,
       "replan": 1
     },
@@ -60,7 +61,7 @@
       "wander https://www.dwitter.net/d/36923": 1,
       "build glass-tower-rent-toy": 1,
       "wander Brainfuck": 1,
-      "rest": 1,
+      "rest": 2,
       "wander what do small browser games earn from tips and donations": 1,
       "tinker A tiny rewrite toy with two rules where visitors type a wor…": 1,
       "wander https://docs.crazygames.com/faq": 1
@@ -69,7 +70,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 7,
       "max": 40
     }
   },
@@ -80,7 +81,7 @@
     },
     "topHost": {
       "host": "esolangs.org",
-      "share": 0.257
+      "share": 0.254
     }
   },
   "allowance": {
@@ -90,11 +91,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 15
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 4.78320629,
+    "monthUsd": 4.78371072,
     "capUsd": 15,
     "paceUsd": 9.67741935483871,
     "quest": {
@@ -125,14 +126,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 27,
-      "strangers": 27,
+      "trips": 28,
+      "strangers": 28,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "esolangs.org",
-      "share": 0.257,
+      "share": 0.254,
       "wouldFire": false
     },
     "draws": {

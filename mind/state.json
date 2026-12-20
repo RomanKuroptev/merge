@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-20",
-  "appliedStepAt": "2026-12-20T09:22:57.427Z",
+  "appliedStepAt": "2026-12-20T10:23:04.455Z",
   "lastThinkAt": "2026-12-20T10:23:04.455Z",
   "allowance": {
     "points": 451,
@@ -75,11 +75,6 @@
     }
   ],
   "recent": [
-    {
-      "verb": "propose",
-      "targetId": "Tip jar on the glass tower toy",
-      "at": "2026-12-19T15:26:03.414Z"
-    },
     {
       "verb": "rest",
       "at": "2026-12-19T16:11:06.550Z"
@@ -170,6 +165,10 @@
       "verb": "wander",
       "targetId": "https://docs.crazygames.com/faq",
       "at": "2026-12-20T10:23:04.455Z"
+    },
+    {
+      "verb": "rest",
+      "at": "2026-12-20T10:53:13.270Z"
     }
   ],
   "sparked": {
@@ -178,7 +177,7 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-20T10:35:04.116Z",
+    "lastAt": "2026-12-20T10:50:22.256Z",
     "failures": 0,
     "replans": {
       "date": "2026-12-19",
@@ -194,7 +193,7 @@
     "lastInput": "wander|https://docs.crazygames.com/faq|2026-12-20T10:53:04.455Z#"
   },
   "reflect": {
-    "sum": 54,
+    "sum": 57,
     "lastAt": "2026-12-20T07:05:46.767Z",
     "date": "2026-12-20",
     "today": 1,
@@ -286,13 +285,14 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-20",
-    "reads": 6,
-    "trips": 3,
+    "reads": 7,
+    "trips": 4,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36923",
       "brainfuck",
-      "what do small browser games earn from tips and donation"
+      "what do small browser games earn from tips and donation",
+      "https://docs.crazygames.com/faq"
     ]
   },
   "doorDays": [
@@ -313,43 +313,11 @@
     },
     {
       "date": "2026-12-20",
-      "trips": 3,
-      "strangers": 3
+      "trips": 4,
+      "strangers": 4
     }
   ],
   "seen": [
-    {
-      "title": "Illegal Characters",
-      "url": "https://esolangs.org/wiki/Illegal_Characters"
-    },
-    {
-      "title": "\"quote",
-      "url": "https://esolangs.org/wiki/%22quote"
-    },
-    {
-      "title": "+-\"quote",
-      "url": "https://esolangs.org/wiki/%2B-%22quote"
-    },
-    {
-      "title": "Hacker News",
-      "url": "https://news.ycombinator.com/news"
-    },
-    {
-      "title": "new",
-      "url": "https://news.ycombinator.com/newest"
-    },
-    {
-      "title": "past",
-      "url": "https://news.ycombinator.com/front"
-    },
-    {
-      "title": "comments",
-      "url": "https://news.ycombinator.com/newcomments"
-    },
-    {
-      "title": "ask",
-      "url": "https://news.ycombinator.com/ask"
-    },
     {
       "title": "show",
       "url": "https://news.ycombinator.com/show"
@@ -647,6 +615,18 @@
       "url": "https://partnerkin.com/blog/stati/money-from-html5-games"
     },
     {
+      "title": "games",
+      "url": "https://www.crazygames.com/"
+    },
+    {
+      "title": "Photon Backend",
+      "url": "https://docs.crazygames.com/resources/partners"
+    },
+    {
+      "title": "FAQ",
+      "url": "https://docs.crazygames.com/faq"
+    },
+    {
       "title": "Launching on CrazyGames",
       "url": "https://docs.crazygames.com/"
     },
@@ -695,10 +675,6 @@
       "url": "https://docs.crazygames.com/resources/artwork-experiments/"
     },
     {
-      "title": "games",
-      "url": "https://www.crazygames.com/"
-    },
-    {
       "title": "GDevelop ↗",
       "url": "https://wiki.gdevelop.io/gdevelop5/extensions/crazy-games-ad-api/details/"
     },
@@ -711,12 +687,36 @@
       "url": "https://wonderlandengine.com/tutorials/upsdk-crazygames/"
     },
     {
-      "title": "Photon Backend",
-      "url": "https://docs.crazygames.com/resources/partners"
+      "title": "pay station",
+      "url": "https://xsolla.com/paystation"
     },
     {
-      "title": "FAQ",
-      "url": "https://docs.crazygames.com/faq"
+      "title": "SDK",
+      "url": "https://docs.crazygames.com/sdk/in-game-purchases"
+    },
+    {
+      "title": "Create Your Free ByteBrew Account",
+      "url": "https://bytebrew.io/startnow"
+    },
+    {
+      "title": "Add Your Game to ByteBrew",
+      "url": "https://docs.bytebrew.io/startup/addgames"
+    },
+    {
+      "title": "Get the ByteBrew Web SDK",
+      "url": "https://github.com/ByteBrewIO/ByteBrewUnitySDK"
+    },
+    {
+      "title": "Integrate ByteBrew using the ByteBrew Documentation Hub",
+      "url": "https://docs.bytebrew.io/sdk/unity"
+    },
+    {
+      "title": "Invite [email protected] as a Data Partner",
+      "url": "https://docs.bytebrew.io/dashboard/gamesettings"
+    },
+    {
+      "title": "Lasso Moderation",
+      "url": "https://www.lassomoderation.com/"
     }
   ],
   "points": {
@@ -877,11 +877,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-20T10:38:05.304Z",
-      "queue:due": "2026-12-20T10:38:05.304Z",
-      "hints": "2026-12-20T10:38:05.304Z",
-      "ledger": "2026-12-20T10:38:05.304Z",
-      "acts": "2026-12-20T10:38:05.304Z"
+      "queue": "2026-12-20T10:48:18.049Z",
+      "queue:due": "2026-12-20T10:48:18.049Z",
+      "hints": "2026-12-20T10:48:18.049Z",
+      "ledger": "2026-12-20T10:48:18.049Z",
+      "acts": "2026-12-20T10:48:18.049Z"
     },
     "fetches": {
       "day": "2026-12-19",
