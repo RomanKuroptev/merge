@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-21T18:41:19.766Z",
+  "updatedAt": "2026-12-21T18:52:13.908Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T18:41:19.766Z",
+    "at": "2026-12-21T18:52:13.908Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: write, went back to https://www.dwitter.net/d/36924, read nothing new",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:57253161",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36924",
-      "until": "2026-12-21T18:52:03.878Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "visitor trust",
+      "until": "2026-12-21T19:22:13.908Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T18:27:03.878Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1290,
+    "ticks": 1301,
     "decideCalls": 17,
     "callsByKind": {
       "reflection": 2,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 30,
+      "stepDone": 31,
       "replan": 6,
       "buildResult": 5
     },
@@ -82,7 +84,8 @@
       "wander where small browser toy makers get paid directly": 1,
       "wander https://github.com/isaactoslow1313/when-do-rules": 1,
       "wander https://en.wikipedia.org/wiki/Fredonian_Rebellion": 1,
-      "wander https://www.dwitter.net/d/36924": 1
+      "wander https://www.dwitter.net/d/36924": 1,
+      "write visitor trust": 1
     },
     "longestGapMinutes": 5
   },
@@ -102,14 +105,14 @@
     }
   },
   "allowance": {
-    "points": 379,
+    "points": 369,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 334
+    "label": "very good, tired",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
@@ -144,8 +147,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 49,
-      "strangers": 49,
+      "trips": 50,
+      "strangers": 50,
       "share": 1,
       "noDoorDays": 0
     },
