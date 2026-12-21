@@ -1,38 +1,39 @@
 {
-  "updatedAt": "2026-12-21T14:05:28.116Z",
+  "updatedAt": "2026-12-21T14:07:28.584Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T14:05:28.116Z",
+    "at": "2026-12-21T14:07:28.584Z",
     "asleep": false,
-    "summary": "step 2/4: build, wandered from esolang toy makers paid by visitors",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/5: wander, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-21:9b982dff",
-    "stepsLeft": 2,
+    "planId": "2026-12-21:c854e031",
+    "stepsLeft": 4,
     "current": {
-      "index": 1,
-      "verb": "build",
-      "targetId": "glass-tower-rent-toy",
-      "until": "2026-12-21T15:35:28.116Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "Taxi - Esolang",
+      "until": "2026-12-21T14:37:28.584Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-21T13:35:22.435Z",
+    "lastReplanAt": "2026-12-21T14:07:28.584Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 981,
-    "decideCalls": 9,
+    "ticks": 985,
+    "decideCalls": 11,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "thought": 17,
-      "decide": 7,
+      "decide": 9,
       "search": 5,
       "read": 15,
       "scout": 1,
@@ -43,7 +44,7 @@
       "reflection": 0.0553,
       "morning": 0.0606552,
       "thought": 0.01254272,
-      "decide": 0.01639962,
+      "decide": 0.02059409,
       "search": 0.05799930000000001,
       "read": 0.00665747,
       "scout": 0.136772,
@@ -52,9 +53,9 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "replan": 4,
-      "buildResult": 2
+      "buildResult": 3
     },
     "failures": 0,
     "rejections": 1,
@@ -75,7 +76,8 @@
       "write Tip jar fees, plainly": 1,
       "tend workshop": 1,
       "wander https://howcreatorsgetpaid.com/calculators/which-platform-p…": 1,
-      "wander esolang toy makers paid by visitors": 1
+      "wander esolang toy makers paid by visitors": 1,
+      "wander Taxi - Esolang": 1
     },
     "longestGapMinutes": 2
   },
@@ -95,18 +97,18 @@
     }
   },
   "allowance": {
-    "points": 428,
+    "points": 419,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 60
+    "minutes": 62
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.54641659,
+    "monthUsd": 5.55623798,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
