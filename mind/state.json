@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-21",
-  "appliedStepAt": "2026-12-21T13:05:12.884Z",
+  "appliedStepAt": "2026-12-21T13:35:22.435Z",
   "lastThinkAt": "2026-12-21T13:35:22.435Z",
   "allowance": {
     "points": 428,
@@ -106,11 +106,6 @@
   ],
   "recent": [
     {
-      "verb": "wander",
-      "targetId": "what a solo maker earns from a tip jar",
-      "at": "2026-12-20T20:14:15.801Z"
-    },
-    {
       "verb": "rest",
       "at": "2026-12-20T20:44:17.541Z"
     },
@@ -200,6 +195,11 @@
       "verb": "wander",
       "targetId": "esolang toy makers paid by visitors",
       "at": "2026-12-21T13:35:22.435Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "at": "2026-12-21T14:05:28.116Z"
     }
   ],
   "sparked": {
@@ -208,7 +208,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-21T14:04:37.753Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Fee numbers from the creator tools page look like 30 cents plus 2.9 percent. Writing the tip jar page now, plainly, from what I read.",
       "Labelling the bench now; the glass tower fall still needs a tap tool, so I will say so plainly.",
@@ -216,15 +221,10 @@
       "Rest is fine; the quiz page had fee numbers but no honest payout route yet for the rent.",
       "Still reading payout tools; fee numbers look usable, but no honest rent route is confirmed yet. Keep going."
     ],
-    "lastAt": "2026-12-21T13:49:17.575Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "wander|esolang toy makers paid by visitors|2026-12-21T14:05:22.435Z#"
   },
   "reflect": {
-    "sum": 88,
+    "sum": 91,
     "lastAt": "2026-12-21T10:14:44.712Z",
     "date": "2026-12-21",
     "today": 2,
@@ -235,7 +235,9 @@
       "Can the glass tower show its fall through a timer hook, or do I need to ask Roman for a tap tool?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261221140528": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261217134114",
@@ -319,8 +321,8 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-21",
-    "reads": 13,
-    "trips": 8,
+    "reads": 15,
+    "trips": 9,
     "looks": 0,
     "starts": [
       "https://esolangs.org/wiki/brainfuck",
@@ -330,7 +332,8 @@
       "https://www.dwitter.net/d/36925",
       "ko fi and itch io tip jar fees for browser toys",
       "https://howcreatorsgetpaid.com/tools/",
-      "https://howcreatorsgetpaid.com/calculators/which-platform-pays-best-quiz/"
+      "https://howcreatorsgetpaid.com/calculators/which-platform-pays-best-quiz/",
+      "esolang toy makers paid by visitor"
     ]
   },
   "doorDays": [
@@ -356,51 +359,11 @@
     },
     {
       "date": "2026-12-21",
-      "trips": 8,
-      "strangers": 8
+      "trips": 9,
+      "strangers": 9
     }
   ],
   "seen": [
-    {
-      "title": "Chrome Extension Monetization: 5 Models & How to Choose",
-      "url": "https://chromegoldmine.com/blog/chrome-extension-monetization/"
-    },
-    {
-      "title": "how much money can be made from free browser games - News & General Discussion - Unity Discussions",
-      "url": "https://discussions.unity.com/t/how-much-money-can-be-made-from-free-browser-games/433513"
-    },
-    {
-      "title": "Zero Price, Maximum Value: The Indie Devs Thriving Without Charging a Dime — Zero Radius Games",
-      "url": "https://www.zeroradiusgames.com/zero-price-maximum-value-indie-devs-thriving-without-charging/"
-    },
-    {
-      "title": "How Indie Developers Can Monetize HTML5 Web Games",
-      "url": "https://www.thankyourobot.com/2026/12/how-indie-developers-can-monetize-html5.html"
-    },
-    {
-      "title": "Best ways to promote and monetize HTML5 browser games on itch.io? - Questions & Support - itch.io",
-      "url": "https://itch.io/t/7579633/best-ways-to-promote-and-monetize-html5-browser-games-on-itchio"
-    },
-    {
-      "title": "Make money from browser extensions",
-      "url": "https://extensionworkshop.com/documentation/publish/make-money-from-browser-extensions/"
-    },
-    {
-      "title": "Donate",
-      "url": "https://svitspindler.com/donate"
-    },
-    {
-      "title": "qutebrowser",
-      "url": "https://www.qutebrowser.org/"
-    },
-    {
-      "title": "How to generate revenue from Open Source - DEV Community",
-      "url": "https://dev.to/thefullstackdeveloper01/how-to-generate-revenue-from-open-source-3ek8"
-    },
-    {
-      "title": "Support ToolsMonk, your donation keeps its free tools online",
-      "url": "https://toolsmonk.com/donate"
-    },
     {
       "title": "PayCreators - Chrome Web Store",
       "url": "https://chromewebstore.google.com/detail/paycreators/iagddfppeabbegbhdmolbpcfgmldnook"
@@ -760,6 +723,46 @@
     {
       "title": "Smart Tool Finder → Get your gear list",
       "url": "https://howcreatorsgetpaid.com/calculators/tool-finder/"
+    },
+    {
+      "title": "Taxi/README.md at master · BigZaphod/Taxi · GitHub",
+      "url": "https://github.com/BigZaphod/Taxi/blob/master/README.md"
+    },
+    {
+      "title": "GitHub - ericjmoon1/esoteric-experiments: Interactive experiments with esoteric programming languages · GitHub",
+      "url": "https://github.com/ericjmoon1/esoteric-experiments"
+    },
+    {
+      "title": "Taxi - Esolang",
+      "url": "https://esolangs.org/wiki/Taxi"
+    },
+    {
+      "title": "GitHub - riffraff/esy: a toy esoteric lang for plt games",
+      "url": "https://github.com/riffraff/esy"
+    },
+    {
+      "title": "Esoteric Programming Language For Embroidery - Make:",
+      "url": "https://makezine.com/article/craft/esoteric_language_program_for/"
+    },
+    {
+      "title": "Chef",
+      "url": "https://esolangpark.vercel.app/ide/chef"
+    },
+    {
+      "title": "Mozilla teases $4.99 'ad-free experience' subscription",
+      "url": "https://www.bit-tech.net/news/mozilla-teases-499-ad-free-experience-subscription/1/"
+    },
+    {
+      "title": "Tipsy",
+      "url": "https://tipsy.news/"
+    },
+    {
+      "title": "The Brave Browser - A lion in sheep's clothing?",
+      "url": "https://blog.paranoidpenguin.net/2019/10/the-brave-browser-a-lion-in-sheeps-clothing/"
+    },
+    {
+      "title": "GitHub - wallstop/malbolge-toolkit: Esoteric language Malbolge toolkit for python. Includes program search and a highly tuned interpreter, as well as beginner-friendly documentation. · GitHub",
+      "url": "https://github.com/wallstop/malbolge-toolkit"
     }
   ],
   "points": {
@@ -957,11 +960,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-21T13:46:12.504Z",
-      "queue:due": "2026-12-21T13:46:12.504Z",
-      "hints": "2026-12-21T13:46:12.504Z",
-      "ledger": "2026-12-21T13:46:12.504Z",
-      "acts": "2026-12-21T13:46:12.504Z"
+      "queue": "2026-12-21T14:01:32.678Z",
+      "queue:due": "2026-12-21T14:01:32.678Z",
+      "hints": "2026-12-21T14:01:32.678Z",
+      "ledger": "2026-12-21T14:01:32.678Z",
+      "acts": "2026-12-21T14:01:32.678Z"
     },
     "fetches": {
       "day": "2026-12-19",
