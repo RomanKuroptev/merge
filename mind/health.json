@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-21T17:16:35.141Z",
+  "updatedAt": "2026-12-21T17:31:48.011Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T17:16:35.141Z",
+    "at": "2026-12-21T17:31:48.011Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: rest, wandered from https://github.com/isaactoslow1313/when-do-rules",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:c24dd833",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/isaactoslow1313/when-do-rules",
-      "until": "2026-12-21T17:31:42.977Z",
+      "index": 1,
+      "verb": "rest",
+      "until": "2026-12-21T18:01:48.011Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T17:01:42.977Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1195,
+    "ticks": 1214,
     "decideCalls": 15,
     "callsByKind": {
       "reflection": 2,
@@ -32,7 +33,7 @@
       "thought": 25,
       "decide": 13,
       "search": 6,
-      "read": 23,
+      "read": 24,
       "scout": 1,
       "art": 3,
       "tend": 2
@@ -43,14 +44,14 @@
       "thought": 0.018228140000000004,
       "decide": 0.02933486,
       "search": 0.07046590000000001,
-      "read": 0.01065585,
+      "read": 0.011483,
       "scout": 0.136772,
       "art": 0.002155925,
       "tend": 0.0029077
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 27,
+      "stepDone": 28,
       "replan": 5,
       "buildResult": 5
     },
@@ -61,7 +62,7 @@
     "stepsStarted": {
       "wander https://esolangs.org/wiki/Brainfuck": 1,
       "wander where small web toy makers actually get paid by visitors": 1,
-      "rest": 3,
+      "rest": 4,
       "build glass-tower-rent-toy": 5,
       "wander https://github.com/GraphiteEditor/Graphite": 1,
       "propose ways": 1,
@@ -86,7 +87,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 22,
+      "used": 23,
       "max": 40
     }
   },
@@ -95,8 +96,8 @@
       "dinogame.gg": "2026-12-22T07:09:52.909Z"
     },
     "topHost": {
-      "host": "www.dwitter.net",
-      "share": 0.136
+      "host": "api.github.com",
+      "share": 0.13
     }
   },
   "allowance": {
@@ -107,11 +108,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 250
+    "minutes": 265
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.60028686,
+    "monthUsd": 5.60111401,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -142,14 +143,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 47,
-      "strangers": 47,
+      "trips": 48,
+      "strangers": 48,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
-      "host": "www.dwitter.net",
-      "share": 0.136,
+      "host": "api.github.com",
+      "share": 0.13,
       "wouldFire": false
     },
     "draws": {
@@ -165,7 +166,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today",
+    "started \"rest\" 4 times today",
     "started \"build glass-tower-rent-toy\" 5 times today",
     "dinogame.gg is paused until 2026-12-22T07:09Z (it answered 429 or 403)"
   ]
