@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-21T14:54:34.821Z",
+  "updatedAt": "2026-12-21T15:04:30.197Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T14:54:34.821Z",
+    "at": "2026-12-21T15:04:30.197Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: write, wandered from December 21",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:be424948",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "December 21",
-      "until": "2026-12-21T15:04:27.597Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Esolang toys and payouts",
+      "until": "2026-12-21T15:34:30.197Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T14:39:27.597Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1041,
+    "ticks": 1053,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
@@ -32,7 +34,7 @@
       "thought": 19,
       "decide": 10,
       "search": 5,
-      "read": 16,
+      "read": 18,
       "scout": 1,
       "art": 2,
       "tend": 1
@@ -43,14 +45,14 @@
       "thought": 0.014179220000000001,
       "decide": 0.02296424,
       "search": 0.05799930000000001,
-      "read": 0.007270120000000001,
+      "read": 0.00886193,
       "scout": 0.136772,
       "art": 0.00144165,
       "tend": 0.0013914
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 21,
+      "stepDone": 22,
       "replan": 4,
       "buildResult": 4
     },
@@ -75,13 +77,14 @@
       "wander https://howcreatorsgetpaid.com/calculators/which-platform-p…": 1,
       "wander esolang toy makers paid by visitors": 1,
       "wander Taxi - Esolang": 1,
-      "wander December 21": 1
+      "wander December 21": 1,
+      "write Esolang toys and payouts": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 16,
+      "used": 18,
       "max": 40
     }
   },
@@ -91,22 +94,22 @@
     },
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.188
+      "share": 0.167
     }
   },
   "allowance": {
-    "points": 411,
+    "points": 401,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 109
+    "minutes": 119
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.56628584,
+    "monthUsd": 5.56787765,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -137,14 +140,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 44,
-      "strangers": 44,
+      "trips": 45,
+      "strangers": 45,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.188,
+      "share": 0.167,
       "wouldFire": false
     },
     "draws": {
