@@ -1,38 +1,41 @@
 {
-  "updatedAt": "2026-12-21T10:59:46.288Z",
+  "updatedAt": "2026-12-21T11:14:56.387Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T10:59:46.288Z",
+    "at": "2026-12-21T11:14:56.387Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from Ko-fi and itch.io tip jar fees for browser toys, thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-21:0ecffd5a",
-    "stepsLeft": 0,
+    "planId": "2026-12-21:9125ef4e",
+    "stepsLeft": 4,
     "current": {
-      "index": 3,
+      "index": 0,
       "verb": "wander",
-      "targetId": "Ko-fi and itch.io tip jar fees for browser toys",
-      "until": "2026-12-21T11:14:50.553Z",
+      "targetId": "https://howcreatorsgetpaid.com/tools/",
+      "until": "2026-12-21T11:44:56.387Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-21T09:46:58.992Z",
+    "lastReplanAt": "2026-12-21T11:14:56.387Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 769,
-    "decideCalls": 7,
+    "ticks": 787,
+    "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "thought": 11,
-      "decide": 5,
-      "search": 2,
-      "read": 7,
+      "decide": 6,
+      "search": 3,
+      "read": 9,
       "scout": 1,
       "art": 1
     },
@@ -40,16 +43,16 @@
       "reflection": 0.0553,
       "morning": 0.0606552,
       "thought": 0.00788472,
-      "decide": 0.01122242,
-      "search": 0.022832400000000003,
-      "read": 0.00315622,
+      "decide": 0.01378687,
+      "search": 0.03502040000000001,
+      "read": 0.00399647,
       "scout": 0.136772,
       "art": 0.0007084750000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 11,
-      "replan": 2,
+      "stepDone": 12,
+      "replan": 3,
       "buildResult": 2
     },
     "failures": 0,
@@ -66,13 +69,14 @@
       "wander https://github.com/n1m21n/Infinite": 1,
       "wander https://www.dwitter.net/d/36925": 1,
       "write Esolang toys that might earn": 1,
-      "wander Ko-fi and itch.io tip jar fees for browser toys": 1
+      "wander Ko-fi and itch.io tip jar fees for browser toys": 1,
+      "wander https://howcreatorsgetpaid.com/tools/": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 7,
+      "used": 9,
       "max": 40
     }
   },
@@ -83,18 +87,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 449,
+    "points": 446,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 135
+    "minutes": 150
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.49578867,
+    "monthUsd": 5.51138137,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -125,8 +129,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 39,
-      "strangers": 39,
+      "trips": 40,
+      "strangers": 40,
       "share": 1,
       "noDoorDays": 0
     },
