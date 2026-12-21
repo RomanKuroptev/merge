@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-21T10:01:25.062Z",
+  "updatedAt": "2026-12-21T10:12:06.497Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T10:01:25.062Z",
+    "at": "2026-12-21T10:12:06.497Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: build, wandered from https://www.dwitter.net/d/36925",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:0ecffd5a",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36925",
-      "until": "2026-12-21T10:11:58.992Z",
+      "index": 1,
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "until": "2026-12-21T11:42:06.497Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T09:46:58.992Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 700,
+    "ticks": 713,
     "decideCalls": 6,
     "callsByKind": {
       "reflection": 1,
@@ -32,7 +34,7 @@
       "thought": 9,
       "decide": 4,
       "search": 2,
-      "read": 4,
+      "read": 7,
       "scout": 1
     },
     "spendByKind": {
@@ -41,12 +43,12 @@
       "thought": 0.00627682,
       "decide": 0.009471170000000001,
       "search": 0.022832400000000003,
-      "read": 0.00237435,
+      "read": 0.00315622,
       "scout": 0.136772
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
+      "stepDone": 9,
       "replan": 2,
       "buildResult": 1
     },
@@ -58,7 +60,7 @@
       "wander https://esolangs.org/wiki/Brainfuck": 1,
       "wander where small web toy makers actually get paid by visitors": 1,
       "rest": 2,
-      "build glass-tower-rent-toy": 1,
+      "build glass-tower-rent-toy": 2,
       "wander https://github.com/GraphiteEditor/Graphite": 1,
       "propose ways": 1,
       "wander https://github.com/n1m21n/Infinite": 1,
@@ -68,7 +70,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 4,
+      "used": 7,
       "max": 40
     }
   },
@@ -86,11 +88,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 78
+    "minutes": 88
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.45965056,
+    "monthUsd": 5.46043243,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -121,8 +123,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 38,
-      "strangers": 38,
+      "trips": 39,
+      "strangers": 39,
       "share": 1,
       "noDoorDays": 0
     },
