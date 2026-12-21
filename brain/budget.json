@@ -2,38 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 5.30398001,
+  "spentUsd": 5.31650596,
   "calls": [
-    {
-      "at": "2026-12-09T19:48:12.383Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 743,
-      "cacheRead": 0,
-      "cacheWrite": 3608,
-      "output": 79,
-      "usd": 0.0005648
-    },
-    {
-      "at": "2026-12-09T20:17:22.352Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 5876,
-      "cacheRead": 0,
-      "cacheWrite": 1875,
-      "output": 273,
-      "usd": 0.000958475
-    },
-    {
-      "at": "2026-12-09T20:17:22.352Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 5850,
-      "cacheRead": 1875,
-      "cacheWrite": 0,
-      "output": 258,
-      "usd": 0.00073275
-    },
     {
       "at": "2026-12-09T20:17:22.352Z",
       "kind": "read",
@@ -5064,6 +5034,36 @@
       "cacheWrite": 0,
       "output": 108,
       "usd": 0.00017481999999999998
+    },
+    {
+      "at": "2026-12-21T08:11:43.241Z",
+      "kind": "search",
+      "model": "claude-haiku-5-5",
+      "input": 14424,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 73,
+      "usd": 0.0114789
+    },
+    {
+      "at": "2026-12-21T08:11:43.241Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 632,
+      "cacheRead": 0,
+      "cacheWrite": 1990,
+      "output": 114,
+      "usd": 0.00036895
+    },
+    {
+      "at": "2026-12-21T08:11:43.241Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5737,
+      "cacheRead": 1990,
+      "cacheWrite": 0,
+      "output": 169,
+      "usd": 0.0006781000000000001
     }
   ],
   "byKind": {
@@ -5084,12 +5084,12 @@
       "usd": 0.20784503
     },
     "read": {
-      "calls": 240,
-      "input": 693386,
-      "cacheRead": 272864,
-      "cacheWrite": 179160,
-      "output": 48510,
-      "usd": 0.11871745
+      "calls": 242,
+      "input": 699755,
+      "cacheRead": 274854,
+      "cacheWrite": 181150,
+      "output": 48793,
+      "usd": 0.1197645
     },
     "decide": {
       "calls": 154,
@@ -5204,12 +5204,12 @@
       "usd": 0.0539098
     },
     "search": {
-      "calls": 8,
-      "input": 137040,
+      "calls": 9,
+      "input": 151464,
       "cacheRead": 0,
       "cacheWrite": 0,
-      "output": 637,
-      "usd": 0.0940225
+      "output": 710,
+      "usd": 0.1055014
     },
     "scout": {
       "calls": 4,
@@ -5285,5 +5285,5 @@
       "calls": 500
     }
   ],
-  "journalN": 378
+  "journalN": 381
 }
