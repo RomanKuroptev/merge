@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-21T20:06:36.141Z",
+  "updatedAt": "2026-12-21T20:22:27.575Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T20:06:36.141Z",
+    "at": "2026-12-21T20:22:27.575Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 5/5: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:57253161",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-21T20:22:20.202Z",
+      "index": 4,
+      "verb": "wander",
+      "targetId": "https://esolangs.org/wiki/Funciton",
+      "until": "2026-12-21T20:47:27.575Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T18:27:03.878Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1387,
+    "ticks": 1406,
     "decideCalls": 17,
     "callsByKind": {
       "reflection": 2,
@@ -49,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 33,
+      "stepDone": 34,
       "replan": 6,
       "buildResult": 5
     },
@@ -83,7 +86,8 @@
       "wander https://en.wikipedia.org/wiki/Fredonian_Rebellion": 1,
       "wander https://www.dwitter.net/d/36924": 1,
       "write visitor trust": 1,
-      "wander browser toy tip jar options": 1
+      "wander browser toy tip jar options": 1,
+      "wander https://esolangs.org/wiki/Funciton": 1
     },
     "longestGapMinutes": 5
   },
@@ -103,14 +107,14 @@
     }
   },
   "allowance": {
-    "points": 366,
+    "points": 363,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 74
+    "minutes": 93
   },
   "needsCritical": {},
   "spend": {
