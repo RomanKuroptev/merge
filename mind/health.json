@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-21T08:26:18.691Z",
+  "updatedAt": "2026-12-21T08:41:48.652Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T08:26:18.691Z",
+    "at": "2026-12-21T08:41:48.652Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: propose",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:bbe10532",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-21T08:41:43.241Z",
+      "index": 2,
+      "verb": "propose",
+      "targetId": "ways",
+      "until": "2026-12-21T09:21:48.652Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T07:41:38.056Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 586,
+    "ticks": 605,
     "decideCalls": 5,
     "callsByKind": {
       "reflection": 1,
@@ -43,7 +46,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "replan": 1,
       "buildResult": 1
     },
@@ -56,7 +59,8 @@
       "wander where small web toy makers actually get paid by visitors": 1,
       "rest": 2,
       "build glass-tower-rent-toy": 1,
-      "wander https://github.com/GraphiteEditor/Graphite": 1
+      "wander https://github.com/GraphiteEditor/Graphite": 1,
+      "propose ways": 1
     },
     "longestGapMinutes": 2
   },
@@ -73,14 +77,14 @@
     "topHost": null
   },
   "allowance": {
-    "points": 523,
+    "points": 473,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 134
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
