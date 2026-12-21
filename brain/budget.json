@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 5.45556126,
+  "spentUsd": 5.45888676,
   "calls": [
-    {
-      "at": "2026-12-09T20:38:02.597Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 5339,
-      "cacheRead": 0,
-      "cacheWrite": 1875,
-      "output": 237,
-      "usd": 0.000886775
-    },
-    {
-      "at": "2026-12-09T20:39:14.171Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 811,
-      "cacheRead": 0,
-      "cacheWrite": 3608,
-      "output": 100,
-      "usd": 0.0005821
-    },
     {
       "at": "2026-12-09T20:58:10.941Z",
       "kind": "art",
@@ -5064,6 +5044,26 @@
       "cacheWrite": 5232,
       "output": 109,
       "usd": 0.0007693
+    },
+    {
+      "at": "2026-12-21T09:46:58.992Z",
+      "kind": "read",
+      "model": "claude-haiku-5-5",
+      "input": 5474,
+      "cacheRead": 0,
+      "cacheWrite": 1986,
+      "output": 254,
+      "usd": 0.00092265
+    },
+    {
+      "at": "2026-12-21T09:46:58.992Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6481,
+      "cacheRead": 0,
+      "cacheWrite": 5662,
+      "output": 2094,
+      "usd": 0.0024028499999999998
     }
   ],
   "byKind": {
@@ -5084,20 +5084,20 @@
       "usd": 0.21012833
     },
     "read": {
-      "calls": 242,
-      "input": 699755,
+      "calls": 243,
+      "input": 705229,
       "cacheRead": 274854,
-      "cacheWrite": 181150,
-      "output": 48793,
-      "usd": 0.1197645
+      "cacheWrite": 183136,
+      "output": 49047,
+      "usd": 0.12068715
     },
     "decide": {
-      "calls": 154,
-      "input": 978689,
+      "calls": 155,
+      "input": 985170,
       "cacheRead": 228159,
-      "cacheWrite": 440437,
-      "output": 265252,
-      "usd": 0.28783135
+      "cacheWrite": 446099,
+      "output": 267346,
+      "usd": 0.2902342
     },
     "reflection": {
       "calls": 27,
@@ -5285,5 +5285,5 @@
       "calls": 500
     }
   ],
-  "journalN": 385
+  "journalN": 387
 }

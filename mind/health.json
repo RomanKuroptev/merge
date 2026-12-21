@@ -1,53 +1,56 @@
 {
-  "updatedAt": "2026-12-21T09:36:54.557Z",
+  "updatedAt": "2026-12-21T09:46:58.992Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T09:36:54.557Z",
+    "at": "2026-12-21T09:46:58.992Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://github.com/n1m21n/Infinite, thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-21:bbe10532",
-    "stepsLeft": 0,
+    "planId": "2026-12-21:0ecffd5a",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://github.com/n1m21n/Infinite",
-      "until": "2026-12-21T09:46:57.657Z",
+      "targetId": "https://www.dwitter.net/d/36925",
+      "until": "2026-12-21T10:11:58.992Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-21T07:41:38.056Z",
+    "lastReplanAt": "2026-12-21T09:46:58.992Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 670,
-    "decideCalls": 5,
+    "ticks": 682,
+    "decideCalls": 6,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "thought": 8,
-      "decide": 3,
+      "decide": 4,
       "search": 2,
-      "read": 3,
+      "read": 4,
       "scout": 1
     },
     "spendByKind": {
       "reflection": 0.029474,
       "morning": 0.0606552,
       "thought": 0.0055130199999999996,
-      "decide": 0.00706832,
+      "decide": 0.009471170000000001,
       "search": 0.022832400000000003,
-      "read": 0.0014517,
+      "read": 0.00237435,
       "scout": 0.136772
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
-      "replan": 1,
+      "stepDone": 8,
+      "replan": 2,
       "buildResult": 1
     },
     "failures": 0,
@@ -61,13 +64,14 @@
       "build glass-tower-rent-toy": 1,
       "wander https://github.com/GraphiteEditor/Graphite": 1,
       "propose ways": 1,
-      "wander https://github.com/n1m21n/Infinite": 1
+      "wander https://github.com/n1m21n/Infinite": 1,
+      "wander https://www.dwitter.net/d/36925": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 4,
       "max": 40
     }
   },
@@ -78,18 +82,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 470,
+    "points": 467,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 54
+    "minutes": 64
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.45556126,
+    "monthUsd": 5.45888676,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -120,8 +124,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 37,
-      "strangers": 37,
+      "trips": 38,
+      "strangers": 38,
       "share": 1,
       "noDoorDays": 0
     },
