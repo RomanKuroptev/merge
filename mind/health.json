@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-21T12:00:00.450Z",
+  "updatedAt": "2026-12-21T12:15:04.337Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T12:00:00.450Z",
+    "at": "2026-12-21T12:15:04.337Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/5: tend",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:9125ef4e",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "Tip jar fees, plainly",
-      "until": "2026-12-21T12:14:59.921Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-21T12:40:04.337Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T11:14:56.387Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 840,
+    "ticks": 858,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
@@ -34,7 +36,7 @@
       "search": 4,
       "read": 12,
       "scout": 1,
-      "art": 1
+      "art": 2
     },
     "spendByKind": {
       "reflection": 0.0553,
@@ -44,11 +46,11 @@
       "search": 0.04661950000000001,
       "read": 0.0052831200000000005,
       "scout": 0.136772,
-      "art": 0.0007084750000000001
+      "art": 0.00144165
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "replan": 3,
       "buildResult": 2
     },
@@ -68,7 +70,8 @@
       "write Esolang toys that might earn": 1,
       "wander Ko-fi and itch.io tip jar fees for browser toys": 1,
       "wander https://howcreatorsgetpaid.com/tools/": 1,
-      "write Tip jar fees, plainly": 1
+      "write Tip jar fees, plainly": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
@@ -88,18 +91,18 @@
     }
   },
   "allowance": {
-    "points": 436,
+    "points": 434,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 195
+    "minutes": 210
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.52584072,
+    "monthUsd": 5.52657389,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
