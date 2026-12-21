@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-21T12:55:08.134Z",
+  "updatedAt": "2026-12-21T13:05:12.884Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T12:55:08.134Z",
+    "at": "2026-12-21T13:05:12.884Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 5/5: rest, wandered from https://howcreatorsgetpaid.com/calculators/which-platform-pays-best-quiz/",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:9125ef4e",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "wander",
-      "targetId": "https://howcreatorsgetpaid.com/calculators/which-platform-p…",
-      "until": "2026-12-21T13:05:04.884Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-12-21T13:35:12.884Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T11:14:56.387Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 905,
+    "ticks": 918,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
@@ -32,7 +33,7 @@
       "thought": 15,
       "decide": 6,
       "search": 4,
-      "read": 12,
+      "read": 13,
       "scout": 1,
       "art": 2,
       "tend": 1
@@ -43,14 +44,14 @@
       "thought": 0.01099242,
       "decide": 0.01378687,
       "search": 0.04661950000000001,
-      "read": 0.0052831200000000005,
+      "read": 0.005800070000000001,
       "scout": 0.136772,
       "art": 0.00144165,
       "tend": 0.0013914
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "replan": 3,
       "buildResult": 2
     },
@@ -61,7 +62,7 @@
     "stepsStarted": {
       "wander https://esolangs.org/wiki/Brainfuck": 1,
       "wander where small web toy makers actually get paid by visitors": 1,
-      "rest": 2,
+      "rest": 3,
       "build glass-tower-rent-toy": 2,
       "wander https://github.com/GraphiteEditor/Graphite": 1,
       "propose ways": 1,
@@ -78,7 +79,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 12,
+      "used": 13,
       "max": 40
     }
   },
@@ -88,7 +89,7 @@
     },
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.25
+      "share": 0.231
     }
   },
   "allowance": {
@@ -98,12 +99,12 @@
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 249
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.52949939,
+    "monthUsd": 5.53001634,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -134,14 +135,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 41,
-      "strangers": 41,
+      "trips": 42,
+      "strangers": 42,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.25,
+      "share": 0.231,
       "wouldFire": false
     },
     "draws": {
@@ -157,6 +158,7 @@
     }
   },
   "warnings": [
+    "started \"rest\" 3 times today",
     "dinogame.gg is paused until 2026-12-22T07:09Z (it answered 429 or 403)"
   ]
 }
