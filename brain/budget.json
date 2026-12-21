@@ -2,38 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 5.09125459,
+  "spentUsd": 5.18138379,
   "calls": [
-    {
-      "at": "2026-12-09T12:56:42.608Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 5897,
-      "cacheRead": 1875,
-      "cacheWrite": 0,
-      "output": 248,
-      "usd": 0.00073245
-    },
-    {
-      "at": "2026-12-09T12:56:42.608Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 4825,
-      "cacheRead": 1875,
-      "cacheWrite": 0,
-      "output": 228,
-      "usd": 0.00061525
-    },
-    {
-      "at": "2026-12-09T12:56:42.608Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 4782,
-      "cacheRead": 1875,
-      "cacheWrite": 0,
-      "output": 141,
-      "usd": 0.00056745
-    },
     {
       "at": "2026-12-09T12:57:49.186Z",
       "kind": "thought",
@@ -5059,16 +5029,46 @@
       "output": 1553,
       "usd": 0.020044,
       "batch": "msgbatch_011SygxM3eq9kSdS5WJwJosB"
+    },
+    {
+      "at": "2026-12-21T06:09:29.374Z",
+      "kind": "reflection",
+      "model": "claude-sonnet-5-5",
+      "input": 10072,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 933,
+      "usd": 0.029474
+    },
+    {
+      "at": "2026-12-21T06:09:29.374Z",
+      "kind": "morning",
+      "model": "claude-sonnet-5-5",
+      "input": 7203,
+      "cacheRead": 0,
+      "cacheWrite": 5602,
+      "output": 870,
+      "usd": 0.037111
+    },
+    {
+      "at": "2026-12-21T06:09:29.374Z",
+      "kind": "morning",
+      "model": "claude-sonnet-5-5",
+      "input": 7312,
+      "cacheRead": 5602,
+      "cacheWrite": 0,
+      "output": 836,
+      "usd": 0.0235442
     }
   ],
   "byKind": {
     "morning": {
-      "calls": 23,
-      "input": 139814,
-      "cacheRead": 31396,
-      "cacheWrite": 63069,
-      "output": 52648,
-      "usd": 0.18484633
+      "calls": 25,
+      "input": 154329,
+      "cacheRead": 36998,
+      "cacheWrite": 68671,
+      "output": 54354,
+      "usd": 0.24550153
     },
     "thought": {
       "calls": 337,
@@ -5095,12 +5095,12 @@
       "usd": 0.28076303
     },
     "reflection": {
-      "calls": 26,
-      "input": 167849,
+      "calls": 27,
+      "input": 177921,
       "cacheRead": 0,
       "cacheWrite": 72693,
-      "output": 20161,
-      "usd": 0.7190405
+      "output": 21094,
+      "usd": 0.7485145
     },
     "tend": {
       "calls": 42,
@@ -5264,5 +5264,5 @@
       "calls": 500
     }
   ],
-  "journalN": 360
+  "journalN": 363
 }
