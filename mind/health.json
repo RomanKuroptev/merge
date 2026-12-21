@@ -1,46 +1,51 @@
 {
-  "updatedAt": "2026-12-21T06:54:25.271Z",
+  "updatedAt": "2026-12-21T07:09:44.071Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T06:54:25.271Z",
+    "at": "2026-12-21T07:09:44.071Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/6: rest, looked for where small web toy makers actually get paid by visitors, read nothing",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:a08484e3",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 1,
-      "verb": "wander",
-      "targetId": "where small web toy makers actually get paid by visitors",
-      "until": "2026-12-21T07:09:37.123Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-21T07:39:44.071Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T06:09:29.374Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 472,
+    "ticks": 491,
     "decideCalls": 4,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "thought": 2,
-      "decide": 2
+      "decide": 2,
+      "search": 1,
+      "read": 1
     },
     "spendByKind": {
       "reflection": 0.029474,
       "morning": 0.0606552,
       "thought": 0.001535,
-      "decide": 0.00440847
+      "decide": 0.00440847,
+      "search": 0.0113535,
+      "read": 0.00040465
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 1,
+      "stepDone": 2,
       "replan": 1
     },
     "failures": 0,
@@ -49,18 +54,21 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander https://esolangs.org/wiki/Brainfuck": 1,
-      "wander where small web toy makers actually get paid by visitors": 1
+      "wander where small web toy makers actually get paid by visitors": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 0,
+      "used": 2,
       "max": 40
     }
   },
   "web": {
-    "pausedHosts": {},
+    "pausedHosts": {
+      "dinogame.gg": "2026-12-22T07:09:52.909Z"
+    },
     "topHost": null
   },
   "allowance": {
@@ -71,11 +79,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 44
+    "minutes": 59
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.18732726,
+    "monthUsd": 5.19908541,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -106,8 +114,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 35,
-      "strangers": 35,
+      "trips": 36,
+      "strangers": 36,
       "share": 1,
       "noDoorDays": 0
     },
@@ -124,5 +132,7 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": []
+  "warnings": [
+    "dinogame.gg is paused until 2026-12-22T07:09Z (it answered 429 or 403)"
+  ]
 }
