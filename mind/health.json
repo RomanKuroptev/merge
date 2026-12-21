@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-21T12:30:00.111Z",
+  "updatedAt": "2026-12-21T12:40:04.884Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T12:30:00.111Z",
+    "at": "2026-12-21T12:40:04.884Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/5: wander, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:9125ef4e",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-21T12:40:04.337Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "https://howcreatorsgetpaid.com/calculators/which-platform-p…",
+      "until": "2026-12-21T13:05:04.884Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T11:14:56.387Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 876,
+    "ticks": 888,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
@@ -34,7 +36,8 @@
       "search": 4,
       "read": 12,
       "scout": 1,
-      "art": 2
+      "art": 2,
+      "tend": 1
     },
     "spendByKind": {
       "reflection": 0.0553,
@@ -44,11 +47,12 @@
       "search": 0.04661950000000001,
       "read": 0.0052831200000000005,
       "scout": 0.136772,
-      "art": 0.00144165
+      "art": 0.00144165,
+      "tend": 0.0013914
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "replan": 3,
       "buildResult": 2
     },
@@ -69,7 +73,8 @@
       "wander Ko-fi and itch.io tip jar fees for browser toys": 1,
       "wander https://howcreatorsgetpaid.com/tools/": 1,
       "write Tip jar fees, plainly": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "wander https://howcreatorsgetpaid.com/calculators/which-platform-p…": 1
     },
     "longestGapMinutes": 2
   },
@@ -89,18 +94,18 @@
     }
   },
   "allowance": {
-    "points": 434,
+    "points": 431,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 224
+    "minutes": 234
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.52732929,
+    "monthUsd": 5.52872069,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
