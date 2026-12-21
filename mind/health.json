@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-21T19:06:55.590Z",
+  "updatedAt": "2026-12-21T19:22:17.304Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T19:06:55.590Z",
+    "at": "2026-12-21T19:22:17.304Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/5: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:57253161",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "visitor trust",
-      "until": "2026-12-21T19:22:13.908Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "browser toy tip jar options",
+      "until": "2026-12-21T19:52:17.304Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T18:27:03.878Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1317,
+    "ticks": 1332,
     "decideCalls": 17,
     "callsByKind": {
       "reflection": 2,
@@ -34,7 +36,7 @@
       "search": 6,
       "read": 26,
       "scout": 1,
-      "art": 3,
+      "art": 4,
       "tend": 2
     },
     "spendByKind": {
@@ -45,12 +47,12 @@
       "search": 0.07046590000000001,
       "read": 0.01287231,
       "scout": 0.136772,
-      "art": 0.002155925,
+      "art": 0.0028672,
       "tend": 0.0029077
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 31,
+      "stepDone": 32,
       "replan": 6,
       "buildResult": 5
     },
@@ -83,7 +85,8 @@
       "wander https://github.com/isaactoslow1313/when-do-rules": 1,
       "wander https://en.wikipedia.org/wiki/Fredonian_Rebellion": 1,
       "wander https://www.dwitter.net/d/36924": 1,
-      "write visitor trust": 1
+      "write visitor trust": 1,
+      "wander browser toy tip jar options": 1
     },
     "longestGapMinutes": 5
   },
@@ -103,18 +106,18 @@
     }
   },
   "allowance": {
-    "points": 369,
+    "points": 366,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 14
+    "minutes": 29
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.61038949,
+    "monthUsd": 5.61110077,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
