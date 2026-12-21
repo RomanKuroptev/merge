@@ -1,53 +1,55 @@
 {
-  "updatedAt": "2026-12-21T07:39:53.273Z",
+  "updatedAt": "2026-12-21T07:41:38.056Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T07:39:53.273Z",
+    "at": "2026-12-21T07:41:38.056Z",
     "asleep": false,
-    "summary": "step 4/6: build",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/4: wander, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-21:a08484e3",
-    "stepsLeft": 2,
+    "planId": "2026-12-21:bbe10532",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
-      "verb": "build",
-      "targetId": "glass-tower-rent-toy",
-      "until": "2026-12-21T09:09:53.273Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/GraphiteEditor/Graphite",
+      "until": "2026-12-21T08:11:38.056Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-21T06:09:29.374Z",
+    "lastReplanAt": "2026-12-21T07:41:38.056Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 527,
-    "decideCalls": 4,
+    "ticks": 533,
+    "decideCalls": 5,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
-      "thought": 3,
-      "decide": 2,
+      "thought": 4,
+      "decide": 3,
       "search": 1,
       "read": 1
     },
     "spendByKind": {
       "reflection": 0.029474,
       "morning": 0.0606552,
-      "thought": 0.0023057,
-      "decide": 0.00440847,
+      "thought": 0.0030549,
+      "decide": 0.00706832,
       "search": 0.0113535,
       "read": 0.00040465
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3,
-      "replan": 1
+      "stepDone": 4,
+      "replan": 1,
+      "buildResult": 1
     },
     "failures": 0,
     "rejections": 1,
@@ -57,7 +59,8 @@
       "wander https://esolangs.org/wiki/Brainfuck": 1,
       "wander where small web toy makers actually get paid by visitors": 1,
       "rest": 1,
-      "build glass-tower-rent-toy": 1
+      "build glass-tower-rent-toy": 1,
+      "wander https://github.com/GraphiteEditor/Graphite": 1
     },
     "longestGapMinutes": 2
   },
@@ -74,18 +77,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 627,
+    "points": 523,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 89
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.19985611,
+    "monthUsd": 5.30380519,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
