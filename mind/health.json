@@ -1,38 +1,41 @@
 {
-  "updatedAt": "2026-12-21T18:16:53.978Z",
+  "updatedAt": "2026-12-21T18:27:03.878Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T18:16:53.978Z",
+    "at": "2026-12-21T18:27:03.878Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://en.wikipedia.org/wiki/Fredonian_Rebellion, thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-21:c24dd833",
-    "stepsLeft": 0,
+    "planId": "2026-12-21:57253161",
+    "stepsLeft": 4,
     "current": {
-      "index": 2,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
-      "until": "2026-12-21T18:26:56.299Z",
+      "targetId": "https://www.dwitter.net/d/36924",
+      "until": "2026-12-21T18:52:03.878Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-21T17:01:42.977Z",
+    "lastReplanAt": "2026-12-21T18:27:03.878Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1266,
-    "decideCalls": 15,
+    "ticks": 1276,
+    "decideCalls": 17,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "thought": 27,
-      "decide": 13,
+      "decide": 15,
       "search": 6,
-      "read": 24,
+      "read": 26,
       "scout": 1,
       "art": 3,
       "tend": 2
@@ -41,17 +44,17 @@
       "reflection": 0.0553,
       "morning": 0.0606552,
       "thought": 0.019771740000000003,
-      "decide": 0.02933486,
+      "decide": 0.03414263,
       "search": 0.07046590000000001,
-      "read": 0.011483,
+      "read": 0.01287231,
       "scout": 0.136772,
       "art": 0.002155925,
       "tend": 0.0029077
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 29,
-      "replan": 5,
+      "stepDone": 30,
+      "replan": 6,
       "buildResult": 5
     },
     "failures": 0,
@@ -81,13 +84,14 @@
       "wander https://lemmy.world/post/55977000": 1,
       "wander where small browser toy makers get paid directly": 1,
       "wander https://github.com/isaactoslow1313/when-do-rules": 1,
-      "wander https://en.wikipedia.org/wiki/Fredonian_Rebellion": 1
+      "wander https://en.wikipedia.org/wiki/Fredonian_Rebellion": 1,
+      "wander https://www.dwitter.net/d/36924": 1
     },
     "longestGapMinutes": 5
   },
   "quotas": {
     "readings": {
-      "used": 23,
+      "used": 25,
       "max": 40
     }
   },
@@ -96,23 +100,23 @@
       "dinogame.gg": "2026-12-22T07:09:52.909Z"
     },
     "topHost": {
-      "host": "api.github.com",
-      "share": 0.13
+      "host": "en.wikipedia.org",
+      "share": 0.16
     }
   },
   "allowance": {
-    "points": 382,
+    "points": 379,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 310
+    "minutes": 320
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.60265761,
+    "monthUsd": 5.60885469,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -143,14 +147,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 48,
-      "strangers": 48,
+      "trips": 49,
+      "strangers": 49,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
-      "host": "api.github.com",
-      "share": 0.13,
+      "host": "en.wikipedia.org",
+      "share": 0.16,
       "wouldFire": false
     },
     "draws": {
@@ -168,6 +172,7 @@
   "warnings": [
     "started \"rest\" 4 times today",
     "started \"build glass-tower-rent-toy\" 5 times today",
+    "17 decide calls today (more than 15)",
     "dinogame.gg is paused until 2026-12-22T07:09Z (it answered 429 or 403)"
   ]
 }
