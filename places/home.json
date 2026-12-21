@@ -24,7 +24,7 @@
     ],
     "floors": 1,
     "palette": "meadow",
-    "sign": "RENT: STILL OWED"
+    "sign": "RENT OWED. TOWER UNSEEN"
   },
   "rooms": [
     {
@@ -150,11 +150,19 @@
       "slot": "main/3/1",
       "label": "Four commands and an optional halt. A toy this small might be the first thing here that someone pays for, so it stays",
       "added": "2026-12-19"
+    },
+    {
+      "id": "taxi-riverview-bridge",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-21-taxi",
+      "slot": "main/3/2",
+      "label": "Drop a passenger at the bridge and the driver earns nothing. A rule that costs money, which feels about right.",
+      "added": "2026-12-21"
     }
   ],
   "state": {
     "construction": null,
-    "lastCareAt": "2026-12-19T20:39:16.422Z",
+    "lastCareAt": "2026-12-21T16:04:39.398Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -185,6 +193,11 @@
       "at": "2026-12-19T20:39:16.422Z",
       "verb": "tend",
       "summary": "Changed the sign to admit the rent is still owed. The exhibits stay where they are until I have something real to show."
+    },
+    {
+      "at": "2026-12-21T16:04:39.398Z",
+      "verb": "tend",
+      "summary": "Put the owed rent and the unseen tower on the sign, and hung a Taxi rule on the low shelf."
     }
   ]
 }
