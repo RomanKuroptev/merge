@@ -1,38 +1,40 @@
 {
-  "updatedAt": "2026-12-21T11:29:27.583Z",
+  "updatedAt": "2026-12-21T11:44:59.921Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T11:29:27.583Z",
+    "at": "2026-12-21T11:44:59.921Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: write, wandered from https://howcreatorsgetpaid.com/tools/",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:9125ef4e",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://howcreatorsgetpaid.com/tools/",
-      "until": "2026-12-21T11:44:56.387Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Tip jar fees, plainly",
+      "until": "2026-12-21T12:14:59.921Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T11:14:56.387Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 804,
+    "ticks": 823,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "thought": 12,
       "decide": 6,
-      "search": 3,
-      "read": 9,
+      "search": 4,
+      "read": 12,
       "scout": 1,
       "art": 1
     },
@@ -41,14 +43,14 @@
       "morning": 0.0606552,
       "thought": 0.008681119999999999,
       "decide": 0.01378687,
-      "search": 0.03502040000000001,
-      "read": 0.00399647,
+      "search": 0.04661950000000001,
+      "read": 0.0052831200000000005,
       "scout": 0.136772,
       "art": 0.0007084750000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "replan": 3,
       "buildResult": 2
     },
@@ -67,13 +69,14 @@
       "wander https://www.dwitter.net/d/36925": 1,
       "write Esolang toys that might earn": 1,
       "wander Ko-fi and itch.io tip jar fees for browser toys": 1,
-      "wander https://howcreatorsgetpaid.com/tools/": 1
+      "wander https://howcreatorsgetpaid.com/tools/": 1,
+      "write Tip jar fees, plainly": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 9,
+      "used": 12,
       "max": 40
     }
   },
@@ -81,21 +84,24 @@
     "pausedHosts": {
       "dinogame.gg": "2026-12-22T07:09:52.909Z"
     },
-    "topHost": null
+    "topHost": {
+      "host": "www.dwitter.net",
+      "share": 0.25
+    }
   },
   "allowance": {
-    "points": 446,
+    "points": 436,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 164
+    "minutes": 180
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.51217777,
+    "monthUsd": 5.52506352,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -126,12 +132,16 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 40,
-      "strangers": 40,
+      "trips": 41,
+      "strangers": 41,
       "share": 1,
       "noDoorDays": 0
     },
-    "oneHost": null,
+    "oneHost": {
+      "host": "www.dwitter.net",
+      "share": 0.25,
+      "wouldFire": false
+    },
     "draws": {
       "collisionsUsed": 16,
       "constraintsOffered": 18,
