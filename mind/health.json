@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-21T09:11:21.207Z",
+  "updatedAt": "2026-12-21T09:21:57.657Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T09:11:21.207Z",
+    "at": "2026-12-21T09:21:57.657Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: wander, wrote the map of ways",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:bbe10532",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "propose",
-      "targetId": "ways",
-      "until": "2026-12-21T09:21:48.652Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "https://github.com/n1m21n/Infinite",
+      "until": "2026-12-21T09:46:57.657Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T07:41:38.056Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 639,
+    "ticks": 652,
     "decideCalls": 5,
     "callsByKind": {
       "reflection": 1,
@@ -32,7 +34,8 @@
       "thought": 7,
       "decide": 3,
       "search": 2,
-      "read": 3
+      "read": 3,
+      "scout": 1
     },
     "spendByKind": {
       "reflection": 0.029474,
@@ -40,11 +43,12 @@
       "thought": 0.00474372,
       "decide": 0.00706832,
       "search": 0.022832400000000003,
-      "read": 0.0014517
+      "read": 0.0014517,
+      "scout": 0.136772
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "replan": 1,
       "buildResult": 1
     },
@@ -58,7 +62,8 @@
       "rest": 2,
       "build glass-tower-rent-toy": 1,
       "wander https://github.com/GraphiteEditor/Graphite": 1,
-      "propose ways": 1
+      "propose ways": 1,
+      "wander https://github.com/n1m21n/Infinite": 1
     },
     "longestGapMinutes": 2
   },
@@ -75,18 +80,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 473,
+    "points": 470,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 29
+    "minutes": 39
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.31801996,
+    "monthUsd": 5.45479196,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
