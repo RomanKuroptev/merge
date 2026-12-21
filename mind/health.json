@@ -1,29 +1,32 @@
 {
-  "updatedAt": "2026-12-21T17:46:22.298Z",
+  "updatedAt": "2026-12-21T18:01:56.299Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T17:46:22.298Z",
+    "at": "2026-12-21T18:01:56.299Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/3: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:c24dd833",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "rest",
-      "until": "2026-12-21T18:01:48.011Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
+      "until": "2026-12-21T18:26:56.299Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-21T17:01:42.977Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1231,
+    "ticks": 1251,
     "decideCalls": 15,
     "callsByKind": {
       "reflection": 2,
@@ -49,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 28,
+      "stepDone": 29,
       "replan": 5,
       "buildResult": 5
     },
@@ -79,7 +82,8 @@
       "tend home": 1,
       "wander https://lemmy.world/post/55977000": 1,
       "wander where small browser toy makers get paid directly": 1,
-      "wander https://github.com/isaactoslow1313/when-do-rules": 1
+      "wander https://github.com/isaactoslow1313/when-do-rules": 1,
+      "wander https://en.wikipedia.org/wiki/Fredonian_Rebellion": 1
     },
     "longestGapMinutes": 5
   },
@@ -99,14 +103,14 @@
     }
   },
   "allowance": {
-    "points": 385,
+    "points": 382,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 279
+    "minutes": 295
   },
   "needsCritical": {},
   "spend": {
