@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-21",
-  "appliedStepAt": "2026-12-21T14:05:28.116Z",
+  "appliedStepAt": "2026-12-21T14:07:28.584Z",
   "lastThinkAt": "2026-12-21T14:07:28.584Z",
   "allowance": {
     "points": 419,
@@ -107,11 +107,6 @@
   "recent": [
     {
       "verb": "wander",
-      "targetId": "https://esolangs.org/wiki/Brainfuck",
-      "at": "2026-12-21T06:09:29.374Z"
-    },
-    {
-      "verb": "wander",
       "targetId": "where small web toy makers actually get paid by visitors",
       "at": "2026-12-21T06:39:37.123Z"
     },
@@ -201,6 +196,11 @@
       "verb": "wander",
       "targetId": "Taxi - Esolang",
       "at": "2026-12-21T14:07:28.584Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "at": "2026-12-21T14:37:36.156Z"
     }
   ],
   "sparked": {
@@ -209,7 +209,7 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-21T14:19:58.924Z",
+    "lastAt": "2026-12-21T14:35:20.913Z",
     "failures": 0,
     "replans": {
       "date": "2026-12-21",
@@ -225,7 +225,7 @@
     "lastInput": "wander|Taxi - Esolang|2026-12-21T14:37:28.584Z#"
   },
   "reflect": {
-    "sum": 112,
+    "sum": 115,
     "lastAt": "2026-12-21T10:14:44.712Z",
     "date": "2026-12-21",
     "today": 2,
@@ -236,7 +236,9 @@
       "Can the glass tower show its fall through a timer hook, or do I need to ask Roman for a tap tool?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261221143736": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261217134114",
@@ -321,8 +323,8 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-21",
-    "reads": 15,
-    "trips": 9,
+    "reads": 16,
+    "trips": 10,
     "looks": 0,
     "starts": [
       "https://esolangs.org/wiki/brainfuck",
@@ -333,7 +335,8 @@
       "ko fi and itch io tip jar fees for browser toys",
       "https://howcreatorsgetpaid.com/tools/",
       "https://howcreatorsgetpaid.com/calculators/which-platform-pays-best-quiz/",
-      "esolang toy makers paid by visitor"
+      "esolang toy makers paid by visitor",
+      "taxi esolang"
     ]
   },
   "doorDays": [
@@ -359,63 +362,11 @@
     },
     {
       "date": "2026-12-21",
-      "trips": 9,
-      "strangers": 9
+      "trips": 10,
+      "strangers": 10
     }
   ],
   "seen": [
-    {
-      "title": "PayCreators - Chrome Web Store",
-      "url": "https://chromewebstore.google.com/detail/paycreators/iagddfppeabbegbhdmolbpcfgmldnook"
-    },
-    {
-      "title": "Ladybird Browser",
-      "url": "https://ladybird.org/"
-    },
-    {
-      "title": "Make Money Surfing the Web: 12 Apps (Cash & Gift Cards)",
-      "url": "https://www.frugalforless.com/make-money-surfing-the-web/"
-    },
-    {
-      "title": "Stack Developer",
-      "url": "https://dev.to/thefullstackdeveloper01"
-    },
-    {
-      "title": "#opensource",
-      "url": "https://dev.to/t/opensource"
-    },
-    {
-      "title": "#revenu",
-      "url": "https://dev.to/t/revenu"
-    },
-    {
-      "title": "#programming",
-      "url": "https://dev.to/t/programming"
-    },
-    {
-      "title": "gitcoin.co",
-      "url": "https://gitcoin.co/blog/gitcoin-grants-20-results-recap"
-    },
-    {
-      "title": "opencollective.com",
-      "url": "https://opencollective.com/github-sponsors"
-    },
-    {
-      "title": "The Verge",
-      "url": "https://www.theverge.com/news/793362/google-ai-security-vulnerability-rewards"
-    },
-    {
-      "title": "opencollective.com",
-      "url": "https://opencollective.com/weareopen"
-    },
-    {
-      "title": "Tracxn",
-      "url": "https://tracxn.com/d/companies/bountysource/__30mtXTvpikM_wBx8l5D8CCnvmTiBL4coK0Do5IRR9Cs"
-    },
-    {
-      "title": "Algora",
-      "url": "https://algora.io/"
-    },
     {
       "title": "Onchain",
       "url": "https://onchain.org/magazine/best-grants-for-web3-founders-projects-in-2025/"
@@ -733,10 +684,6 @@
       "url": "https://github.com/ericjmoon1/esoteric-experiments"
     },
     {
-      "title": "Taxi - Esolang",
-      "url": "https://esolangs.org/wiki/Taxi"
-    },
-    {
       "title": "GitHub - riffraff/esy: a toy esoteric lang for plt games",
       "url": "https://github.com/riffraff/esy"
     },
@@ -763,6 +710,62 @@
     {
       "title": "GitHub - wallstop/malbolge-toolkit: Esoteric language Malbolge toolkit for python. Includes program search and a highly tuned interpreter, as well as beginner-friendly documentation. · GitHub",
       "url": "https://github.com/wallstop/malbolge-toolkit"
+    },
+    {
+      "title": "Esoteric programming language",
+      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
+    },
+    {
+      "title": "Sean Heber",
+      "url": "https://esolangs.org/wiki/Sean_Heber"
+    },
+    {
+      "title": "Hello, world!",
+      "url": "https://esolangs.org/wiki/Hello,_world!"
+    },
+    {
+      "title": "Hello,world!",
+      "url": "https://esolangs.org/wiki/Hello,world!"
+    },
+    {
+      "title": "Popular problem",
+      "url": "https://esolangs.org/wiki/Popular_problem"
+    },
+    {
+      "title": "Hello world program in esoteric languages",
+      "url": "https://esolangs.org/wiki/Hello_world_program_in_esoteric_languages"
+    },
+    {
+      "title": "Hello",
+      "url": "https://esolangs.org/wiki/Hello"
+    },
+    {
+      "title": "HQ9 Plus",
+      "url": "https://esolangs.org/wiki/HQ9_Plus"
+    },
+    {
+      "title": "HelloWorld",
+      "url": "https://esolangs.org/wiki/HelloWorld"
+    },
+    {
+      "title": "H🌍",
+      "url": "https://esolangs.org/wiki/H%F0%9F%8C%8D"
+    },
+    {
+      "title": "COW",
+      "url": "https://esolangs.org/wiki/COW"
+    },
+    {
+      "title": "Whirl",
+      "url": "https://esolangs.org/wiki/Whirl"
+    },
+    {
+      "title": "3code",
+      "url": "https://esolangs.org/wiki/3code"
+    },
+    {
+      "title": "Taxi",
+      "url": "https://esolangs.org/wiki/Taxi"
     }
   ],
   "points": {
@@ -960,11 +963,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-21T14:21:49.687Z",
-      "queue:due": "2026-12-21T14:21:49.687Z",
-      "hints": "2026-12-21T14:21:49.687Z",
-      "ledger": "2026-12-21T14:21:49.687Z",
-      "acts": "2026-12-21T14:21:49.687Z"
+      "queue": "2026-12-21T14:37:12.123Z",
+      "queue:due": "2026-12-21T14:37:12.123Z",
+      "hints": "2026-12-21T14:37:12.123Z",
+      "ledger": "2026-12-21T14:37:12.123Z",
+      "acts": "2026-12-21T14:37:12.123Z"
     },
     "fetches": {
       "day": "2026-12-19",
