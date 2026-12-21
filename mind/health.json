@@ -1,38 +1,35 @@
 {
-  "updatedAt": "2026-12-21T20:37:18.973Z",
+  "updatedAt": "2026-12-21T20:47:33.497Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T20:37:18.973Z",
+    "at": "2026-12-21T20:47:33.497Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://esolangs.org/wiki/Funciton, thought about replan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-21:57253161",
     "stepsLeft": 0,
-    "current": {
-      "index": 4,
-      "verb": "wander",
-      "targetId": "https://esolangs.org/wiki/Funciton",
-      "until": "2026-12-21T20:47:27.575Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-21T18:27:03.878Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 1425,
-    "decideCalls": 17,
+    "ticks": 1437,
+    "decideCalls": 18,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "thought": 32,
-      "decide": 15,
+      "decide": 16,
       "search": 7,
-      "read": 28,
+      "read": 33,
       "scout": 1,
       "art": 4,
       "tend": 2
@@ -41,17 +38,17 @@
       "reflection": 0.0553,
       "morning": 0.0606552,
       "thought": 0.02358334,
-      "decide": 0.03414263,
+      "decide": 0.03588818,
       "search": 0.08199180000000002,
-      "read": 0.01377036,
+      "read": 0.016518650000000003,
       "scout": 0.136772,
       "art": 0.0028672,
       "tend": 0.0029077
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 34,
-      "replan": 6,
+      "stepDone": 35,
+      "replan": 7,
       "buildResult": 5
     },
     "failures": 0,
@@ -91,7 +88,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 26,
+      "used": 31,
       "max": 40
     }
   },
@@ -100,8 +97,8 @@
       "dinogame.gg": "2026-12-22T07:09:52.909Z"
     },
     "topHost": {
-      "host": "en.wikipedia.org",
-      "share": 0.154
+      "host": "esolangs.org",
+      "share": 0.194
     }
   },
   "allowance": {
@@ -112,11 +109,11 @@
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 108
+    "minutes": 118
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.62580152,
+    "monthUsd": 5.63029536,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -147,14 +144,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 51,
-      "strangers": 51,
+      "trips": 52,
+      "strangers": 52,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
-      "host": "en.wikipedia.org",
-      "share": 0.154,
+      "host": "esolangs.org",
+      "share": 0.194,
       "wouldFire": false
     },
     "draws": {
@@ -172,7 +169,7 @@
   "warnings": [
     "started \"rest\" 5 times today",
     "started \"build glass-tower-rent-toy\" 5 times today",
-    "17 decide calls today (more than 15)",
+    "18 decide calls today (more than 15)",
     "dinogame.gg is paused until 2026-12-22T07:09Z (it answered 429 or 403)"
   ]
 }
