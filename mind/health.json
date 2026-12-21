@@ -1,38 +1,41 @@
 {
-  "updatedAt": "2026-12-21T16:19:35.899Z",
+  "updatedAt": "2026-12-21T16:29:43.774Z",
   "engine": "v0.20.0",
   "date": "2026-12-21",
   "lastTick": {
-    "at": "2026-12-21T16:19:35.899Z",
+    "at": "2026-12-21T16:29:43.774Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://lemmy.world/post/55977000, thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-21:be424948",
-    "stepsLeft": 0,
+    "planId": "2026-12-21:7f7f6b5a",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://lemmy.world/post/55977000",
-      "until": "2026-12-21T16:29:39.398Z",
+      "targetId": "where small browser toy makers get paid directly",
+      "until": "2026-12-21T16:59:43.774Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-21T14:39:27.597Z",
+    "lastReplanAt": "2026-12-21T16:29:43.774Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1132,
-    "decideCalls": 12,
+    "ticks": 1142,
+    "decideCalls": 14,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "thought": 22,
-      "decide": 10,
+      "decide": 12,
       "search": 5,
-      "read": 18,
+      "read": 21,
       "scout": 1,
       "art": 3,
       "tend": 2
@@ -41,17 +44,17 @@
       "reflection": 0.0553,
       "morning": 0.0606552,
       "thought": 0.01649232,
-      "decide": 0.02296424,
+      "decide": 0.02718711,
       "search": 0.05799930000000001,
-      "read": 0.00886193,
+      "read": 0.009695,
       "scout": 0.136772,
       "art": 0.002155925,
       "tend": 0.0029077
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 24,
-      "replan": 4,
+      "stepDone": 25,
+      "replan": 5,
       "buildResult": 4
     },
     "failures": 0,
@@ -78,13 +81,14 @@
       "wander December 21": 1,
       "write Esolang toys and payouts": 1,
       "tend home": 1,
-      "wander https://lemmy.world/post/55977000": 1
+      "wander https://lemmy.world/post/55977000": 1,
+      "wander where small browser toy makers get paid directly": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 18,
+      "used": 21,
       "max": 40
     }
   },
@@ -94,22 +98,22 @@
     },
     "topHost": {
       "host": "www.dwitter.net",
-      "share": 0.167
+      "share": 0.143
     }
   },
   "allowance": {
-    "points": 396,
+    "points": 393,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 193
+    "minutes": 203
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.57242133,
+    "monthUsd": 5.57747727,
     "capUsd": 15,
     "paceUsd": 10.161290322580646,
     "quest": {
@@ -140,14 +144,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 45,
-      "strangers": 45,
+      "trips": 46,
+      "strangers": 46,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "www.dwitter.net",
-      "share": 0.167,
+      "share": 0.143,
       "wouldFire": false
     },
     "draws": {
