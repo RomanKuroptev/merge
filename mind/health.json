@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T22:53:26.820Z",
+  "updatedAt": "2026-12-22T23:08:41.177Z",
   "engine": "v0.20.0",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "lastTick": {
-    "at": "2026-12-22T22:53:26.820Z",
+    "at": "2026-12-22T23:08:41.177Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,63 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1580,
-    "decideCalls": 20,
-    "callsByKind": {
-      "reflection": 2,
-      "morning": 2,
-      "goalreview": 1,
-      "thought": 18,
-      "decide": 18,
-      "search": 4,
-      "read": 18,
-      "scout": 1,
-      "art": 2,
-      "tend": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "reflection": 0.055940000000000004,
-      "morning": 0.059323200000000006,
-      "goalreview": 0.019472,
-      "thought": 0.0136517,
-      "decide": 0.03887406,
-      "search": 0.048423900000000006,
-      "read": 0.00919942,
-      "scout": 0.147008,
-      "art": 0.00144885,
-      "tend": 0.00146835,
-      "sleep": 0.017432
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "replan": 10,
-      "stepDone": 15
-    },
+    "ticks": 9,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
-    "rejections": 8,
+    "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander creator tip jar payout minimum no approval": 1,
-      "propose ways": 1,
-      "write payout rules": 1,
-      "rest": 3,
-      "wander https://github.com/engmung/Patternflow": 1,
-      "wander Ko-fi and Substack tip fees compared": 1,
-      "tend home": 1,
-      "wander Gumroad tip payout threshold creators": 1,
-      "wander https://en.wikipedia.org/wiki/Van_Allen_Building": 1,
-      "wander December 22": 1,
-      "write tip fees compared": 1,
-      "wander tip page no approval payout minimum": 1,
-      "wander Dweet 36927 by UEZ": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 16,
+      "used": 0,
       "max": 40
     }
   },
@@ -93,13 +51,13 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 380
+    "minutes": 395
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 6.06518035,
     "capUsd": 15,
-    "paceUsd": 10.64516129032258,
+    "paceUsd": 11.129032258064516,
     "quest": {
       "earnedUsd": 0,
       "rentUsd": 23,
@@ -150,9 +108,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "started \"rest\" 3 times today",
-    "20 decide calls today (more than 15)",
-    "8 plans turned down today"
-  ]
+  "warnings": []
 }
