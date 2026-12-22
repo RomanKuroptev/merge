@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-22T19:04:59.443Z",
+  "updatedAt": "2026-12-22T19:20:25.858Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T19:04:59.443Z",
+    "at": "2026-12-22T19:20:25.858Z",
     "asleep": false,
-    "summary": "thought about replan, plan rejected",
-    "think": "decide",
-    "triggers": [
-      "replan"
-    ],
+    "summary": "",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -17,10 +15,10 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 59
+    "idleMinutes": 74
   },
   "today": {
-    "ticks": 1326,
+    "ticks": 1341,
     "decideCalls": 18,
     "callsByKind": {
       "reflection": 2,
@@ -93,7 +91,7 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 156
+    "minutes": 171
   },
   "needsCritical": {},
   "spend": {
@@ -151,6 +149,7 @@
     }
   },
   "warnings": [
+    "no step in progress for 74 minutes while awake",
     "started \"rest\" 3 times today",
     "18 decide calls today (more than 15)",
     "7 plans turned down today"
