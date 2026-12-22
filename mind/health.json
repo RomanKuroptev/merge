@@ -1,13 +1,15 @@
 {
-  "updatedAt": "2026-12-22T18:49:37.951Z",
+  "updatedAt": "2026-12-22T19:04:59.443Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T18:49:37.951Z",
+    "at": "2026-12-22T19:04:59.443Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, plan rejected",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
@@ -15,17 +17,17 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 44
+    "idleMinutes": 59
   },
   "today": {
-    "ticks": 1307,
-    "decideCalls": 16,
+    "ticks": 1326,
+    "decideCalls": 18,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "goalreview": 1,
       "thought": 18,
-      "decide": 14,
+      "decide": 16,
       "search": 4,
       "read": 18,
       "scout": 1,
@@ -37,7 +39,7 @@
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
       "thought": 0.0136517,
-      "decide": 0.02927362,
+      "decide": 0.03336204,
       "search": 0.048423900000000006,
       "read": 0.00919942,
       "scout": 0.147008,
@@ -46,11 +48,11 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 8,
+      "replan": 9,
       "stepDone": 15
     },
     "failures": 0,
-    "rejections": 6,
+    "rejections": 7,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -91,11 +93,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 141
+    "minutes": 156
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.03814791,
+    "monthUsd": 6.04223633,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
@@ -150,7 +152,7 @@
   },
   "warnings": [
     "started \"rest\" 3 times today",
-    "16 decide calls today (more than 15)",
-    "6 plans turned down today"
+    "18 decide calls today (more than 15)",
+    "7 plans turned down today"
   ]
 }
