@@ -1,39 +1,36 @@
 {
-  "updatedAt": "2026-12-22T11:58:34.467Z",
+  "updatedAt": "2026-12-22T12:04:27.586Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T11:58:34.467Z",
+    "at": "2026-12-22T12:04:27.586Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://github.com/engmung/Patternflow, thought about replan, plan rejected",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-22:03797e21",
     "stepsLeft": 0,
-    "current": {
-      "index": 4,
-      "verb": "wander",
-      "targetId": "https://github.com/engmung/Patternflow",
-      "until": "2026-12-22T12:04:24.114Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-22T09:44:08.570Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 826,
-    "decideCalls": 9,
+    "ticks": 833,
+    "decideCalls": 11,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
       "thought": 6,
-      "decide": 7,
+      "decide": 9,
       "search": 1,
-      "read": 4,
+      "read": 7,
       "scout": 1,
       "art": 1
     },
@@ -42,19 +39,19 @@
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
       "thought": 0.004535300000000001,
-      "decide": 0.013861960000000001,
+      "decide": 0.017938880000000004,
       "search": 0.0118677,
-      "read": 0.0014941,
+      "read": 0.00313582,
       "scout": 0.147008,
       "art": 0.000719625
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 4,
-      "stepDone": 4
+      "replan": 5,
+      "stepDone": 5
     },
     "failures": 0,
-    "rejections": 4,
+    "rejections": 5,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -68,15 +65,15 @@
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 6,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {},
     "topHost": {
-      "host": "esolangs.org",
-      "share": 0.176
+      "host": "api.github.com",
+      "share": 0.162
     }
   },
   "allowance": {
@@ -87,11 +84,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 24
+    "minutes": 30
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.94128675,
+    "monthUsd": 5.94700539,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
@@ -122,14 +119,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 53,
-      "strangers": 53,
+      "trips": 54,
+      "strangers": 54,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
-      "host": "esolangs.org",
-      "share": 0.176,
+      "host": "api.github.com",
+      "share": 0.162,
       "wouldFire": false
     },
     "draws": {
@@ -145,6 +142,6 @@
     }
   },
   "warnings": [
-    "4 plans turned down today"
+    "5 plans turned down today"
   ]
 }
