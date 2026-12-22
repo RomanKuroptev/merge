@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T11:29:03.866Z",
+  "updatedAt": "2026-12-22T11:44:17.208Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T11:29:03.866Z",
+    "at": "2026-12-22T11:44:17.208Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -12,24 +12,25 @@
   },
   "plan": {
     "planId": "2026-12-22:03797e21",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-22T11:34:18.105Z",
+      "index": 4,
+      "verb": "wander",
+      "targetId": "https://github.com/engmung/Patternflow",
+      "until": "2026-12-22T12:04:24.114Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-22T09:44:08.570Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 791,
+    "ticks": 809,
     "decideCalls": 9,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
-      "thought": 5,
+      "thought": 6,
       "decide": 7,
       "search": 1,
       "read": 4,
@@ -40,7 +41,7 @@
       "reflection": 0.030066,
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
-      "thought": 0.0037850500000000003,
+      "thought": 0.004535300000000001,
       "decide": 0.013861960000000001,
       "search": 0.0118677,
       "read": 0.0014941,
@@ -50,7 +51,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 4,
-      "stepDone": 3
+      "stepDone": 4
     },
     "failures": 0,
     "rejections": 4,
@@ -60,7 +61,8 @@
       "wander creator tip jar payout minimum no approval": 1,
       "propose ways": 1,
       "write payout rules": 1,
-      "rest": 1
+      "rest": 1,
+      "wander https://github.com/engmung/Patternflow": 1
     },
     "longestGapMinutes": 2
   },
@@ -78,18 +80,18 @@
     }
   },
   "allowance": {
-    "points": 630,
+    "points": 627,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 342
+    "label": "very good, steady",
+    "minutes": 10
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.9405365,
+    "monthUsd": 5.94128675,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
