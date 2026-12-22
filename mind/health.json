@@ -1,31 +1,39 @@
 {
-  "updatedAt": "2026-12-22T12:49:38.327Z",
+  "updatedAt": "2026-12-22T13:04:30.391Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T12:49:38.327Z",
+    "at": "2026-12-22T13:04:30.391Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-22:03797e21",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-22T09:44:08.570Z",
-    "idleMinutes": 47
+    "planId": "2026-12-22:6e7103d1",
+    "stepsLeft": 4,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "Ko-fi and Substack tip fees compared",
+      "until": "2026-12-22T13:34:30.391Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-22T13:04:30.391Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 886,
-    "decideCalls": 11,
+    "ticks": 905,
+    "decideCalls": 12,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
       "thought": 7,
-      "decide": 9,
+      "decide": 10,
       "search": 1,
       "read": 7,
       "scout": 1,
@@ -36,7 +44,7 @@
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
       "thought": 0.005300050000000001,
-      "decide": 0.017938880000000004,
+      "decide": 0.020501480000000002,
       "search": 0.0118677,
       "read": 0.00313582,
       "scout": 0.147008,
@@ -44,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 5,
+      "replan": 6,
       "stepDone": 5
     },
     "failures": 0,
@@ -56,7 +64,8 @@
       "propose ways": 1,
       "write payout rules": 1,
       "rest": 1,
-      "wander https://github.com/engmung/Patternflow": 1
+      "wander https://github.com/engmung/Patternflow": 1,
+      "wander Ko-fi and Substack tip fees compared": 1
     },
     "longestGapMinutes": 2
   },
@@ -74,18 +83,18 @@
     }
   },
   "allowance": {
-    "points": 627,
+    "points": 624,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 76
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.94777014,
+    "monthUsd": 5.95033274,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
