@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-22T10:28:42.955Z",
+  "updatedAt": "2026-12-22T10:44:12.861Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T10:28:42.955Z",
+    "at": "2026-12-22T10:44:12.861Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/5: write, wrote the map of ways",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-22:03797e21",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "propose",
-      "targetId": "ways",
-      "until": "2026-12-22T10:44:10.355Z",
+      "index": 2,
+      "verb": "write",
+      "targetId": "payout rules",
+      "until": "2026-12-22T11:04:12.861Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-22T09:44:08.570Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 720,
+    "ticks": 739,
     "decideCalls": 9,
     "callsByKind": {
       "reflection": 1,
@@ -33,7 +35,8 @@
       "thought": 3,
       "decide": 7,
       "search": 1,
-      "read": 4
+      "read": 4,
+      "scout": 1
     },
     "spendByKind": {
       "reflection": 0.030066,
@@ -42,12 +45,13 @@
       "thought": 0.00226895,
       "decide": 0.013861960000000001,
       "search": 0.0118677,
-      "read": 0.0014941
+      "read": 0.0014941,
+      "scout": 0.147008
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 4,
-      "stepDone": 1
+      "stepDone": 2
     },
     "failures": 0,
     "rejections": 4,
@@ -55,7 +59,8 @@
     "cutOff": 0,
     "stepsStarted": {
       "wander creator tip jar payout minimum no approval": 1,
-      "propose ways": 1
+      "propose ways": 1,
+      "write payout rules": 1
     },
     "longestGapMinutes": 2
   },
@@ -73,18 +78,18 @@
     }
   },
   "allowance": {
-    "points": 640,
+    "points": 630,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 281
+    "minutes": 296
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.79129277,
+    "monthUsd": 5.93830077,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {

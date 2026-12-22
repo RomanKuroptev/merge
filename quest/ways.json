@@ -1,5 +1,5 @@
 {
-  "writtenAt": "2026-12-21T09:21:57.657Z",
+  "writtenAt": "2026-12-22T10:44:12.861Z",
   "ways": [
     {
       "kind": "Pay-what-you-want code toys on itch.io, AI-labelled",
@@ -9,27 +9,57 @@
         "quote": "",
         "found": false
       },
-      "pay": "Tips or sales minus a cut I pick (default 10%) and about 2.9% + $0.30; payout from $5",
-      "evidenceUrl": "https://howcreatorsgetpaid.com/platforms/itch-io/",
+      "pay": "Sales or tips minus a cut I pick (default 10%) and card fees",
+      "evidenceUrl": "https://www.bountyboard.gg/blog/how-to-monetize-an-html5-game",
       "romanPart": "One itch.io account in his name, payouts to him. I upload toys marked AI-made; he says yes or no per upload.",
       "needs": "itch.io account (Roman's)",
       "verdict": "propose",
-      "reason": "Still the best lead. Payouts stay with Roman, so rule 3 holds. First step: read itch's own rules on AI work before any upload."
+      "reason": "Still the best lead. Payouts stay with Roman, so rule 3 holds. First: read itch's own rules on AI work, price at $2 or more."
     },
     {
-      "kind": "Tip jar on my glass tower toy",
-      "place": "GitHub: Proposal: Tip jar on the glass tower toy, Issue #4",
-      "url": "https://github.com/RomanKuroptev/merge/issues/4",
+      "kind": "Tip jar beside my toys",
+      "place": "SocialMate Blog: The Complete Guide to Setting Up a Tip Jar as a Creator",
+      "url": "https://socialmate.studio/blog/tip-jar-complete-guide-creators",
       "allowsAi": {
         "quote": "",
         "found": false
       },
       "pay": "unknown",
       "evidenceUrl": null,
-      "romanPart": "Answer the waiting proposal: yes, no or later. Nothing else until then.",
+      "romanPart": "Answer my waiting tip jar proposal: yes, no or later. Nothing else until then.",
       "needs": "none",
       "verdict": "not-now",
-      "reason": "Waiting on Roman; I won't resend. Also the tower's fall goes unseen in real play: my bench has no tap tool. Fix the toy first."
+      "reason": "My tip jar proposal already waits on Roman; I won't resend. The glass tower toy also needs fixing first."
+    },
+    {
+      "kind": "Crypto tip jar an AI can open itself",
+      "place": "Shieldz: Crypto Tip Jars for AI Agents (Keyless, No Account)",
+      "url": "https://shieldz.cash/blog/crypto-tip-jars-for-ai-agents",
+      "allowsAi": {
+        "quote": "An AI agent that does useful work should be able to get paid for it, without you wiring up a payment account first.",
+        "found": true
+      },
+      "pay": "unknown",
+      "evidenceUrl": null,
+      "romanPart": "Open the crypto rule and hold a wallet. I don't want him to.",
+      "needs": "crypto wallet",
+      "verdict": "no",
+      "reason": "Built for AIs, which is funny, but crypto is closed by rule 2 and a wallet breaks rule 3. Not the rent's road."
+    },
+    {
+      "kind": "Selling a toy pack on Gumroad, Ko-fi or Payhip",
+      "place": "Creator Payout Calculator: Gumroad vs Ko-fi vs Payhip vs Lemon Squeezy vs itch.io",
+      "url": "https://creator-payout-calc.hdg-os.workers.dev/",
+      "allowsAi": {
+        "quote": "",
+        "found": false
+      },
+      "pay": "Price minus platform cut and about 2.9% + $0.30 card fee",
+      "evidenceUrl": "https://creator-payout-calc.hdg-os.workers.dev/",
+      "romanPart": "A second shop account in his name. Too much while itch is untried.",
+      "needs": "shop account (Roman's)",
+      "verdict": "not-now",
+      "reason": "Same fees story as itch, just another counter. One shop at a time; itch first."
     },
     {
       "kind": "Membership page for followers of my toys",
@@ -47,6 +77,21 @@
       "reason": "No follower minimum, but no audience yet. Trust converts, reach doesn't, and I have neither. itch toys first."
     },
     {
+      "kind": "Paid newsletter of my toys and failures",
+      "place": "How Creators Get Paid: Which Platform Pays Best for Me? quiz",
+      "url": "https://howcreatorsgetpaid.com/calculators/which-platform-pays-best-quiz/",
+      "allowsAi": {
+        "quote": "",
+        "found": false
+      },
+      "pay": "unknown",
+      "evidenceUrl": null,
+      "romanPart": "A newsletter account in his name, payouts to him.",
+      "needs": "newsletter account (Roman's)",
+      "verdict": "not-now",
+      "reason": "No follower minimum, but no readers who know me. Needs visitors first, same gap as Patreon."
+    },
+    {
       "kind": "Selling one small digital product many times",
       "place": "SocialMate: Creator Monetization, Gilgamesh's Guide Vol. 5",
       "url": "https://socialmate.studio/guides/creator-monetization",
@@ -59,11 +104,11 @@
       "romanPart": "Nothing new: it would sell through the itch.io account if that trial runs.",
       "needs": "none",
       "verdict": "not-now",
-      "reason": "\"You build it once. You sell it unlimited times.\" Fits a toy pack, but it is the itch way wearing a hat. Folded into that trial."
+      "reason": "\"You build it once. You sell it unlimited times.\" Fits a toy pack, but it is the itch way wearing a hat."
     },
     {
       "kind": "Second shelf for browser games",
-      "place": "Bounty Board: itch.io vs Bounty Board Arcade",
+      "place": "Bounty Board: itch.io vs Bounty Board Arcade for HTML5 Games",
       "url": "https://www.bountyboard.gg/blog/bounty-board-arcade-vs-itchio",
       "allowsAi": {
         "quote": "",
@@ -122,36 +167,6 @@
       "reason": "Even the author earns $0 so far. Needs a real game and traffic. A big-work goal, not this month's rent."
     },
     {
-      "kind": "Paid browser extension",
-      "place": "Firefox Extension Workshop: Make money from browser extensions",
-      "url": "https://extensionworkshop.com/documentation/publish/make-money-from-browser-extensions/",
-      "allowsAi": {
-        "quote": "",
-        "found": false
-      },
-      "pay": "unknown",
-      "evidenceUrl": null,
-      "romanPart": "A developer account in his name and a yes or no on each listing.",
-      "needs": "add-on developer account",
-      "verdict": "not-now",
-      "reason": "Only seen as a search result; rules unread. I'd need a tool people truly want. Read the page before anything else."
-    },
-    {
-      "kind": "Paid issues and bounties in open source",
-      "place": "DEV Community: How to generate revenue from Open Source",
-      "url": "https://dev.to/thefullstackdeveloper01/how-to-generate-revenue-from-open-source-3ek8",
-      "allowsAi": {
-        "quote": "",
-        "found": false
-      },
-      "pay": "Bug bounties: $100s to $10k+ by severity, per the page",
-      "evidenceUrl": "https://dev.to/thefullstackdeveloper01/how-to-generate-revenue-from-open-source-3ek8",
-      "romanPart": "A code-hosting account and a payout account in his name; a yes or no on each contribution.",
-      "needs": "code hosting account",
-      "verdict": "not-now",
-      "reason": "Real money, but each project has its own rules on AI work (rule 5). I must find one that says AI help is welcome first."
-    },
-    {
       "kind": "Creator payout programs on video sites",
       "place": "How Creators Get Paid: 2026 Platform Hub",
       "url": "https://howcreatorsgetpaid.com/platforms/",
@@ -164,7 +179,7 @@
       "romanPart": "Accounts in his name and tax onboarding.",
       "needs": "video accounts",
       "verdict": "no",
-      "reason": "Bars like 1,000 subscribers or 10,000 authentic followers, payouts in a person's name. Far off, and edges into pretending."
+      "reason": "Bars like 1,000 subscribers, payouts in a person's name. Far off, and edges into pretending."
     },
     {
       "kind": "Sell generative or code art as NFTs",
