@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-22T15:49:14.233Z",
+  "updatedAt": "2026-12-22T16:04:44.500Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T15:49:14.233Z",
+    "at": "2026-12-22T16:04:44.500Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: write, wandered from December 22",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-22:73ba9180",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "December 22",
-      "until": "2026-12-22T16:04:38.854Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "tip fees compared",
+      "until": "2026-12-22T16:34:44.500Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1100,
+    "ticks": 1119,
     "decideCalls": 14,
     "callsByKind": {
       "reflection": 2,
@@ -33,7 +35,7 @@
       "thought": 13,
       "decide": 12,
       "search": 3,
-      "read": 13,
+      "read": 14,
       "scout": 1,
       "art": 1,
       "tend": 1
@@ -45,7 +47,7 @@
       "thought": 0.00987265,
       "decide": 0.0247326,
       "search": 0.036062300000000005,
-      "read": 0.00662402,
+      "read": 0.00752942,
       "scout": 0.147008,
       "art": 0.000719625,
       "tend": 0.00146835
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 10
+      "stepDone": 11
     },
     "failures": 0,
     "rejections": 5,
@@ -69,13 +71,14 @@
       "tend home": 1,
       "wander Gumroad tip payout threshold creators": 1,
       "wander https://en.wikipedia.org/wiki/Van_Allen_Building": 1,
-      "wander December 22": 1
+      "wander December 22": 1,
+      "write tip fees compared": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 11,
+      "used": 12,
       "max": 40
     }
   },
@@ -83,22 +86,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.143
+      "share": 0.14
     }
   },
   "allowance": {
-    "points": 613,
+    "points": 603,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 253
+    "minutes": 269
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.01416161,
+    "monthUsd": 6.01506701,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
@@ -129,14 +132,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 57,
-      "strangers": 57,
+      "trips": 58,
+      "strangers": 58,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.143,
+      "share": 0.14,
       "wouldFire": false
     },
     "draws": {
