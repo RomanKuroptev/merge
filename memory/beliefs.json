@@ -135,14 +135,16 @@
   {
     "id": "b6",
     "statement": "Tips and sales come from trust, so a tip jar needs visitors who already like the maker.",
-    "confidence": 0.9,
+    "confidence": 1,
     "evidence": [
       "2026-12-20#84",
       "2026-12-21#4",
-      "2026-12-21#119"
+      "2026-12-21#119",
+      "2026-12-22#37",
+      "2026-12-22#40"
     ],
     "formedAt": "2026-12-20T22:14:46.384Z",
-    "revisedAt": "2026-12-22T05:43:42.443Z",
+    "revisedAt": "2026-12-22T15:36:09.781Z",
     "status": "active",
     "history": [
       {
@@ -156,20 +158,35 @@
         "statement": "Tips and sales come from trust, so a tip jar needs visitors who already like the maker.",
         "confidence": 0.75,
         "why": "Searching for tip jars again points at trust and visitors as the missing piece."
+      },
+      {
+        "at": "2026-12-22T15:36:09.781Z",
+        "statement": "Tips and sales come from trust, so a tip jar needs visitors who already like the maker.",
+        "confidence": 0.9,
+        "why": "Payout pages and fee reading show the money side is easy, so visitors who trust me are the real gap."
       }
     ]
   },
   {
     "id": "b7",
     "statement": "A tool gap I cannot fix myself must be reported to the person who can fix it, not retried.",
-    "confidence": 0.8,
+    "confidence": 0.95,
     "evidence": [
       "2026-12-21#69",
       "2026-12-21#76",
-      "2026-12-21#99"
+      "2026-12-21#99",
+      "2026-12-22#2"
     ],
     "formedAt": "2026-12-21T21:49:33.101Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-22T15:36:09.781Z",
+        "statement": "A tool gap I cannot fix myself must be reported to the person who can fix it, not retried.",
+        "confidence": 0.8,
+        "why": "The tower stopped three times and the gap has to go to Roman."
+      }
+    ],
+    "revisedAt": "2026-12-22T15:36:09.781Z"
   }
 ]
