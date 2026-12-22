@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-22T13:19:38.182Z",
+  "updatedAt": "2026-12-22T13:34:31.264Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T13:19:38.182Z",
+    "at": "2026-12-22T13:34:31.264Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: tend, wandered from Ko-fi and Substack tip fees compared",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-22:6e7103d1",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "Ko-fi and Substack tip fees compared",
-      "until": "2026-12-22T13:34:30.391Z",
+      "index": 1,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-22T14:04:31.264Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-22T13:04:30.391Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 923,
+    "ticks": 942,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 1,
@@ -32,8 +34,8 @@
       "goalreview": 1,
       "thought": 8,
       "decide": 10,
-      "search": 1,
-      "read": 7,
+      "search": 2,
+      "read": 10,
       "scout": 1,
       "art": 1
     },
@@ -43,15 +45,15 @@
       "goalreview": 0.019472,
       "thought": 0.0060578,
       "decide": 0.020501480000000002,
-      "search": 0.0118677,
-      "read": 0.00313582,
+      "search": 0.0241057,
+      "read": 0.00482722,
       "scout": 0.147008,
       "art": 0.000719625
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 5
+      "stepDone": 6
     },
     "failures": 0,
     "rejections": 5,
@@ -63,13 +65,14 @@
       "write payout rules": 1,
       "rest": 1,
       "wander https://github.com/engmung/Patternflow": 1,
-      "wander Ko-fi and Substack tip fees compared": 1
+      "wander Ko-fi and Substack tip fees compared": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 9,
       "max": 40
     }
   },
@@ -77,22 +80,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.162
+      "share": 0.15
     }
   },
   "allowance": {
-    "points": 624,
+    "points": 622,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 104
+    "minutes": 118
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.95109049,
+    "monthUsd": 5.96501989,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
@@ -123,14 +126,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 54,
-      "strangers": 54,
+      "trips": 55,
+      "strangers": 55,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.162,
+      "share": 0.15,
       "wouldFire": false
     },
     "draws": {

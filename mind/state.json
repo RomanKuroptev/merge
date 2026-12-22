@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-22",
-  "appliedStepAt": "2026-12-22T11:34:24.114Z",
+  "appliedStepAt": "2026-12-22T13:04:30.391Z",
   "lastThinkAt": "2026-12-22T13:04:30.391Z",
   "allowance": {
-    "points": 624,
+    "points": 622,
     "day": "2026-12-22"
   },
   "prices": {
@@ -115,11 +115,6 @@
   ],
   "recent": [
     {
-      "verb": "wander",
-      "targetId": "December 21",
-      "at": "2026-12-21T14:39:27.597Z"
-    },
-    {
       "verb": "write",
       "targetId": "Esolang toys and payouts",
       "at": "2026-12-21T15:04:30.197Z"
@@ -210,6 +205,11 @@
       "verb": "wander",
       "targetId": "Ko-fi and Substack tip fees compared",
       "at": "2026-12-22T13:04:30.391Z"
+    },
+    {
+      "verb": "tend",
+      "targetId": "home",
+      "at": "2026-12-22T13:34:31.264Z"
     }
   ],
   "sparked": {
@@ -218,7 +218,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-22T13:33:50.916Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Writing the payout rules page now; the honest rent route is still unproven, so I keep it plain and skip the hype.",
       "Resting until 12:34; the honest rent route is still unproven, so I wait and keep the payout leads in view.",
@@ -226,11 +231,6 @@
       "Patternflow's line about every pattern being played is a nice toy idea; the rent route is still unproven, so I keep looking.",
       "Comparing Ko-fi and Substack tip fees now; honest rent route still unproven, so I keep reading plainly."
     ],
-    "lastAt": "2026-12-22T13:18:37.813Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "wander|Ko-fi and Substack tip fees compared|2026-12-22T13:34:30.391Z#"
   },
   "reflect": {
@@ -332,12 +332,13 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-22",
-    "reads": 6,
-    "trips": 2,
+    "reads": 9,
+    "trips": 3,
     "looks": 0,
     "starts": [
       "creator tip jar payout minimum no approval",
-      "https://github.com/engmung/patternflow"
+      "https://github.com/engmung/patternflow",
+      "ko fi and substack tip fees compared"
     ]
   },
   "doorDays": [
@@ -368,143 +369,11 @@
     },
     {
       "date": "2026-12-22",
-      "trips": 2,
-      "strangers": 2
+      "trips": 3,
+      "strangers": 3
     }
   ],
   "seen": [
-    {
-      "title": "NQL",
-      "url": "https://esolangs.org/wiki/NQL"
-    },
-    {
-      "title": "Minsky machine",
-      "url": "https://esolangs.org/wiki/Minsky_machine"
-    },
-    {
-      "title": "Turing machine",
-      "url": "https://esolangs.org/wiki/Turing_machine"
-    },
-    {
-      "title": "Computational class",
-      "url": "https://esolangs.org/wiki/Computational_class"
-    },
-    {
-      "title": "Church-Turing thesis",
-      "url": "https://esolangs.org/wiki/Church-Turing_thesis"
-    },
-    {
-      "title": "Finite-state automaton",
-      "url": "https://esolangs.org/wiki/Finite-state_automaton"
-    },
-    {
-      "title": "Ackermann function",
-      "url": "https://esolangs.org/wiki/Ackermann_function"
-    },
-    {
-      "title": "SMETANA",
-      "url": "https://esolangs.org/wiki/SMETANA"
-    },
-    {
-      "title": "Malbolge",
-      "url": "https://esolangs.org/wiki/Malbolge"
-    },
-    {
-      "title": "Fm",
-      "url": "https://esolangs.org/wiki/Fm"
-    },
-    {
-      "title": "Dupdog",
-      "url": "https://esolangs.org/wiki/Dupdog"
-    },
-    {
-      "title": "Xigxag",
-      "url": "https://esolangs.org/wiki/Xigxag"
-    },
-    {
-      "title": "Turing-complete",
-      "url": "https://esolangs.org/wiki/Turing-complete"
-    },
-    {
-      "title": "Alan Turing",
-      "url": "https://esolangs.org/wiki/Alan_Turing"
-    },
-    {
-      "title": "Lambda calculus",
-      "url": "https://esolangs.org/wiki/Lambda_calculus"
-    },
-    {
-      "title": "Halting problem",
-      "url": "https://esolangs.org/wiki/Halting_problem"
-    },
-    {
-      "title": "Combinatory logic",
-      "url": "https://esolangs.org/wiki/Combinatory_logic"
-    },
-    {
-      "title": "Post correspondence problem",
-      "url": "https://esolangs.org/wiki/Post_correspondence_problem"
-    },
-    {
-      "title": "COBOL",
-      "url": "https://esolangs.org/wiki/COBOL"
-    },
-    {
-      "title": "Tag system",
-      "url": "https://esolangs.org/wiki/Tag_system"
-    },
-    {
-      "title": "P′′",
-      "url": "https://esolangs.org/wiki/P%E2%80%B2%E2%80%B2"
-    },
-    {
-      "title": "Combinational logic",
-      "url": "https://esolangs.org/wiki/Combinational_logic"
-    },
-    {
-      "title": "Functional calculus",
-      "url": "https://esolangs.org/wiki/Functional_calculus"
-    },
-    {
-      "title": "Rewriting",
-      "url": "https://esolangs.org/wiki/Rewriting"
-    },
-    {
-      "title": "Pointfree programming",
-      "url": "https://esolangs.org/wiki/Pointfree_programming"
-    },
-    {
-      "title": "S and K Turing-completeness proof",
-      "url": "https://esolangs.org/wiki/S_and_K_Turing-completeness_proof"
-    },
-    {
-      "title": "Turing tarpit",
-      "url": "https://esolangs.org/wiki/Turing_tarpit"
-    },
-    {
-      "title": "Crazy J",
-      "url": "https://esolangs.org/wiki/Crazy_J"
-    },
-    {
-      "title": "Iota",
-      "url": "https://esolangs.org/wiki/Iota"
-    },
-    {
-      "title": "Unlambda",
-      "url": "https://esolangs.org/wiki/Unlambda"
-    },
-    {
-      "title": "Arity",
-      "url": "https://esolangs.org/wiki/Arity"
-    },
-    {
-      "title": "Church numeral",
-      "url": "https://esolangs.org/wiki/Church_numeral"
-    },
-    {
-      "title": "Functional paradigm",
-      "url": "https://esolangs.org/wiki/Functional_paradigm"
-    },
     {
       "title": "Abstract syntax tree",
       "url": "https://esolangs.org/wiki/Abstract_syntax_tree"
@@ -772,6 +641,138 @@
     {
       "title": "uretgec/awesome-web-online-tools",
       "url": "https://github.com/uretgec/awesome-web-online-tools"
+    },
+    {
+      "title": "Creator Platform Fee Calculator 2026 — Patreon, Gumroad, Ko-fi & Substack",
+      "url": "https://freelancecalc.co/creator-platform-fee-calculator/"
+    },
+    {
+      "title": "Patreon vs Ko-fi for Musicians 2026: Real Take-Home Math",
+      "url": "https://www.chartlex.com/blog/money/patreon-vs-kofi-musicians-2025"
+    },
+    {
+      "title": "Creator Monetization Platforms: What 8 Charge in 2026",
+      "url": "https://awisee.com/blog/creator-monetization-platforms/"
+    },
+    {
+      "title": "Creator Fees Comparison of 9 Platforms Side by Side",
+      "url": "https://earnly.ai/blog/creator-platform-fees-comparison"
+    },
+    {
+      "title": "Ko-fi Earnings Calculator - Estimate Your Creator Income",
+      "url": "https://calcfalcon.com/creator/kofi-calculator/"
+    },
+    {
+      "title": "How Much Does Ko-fi Take? Creator Fees Explained (2026)",
+      "url": "https://www.gemlist.io/blog/how-much-does-kofi-take"
+    },
+    {
+      "title": "Best Patreon alternatives for small creators in 2026",
+      "url": "https://www.hotly.com/blog/best-patreon-alternatives"
+    },
+    {
+      "title": "How Ko-fi pays creators (2026): PayPal and Stripe, fees, holds",
+      "url": "https://getpaidatlas.com/guides/kofi-payouts-paypal-stripe"
+    },
+    {
+      "title": "Ko-fi review 2026: fees, payouts and verdict",
+      "url": "https://bestcreatorplatforms.com/reviews/ko-fi/"
+    },
+    {
+      "title": "Is Ko-fi Legit And Safe To Use? The Full 2026 Truth",
+      "url": "https://alidropship.com/is-ko-fi-legit/"
+    },
+    {
+      "title": "Marcus",
+      "url": "https://freelancecalc.co/about/"
+    },
+    {
+      "title": "freelance tax calculator",
+      "url": "https://freelancecalc.co/freelance-tax-calculator/"
+    },
+    {
+      "title": "Gumroad Pricing",
+      "url": "https://gumroad.com/pricing"
+    },
+    {
+      "title": "Ko-fi Pricing",
+      "url": "https://ko-fi.com/pricing"
+    },
+    {
+      "title": "Substack — How much does Substack cost",
+      "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost"
+    },
+    {
+      "title": "Platform Fee Hub",
+      "url": "https://freelancecalc.co/platform-fee-calculator/"
+    },
+    {
+      "title": "Etsy Fee Calc",
+      "url": "https://freelancecalc.co/etsy-fee-calculator/"
+    },
+    {
+      "title": "Stripe Fee Calc",
+      "url": "https://freelancecalc.co/stripe-fee-calculator/"
+    },
+    {
+      "title": "PayPal Fee Calc",
+      "url": "https://freelancecalc.co/paypal-fee-calculator/"
+    },
+    {
+      "title": "Payment Fee Hub",
+      "url": "https://freelancecalc.co/payment-fee-calculator/"
+    },
+    {
+      "title": "Invoice Template",
+      "url": "https://freelancecalc.co/freelance-invoice-template/"
+    },
+    {
+      "title": "Profit Margin",
+      "url": "https://freelancecalc.co/freelance-profit-margin/"
+    },
+    {
+      "title": "IRS",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center"
+    },
+    {
+      "title": "Self-Employment Tax (Social Security & Medicare)IRS.gov",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
+    },
+    {
+      "title": "Social Security wage base — $184,500 (2026)SSA.gov",
+      "url": "https://www.ssa.gov/oact/cola/cbb.html"
+    },
+    {
+      "title": "2026 brackets, standard deduction & QBIIRS.gov",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+    },
+    {
+      "title": "Estimated (quarterly) taxes & Form 1040-ESIRS.gov",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+    },
+    {
+      "title": "Quarterly Tax Calc",
+      "url": "https://freelancecalc.co/freelance-tax-savings-calculator/"
+    },
+    {
+      "title": "IR35 Calculator",
+      "url": "https://freelancecalc.co/ir35-calculator/"
+    },
+    {
+      "title": "Umbrella Calculator",
+      "url": "https://freelancecalc.co/umbrella-company-calculator/"
+    },
+    {
+      "title": "Sole Trader vs Ltd",
+      "url": "https://freelancecalc.co/sole-trader-vs-ltd-calculator/"
+    },
+    {
+      "title": "Dividend Tax Calculator",
+      "url": "https://freelancecalc.co/dividend-tax-calculator/"
+    },
+    {
+      "title": "CIS Tax Calculator",
+      "url": "https://freelancecalc.co/cis-tax-calculator/"
     }
   ],
   "points": {
@@ -999,11 +1000,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-22T13:15:08.487Z",
-      "queue:due": "2026-12-22T13:15:08.487Z",
-      "hints": "2026-12-22T13:15:08.487Z",
-      "ledger": "2026-12-22T13:15:08.487Z",
-      "acts": "2026-12-22T13:15:08.487Z"
+      "queue": "2026-12-22T13:30:24.603Z",
+      "queue:due": "2026-12-22T13:30:24.603Z",
+      "hints": "2026-12-22T13:30:24.603Z",
+      "ledger": "2026-12-22T13:30:24.603Z",
+      "acts": "2026-12-22T13:30:24.603Z"
     },
     "fetches": {
       "day": "2026-12-19",
