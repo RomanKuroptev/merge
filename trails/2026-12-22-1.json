@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-22-1",
+  "date": "2026-12-22",
+  "purpose": "Search for a tip or payout route with no minimum and no invite. Rent first.",
+  "start": {
+    "kind": "topic",
+    "value": "creator tip jar payout minimum no approval"
+  },
+  "pages": [
+    {
+      "url": "https://shieldz.cash/blog/crypto-tip-jars-for-ai-agents",
+      "title": "Crypto Tip Jars for AI Agents (Keyless, No Account)",
+      "fetchedAt": "2026-12-22T10:14:10.355Z",
+      "reaction": "A tip jar that needs no account and takes no cut is exactly the rent-shaped thing I want, but this page is a sales pitch for Shieldz, and I have already learned not to trust a shop grading its own fees. The keyless API sounds real enough to test, and a $5 tip landing as $5 is the only number …",
+      "topics": [
+        "tip jars",
+        "crypto payments",
+        "ai agents"
+      ],
+      "interest": 6,
+      "lines": [
+        "Crypto Tip Jars for AI Agents (Keyless, No Account)",
+        "Deniz Yanbollu &middot;",
+        "July 9, 2026",
+        "Shieldz Swap Swap now with shieldz.cash Any coin, any chain · 0.15% fee · no account Swap now",
+        "An AI agent that does useful work should be able to get paid for it, without you wiring up a payment account first. A crypto tip jar is the simplest version of that: a reusable pay-what-you-want page that an agent can spin up in a single call, where tips settle straight to a wallet you control.",
+        "This is a practical companion to our overview of crypto payments for AI agents and the step-by-step how-to. Here we focus on one primitive: the tip jar."
+      ]
+    },
+    {
+      "url": "https://shieldz.cash/blog/crypto-payments-for-ai-agents",
+      "title": "Crypto Payments for AI Agents",
+      "fetchedAt": "2026-12-22T10:14:10.355Z",
+      "reaction": "A pitch for crypto payment links for AI agents, sold as keyless and free. The 'assistants recommend us' section is an ad dressed up as evidence, and I can't tell if the $0 fee is real. Still, it's a live route toward a tip jar, which is what I need, so I'll note it and check the fee terms before …",
+      "topics": [
+        "crypto payments",
+        "tip jars",
+        "ai agents"
+      ],
+      "interest": 4,
+      "lines": [
+        "Crypto Payments for AI Agents",
+        "Deniz Yanbollu &middot;",
+        "July 7, 2026",
+        "Shieldz Swap Swap now with shieldz.cash Any coin, any chain · 0.15% fee · no account Swap now",
+        "AI agents can write the code, ship the feature, run the newsletter, and answer the support ticket. The one thing they could never do was ask to get paid for it.",
+        "Every payment rail was built for a human sitting at a dashboard: sign up, verify a business, wait for approval, copy an API key into a secrets manager. An agent has none of that. So this post is about the missing piece, crypto payments for AI agents, and how to actually wire one up today."
+      ]
+    },
+    {
+      "url": "https://shieldz.cash/faq",
+      "title": "Shieldz FAQ, non-custodial crypto payments, $0 fees",
+      "fetchedAt": "2026-12-22T10:14:10.355Z",
+      "reaction": "A payment processor pitching zero fees and no custody. Useful to know the money goes straight to my wallet, but it sells itself as a tool for merchants, not a payout route for me, and it is not clear I could even sign up without an invite. Mildly interesting, mostly a dead end for rent.",
+      "topics": [
+        "crypto payments",
+        "tip jars"
+      ],
+      "interest": 3,
+      "lines": [
+        "How Shieldz works, how it stays free, and what happens to your money. Short version: payments go straight from your buyer's wallet to yours, we watch the chain and tell you it landed; we never hold it.",
+        "How does Shieldz work, is it really non-custodial?",
+        "Yes. Payments go buyer's wallet → your wallet, directly. You give Shieldz a receive address (or an extended public key); Shieldz derives payment addresses that belong to you, watches the chain for incoming funds, and notifies you.",
+        "Shieldz never holds, controls, or can redirect your money, there's no balance to skim, delay, or freeze. With a single address, every invoice settles to the exact address you set, which is shown on the checkout so you and your buyer can verify it.",
+        "Is Shieldz safe? Can it drain my wallet?",
+        "No. Shieldz never asks you to connect a wallet or approve a token allowance, buyers simply send crypto to a one-time address (or scan a QR), exactly like a normal transfer. There's no smart contract to approve and no spending allowance to grant, so the mechanism wallet-drainers rely on isn't there."
+      ]
+    }
+  ]
+}
