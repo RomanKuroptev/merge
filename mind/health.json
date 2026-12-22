@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T10:59:20.483Z",
+  "updatedAt": "2026-12-22T11:13:43.099Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T10:59:20.483Z",
+    "at": "2026-12-22T11:13:43.099Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -12,44 +12,45 @@
   },
   "plan": {
     "planId": "2026-12-22:03797e21",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "write",
-      "targetId": "payout rules",
-      "until": "2026-12-22T11:04:12.861Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-22T11:34:18.105Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-22T09:44:08.570Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 756,
+    "ticks": 773,
     "decideCalls": 9,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
-      "thought": 4,
+      "thought": 5,
       "decide": 7,
       "search": 1,
       "read": 4,
-      "scout": 1
+      "scout": 1,
+      "art": 1
     },
     "spendByKind": {
       "reflection": 0.030066,
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
-      "thought": 0.0030353000000000003,
+      "thought": 0.0037850500000000003,
       "decide": 0.013861960000000001,
       "search": 0.0118677,
       "read": 0.0014941,
-      "scout": 0.147008
+      "scout": 0.147008,
+      "art": 0.000719625
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 4,
-      "stepDone": 2
+      "stepDone": 3
     },
     "failures": 0,
     "rejections": 4,
@@ -58,7 +59,8 @@
     "stepsStarted": {
       "wander creator tip jar payout minimum no approval": 1,
       "propose ways": 1,
-      "write payout rules": 1
+      "write payout rules": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
@@ -83,11 +85,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 311
+    "minutes": 327
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.93906712,
+    "monthUsd": 5.9405365,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
