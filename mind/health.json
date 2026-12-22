@@ -1,16 +1,13 @@
 {
-  "updatedAt": "2026-12-22T18:04:56.102Z",
+  "updatedAt": "2026-12-22T18:20:01.902Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T18:04:56.102Z",
+    "at": "2026-12-22T18:20:01.902Z",
     "asleep": false,
-    "summary": "wandered from Dweet 36927 by UEZ, thought about replan, plan rejected",
-    "think": "decide",
-    "triggers": [
-      "replan",
-      "stepDone"
-    ],
+    "summary": "sync",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -18,16 +15,16 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 0
+    "idleMinutes": 15
   },
   "today": {
-    "ticks": 1254,
+    "ticks": 1272,
     "decideCalls": 16,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "goalreview": 1,
-      "thought": 17,
+      "thought": 18,
       "decide": 14,
       "search": 4,
       "read": 18,
@@ -39,7 +36,7 @@
       "reflection": 0.055940000000000004,
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
-      "thought": 0.012908949999999999,
+      "thought": 0.0136517,
       "decide": 0.02927362,
       "search": 0.048423900000000006,
       "read": 0.00919942,
@@ -94,11 +91,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 97
+    "minutes": 112
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.03740516,
+    "monthUsd": 6.03814791,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
