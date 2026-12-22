@@ -1,39 +1,41 @@
 {
-  "updatedAt": "2026-12-22T17:20:02.669Z",
+  "updatedAt": "2026-12-22T17:34:56.041Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T17:20:02.669Z",
+    "at": "2026-12-22T17:34:56.041Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 5/5: wander, wandered from tip page no approval payout minimum",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-22:73ba9180",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
+      "index": 4,
       "verb": "wander",
-      "targetId": "tip page no approval payout minimum",
-      "until": "2026-12-22T17:34:54.501Z",
+      "targetId": "Dweet 36927 by UEZ",
+      "until": "2026-12-22T18:04:56.041Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1201,
+    "ticks": 1218,
     "decideCalls": 14,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "goalreview": 1,
-      "thought": 16,
+      "thought": 17,
       "decide": 12,
-      "search": 3,
-      "read": 14,
+      "search": 4,
+      "read": 17,
       "scout": 1,
       "art": 2,
       "tend": 1
@@ -42,10 +44,10 @@
       "reflection": 0.055940000000000004,
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
-      "thought": 0.0121684,
+      "thought": 0.012908949999999999,
       "decide": 0.0247326,
-      "search": 0.036062300000000005,
-      "read": 0.00752942,
+      "search": 0.048423900000000006,
+      "read": 0.00880452,
       "scout": 0.147008,
       "art": 0.00144885,
       "tend": 0.00146835
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 13
+      "stepDone": 14
     },
     "failures": 0,
     "rejections": 5,
@@ -71,13 +73,14 @@
       "wander https://en.wikipedia.org/wiki/Van_Allen_Building": 1,
       "wander December 22": 1,
       "write tip fees compared": 1,
-      "wander tip page no approval payout minimum": 1
+      "wander tip page no approval payout minimum": 1,
+      "wander Dweet 36927 by UEZ": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 12,
+      "used": 15,
       "max": 40
     }
   },
@@ -85,22 +88,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.14
+      "share": 0.13
     }
   },
   "allowance": {
-    "points": 600,
+    "points": 597,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 47
+    "minutes": 62
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.01809199,
+    "monthUsd": 6.03246924,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
@@ -131,14 +134,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 58,
-      "strangers": 58,
+      "trips": 59,
+      "strangers": 59,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.14,
+      "share": 0.13,
       "wouldFire": false
     },
     "draws": {
