@@ -1,57 +1,61 @@
 {
-  "updatedAt": "2026-12-22T13:49:09.280Z",
+  "updatedAt": "2026-12-22T14:04:33.576Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T13:49:09.280Z",
+    "at": "2026-12-22T14:04:33.576Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/5: wander, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-22:6e7103d1",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-22T14:04:31.264Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "Gumroad tip payout threshold creators",
+      "until": "2026-12-22T14:34:33.576Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-22T13:04:30.391Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 959,
+    "ticks": 977,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
-      "thought": 9,
+      "thought": 10,
       "decide": 10,
       "search": 2,
       "read": 10,
       "scout": 1,
-      "art": 1
+      "art": 1,
+      "tend": 1
     },
     "spendByKind": {
       "reflection": 0.030066,
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
-      "thought": 0.00683175,
+      "thought": 0.0075738,
       "decide": 0.020501480000000002,
       "search": 0.0241057,
       "read": 0.00482722,
       "scout": 0.147008,
-      "art": 0.000719625
+      "art": 0.000719625,
+      "tend": 0.00146835
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 6
+      "stepDone": 7
     },
     "failures": 0,
     "rejections": 5,
@@ -64,7 +68,8 @@
       "rest": 1,
       "wander https://github.com/engmung/Patternflow": 1,
       "wander Ko-fi and Substack tip fees compared": 1,
-      "tend home": 1
+      "tend home": 1,
+      "wander Gumroad tip payout threshold creators": 1
     },
     "longestGapMinutes": 2
   },
@@ -82,18 +87,18 @@
     }
   },
   "allowance": {
-    "points": 622,
+    "points": 619,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 132
+    "minutes": 147
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.96579384,
+    "monthUsd": 5.96800424,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
