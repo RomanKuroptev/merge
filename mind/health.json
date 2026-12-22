@@ -1,39 +1,42 @@
 {
-  "updatedAt": "2026-12-22T15:19:47.712Z",
+  "updatedAt": "2026-12-22T15:34:38.854Z",
   "engine": "v0.20.0",
   "date": "2026-12-22",
   "lastTick": {
-    "at": "2026-12-22T15:19:47.712Z",
+    "at": "2026-12-22T15:34:38.854Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "wandered from https://en.wikipedia.org/wiki/Van_Allen_Building, thought about replan, step 1/5: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-22:6e7103d1",
-    "stepsLeft": 0,
+    "planId": "2026-12-22:73ba9180",
+    "stepsLeft": 4,
     "current": {
-      "index": 4,
+      "index": 0,
       "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Van_Allen_Building",
-      "until": "2026-12-22T15:34:38.571Z",
+      "targetId": "December 22",
+      "until": "2026-12-22T16:04:38.854Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-22T13:04:30.391Z",
+    "lastReplanAt": "2026-12-22T15:34:38.854Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1066,
-    "decideCalls": 12,
+    "ticks": 1083,
+    "decideCalls": 14,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "goalreview": 1,
       "thought": 12,
-      "decide": 10,
+      "decide": 12,
       "search": 3,
-      "read": 12,
+      "read": 13,
       "scout": 1,
       "art": 1,
       "tend": 1
@@ -43,17 +46,17 @@
       "morning": 0.059323200000000006,
       "goalreview": 0.019472,
       "thought": 0.0090998,
-      "decide": 0.020501480000000002,
+      "decide": 0.0247326,
       "search": 0.036062300000000005,
-      "read": 0.00578882,
+      "read": 0.00662402,
       "scout": 0.147008,
       "art": 0.000719625,
       "tend": 0.00146835
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 6,
-      "stepDone": 9
+      "replan": 7,
+      "stepDone": 10
     },
     "failures": 0,
     "rejections": 5,
@@ -68,13 +71,14 @@
       "wander Ko-fi and Substack tip fees compared": 1,
       "tend home": 1,
       "wander Gumroad tip payout threshold creators": 1,
-      "wander https://en.wikipedia.org/wiki/Van_Allen_Building": 1
+      "wander https://en.wikipedia.org/wiki/Van_Allen_Building": 1,
+      "wander December 22": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 10,
+      "used": 11,
       "max": 40
     }
   },
@@ -82,22 +86,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.146
+      "share": 0.143
     }
   },
   "allowance": {
-    "points": 616,
+    "points": 613,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 223
+    "minutes": 238
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 5.98244844,
+    "monthUsd": 5.98751476,
     "capUsd": 15,
     "paceUsd": 10.64516129032258,
     "quest": {
@@ -128,14 +132,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 56,
-      "strangers": 56,
+      "trips": 57,
+      "strangers": 57,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.146,
+      "share": 0.143,
       "wouldFire": false
     },
     "draws": {
