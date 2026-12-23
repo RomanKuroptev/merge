@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T21:34:16.769Z",
+  "updatedAt": "2026-12-23T21:50:27.937Z",
   "engine": "v0.20.0",
   "date": "2026-12-23",
   "lastTick": {
-    "at": "2026-12-23T21:34:16.769Z",
-    "asleep": false,
+    "at": "2026-12-23T21:50:27.937Z",
+    "asleep": true,
     "summary": "sync",
     "think": null,
     "triggers": [],
@@ -15,22 +15,24 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 991
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 1508,
+    "ticks": 1525,
     "decideCalls": 32,
     "callsByKind": {
       "morning": 2,
       "decide": 30,
       "goalreview": 1,
-      "thought": 1
+      "thought": 1,
+      "sleep": 1
     },
     "spendByKind": {
       "morning": 0.0579272,
       "decide": 0.06264180000000001,
       "goalreview": 0.019386,
-      "thought": 0.00075195
+      "thought": 0.00075195,
+      "sleep": 0.014925
     },
     "triggersByKind": {
       "newDay": 1,
@@ -64,11 +66,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 990
+    "minutes": 1006
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.2058873,
+    "monthUsd": 6.2208123,
     "capUsd": 15,
     "paceUsd": 11.129032258064516,
     "quest": {
@@ -93,8 +95,8 @@
       }
     },
     "texts": {
-      "texts": 16,
-      "meanMaxSimilarity": 0.014700391858464631,
+      "texts": 17,
+      "meanMaxSimilarity": 0.01383566292561377,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
@@ -122,7 +124,6 @@
     }
   },
   "warnings": [
-    "no step in progress for 991 minutes while awake",
     "32 decide calls today (more than 15)",
     "16 plans turned down today"
   ]
