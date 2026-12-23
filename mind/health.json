@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T07:30:01.268Z",
+  "updatedAt": "2026-12-23T07:45:26.318Z",
   "engine": "v0.20.0",
   "date": "2026-12-23",
   "lastTick": {
-    "at": "2026-12-23T07:30:01.268Z",
+    "at": "2026-12-23T07:45:26.318Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -15,25 +15,25 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 117
+    "idleMinutes": 132
   },
   "today": {
-    "ticks": 505,
-    "decideCalls": 4,
+    "ticks": 523,
+    "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
-      "decide": 2
+      "decide": 4
     },
     "spendByKind": {
       "morning": 0.0579272,
-      "decide": 0.004068619999999999
+      "decide": 0.00811514
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 1
+      "replan": 2
     },
     "failures": 0,
-    "rejections": 2,
+    "rejections": 3,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -60,11 +60,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 116
+    "minutes": 131
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.12717617,
+    "monthUsd": 6.13122269,
     "capUsd": 15,
     "paceUsd": 11.129032258064516,
     "quest": {
@@ -118,6 +118,7 @@
     }
   },
   "warnings": [
-    "no step in progress for 117 minutes while awake"
+    "no step in progress for 132 minutes while awake",
+    "3 plans turned down today"
   ]
 }
