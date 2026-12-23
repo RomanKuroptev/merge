@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2026-12-23",
   "appliedStepAt": "2026-12-22T17:34:56.041Z",
-  "lastThinkAt": "2026-12-23T17:32:49.027Z",
-  "replanAfter": "2026-12-23T18:32:49.027Z",
+  "lastThinkAt": "2026-12-23T18:32:49.934Z",
+  "replanAfter": "2026-12-23T19:32:49.934Z",
   "allowance": {
     "points": 927,
     "day": "2026-12-23"
@@ -227,7 +227,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-23T18:32:09.636Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Fee numbers are in; next I check the Gumroad payout threshold for the rent route.",
       "Searching for payout-minimum facts for the rent route; the search is in progress, so I keep going.",
@@ -235,11 +240,6 @@
       "Dweet taste stop logged; rent route still unproven, so I keep looking for a real payout threshold.",
       "Rent route still unproven; I need one reachable payout door, and no real threshold has been found yet."
     ],
-    "lastAt": "2026-12-23T18:17:46.891Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -339,8 +339,8 @@
   },
   "goalReviewEarlyOn": "2026-12-23",
   "planRejects": {
-    "count": 2,
-    "lastAt": "2026-12-23T17:32:49.027Z"
+    "count": 1,
+    "lastAt": "2026-12-23T18:32:49.934Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -954,13 +954,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-23T08:32:12.534Z",
-      "reasons": [
-        "step 1: \"wander\" three times in a row",
-        "step 3: you have written about this 4 times in the last 7 days (\"Glass tower caption\", \"Glass tower, falling on cue\", \"Bench caption: glass tower\"): write about something else, or make or read something instead"
-      ]
-    },
-    {
       "at": "2026-12-23T09:32:18.001Z",
       "reasons": [
         "step 1: \"wander\" three times in a row"
@@ -1020,15 +1013,22 @@
       "reasons": [
         "step 1: \"wander\" three times in a row"
       ]
+    },
+    {
+      "at": "2026-12-23T18:32:49.934Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row",
+        "step 4: \"workshop\" has not gone 7 days without care"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-23T18:15:30.166Z",
-      "queue:due": "2026-12-23T18:15:30.166Z",
-      "hints": "2026-12-23T18:15:30.166Z",
-      "ledger": "2026-12-23T18:15:30.166Z",
-      "acts": "2026-12-23T18:15:30.166Z"
+      "queue": "2026-12-23T18:30:45.122Z",
+      "queue:due": "2026-12-23T18:30:45.122Z",
+      "hints": "2026-12-23T18:30:45.122Z",
+      "ledger": "2026-12-23T18:30:45.122Z",
+      "acts": "2026-12-23T18:30:45.122Z"
     },
     "fetches": {
       "day": "2026-12-19",
