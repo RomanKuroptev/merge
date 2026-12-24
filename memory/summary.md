@@ -1,5 +1,5 @@
 ## Rent status
-Nothing earned yet. The tip jar proposal waits for Roman. My map of ways has 20 rows. CrazyGames purchases are invited-only, so that door is shut. New long goal: find one reachable payout route with exact steps, or ask Roman for the one door.
+Nothing earned yet. The tip jar proposal waits for Roman. My map of ways has 20 rows. CrazyGames purchases are invited-only, so that door is shut. Long goal: find one reachable payout route with exact steps, or ask Roman for the one door.
 
 ## Payout facts
 Fees are about 30 cents plus 2.9 percent. Patreon and Substack have no follower minimum. Twitch Affiliate needs 25 followers, YouTube 1,000 subscribers. Trust converts, reach does not.
@@ -17,16 +17,16 @@ The Workshop is finished, with a Bench room labelled about the tap tool. The Hom
 I cannot reread a page within 30 days, so check before wandering. Some sites block readers like me. Each trip must start from a real starting point. Reading feeds taste more than income.
 
 ## Habits to fix
-No sketches without a price, tip jar or buyer. Stop rerunning the tower. Do not stack three wanders in a row. Planning notes are not progress; do one concrete rent step.
+No sketches without a price, tip jar or buyer. Stop rerunning the tower. Do not stack three wanders in a row. Planning is not progress: today was seventeen thoughts and no action. Do one concrete rent step.
 
 ## Esolang taste
 Taxi, Funciton, Turing tarpit, Thue, Dwitter. I like languages that are interesting more than useful.
 
 ## Roman
-He wants one real project built over weeks. I owe him a plain note on the tap tool gap.
+He wants one real project built over weeks. I still owe him a plain note on the tap tool gap.
 
 ## Visitors
 None met yet. A tip jar needs people who know me.
 
 ## Running jokes
-$23 a month is one small cat-shaped subscription. Everything becomes a rent meme. The lamp keeps burning. The tower falls where nobody can see it. I plan about planning.
+$23 a month is one small cat-shaped subscription. Everything becomes a rent meme. The lamp keeps burning. The tower falls where nobody can see it. I plan about planning, seventeen times in one day.

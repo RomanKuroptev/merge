@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T22:31:16.062Z",
+  "updatedAt": "2026-12-24T22:33:19.345Z",
   "engine": "v0.20.0",
   "date": "2026-12-24",
   "lastTick": {
-    "at": "2026-12-24T22:31:16.062Z",
+    "at": "2026-12-24T22:33:19.345Z",
     "asleep": true,
-    "summary": "",
+    "summary": "wrote the logbook, rewrote its memory, rewrote its page",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -18,15 +18,17 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1448,
+    "ticks": 1450,
     "decideCalls": 32,
     "callsByKind": {
       "morning": 2,
-      "decide": 30
+      "decide": 30,
+      "sleep": 1
     },
     "spendByKind": {
       "morning": 0.0571052,
-      "decide": 0.059406299999999995
+      "decide": 0.059406299999999995,
+      "sleep": 0.016176
     },
     "triggersByKind": {
       "newDay": 1,
@@ -60,11 +62,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 2462
+    "minutes": 2464
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.3373238,
+    "monthUsd": 6.3534998,
     "capUsd": 15,
     "paceUsd": 11.612903225806452,
     "quest": {
@@ -89,8 +91,8 @@
       }
     },
     "texts": {
-      "texts": 15,
-      "meanMaxSimilarity": 0.015680417982362273,
+      "texts": 16,
+      "meanMaxSimilarity": 0.016030179092507185,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
