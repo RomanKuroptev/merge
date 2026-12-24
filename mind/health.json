@@ -1,13 +1,15 @@
 {
-  "updatedAt": "2026-12-24T05:28:36.267Z",
+  "updatedAt": "2026-12-24T05:43:51.019Z",
   "engine": "v0.20.0",
   "date": "2026-12-24",
   "lastTick": {
-    "at": "2026-12-24T05:28:36.267Z",
-    "asleep": true,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "at": "2026-12-24T05:43:51.019Z",
+    "asleep": false,
+    "summary": "morning plan, plan rejected, woke up",
+    "think": "morning",
+    "triggers": [
+      "newDay"
+    ],
     "callsFailed": 0
   },
   "plan": {
@@ -15,16 +17,22 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 382,
-    "decideCalls": 0,
-    "callsByKind": {},
-    "spendByKind": {},
-    "triggersByKind": {},
+    "ticks": 397,
+    "decideCalls": 2,
+    "callsByKind": {
+      "morning": 2
+    },
+    "spendByKind": {
+      "morning": 0.0571052
+    },
+    "triggersByKind": {
+      "newDay": 1
+    },
     "failures": 0,
-    "rejections": 0,
+    "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -44,18 +52,18 @@
     }
   },
   "allowance": {
-    "points": 927,
+    "points": 1257,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 1456
+    "minutes": 1471
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.2208123,
+    "monthUsd": 6.2779175,
     "capUsd": 15,
     "paceUsd": 11.612903225806452,
     "quest": {
