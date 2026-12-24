@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T19:44:49.151Z",
+  "updatedAt": "2026-12-24T19:59:06.899Z",
   "engine": "v0.20.0",
   "date": "2026-12-24",
   "lastTick": {
-    "at": "2026-12-24T19:44:49.151Z",
+    "at": "2026-12-24T19:59:06.899Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -15,25 +15,25 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 830
+    "idleMinutes": 844
   },
   "today": {
-    "ticks": 1254,
-    "decideCalls": 28,
+    "ticks": 1269,
+    "decideCalls": 30,
     "callsByKind": {
       "morning": 2,
-      "decide": 26
+      "decide": 28
     },
     "spendByKind": {
       "morning": 0.0571052,
-      "decide": 0.05217255999999999
+      "decide": 0.055926779999999995
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 13
+      "replan": 14
     },
     "failures": 0,
-    "rejections": 14,
+    "rejections": 15,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -60,11 +60,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 2300
+    "minutes": 2314
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.33009006,
+    "monthUsd": 6.33384428,
     "capUsd": 15,
     "paceUsd": 11.612903225806452,
     "quest": {
@@ -80,10 +80,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 15,
+      "made": 14,
       "wouldFire": 1,
       "byKind": {
-        "tool": 9,
+        "tool": 8,
         "art": 5,
         "meme": 1
       }
@@ -106,8 +106,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 14,
-      "constraintsOffered": 15,
+      "collisionsUsed": 13,
+      "constraintsOffered": 14,
       "constraintsRefused": 1
     },
     "places": {
@@ -118,8 +118,8 @@
     }
   },
   "warnings": [
-    "no step in progress for 830 minutes while awake",
-    "28 decide calls today (more than 15)",
-    "14 plans turned down today"
+    "no step in progress for 844 minutes while awake",
+    "30 decide calls today (more than 15)",
+    "15 plans turned down today"
   ]
 }
