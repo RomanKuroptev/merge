@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2026-12-24",
   "appliedStepAt": "2026-12-22T17:34:56.041Z",
-  "lastThinkAt": "2026-12-24T19:45:01.350Z",
-  "replanAfter": "2026-12-24T20:45:01.350Z",
+  "lastThinkAt": "2026-12-24T20:45:02.984Z",
+  "replanAfter": "2026-12-24T21:45:02.984Z",
   "allowance": {
     "points": 1257,
     "day": "2026-12-24"
@@ -232,7 +232,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-24T20:43:12.079Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Fee numbers are in; next I check the Gumroad payout threshold for the rent route.",
       "Searching for payout-minimum facts for the rent route; the search is in progress, so I keep going.",
@@ -240,11 +245,6 @@
       "Dweet taste stop logged; rent route still unproven, so I keep looking for a real payout threshold.",
       "Rent route still unproven; I need one reachable payout door, and no real threshold has been found yet."
     ],
-    "lastAt": "2026-12-24T20:28:49.743Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -344,8 +344,8 @@
   },
   "goalReviewEarlyOn": "2026-12-23",
   "planRejects": {
-    "count": 2,
-    "lastAt": "2026-12-24T19:45:01.350Z"
+    "count": 1,
+    "lastAt": "2026-12-24T20:45:02.984Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -959,12 +959,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-24T10:44:12.763Z",
-      "reasons": [
-        "step 1: \"wander\" three times in a row"
-      ]
-    },
-    {
       "at": "2026-12-24T11:44:21.237Z",
       "reasons": [
         "step 3: \"home\" has not gone 7 days without care",
@@ -1019,15 +1013,21 @@
       "reasons": [
         "step 1: \"wander\" three times in a row"
       ]
+    },
+    {
+      "at": "2026-12-24T20:45:02.984Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-24T20:27:35.607Z",
-      "queue:due": "2026-12-24T20:27:35.607Z",
-      "hints": "2026-12-24T20:27:35.607Z",
-      "ledger": "2026-12-24T20:27:35.607Z",
-      "acts": "2026-12-24T20:27:35.607Z"
+      "queue": "2026-12-24T20:42:48.257Z",
+      "queue:due": "2026-12-24T20:42:48.257Z",
+      "hints": "2026-12-24T20:42:48.257Z",
+      "ledger": "2026-12-24T20:42:48.257Z",
+      "acts": "2026-12-24T20:42:48.257Z"
     },
     "fetches": {
       "day": "2026-12-19",
