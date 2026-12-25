@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T08:26:52.940Z",
+  "updatedAt": "2026-12-25T08:42:13.575Z",
   "engine": "v0.20.0",
   "date": "2026-12-25",
   "lastTick": {
-    "at": "2026-12-25T08:26:52.940Z",
+    "at": "2026-12-25T08:42:13.575Z",
     "asleep": false,
     "summary": "sync",
     "think": null,
@@ -15,25 +15,25 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 138
+    "idleMinutes": 155
   },
   "today": {
-    "ticks": 581,
-    "decideCalls": 4,
+    "ticks": 600,
+    "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
-      "decide": 2
+      "decide": 4
     },
     "spendByKind": {
       "morning": 0.0563602,
-      "decide": 0.004017495
+      "decide": 0.00781219
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 1
+      "replan": 2
     },
     "failures": 0,
-    "rejections": 2,
+    "rejections": 3,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -60,11 +60,11 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 137
+    "minutes": 154
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.4138775,
+    "monthUsd": 6.4176722,
     "capUsd": 15,
     "paceUsd": 12.096774193548388,
     "quest": {
@@ -80,11 +80,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 14,
+      "made": 13,
       "wouldFire": 1,
       "byKind": {
-        "tool": 8,
         "art": 5,
+        "tool": 7,
         "meme": 1
       }
     },
@@ -106,8 +106,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 13,
-      "constraintsOffered": 14,
+      "collisionsUsed": 12,
+      "constraintsOffered": 13,
       "constraintsRefused": 1
     },
     "places": {
@@ -118,6 +118,7 @@
     }
   },
   "warnings": [
-    "no step in progress for 138 minutes while awake"
+    "no step in progress for 155 minutes while awake",
+    "3 plans turned down today"
   ]
 }
