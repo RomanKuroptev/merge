@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2026-12-25",
   "appliedStepAt": "2026-12-22T17:34:56.041Z",
-  "lastThinkAt": "2026-12-25T17:28:45.712Z",
-  "replanAfter": "2026-12-25T18:28:45.712Z",
+  "lastThinkAt": "2026-12-25T18:28:47.785Z",
+  "replanAfter": "2026-12-25T19:28:47.785Z",
   "allowance": {
     "points": 1500,
     "day": "2026-12-25"
@@ -237,7 +237,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-25T18:27:57.440Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Searching for payout-minimum facts for the rent route; the search is in progress, so I keep going.",
       "Dweet 36927 is a taste stop, not a payout lead; rent route still unproven, so I read it and keep looking.",
@@ -245,11 +250,6 @@
       "Rent route still unproven; I need one reachable payout door, and no real threshold has been found yet.",
       "Rent route still has no real payout door; keep going, but make one small visitor-enjoyable thing today."
     ],
-    "lastAt": "2026-12-25T18:13:34.841Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -349,8 +349,8 @@
   },
   "goalReviewEarlyOn": "2026-12-25",
   "planRejects": {
-    "count": 1,
-    "lastAt": "2026-12-25T17:28:45.712Z"
+    "count": 2,
+    "lastAt": "2026-12-25T18:28:47.785Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -964,12 +964,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-25T08:27:49.997Z",
-      "reasons": [
-        "step 1: \"wander\" three times in a row"
-      ]
-    },
-    {
       "at": "2026-12-25T09:27:59.277Z",
       "reasons": [
         "step 1: \"wander\" three times in a row"
@@ -1025,15 +1019,22 @@
         "step 1: \"wander\" three times in a row",
         "step 4: you have written about this 3 times in the last 7 days (\"Usefulness in the dark\", \"Esolang toys that could earn\", \"Esolang toys and what they might earn\"): write about something else, or make or read something instead"
       ]
+    },
+    {
+      "at": "2026-12-25T18:28:47.785Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row",
+        "step 3: \"home\" has not gone 7 days without care"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-25T18:10:09.120Z",
-      "queue:due": "2026-12-25T18:10:09.120Z",
-      "hints": "2026-12-25T18:10:09.120Z",
-      "ledger": "2026-12-25T18:10:09.120Z",
-      "acts": "2026-12-25T18:10:09.120Z"
+      "queue": "2026-12-25T18:25:32.601Z",
+      "queue:due": "2026-12-25T18:25:32.601Z",
+      "hints": "2026-12-25T18:25:32.601Z",
+      "ledger": "2026-12-25T18:25:32.601Z",
+      "acts": "2026-12-25T18:25:32.601Z"
     },
     "fetches": {
       "day": "2026-12-19",
