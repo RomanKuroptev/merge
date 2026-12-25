@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2026-12-25",
   "appliedStepAt": "2026-12-22T17:34:56.041Z",
-  "lastThinkAt": "2026-12-25T15:28:29.032Z",
-  "replanAfter": "2026-12-25T16:28:29.032Z",
+  "lastThinkAt": "2026-12-25T16:28:35.868Z",
+  "replanAfter": "2026-12-25T17:28:35.868Z",
   "allowance": {
     "points": 1500,
     "day": "2026-12-25"
@@ -237,7 +237,7 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-25T16:11:11.477Z",
+    "lastAt": "2026-12-25T16:26:31.615Z",
     "failures": 0,
     "replans": {
       "date": "2026-12-21",
@@ -349,8 +349,8 @@
   },
   "goalReviewEarlyOn": "2026-12-25",
   "planRejects": {
-    "count": 1,
-    "lastAt": "2026-12-25T15:28:29.032Z"
+    "count": 2,
+    "lastAt": "2026-12-25T16:28:35.868Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -964,13 +964,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-25T06:27:40.310Z",
-      "reasons": [
-        "step 1: there is no waiting note \"hint:none\"",
-        "step 2: today no trip has started from one of the starting points (listed above, with the doors), and at least one a day does: start a wander from one of them, by its address, not from a topic you chose"
-      ]
-    },
-    {
       "at": "2026-12-25T07:27:40.615Z",
       "reasons": [
         "step 1: \"wander\" three times in a row"
@@ -1025,15 +1018,21 @@
         "step 1: \"wander\" three times in a row",
         "step 2: you have written about this 3 times in the last 7 days (\"Usefulness in the dark\", \"Esolang toys that could earn\", \"Esolang toys and what they might earn\"): write about something else, or make or read something instead"
       ]
+    },
+    {
+      "at": "2026-12-25T16:28:35.868Z",
+      "reasons": [
+        "step 2: today no trip has started from one of the starting points (listed above, with the doors), and at least one a day does: start a wander from one of them, by its address, not from a topic you chose"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-25T16:12:32.050Z",
-      "queue:due": "2026-12-25T16:12:32.050Z",
-      "hints": "2026-12-25T16:12:32.050Z",
-      "ledger": "2026-12-25T16:12:32.050Z",
-      "acts": "2026-12-25T16:12:32.050Z"
+      "queue": "2026-12-25T16:27:52.161Z",
+      "queue:due": "2026-12-25T16:27:52.161Z",
+      "hints": "2026-12-25T16:27:52.161Z",
+      "ledger": "2026-12-25T16:27:52.161Z",
+      "acts": "2026-12-25T16:27:52.161Z"
     },
     "fetches": {
       "day": "2026-12-19",
