@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-26T15:46:55.595Z",
+  "updatedAt": "2026-12-26T16:01:55.823Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T15:46:55.595Z",
+    "at": "2026-12-26T16:01:55.823Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: tend, wandered from https://en.wikipedia.org/wiki/Irène_Joliot-Curie",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:333078d1",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Irène_Joliot-Curie",
-      "until": "2026-12-26T16:01:49.883Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-26T16:21:55.823Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T14:31:47.832Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1090,
+    "ticks": 1105,
     "decideCalls": 16,
     "callsByKind": {
       "morning": 2,
@@ -33,7 +35,7 @@
       "thought": 10,
       "scout": 1,
       "reflection": 2,
-      "read": 6,
+      "read": 12,
       "sketch": 2
     },
     "spendByKind": {
@@ -43,13 +45,13 @@
       "thought": 0.007043394999999999,
       "scout": 0.121668,
       "reflection": 0.056158,
-      "read": 0.00315769,
+      "read": 0.006516515,
       "sketch": 0.074715
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 7,
+      "stepDone": 8,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 1
@@ -68,13 +70,14 @@
       "build glass-tower-rent-toy": 1,
       "tinker A calendar-history sketch: each date of the year as a tile…": 1,
       "tinker Glass tower fall, drawn: a sketch that shows the drop witho…": 1,
-      "wander https://en.wikipedia.org/wiki/Irène_Joliot-Curie": 1
+      "wander https://en.wikipedia.org/wiki/Irène_Joliot-Curie": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 12,
       "max": 40
     }
   },
@@ -82,22 +85,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.17
+      "share": 0.254
     }
   },
   "allowance": {
-    "points": 1360,
+    "points": 1358,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 79
+    "minutes": 94
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.86123978,
+    "monthUsd": 6.86459861,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -127,14 +130,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 62,
-      "strangers": 62,
+      "trips": 63,
+      "strangers": 63,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.17,
+      "share": 0.254,
       "wouldFire": false
     },
     "draws": {
