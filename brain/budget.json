@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 6.86542044,
+  "spentUsd": 6.8675993,
   "calls": [
-    {
-      "at": "2026-12-18T18:12:41.595Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 654,
-      "cacheRead": 0,
-      "cacheWrite": 5159,
-      "output": 106,
-      "usd": 0.000763275
-    },
-    {
-      "at": "2026-12-18T18:41:01.745Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 3117,
-      "cacheRead": 0,
-      "cacheWrite": 1913,
-      "output": 293,
-      "usd": 0.000697325
-    },
     {
       "at": "2026-12-18T18:41:01.745Z",
       "kind": "read",
@@ -5036,6 +5016,26 @@
       "cacheWrite": 5177,
       "output": 168,
       "usd": 0.0008218250000000001
+    },
+    {
+      "at": "2026-12-26T16:18:34.448Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 576,
+      "cacheRead": 0,
+      "cacheWrite": 5177,
+      "output": 84,
+      "usd": 0.0007467250000000001
+    },
+    {
+      "at": "2026-12-26T16:21:58.953Z",
+      "kind": "tend",
+      "model": "claude-haiku-5-5",
+      "input": 2630,
+      "cacheRead": 0,
+      "cacheWrite": 6713,
+      "output": 660,
+      "usd": 0.001432125
     }
   ],
   "byKind": {
@@ -5048,12 +5048,12 @@
       "usd": 0.53153513
     },
     "thought": {
-      "calls": 401,
-      "input": 275698,
+      "calls": 402,
+      "input": 276274,
       "cacheRead": 94532,
-      "cacheWrite": 1622621,
-      "output": 41206,
-      "usd": 0.25194655
+      "cacheWrite": 1627798,
+      "output": 41290,
+      "usd": 0.25269328
     },
     "read": {
       "calls": 302,
@@ -5080,12 +5080,12 @@
       "usd": 0.8864385
     },
     "tend": {
-      "calls": 45,
-      "input": 115488,
+      "calls": 46,
+      "input": 118118,
       "cacheRead": 0,
-      "cacheWrite": 248646,
-      "output": 32560,
-      "usd": 0.05890969
+      "cacheWrite": 255359,
+      "output": 33220,
+      "usd": 0.06034182
     },
     "sleep": {
       "calls": 18,
@@ -5257,5 +5257,5 @@
       "calls": 500
     }
   ],
-  "journalN": 690
+  "journalN": 692
 }

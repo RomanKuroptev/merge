@@ -1,55 +1,58 @@
 {
-  "updatedAt": "2026-12-26T16:16:45.716Z",
+  "updatedAt": "2026-12-26T16:21:58.953Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T16:16:45.716Z",
+    "at": "2026-12-26T16:21:58.953Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/4: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:333078d1",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-26T16:21:55.823Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-26T16:51:58.953Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T14:31:47.832Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1123,
+    "ticks": 1129,
     "decideCalls": 16,
     "callsByKind": {
       "morning": 2,
       "decide": 14,
       "goalreview": 1,
-      "thought": 11,
+      "thought": 12,
       "scout": 1,
       "reflection": 2,
       "read": 12,
-      "sketch": 2
+      "sketch": 2,
+      "tend": 1
     },
     "spendByKind": {
       "morning": 0.0553178,
       "decide": 0.02609724,
       "goalreview": 0.015608,
-      "thought": 0.00786522,
+      "thought": 0.008611945,
       "scout": 0.121668,
       "reflection": 0.056158,
       "read": 0.006516515,
-      "sketch": 0.074715
+      "sketch": 0.074715,
+      "tend": 0.001432125
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 8,
+      "stepDone": 9,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 1
@@ -62,7 +65,7 @@
       "propose ways": 1,
       "wander https://www.dwitter.net/d/36941": 1,
       "tinker Tiny visitor tip doorbell: a sketch that rings when a stran…": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://en.wikipedia.org/wiki/December_26": 1,
       "write workshop": 1,
       "build glass-tower-rent-toy": 1,
@@ -94,11 +97,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 109
+    "minutes": 114
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.86542044,
+    "monthUsd": 6.8675993,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
