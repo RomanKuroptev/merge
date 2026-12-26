@@ -1,28 +1,36 @@
 {
-  "updatedAt": "2026-12-26T13:42:09.774Z",
+  "updatedAt": "2026-12-26T13:56:30.028Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T13:42:09.774Z",
+    "at": "2026-12-26T13:56:30.028Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-26:bc84fd23",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-26T09:41:02.623Z",
-    "idleMinutes": 45
+    "planId": "2026-12-26:0c74da1c",
+    "stepsLeft": 3,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/December_26",
+      "until": "2026-12-26T14:26:30.028Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-26T13:56:30.028Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 949,
-    "decideCalls": 11,
+    "ticks": 966,
+    "decideCalls": 12,
     "callsByKind": {
       "morning": 2,
-      "decide": 9,
+      "decide": 10,
       "goalreview": 1,
       "thought": 6,
       "scout": 1,
@@ -32,7 +40,7 @@
     },
     "spendByKind": {
       "morning": 0.0553178,
-      "decide": 0.017317779999999998,
+      "decide": 0.019652455,
       "goalreview": 0.015608,
       "thought": 0.00447135,
       "scout": 0.121668,
@@ -42,7 +50,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 4,
+      "replan": 5,
       "stepDone": 4,
       "reflected": 1,
       "sparked": 1
@@ -55,7 +63,8 @@
       "propose ways": 1,
       "wander https://www.dwitter.net/d/36941": 1,
       "tinker Tiny visitor tip doorbell: a sketch that rings when a stran…": 1,
-      "rest": 1
+      "rest": 1,
+      "wander https://en.wikipedia.org/wiki/December_26": 1
     },
     "longestGapMinutes": 2
   },
@@ -73,18 +82,18 @@
     }
   },
   "allowance": {
-    "points": 1422,
+    "points": 1419,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "good, steady",
-    "minutes": 45
+    "minutes": 59
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.77172997,
+    "monthUsd": 6.77406465,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -100,11 +109,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 6,
+      "made": 5,
       "wouldFire": 1,
       "byKind": {
-        "tool": 4,
-        "art": 2
+        "art": 2,
+        "tool": 3
       }
     },
     "texts": {
@@ -125,8 +134,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 5,
-      "constraintsOffered": 6,
+      "collisionsUsed": 4,
+      "constraintsOffered": 5,
       "constraintsRefused": 0
     },
     "places": {
