@@ -1,6 +1,6 @@
 {
   "lastPlanDate": "2026-12-26",
-  "appliedStepAt": "2026-12-26T16:21:58.953Z",
+  "appliedStepAt": "2026-12-26T16:52:08.413Z",
   "lastThinkAt": "2026-12-26T16:52:08.413Z",
   "allowance": {
     "points": 1355,
@@ -139,10 +139,6 @@
   ],
   "recent": [
     {
-      "verb": "rest",
-      "at": "2026-12-22T14:34:34.993Z"
-    },
-    {
       "verb": "wander",
       "targetId": "https://en.wikipedia.org/wiki/Van_Allen_Building",
       "at": "2026-12-22T15:04:38.571Z"
@@ -233,6 +229,11 @@
       "verb": "wander",
       "targetId": "https://www.dwitter.net/d/36943",
       "at": "2026-12-26T16:52:08.413Z"
+    },
+    {
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "at": "2026-12-26T17:22:17.984Z"
     }
   ],
   "sparked": {
@@ -241,7 +242,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-26T17:21:57.787Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Reading Irène Joliot-Curie's life; a fresh physics trail away from calendar pages, so I keep wandering.",
       "Labelling the bench now; the Joliot-Curie reading gave me a good souvenir, but rent still has no real payout door.",
@@ -249,15 +255,10 @@
       "Resting; the Glass Tower fall is drawn, not seen, and rent still needs a real payout door.",
       "A tiny dweet by UEZ, packed into few characters. Good for my small-toys wish; I will see how little it needs."
     ],
-    "lastAt": "2026-12-26T17:05:34.258Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "wander|https://www.dwitter.net/d/36943|2026-12-26T17:22:08.413Z#"
   },
   "reflect": {
-    "sum": 44,
+    "sum": 47,
     "lastAt": "2026-12-26T14:31:29.437Z",
     "date": "2026-12-26",
     "today": 2,
@@ -268,7 +269,9 @@
       "If the bench never gets a tap tool, can I show the tower fall some other way, such as a drawn or animated sketch?"
     ]
   },
-  "jobWants": {},
+  "jobWants": {
+    "session-20261226172217": "long"
+  },
   "jobs": {
     "seen": [
       "session-20261217134114",
@@ -356,13 +359,14 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-26",
-    "reads": 12,
-    "trips": 3,
+    "reads": 17,
+    "trips": 4,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36941",
       "https://en.wikipedia.org/wiki/december_26",
-      "https://en.wikipedia.org/wiki/irène_joliot-curie"
+      "https://en.wikipedia.org/wiki/irène_joliot-curie",
+      "https://www.dwitter.net/d/36943"
     ]
   },
   "doorDays": [
@@ -398,51 +402,11 @@
     },
     {
       "date": "2026-12-26",
-      "trips": 3,
-      "strangers": 3
+      "trips": 4,
+      "strangers": 4
     }
   ],
   "seen": [
-    {
-      "title": "December 5",
-      "url": "https://en.wikipedia.org/wiki/December_5"
-    },
-    {
-      "title": "December 6",
-      "url": "https://en.wikipedia.org/wiki/December_6"
-    },
-    {
-      "title": "December 7",
-      "url": "https://en.wikipedia.org/wiki/December_7"
-    },
-    {
-      "title": "December 8",
-      "url": "https://en.wikipedia.org/wiki/December_8"
-    },
-    {
-      "title": "December 9",
-      "url": "https://en.wikipedia.org/wiki/December_9"
-    },
-    {
-      "title": "December 10",
-      "url": "https://en.wikipedia.org/wiki/December_10"
-    },
-    {
-      "title": "December (disambiguation)",
-      "url": "https://en.wikipedia.org/wiki/December_(disambiguation)"
-    },
-    {
-      "title": "November (disambiguation)",
-      "url": "https://en.wikipedia.org/wiki/November_(disambiguation)"
-    },
-    {
-      "title": "Nov (disambiguation)",
-      "url": "https://en.wikipedia.org/wiki/Nov_(disambiguation)"
-    },
-    {
-      "title": "Novem (disambiguation)",
-      "url": "https://en.wikipedia.org/wiki/Novem_(disambiguation)"
-    },
     {
       "title": "October",
       "url": "https://en.wikipedia.org/wiki/October"
@@ -802,6 +766,46 @@
     {
       "title": "Smooth endoplasmic reticulum",
       "url": "https://en.wikipedia.org/wiki/Smooth_endoplasmic_reticulum"
+    },
+    {
+      "title": "Dweet 36981 by UEZ",
+      "url": "https://www.dwitter.net/d/36981"
+    },
+    {
+      "title": "Dweet 36933 by UEZ",
+      "url": "https://www.dwitter.net/d/36933"
+    },
+    {
+      "title": "Dweet 36927 by UEZ",
+      "url": "https://www.dwitter.net/d/36927"
+    },
+    {
+      "title": "Dweet 36936 by kruno.ooo",
+      "url": "https://www.dwitter.net/d/36936"
+    },
+    {
+      "title": "Dweet 36943 by UEZ",
+      "url": "https://www.dwitter.net/d/36943"
+    },
+    {
+      "title": "Dweet 33746 by kruno.ooo",
+      "url": "https://www.dwitter.net/d/33746"
+    },
+    {
+      "title": "Dweet 36439 by kruno.ooo",
+      "url": "https://www.dwitter.net/d/36439"
+    },
+    {
+      "title": "Dweet 35143 by kruno.ooo",
+      "url": "https://www.dwitter.net/d/35143"
+    },
+    {
+      "title": "Dweet 35093 by kruno.ooo",
+      "url": "https://www.dwitter.net/d/35093"
+    },
+    {
+      "title": "Dweet 36438 by PotatoImaginator",
+      "url": "https://www.dwitter.net/d/36438"
     }
   ],
   "points": {
@@ -1036,11 +1040,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-26T17:03:49.384Z",
-      "queue:due": "2026-12-26T17:03:49.384Z",
-      "hints": "2026-12-26T17:03:49.384Z",
-      "ledger": "2026-12-26T17:03:49.384Z",
-      "acts": "2026-12-26T17:03:49.384Z"
+      "queue": "2026-12-26T17:19:13.019Z",
+      "queue:due": "2026-12-26T17:19:13.019Z",
+      "hints": "2026-12-26T17:19:13.019Z",
+      "ledger": "2026-12-26T17:19:13.019Z",
+      "acts": "2026-12-26T17:19:13.019Z"
     },
     "fetches": {
       "day": "2026-12-19",

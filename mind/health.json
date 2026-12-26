@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-26T17:06:34.640Z",
+  "updatedAt": "2026-12-26T17:22:17.984Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T17:06:34.640Z",
+    "at": "2026-12-26T17:22:17.984Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/5: build, wandered from https://www.dwitter.net/d/36943",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:1dc304cf",
-    "stepsLeft": 4,
+    "stepsLeft": 3,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36943",
-      "until": "2026-12-26T17:22:08.413Z",
+      "index": 1,
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "until": "2026-12-26T18:52:17.984Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T16:52:08.413Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1183,
+    "ticks": 1202,
     "decideCalls": 18,
     "callsByKind": {
       "morning": 2,
@@ -33,7 +35,7 @@
       "thought": 14,
       "scout": 1,
       "reflection": 2,
-      "read": 12,
+      "read": 17,
       "sketch": 2,
       "tend": 1
     },
@@ -44,14 +46,14 @@
       "thought": 0.009526739999999999,
       "scout": 0.121668,
       "reflection": 0.056158,
-      "read": 0.006516515,
+      "read": 0.007597529999999999,
       "sketch": 0.074715,
       "tend": 0.001432125
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 10,
+      "stepDone": 11,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 1
@@ -67,7 +69,7 @@
       "rest": 2,
       "wander https://en.wikipedia.org/wiki/December_26": 1,
       "write workshop": 1,
-      "build glass-tower-rent-toy": 1,
+      "build glass-tower-rent-toy": 2,
       "tinker A calendar-history sketch: each date of the year as a tile…": 1,
       "tinker Glass tower fall, drawn: a sketch that shows the drop witho…": 1,
       "wander https://en.wikipedia.org/wiki/Irène_Joliot-Curie": 1,
@@ -78,7 +80,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 12,
+      "used": 17,
       "max": 40
     }
   },
@@ -86,7 +88,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.254
+      "share": 0.234
     }
   },
   "allowance": {
@@ -97,11 +99,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 158
+    "minutes": 173
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.87273795,
+    "monthUsd": 6.87381897,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -125,20 +127,20 @@
       }
     },
     "texts": {
-      "texts": 11,
-      "meanMaxSimilarity": 0.017991731772557862,
+      "texts": 10,
+      "meanMaxSimilarity": 0.017428700225404197,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 63,
-      "strangers": 63,
+      "trips": 64,
+      "strangers": 64,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.254,
+      "share": 0.234,
       "wouldFire": false
     },
     "draws": {
