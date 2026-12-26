@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-26T10:26:11.544Z",
+  "updatedAt": "2026-12-26T10:31:06.704Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T10:26:11.544Z",
+    "at": "2026-12-26T10:31:06.704Z",
     "asleep": false,
-    "summary": "step 2/4: wander, wrote the map of ways",
+    "summary": "rewrote its page, reflected",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,21 +24,23 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 713,
+    "ticks": 719,
     "decideCalls": 7,
     "callsByKind": {
       "morning": 2,
       "decide": 5,
       "goalreview": 1,
-      "thought": 2,
-      "scout": 1
+      "thought": 3,
+      "scout": 1,
+      "reflection": 1
     },
     "spendByKind": {
       "morning": 0.0553178,
       "decide": 0.009841985,
       "goalreview": 0.015608,
-      "thought": 0.00147735,
-      "scout": 0.121668
+      "thought": 0.002227775,
+      "scout": 0.121668,
+      "reflection": 0.029004
     },
     "triggersByKind": {
       "newDay": 1,
@@ -78,11 +78,11 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 1747
+    "minutes": 1752
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.69996644,
+    "monthUsd": 6.72972087,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -107,8 +107,8 @@
       }
     },
     "texts": {
-      "texts": 12,
-      "meanMaxSimilarity": 0.017378945614206404,
+      "texts": 11,
+      "meanMaxSimilarity": 0.017991731772557862,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
