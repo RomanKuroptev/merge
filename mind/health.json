@@ -1,57 +1,59 @@
 {
-  "updatedAt": "2026-12-26T17:39:36.683Z",
+  "updatedAt": "2026-12-26T17:44:35.501Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T17:39:36.683Z",
+    "at": "2026-12-26T17:44:35.501Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: wander, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:b88ba7a1",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-26T17:44:32.690Z",
+      "index": 1,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Stevens_MRT_station",
+      "until": "2026-12-26T18:14:35.501Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T17:24:32.690Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1226,
+    "ticks": 1231,
     "decideCalls": 19,
     "callsByKind": {
       "morning": 2,
       "decide": 17,
       "goalreview": 1,
-      "thought": 16,
+      "thought": 17,
       "scout": 1,
       "reflection": 2,
       "read": 17,
       "sketch": 2,
-      "tend": 1
+      "tend": 2
     },
     "spendByKind": {
       "morning": 0.0553178,
       "decide": 0.03232156,
       "goalreview": 0.015608,
-      "thought": 0.010464634999999998,
+      "thought": 0.011200459999999999,
       "scout": 0.121668,
       "reflection": 0.056158,
       "read": 0.007597529999999999,
       "sketch": 0.074715,
-      "tend": 0.001432125
+      "tend": 0.0029247500000000003
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 12,
+      "stepDone": 13,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 2
@@ -73,7 +75,8 @@
       "wander https://en.wikipedia.org/wiki/Irène_Joliot-Curie": 1,
       "tend workshop": 1,
       "wander https://www.dwitter.net/d/36943": 1,
-      "tend home": 1
+      "tend home": 1,
+      "wander https://en.wikipedia.org/wiki/Stevens_MRT_station": 1
     },
     "longestGapMinutes": 2
   },
@@ -91,18 +94,18 @@
     }
   },
   "allowance": {
-    "points": 1348,
+    "points": 1345,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 190
+    "minutes": 195
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.88217335,
+    "monthUsd": 6.88440181,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
