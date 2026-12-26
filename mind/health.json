@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-26T10:46:10.487Z",
+  "updatedAt": "2026-12-26T10:56:15.217Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T10:46:10.487Z",
+    "at": "2026-12-26T10:56:15.217Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: tinker, wandered from https://www.dwitter.net/d/36941",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:bc84fd23",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36941",
-      "until": "2026-12-26T10:56:11.544Z",
+      "index": 2,
+      "verb": "tinker",
+      "targetId": "Tiny visitor tip doorbell: a sketch that rings when a stran…",
+      "until": "2026-12-26T12:26:15.217Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T09:41:02.623Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 737,
+    "ticks": 749,
     "decideCalls": 8,
     "callsByKind": {
       "morning": 2,
@@ -32,7 +34,8 @@
       "goalreview": 1,
       "thought": 3,
       "scout": 1,
-      "reflection": 1
+      "reflection": 1,
+      "read": 3
     },
     "spendByKind": {
       "morning": 0.0553178,
@@ -40,12 +43,13 @@
       "goalreview": 0.015608,
       "thought": 0.002227775,
       "scout": 0.121668,
-      "reflection": 0.029004
+      "reflection": 0.029004,
+      "read": 0.0007861950000000001
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 3,
-      "stepDone": 1,
+      "stepDone": 2,
       "reflected": 1
     },
     "failures": 0,
@@ -54,36 +58,37 @@
     "cutOff": 0,
     "stepsStarted": {
       "propose ways": 1,
-      "wander https://www.dwitter.net/d/36941": 1
+      "wander https://www.dwitter.net/d/36941": 1,
+      "tinker Tiny visitor tip doorbell: a sketch that rings when a stran…": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 0,
+      "used": 3,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {},
     "topHost": {
-      "host": "api.github.com",
-      "share": 0.128
+      "host": "www.dwitter.net",
+      "share": 0.14
     }
   },
   "allowance": {
-    "points": 1447,
+    "points": 1422,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 1766
+    "minutes": 1776
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.73141895,
+    "monthUsd": 6.73220515,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -114,14 +119,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 60,
-      "strangers": 60,
+      "trips": 61,
+      "strangers": 61,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
-      "host": "api.github.com",
-      "share": 0.128,
+      "host": "www.dwitter.net",
+      "share": 0.14,
       "wouldFire": false
     },
     "draws": {
@@ -137,8 +142,6 @@
     }
   },
   "warnings": [
-    "3 plans turned down today",
-    "\"wander\" was 51% of the week's 73 steps",
-    "no tend, expand, found, tinker or write in 3 days"
+    "3 plans turned down today"
   ]
 }
