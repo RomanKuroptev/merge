@@ -1,38 +1,39 @@
 {
-  "updatedAt": "2026-12-26T17:22:17.984Z",
+  "updatedAt": "2026-12-26T17:24:32.690Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T17:22:17.984Z",
+    "at": "2026-12-26T17:24:32.690Z",
     "asleep": false,
-    "summary": "step 2/5: build, wandered from https://www.dwitter.net/d/36943",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, step 1/3: tend, new plan",
+    "think": "decide",
     "triggers": [
+      "buildResult",
       "stepDone"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-26:1dc304cf",
-    "stepsLeft": 3,
+    "planId": "2026-12-26:b88ba7a1",
+    "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "build",
-      "targetId": "glass-tower-rent-toy",
-      "until": "2026-12-26T18:52:17.984Z",
+      "index": 0,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-26T17:44:32.690Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-26T16:52:08.413Z",
+    "lastReplanAt": "2026-12-26T17:24:32.690Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1202,
-    "decideCalls": 18,
+    "ticks": 1207,
+    "decideCalls": 19,
     "callsByKind": {
       "morning": 2,
-      "decide": 16,
+      "decide": 17,
       "goalreview": 1,
-      "thought": 14,
+      "thought": 15,
       "scout": 1,
       "reflection": 2,
       "read": 17,
@@ -41,9 +42,9 @@
     },
     "spendByKind": {
       "morning": 0.0553178,
-      "decide": 0.030321085,
+      "decide": 0.03232156,
       "goalreview": 0.015608,
-      "thought": 0.009526739999999999,
+      "thought": 0.010299264999999998,
       "scout": 0.121668,
       "reflection": 0.056158,
       "read": 0.007597529999999999,
@@ -53,10 +54,10 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 11,
+      "stepDone": 12,
       "reflected": 2,
       "sparked": 2,
-      "buildResult": 1
+      "buildResult": 2
     },
     "failures": 0,
     "rejections": 4,
@@ -74,7 +75,8 @@
       "tinker Glass tower fall, drawn: a sketch that shows the drop witho…": 1,
       "wander https://en.wikipedia.org/wiki/Irène_Joliot-Curie": 1,
       "tend workshop": 1,
-      "wander https://www.dwitter.net/d/36943": 1
+      "wander https://www.dwitter.net/d/36943": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -92,18 +94,18 @@
     }
   },
   "allowance": {
-    "points": 1355,
+    "points": 1348,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 173
+    "minutes": 175
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.87381897,
+    "monthUsd": 6.88200798,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -156,7 +158,7 @@
     }
   },
   "warnings": [
-    "18 decide calls today (more than 15)",
+    "19 decide calls today (more than 15)",
     "4 plans turned down today"
   ]
 }
