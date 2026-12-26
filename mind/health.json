@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-26T14:10:54.147Z",
+  "updatedAt": "2026-12-26T14:26:39.841Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T14:10:54.147Z",
+    "at": "2026-12-26T14:26:39.841Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: write, wandered from https://en.wikipedia.org/wiki/December_26",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:0c74da1c",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/December_26",
-      "until": "2026-12-26T14:26:30.028Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "workshop",
+      "until": "2026-12-26T14:46:39.841Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T13:56:30.028Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 983,
+    "ticks": 1002,
     "decideCalls": 12,
     "callsByKind": {
       "morning": 2,
@@ -33,7 +35,7 @@
       "thought": 7,
       "scout": 1,
       "reflection": 1,
-      "read": 3,
+      "read": 6,
       "sketch": 1
     },
     "spendByKind": {
@@ -43,13 +45,13 @@
       "thought": 0.0052226749999999995,
       "scout": 0.121668,
       "reflection": 0.029004,
-      "read": 0.0007861950000000001,
+      "read": 0.00315769,
       "sketch": 0.0315035
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 4,
+      "stepDone": 5,
       "reflected": 1,
       "sparked": 1
     },
@@ -62,36 +64,37 @@
       "wander https://www.dwitter.net/d/36941": 1,
       "tinker Tiny visitor tip doorbell: a sketch that rings when a stran…": 1,
       "rest": 1,
-      "wander https://en.wikipedia.org/wiki/December_26": 1
+      "wander https://en.wikipedia.org/wiki/December_26": 1,
+      "write workshop": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 6,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {},
     "topHost": {
-      "host": "www.dwitter.net",
-      "share": 0.14
+      "host": "en.wikipedia.org",
+      "share": 0.17
     }
   },
   "allowance": {
-    "points": 1419,
+    "points": 1418,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "good, steady",
-    "minutes": 74
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.77481598,
+    "monthUsd": 6.77718748,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -121,14 +124,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 61,
-      "strangers": 61,
+      "trips": 62,
+      "strangers": 62,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
-      "host": "www.dwitter.net",
-      "share": 0.14,
+      "host": "en.wikipedia.org",
+      "share": 0.17,
       "wouldFire": false
     },
     "draws": {
