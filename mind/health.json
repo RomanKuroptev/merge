@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-26T19:14:58.413Z",
+  "updatedAt": "2026-12-26T19:29:53.139Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T19:14:58.413Z",
+    "at": "2026-12-26T19:29:53.139Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: write, wandered from https://github.com/rajolabs/glass",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:6d67ad3a",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/rajolabs/glass",
-      "until": "2026-12-26T19:29:50.946Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "workshop",
+      "until": "2026-12-26T19:54:53.139Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T18:59:50.946Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1336,
+    "ticks": 1354,
     "decideCalls": 20,
     "callsByKind": {
       "morning": 2,
@@ -33,7 +35,7 @@
       "thought": 19,
       "scout": 1,
       "reflection": 2,
-      "read": 22,
+      "read": 25,
       "sketch": 2,
       "tend": 2
     },
@@ -44,14 +46,14 @@
       "thought": 0.01274701,
       "scout": 0.121668,
       "reflection": 0.056158,
-      "read": 0.010799745000000001,
+      "read": 0.01277104,
       "sketch": 0.074715,
       "tend": 0.0029247500000000003
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 15,
+      "stepDone": 16,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 2
@@ -66,7 +68,7 @@
       "tinker Tiny visitor tip doorbell: a sketch that rings when a stran…": 1,
       "rest": 3,
       "wander https://en.wikipedia.org/wiki/December_26": 1,
-      "write workshop": 1,
+      "write workshop": 2,
       "build glass-tower-rent-toy": 2,
       "tinker A calendar-history sketch: each date of the year as a tile…": 1,
       "tinker Glass tower fall, drawn: a sketch that shows the drop witho…": 1,
@@ -81,7 +83,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 23,
+      "used": 26,
       "max": 40
     }
   },
@@ -89,22 +91,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.3
+      "share": 0.288
     }
   },
   "allowance": {
-    "points": 1342,
+    "points": 1341,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 283
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.89146536,
+    "monthUsd": 6.89343666,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -134,14 +136,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 65,
-      "strangers": 65,
+      "trips": 66,
+      "strangers": 66,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.3,
+      "share": 0.288,
       "wouldFire": false
     },
     "draws": {
