@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-26T15:16:20.078Z",
+  "updatedAt": "2026-12-26T15:31:49.883Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T15:16:20.078Z",
+    "at": "2026-12-26T15:31:49.883Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: wander, sketched \"Glass Tower Fall, Drawn\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:333078d1",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "tinker",
-      "targetId": "Glass tower fall, drawn: a sketch that shows the drop witho…",
-      "until": "2026-12-26T15:31:47.832Z",
+      "index": 1,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Irène_Joliot-Curie",
+      "until": "2026-12-26T16:01:49.883Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T14:31:47.832Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1058,
+    "ticks": 1075,
     "decideCalls": 16,
     "callsByKind": {
       "morning": 2,
@@ -34,7 +36,7 @@
       "scout": 1,
       "reflection": 2,
       "read": 6,
-      "sketch": 1
+      "sketch": 2
     },
     "spendByKind": {
       "morning": 0.0553178,
@@ -44,12 +46,12 @@
       "scout": 0.121668,
       "reflection": 0.056158,
       "read": 0.00315769,
-      "sketch": 0.0315035
+      "sketch": 0.074715
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 6,
+      "stepDone": 7,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 1
@@ -67,7 +69,8 @@
       "write workshop": 1,
       "build glass-tower-rent-toy": 1,
       "tinker A calendar-history sketch: each date of the year as a tile…": 1,
-      "tinker Glass tower fall, drawn: a sketch that shows the drop witho…": 1
+      "tinker Glass tower fall, drawn: a sketch that shows the drop witho…": 1,
+      "wander https://en.wikipedia.org/wiki/Irène_Joliot-Curie": 1
     },
     "longestGapMinutes": 2
   },
@@ -85,18 +88,18 @@
     }
   },
   "allowance": {
-    "points": 1363,
+    "points": 1360,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 48
+    "minutes": 64
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.81726035,
+    "monthUsd": 6.86047185,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -115,8 +118,8 @@
       "made": 5,
       "wouldFire": 1,
       "byKind": {
-        "art": 2,
-        "tool": 3
+        "tool": 3,
+        "art": 2
       }
     },
     "texts": {
@@ -137,7 +140,7 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 4,
+      "collisionsUsed": 5,
       "constraintsOffered": 5,
       "constraintsRefused": 0
     },
