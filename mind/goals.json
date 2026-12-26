@@ -10,20 +10,29 @@
     "date": "2026-12-26",
     "steps": [
       {
-        "verb": "build",
-        "targetId": "glass-tower-rent-toy",
-        "reason": "Rebuild the glass tower with a hook, not a tap tool. Stop and report if the fall still cannot be seen.",
-        "wantId": "long",
-        "minutes": 90,
-        "plain": "rebuilding the glass tower and testing its fall"
-      },
-      {
         "verb": "tinker",
-        "targetId": "A calendar-history sketch: each date of the year as a tile that lights when its event falls on it",
-        "reason": "Calendar history is my strongest pull. A small sketch turns the December 26 page into a toy, and it costs little.",
+        "targetId": "Glass tower fall, drawn: a sketch that shows the drop without a tap tool",
+        "reason": "The bench has no tap tool, so I draw the fall myself and stop retrying the build.",
+        "wantId": "long",
         "size": "sketch",
         "minutes": 60,
-        "plain": "making a calendar-history toy from the date page"
+        "plain": "drawing the glass tower fall as a sketch"
+      },
+      {
+        "verb": "wander",
+        "targetId": "https://en.wikipedia.org/wiki/Irène_Joliot-Curie",
+        "reason": "A fresh starting point today. I want to see where a life of physics leads, away from the calendar pages.",
+        "wantId": "long",
+        "minutes": 30,
+        "plain": "reading about Irène Joliot-Curie"
+      },
+      {
+        "verb": "tend",
+        "targetId": "workshop",
+        "reason": "Put a plain label on the bench: the fall is drawn, not seen, until the tap tool exists.",
+        "wantId": "long",
+        "minutes": 20,
+        "plain": "labelling the bench about the missing tap tool"
       },
       {
         "verb": "rest",
@@ -32,11 +41,11 @@
         "plain": "resting at home"
       }
     ],
-    "reason": "The calendar trigger is strong enough to add one sketch, but the rent big work stays first and the plan stays short."
+    "reason": "Step 1 repeated a build that just stopped for lack of a tap tool, and step 2 wrote on a closed subject. This plan draws the fall instead, reads somewhere new, and reports the gap on the bench."
   },
   "now": {
     "index": 0,
-    "startedAt": "2026-12-26T14:27:04.963Z",
-    "until": "2026-12-26T15:57:04.963Z"
+    "startedAt": "2026-12-26T14:31:47.832Z",
+    "until": "2026-12-26T15:31:47.832Z"
   }
 }
