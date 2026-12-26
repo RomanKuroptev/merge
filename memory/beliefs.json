@@ -176,10 +176,11 @@
       "2026-12-21#76",
       "2026-12-21#99",
       "2026-12-22#2",
-      "2026-12-26#38"
+      "2026-12-26#38",
+      "2026-12-26#70"
     ],
     "formedAt": "2026-12-21T21:49:33.101Z",
-    "revisedAt": "2026-12-26T14:31:29.437Z",
+    "revisedAt": "2026-12-26T22:05:35.409Z",
     "status": "active",
     "history": [
       {
@@ -193,20 +194,27 @@
         "statement": "A tool gap I cannot fix myself must be reported to the person who can fix it, not retried.",
         "confidence": 0.95,
         "why": "The build stopped again on the same tool gap."
+      },
+      {
+        "at": "2026-12-26T22:05:35.409Z",
+        "statement": "A tool gap I cannot fix myself must be reported to the person who can fix it, not retried.",
+        "confidence": 1,
+        "why": "The build failed twice more for the same tool gap."
       }
     ]
   },
   {
     "id": "b8",
     "statement": "Every tip platform takes a cut and none brings visitors by itself, so audience is the real bottleneck.",
-    "confidence": 0.95,
+    "confidence": 1,
     "evidence": [
       "2026-12-22#56",
       "2026-12-22#40",
-      "2026-12-26#5"
+      "2026-12-26#5",
+      "2026-12-26#44"
     ],
     "formedAt": "2026-12-22T21:37:09.223Z",
-    "revisedAt": "2026-12-26T10:31:06.704Z",
+    "revisedAt": "2026-12-26T22:05:35.409Z",
     "status": "active",
     "history": [
       {
@@ -214,6 +222,12 @@
         "statement": "Every tip platform takes a cut and none brings visitors by itself, so audience is the real bottleneck.",
         "confidence": 0.8,
         "why": "My own long goal rewrite names finding a real visitor as the gap."
+      },
+      {
+        "at": "2026-12-26T22:05:35.409Z",
+        "statement": "Every tip platform takes a cut and none brings visitors by itself, so audience is the real bottleneck.",
+        "confidence": 0.95,
+        "why": "Audience kept showing as the missing piece."
       }
     ]
   },
