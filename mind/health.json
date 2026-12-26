@@ -1,33 +1,31 @@
 {
-  "updatedAt": "2026-12-26T20:54:55.412Z",
+  "updatedAt": "2026-12-26T21:10:06.693Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T20:54:55.412Z",
+    "at": "2026-12-26T21:10:06.693Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:6d67ad3a",
     "stepsLeft": 0,
-    "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-26T21:10:05.412Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-26T18:59:50.946Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 1456,
-    "decideCalls": 20,
+    "ticks": 1475,
+    "decideCalls": 22,
     "callsByKind": {
       "morning": 2,
-      "decide": 18,
+      "decide": 20,
       "goalreview": 1,
       "thought": 22,
       "scout": 1,
@@ -39,7 +37,7 @@
     },
     "spendByKind": {
       "morning": 0.0553178,
-      "decide": 0.034636335,
+      "decide": 0.03791478,
       "goalreview": 0.015608,
       "thought": 0.015040884999999999,
       "scout": 0.121668,
@@ -51,8 +49,8 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 7,
-      "stepDone": 18,
+      "replan": 8,
+      "stepDone": 19,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 2
@@ -102,11 +100,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 89
+    "minutes": 104
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.89707705,
+    "monthUsd": 6.9003555,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -160,7 +158,7 @@
   },
   "warnings": [
     "started \"rest\" 4 times today",
-    "20 decide calls today (more than 15)",
+    "22 decide calls today (more than 15)",
     "4 plans turned down today"
   ]
 }
