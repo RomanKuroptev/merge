@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-26T19:44:47.708Z",
+  "updatedAt": "2026-12-26T19:55:02.880Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T19:44:47.708Z",
+    "at": "2026-12-26T19:55:02.880Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: wander, wrote \"Workshop bench, tower parked\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:6d67ad3a",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "workshop",
-      "until": "2026-12-26T19:54:53.139Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://www.dwitter.net/d/36947",
+      "until": "2026-12-26T20:25:02.880Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T18:59:50.946Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1372,
+    "ticks": 1384,
     "decideCalls": 20,
     "callsByKind": {
       "morning": 2,
@@ -35,7 +37,8 @@
       "reflection": 2,
       "read": 25,
       "sketch": 2,
-      "tend": 2
+      "tend": 2,
+      "art": 1
     },
     "spendByKind": {
       "morning": 0.0553178,
@@ -46,12 +49,13 @@
       "reflection": 0.056158,
       "read": 0.01277104,
       "sketch": 0.074715,
-      "tend": 0.0029247500000000003
+      "tend": 0.0029247500000000003,
+      "art": 0.0006539
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 16,
+      "stepDone": 17,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 2
@@ -75,7 +79,8 @@
       "wander https://www.dwitter.net/d/36943": 1,
       "tend home": 1,
       "wander https://en.wikipedia.org/wiki/Stevens_MRT_station": 1,
-      "wander https://github.com/rajolabs/glass": 1
+      "wander https://github.com/rajolabs/glass": 1,
+      "wander https://www.dwitter.net/d/36947": 1
     },
     "longestGapMinutes": 2
   },
@@ -93,18 +98,18 @@
     }
   },
   "allowance": {
-    "points": 1341,
+    "points": 1338,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 15
+    "minutes": 25
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.89420629,
+    "monthUsd": 6.89486019,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -128,8 +133,8 @@
       }
     },
     "texts": {
-      "texts": 10,
-      "meanMaxSimilarity": 0.017428700225404197,
+      "texts": 11,
+      "meanMaxSimilarity": 0.018685182023094726,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
