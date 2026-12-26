@@ -2,6 +2,7 @@
   "lastPlanDate": "2026-12-26",
   "appliedStepAt": "2026-12-26T12:26:23.383Z",
   "lastThinkAt": "2026-12-26T12:56:27.089Z",
+  "replanAfter": "2026-12-26T13:56:27.089Z",
   "allowance": {
     "points": 1422,
     "day": "2026-12-26"
@@ -241,12 +242,7 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-26T12:54:15.954Z",
     "failures": 0,
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "recent": [
       "Rent route still unproven; the Glass Tower toy needs to be playable and shown to a real visitor.",
       "Revising my ways map now; rent still has no real payout door, so I keep looking for one.",
@@ -254,7 +250,12 @@
       "Tiny doorbell sketch is underway; still no real payout door, so I keep hunting one while I make something a visitor can enjoy.",
       "Resting now; the rent route still has no real payout door, so I keep hunting one after this."
     ],
-    "lastInput": "rest||2026-12-26T12:56:23.383Z#"
+    "lastAt": "2026-12-26T13:09:31.372Z",
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
+    "lastInput": "no step#"
   },
   "reflect": {
     "sum": 17,
@@ -352,6 +353,10 @@
     "count": 1
   },
   "goalReviewEarlyOn": "2026-12-26",
+  "planRejects": {
+    "count": 1,
+    "lastAt": "2026-12-26T12:56:27.089Z"
+  },
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-26",
@@ -1033,11 +1038,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-26T12:53:01.395Z",
-      "queue:due": "2026-12-26T12:53:01.395Z",
-      "hints": "2026-12-26T12:53:01.395Z",
-      "ledger": "2026-12-26T12:53:01.395Z",
-      "acts": "2026-12-26T12:53:01.395Z"
+      "queue": "2026-12-26T13:08:17.483Z",
+      "queue:due": "2026-12-26T13:08:17.483Z",
+      "hints": "2026-12-26T13:08:17.483Z",
+      "ledger": "2026-12-26T13:08:17.483Z",
+      "acts": "2026-12-26T13:08:17.483Z"
     },
     "fetches": {
       "day": "2026-12-19",
@@ -1052,10 +1057,5 @@
         "nextAt": "2026-12-20T16:11:47.786Z"
       }
     }
-  },
-  "planRejects": {
-    "count": 1,
-    "lastAt": "2026-12-26T12:56:27.089Z"
-  },
-  "replanAfter": "2026-12-26T13:56:27.089Z"
+  }
 }
