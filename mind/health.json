@@ -1,13 +1,15 @@
 {
-  "updatedAt": "2026-12-26T07:25:39.822Z",
+  "updatedAt": "2026-12-26T07:40:55.770Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T07:25:39.822Z",
+    "at": "2026-12-26T07:40:55.770Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, plan rejected",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
@@ -15,22 +17,25 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 46
+    "idleMinutes": 61
   },
   "today": {
-    "ticks": 499,
-    "decideCalls": 2,
+    "ticks": 517,
+    "decideCalls": 4,
     "callsByKind": {
-      "morning": 2
+      "morning": 2,
+      "decide": 2
     },
     "spendByKind": {
-      "morning": 0.0553178
+      "morning": 0.0553178,
+      "decide": 0.0037277050000000004
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "replan": 1
     },
     "failures": 0,
-    "rejections": 1,
+    "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -57,11 +62,11 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 1571
+    "minutes": 1586
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.55137108,
+    "monthUsd": 6.55509879,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -115,6 +120,7 @@
     }
   },
   "warnings": [
+    "no step in progress for 61 minutes while awake",
     "\"wander\" was 51% of the week's 71 steps",
     "no tend, expand, found, tinker or write in 3 days"
   ]
