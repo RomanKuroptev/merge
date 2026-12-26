@@ -1,33 +1,31 @@
 {
-  "updatedAt": "2026-12-26T12:40:56.644Z",
+  "updatedAt": "2026-12-26T12:56:27.089Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T12:40:56.644Z",
+    "at": "2026-12-26T12:56:27.089Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, plan rejected",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:bc84fd23",
     "stepsLeft": 0,
-    "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-26T12:56:23.383Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-26T09:41:02.623Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 875,
-    "decideCalls": 9,
+    "ticks": 894,
+    "decideCalls": 11,
     "callsByKind": {
       "morning": 2,
-      "decide": 7,
+      "decide": 9,
       "goalreview": 1,
       "thought": 5,
       "scout": 1,
@@ -37,7 +35,7 @@
     },
     "spendByKind": {
       "morning": 0.0553178,
-      "decide": 0.013016034999999999,
+      "decide": 0.017317779999999998,
       "goalreview": 0.015608,
       "thought": 0.0037535249999999997,
       "scout": 0.121668,
@@ -47,13 +45,13 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 3,
-      "stepDone": 3,
+      "replan": 4,
+      "stepDone": 4,
       "reflected": 1,
       "sparked": 1
     },
     "failures": 0,
-    "rejections": 3,
+    "rejections": 4,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -84,12 +82,12 @@
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "good, rested",
-    "minutes": 1877
+    "label": "good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.76671039,
+    "monthUsd": 6.77101214,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -142,6 +140,6 @@
     }
   },
   "warnings": [
-    "3 plans turned down today"
+    "4 plans turned down today"
   ]
 }
