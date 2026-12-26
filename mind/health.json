@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-26T10:56:15.217Z",
+  "updatedAt": "2026-12-26T11:10:39.166Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T10:56:15.217Z",
+    "at": "2026-12-26T11:10:39.166Z",
     "asleep": false,
-    "summary": "step 3/4: tinker, wandered from https://www.dwitter.net/d/36941",
+    "summary": "sync",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,22 +24,22 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 749,
-    "decideCalls": 8,
+    "ticks": 767,
+    "decideCalls": 9,
     "callsByKind": {
       "morning": 2,
-      "decide": 6,
+      "decide": 7,
       "goalreview": 1,
-      "thought": 3,
+      "thought": 4,
       "scout": 1,
       "reflection": 1,
       "read": 3
     },
     "spendByKind": {
       "morning": 0.0553178,
-      "decide": 0.01154006,
+      "decide": 0.013016034999999999,
       "goalreview": 0.015608,
-      "thought": 0.002227775,
+      "thought": 0.0030147,
       "scout": 0.121668,
       "reflection": 0.029004,
       "read": 0.0007861950000000001
@@ -50,7 +48,8 @@
       "newDay": 1,
       "replan": 3,
       "stepDone": 2,
-      "reflected": 1
+      "reflected": 1,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 3,
@@ -84,11 +83,11 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 1776
+    "minutes": 1789
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.73220515,
+    "monthUsd": 6.73446806,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {

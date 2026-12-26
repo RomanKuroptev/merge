@@ -2,29 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 6.73220515,
+  "spentUsd": 6.73446806,
   "calls": [
-    {
-      "at": "2026-12-18T12:47:22.175Z",
-      "kind": "session",
-      "model": "claude-haiku-5-5",
-      "input": 2,
-      "cacheRead": 31807,
-      "cacheWrite": 5776,
-      "output": 273,
-      "usd": 0.00117677,
-      "job": "session-20261218124448"
-    },
-    {
-      "at": "2026-12-18T12:47:46.093Z",
-      "kind": "decide",
-      "model": "claude-haiku-5-5",
-      "input": 5773,
-      "cacheRead": 5589,
-      "cacheWrite": 0,
-      "output": 830,
-      "usd": 0.00104819
-    },
     {
       "at": "2026-12-18T12:49:22.637Z",
       "kind": "thought",
@@ -5040,6 +5019,26 @@
       "cacheWrite": 0,
       "output": 258,
       "usd": 0.00025761
+    },
+    {
+      "at": "2026-12-26T10:56:38.475Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 733,
+      "cacheRead": 0,
+      "cacheWrite": 5177,
+      "output": 133,
+      "usd": 0.000786925
+    },
+    {
+      "at": "2026-12-26T10:56:38.475Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6371,
+      "cacheRead": 0,
+      "cacheWrite": 5607,
+      "output": 276,
+      "usd": 0.0014759749999999998
     }
   ],
   "byKind": {
@@ -5052,12 +5051,12 @@
       "usd": 0.53153513
     },
     "thought": {
-      "calls": 393,
-      "input": 270145,
+      "calls": 394,
+      "input": 270878,
       "cacheRead": 89355,
-      "cacheWrite": 1586382,
-      "output": 40205,
-      "usd": 0.24630907
+      "cacheWrite": 1591559,
+      "output": 40338,
+      "usd": 0.247096
     },
     "read": {
       "calls": 293,
@@ -5068,12 +5067,12 @@
       "usd": 0.14481707
     },
     "decide": {
-      "calls": 279,
-      "input": 1726026,
+      "calls": 280,
+      "input": 1732397,
       "cacheRead": 550445,
-      "cacheWrite": 824871,
-      "output": 523700,
-      "usd": 0.54306623
+      "cacheWrite": 830478,
+      "output": 523976,
+      "usd": 0.5445422
     },
     "reflection": {
       "calls": 31,
@@ -5261,5 +5260,5 @@
       "calls": 500
     }
   ],
-  "journalN": 660
+  "journalN": 662
 }
