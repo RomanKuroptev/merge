@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-26T20:09:30.630Z",
+  "updatedAt": "2026-12-26T20:25:05.412Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T20:09:30.630Z",
+    "at": "2026-12-26T20:25:05.412Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, wandered from https://www.dwitter.net/d/36947",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-26:6d67ad3a",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36947",
-      "until": "2026-12-26T20:25:02.880Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-26T21:10:05.412Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-26T18:59:50.946Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1402,
+    "ticks": 1421,
     "decideCalls": 20,
     "callsByKind": {
       "morning": 2,
@@ -33,7 +34,7 @@
       "thought": 21,
       "scout": 1,
       "reflection": 2,
-      "read": 25,
+      "read": 28,
       "sketch": 2,
       "tend": 2,
       "art": 1
@@ -45,7 +46,7 @@
       "thought": 0.014281059999999998,
       "scout": 0.121668,
       "reflection": 0.056158,
-      "read": 0.01277104,
+      "read": 0.013463635000000002,
       "sketch": 0.074715,
       "tend": 0.0029247500000000003,
       "art": 0.0006539
@@ -53,7 +54,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 17,
+      "stepDone": 18,
       "reflected": 2,
       "sparked": 2,
       "buildResult": 2
@@ -66,7 +67,7 @@
       "propose ways": 1,
       "wander https://www.dwitter.net/d/36941": 1,
       "tinker Tiny visitor tip doorbell: a sketch that rings when a stran…": 1,
-      "rest": 3,
+      "rest": 4,
       "wander https://en.wikipedia.org/wiki/December_26": 1,
       "write workshop": 2,
       "build glass-tower-rent-toy": 2,
@@ -84,7 +85,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 26,
+      "used": 29,
       "max": 40
     }
   },
@@ -92,7 +93,7 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.288
+      "share": 0.276
     }
   },
   "allowance": {
@@ -103,11 +104,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 42
+    "minutes": 60
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.89562462,
+    "monthUsd": 6.89631722,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -137,14 +138,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 66,
-      "strangers": 66,
+      "trips": 67,
+      "strangers": 67,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.288,
+      "share": 0.276,
       "wouldFire": false
     },
     "draws": {
@@ -160,7 +161,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today",
+    "started \"rest\" 4 times today",
     "20 decide calls today (more than 15)",
     "4 plans turned down today"
   ]
