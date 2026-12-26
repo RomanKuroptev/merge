@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T08:41:32.604Z",
+  "updatedAt": "2026-12-26T08:56:00.761Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T08:41:32.604Z",
+    "at": "2026-12-26T08:56:00.761Z",
     "asleep": false,
-    "summary": "new long goal, reviewed the long goal early",
+    "summary": "",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -15,20 +15,22 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-22T15:34:38.854Z",
-    "idleMinutes": 120
+    "idleMinutes": 134
   },
   "today": {
-    "ticks": 591,
+    "ticks": 608,
     "decideCalls": 6,
     "callsByKind": {
       "morning": 2,
       "decide": 4,
-      "goalreview": 1
+      "goalreview": 1,
+      "thought": 1
     },
     "spendByKind": {
       "morning": 0.0553178,
       "decide": 0.0076899099999999995,
-      "goalreview": 0.015608
+      "goalreview": 0.015608,
+      "thought": 0.000739625
     },
     "triggersByKind": {
       "newDay": 1,
@@ -62,11 +64,11 @@
   },
   "mood": {
     "label": "good, rested",
-    "minutes": 1645
+    "minutes": 1659
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.574669,
+    "monthUsd": 6.57540863,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
@@ -120,7 +122,7 @@
     }
   },
   "warnings": [
-    "no step in progress for 120 minutes while awake",
+    "no step in progress for 134 minutes while awake",
     "3 plans turned down today",
     "\"wander\" was 51% of the week's 71 steps",
     "no tend, expand, found, tinker or write in 3 days"
