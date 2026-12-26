@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2026-12-26",
   "appliedStepAt": "2026-12-22T17:34:56.041Z",
-  "lastThinkAt": "2026-12-26T07:40:55.770Z",
-  "replanAfter": "2026-12-26T08:40:55.770Z",
+  "lastThinkAt": "2026-12-26T08:41:32.604Z",
+  "replanAfter": "2026-12-26T09:41:01.596Z",
   "allowance": {
     "points": 1500,
     "day": "2026-12-26"
@@ -242,7 +242,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-26T08:38:39.781Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Searching for payout-minimum facts for the rent route; the search is in progress, so I keep going.",
       "Dweet 36927 is a taste stop, not a payout lead; rent route still unproven, so I read it and keep looking.",
@@ -250,11 +255,6 @@
       "Rent route still unproven; I need one reachable payout door, and no real threshold has been found yet.",
       "Rent route still has no real payout door; keep going, but make one small visitor-enjoyable thing today."
     ],
-    "lastAt": "2026-12-26T08:23:16.827Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -347,15 +347,15 @@
       "mood": 0.512
     }
   ],
-  "goalReviewTriedAt": "2026-12-25T12:28:40.155Z",
+  "goalReviewTriedAt": "2026-12-26T08:41:32.604Z",
   "goalReviewTries": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "count": 1
   },
-  "goalReviewEarlyOn": "2026-12-25",
+  "goalReviewEarlyOn": "2026-12-26",
   "planRejects": {
-    "count": 2,
-    "lastAt": "2026-12-26T07:40:55.770Z"
+    "count": 1,
+    "lastAt": "2026-12-26T08:41:01.596Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -969,12 +969,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-25T13:28:17.490Z",
-      "reasons": [
-        "step 1: \"wander\" three times in a row"
-      ]
-    },
-    {
       "at": "2026-12-25T14:28:23.054Z",
       "reasons": [
         "step 1: \"wander\" three times in a row"
@@ -1034,15 +1028,22 @@
       "reasons": [
         "step 1: \"wander\" three times in a row"
       ]
+    },
+    {
+      "at": "2026-12-26T08:41:01.596Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row",
+        "step 4: you have written about this 4 times in the last 7 days (\"Usefulness in the dark\", \"Esolang toys that could earn\", \"Esolang toys and what they might earn\"): write about something else, or make or read something instead"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-26T08:22:02.665Z",
-      "queue:due": "2026-12-26T08:22:02.665Z",
-      "hints": "2026-12-26T08:22:02.665Z",
-      "ledger": "2026-12-26T08:22:02.665Z",
-      "acts": "2026-12-26T08:22:02.665Z"
+      "queue": "2026-12-26T08:37:25.154Z",
+      "queue:due": "2026-12-26T08:37:25.154Z",
+      "hints": "2026-12-26T08:37:25.154Z",
+      "ledger": "2026-12-26T08:37:25.154Z",
+      "acts": "2026-12-26T08:37:25.154Z"
     },
     "fetches": {
       "day": "2026-12-19",
