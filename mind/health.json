@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-26T14:26:39.841Z",
+  "updatedAt": "2026-12-26T14:27:04.963Z",
   "engine": "v0.20.0",
   "date": "2026-12-26",
   "lastTick": {
-    "at": "2026-12-26T14:26:39.841Z",
+    "at": "2026-12-26T14:27:04.963Z",
     "asleep": false,
-    "summary": "step 2/4: write, wandered from https://en.wikipedia.org/wiki/December_26",
-    "think": null,
+    "summary": "thought about sparked, left write, step 1/3: build, new plan",
+    "think": "decide",
     "triggers": [
-      "stepDone"
+      "sparked"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-26:0c74da1c",
+    "planId": "2026-12-26:636d8570",
     "stepsLeft": 2,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "workshop",
-      "until": "2026-12-26T14:46:39.841Z",
+      "index": 0,
+      "verb": "build",
+      "targetId": "glass-tower-rent-toy",
+      "until": "2026-12-26T15:57:04.963Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-26T13:56:30.028Z",
+    "lastReplanAt": "2026-12-26T14:27:04.963Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1002,
-    "decideCalls": 12,
+    "ticks": 1003,
+    "decideCalls": 13,
     "callsByKind": {
       "morning": 2,
-      "decide": 10,
+      "decide": 11,
       "goalreview": 1,
       "thought": 7,
       "scout": 1,
@@ -40,7 +40,7 @@
     },
     "spendByKind": {
       "morning": 0.0553178,
-      "decide": 0.019652455,
+      "decide": 0.02170963,
       "goalreview": 0.015608,
       "thought": 0.0052226749999999995,
       "scout": 0.121668,
@@ -53,7 +53,7 @@
       "replan": 5,
       "stepDone": 5,
       "reflected": 1,
-      "sparked": 1
+      "sparked": 2
     },
     "failures": 0,
     "rejections": 4,
@@ -65,7 +65,8 @@
       "tinker Tiny visitor tip doorbell: a sketch that rings when a stran…": 1,
       "rest": 1,
       "wander https://en.wikipedia.org/wiki/December_26": 1,
-      "write workshop": 1
+      "write workshop": 1,
+      "build glass-tower-rent-toy": 1
     },
     "longestGapMinutes": 2
   },
@@ -94,7 +95,7 @@
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 6.77718748,
+    "monthUsd": 6.77924466,
     "capUsd": 15,
     "paceUsd": 12.580645161290322,
     "quest": {
