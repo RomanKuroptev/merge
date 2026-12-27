@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T17:34:54.353Z",
+  "updatedAt": "2026-12-27T17:51:17.644Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T17:34:54.353Z",
+    "at": "2026-12-27T17:51:17.644Z",
     "asleep": false,
     "summary": "sync",
     "think": null,
@@ -13,25 +13,20 @@
   "plan": {
     "planId": "2026-12-27:b67bfce5",
     "stepsLeft": 0,
-    "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-27T17:50:38.905Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-27T15:35:23.277Z",
-    "idleMinutes": 0
+    "idleMinutes": 2
   },
   "today": {
-    "ticks": 1132,
-    "decideCalls": 5,
+    "ticks": 1152,
+    "decideCalls": 7,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
-      "thought": 17,
+      "thought": 18,
       "read": 14,
       "sketch": 2,
-      "decide": 4,
+      "decide": 6,
       "tend": 4,
       "scout": 1,
       "search": 1
@@ -39,22 +34,22 @@
     "spendByKind": {
       "reflection": 0.056361999999999995,
       "morning": 0.0347615,
-      "thought": 0.013063700000000003,
+      "thought": 0.013787600000000002,
       "read": 0.00787189,
       "sketch": 0.08411199999999999,
-      "decide": 0.0087362,
+      "decide": 0.01304443,
       "tend": 0.005882500000000001,
       "scout": 0.126288,
       "search": 0.0118108
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 16,
+      "stepDone": 17,
       "sparked": 1,
-      "replan": 3
+      "replan": 4
     },
     "failures": 0,
-    "rejections": 0,
+    "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -95,11 +90,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 163
+    "minutes": 180
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.26986592,
+    "monthUsd": 7.27489805,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
