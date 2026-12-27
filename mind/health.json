@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-27T11:35:01.145Z",
+  "updatedAt": "2026-12-27T11:49:50.480Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T11:35:01.145Z",
+    "at": "2026-12-27T11:49:50.480Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: tend, sketched \"Date Dice\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:09d5f751",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Date Dice: a tiny calendar toy that rolls a date in history…",
-      "until": "2026-12-27T11:49:44.429Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-27T12:19:50.480Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T10:19:42.017Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 755,
+    "ticks": 770,
     "decideCalls": 3,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
       "thought": 7,
       "read": 9,
-      "sketch": 1,
+      "sketch": 2,
       "decide": 2,
       "tend": 1
     },
@@ -40,13 +42,13 @@
       "morning": 0.0347615,
       "thought": 0.0054145999999999994,
       "read": 0.0052534700000000005,
-      "sketch": 0.041819,
+      "sketch": 0.08411199999999999,
       "decide": 0.0038264,
       "tend": 0.0011936
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "sparked": 1,
       "replan": 1
     },
@@ -58,7 +60,7 @@
       "wander https://www.dwitter.net/d/36985": 1,
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
       "wander https://en.wikipedia.org/wiki/December_27": 1,
-      "tend workshop": 1,
+      "tend workshop": 2,
       "rest": 1,
       "wander https://github.com/lewodro/fieldwork": 1,
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1
@@ -79,18 +81,18 @@
     }
   },
   "allowance": {
-    "points": 1439,
+    "points": 1437,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 118
+    "minutes": 133
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.0437919,
+    "monthUsd": 7.0860849,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -106,10 +108,10 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 4,
+      "made": 5,
       "wouldFire": 1,
       "byKind": {
-        "tool": 1,
+        "tool": 2,
         "art": 2,
         "game": 1
       }
@@ -132,8 +134,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 4,
-      "constraintsOffered": 4,
+      "collisionsUsed": 5,
+      "constraintsOffered": 5,
       "constraintsRefused": 0
     },
     "places": {
