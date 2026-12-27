@@ -1,37 +1,41 @@
 {
-  "updatedAt": "2026-12-27T10:04:10.315Z",
+  "updatedAt": "2026-12-27T10:19:42.017Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T10:04:10.315Z",
+    "at": "2026-12-27T10:19:42.017Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-27:11f6897b",
-    "stepsLeft": 0,
+    "planId": "2026-12-27:09d5f751",
+    "stepsLeft": 3,
     "current": {
-      "index": 4,
-      "verb": "rest",
-      "until": "2026-12-27T10:19:38.797Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "https://github.com/lewodro/fieldwork",
+      "until": "2026-12-27T10:49:42.017Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-27T07:04:26.499Z",
+    "lastReplanAt": "2026-12-27T10:19:42.017Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 661,
-    "decideCalls": 2,
+    "ticks": 677,
+    "decideCalls": 3,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
       "thought": 5,
       "read": 5,
       "sketch": 1,
-      "decide": 1,
+      "decide": 2,
       "tend": 1
     },
     "spendByKind": {
@@ -40,13 +44,14 @@
       "thought": 0.0038636,
       "read": 0.00245066,
       "sketch": 0.041819,
-      "decide": 0.00147875,
+      "decide": 0.0038264,
       "tend": 0.0011936
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4,
-      "sparked": 1
+      "stepDone": 5,
+      "sparked": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -57,7 +62,8 @@
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
       "wander https://en.wikipedia.org/wiki/December_27": 1,
       "tend workshop": 1,
-      "rest": 1
+      "rest": 1,
+      "wander https://github.com/lewodro/fieldwork": 1
     },
     "longestGapMinutes": 2
   },
@@ -75,18 +81,18 @@
     }
   },
   "allowance": {
-    "points": 1467,
+    "points": 1464,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 29
+    "minutes": 44
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.03709044,
+    "monthUsd": 7.03943809,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
