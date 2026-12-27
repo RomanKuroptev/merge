@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-27T16:20:11.554Z",
+  "updatedAt": "2026-12-27T16:35:33.394Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T16:20:11.554Z",
+    "at": "2026-12-27T16:35:33.394Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/4: wander, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:b67bfce5",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-27T16:35:31.558Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://en.wikipedia.org/wiki/Deadalive",
+      "until": "2026-12-27T17:05:33.394Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T15:35:23.277Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1047,
+    "ticks": 1064,
     "decideCalls": 5,
     "callsByKind": {
       "reflection": 2,
@@ -33,7 +35,7 @@
       "read": 13,
       "sketch": 2,
       "decide": 4,
-      "tend": 3,
+      "tend": 4,
       "scout": 1,
       "search": 1
     },
@@ -44,13 +46,13 @@
       "read": 0.00702894,
       "sketch": 0.08411199999999999,
       "decide": 0.0087362,
-      "tend": 0.0043334,
+      "tend": 0.005882500000000001,
       "scout": 0.126288,
       "search": 0.0118108
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 14,
+      "stepDone": 15,
       "sparked": 1,
       "replan": 3
     },
@@ -68,7 +70,8 @@
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1,
       "wander https://www.dwitter.net/d/36982": 1,
       "propose ways": 1,
-      "wander tiny code toys people pay for": 1
+      "wander tiny code toys people pay for": 1,
+      "wander https://en.wikipedia.org/wiki/Deadalive": 1
     },
     "longestGapMinutes": 2
   },
@@ -88,18 +91,18 @@
     }
   },
   "allowance": {
-    "points": 1377,
+    "points": 1374,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 89
+    "minutes": 104
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.26594657,
+    "monthUsd": 7.26749567,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
