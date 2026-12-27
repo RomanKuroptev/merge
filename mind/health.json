@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-27T19:15:11.329Z",
+  "updatedAt": "2026-12-27T19:20:50.734Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T19:15:11.329Z",
+    "at": "2026-12-27T19:20:50.734Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: tinker, wandered from https://github.com/n1m21n/Infinite",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:95c8bef2",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/n1m21n/Infinite",
-      "until": "2026-12-27T19:20:47.161Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Shelf Tip Line: one-screen toy shelf with a plain tip line",
+      "until": "2026-12-27T20:20:50.734Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T18:50:47.161Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1255,
+    "ticks": 1261,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 20,
-      "read": 14,
+      "read": 15,
       "sketch": 2,
       "decide": 7,
       "tend": 4,
@@ -42,7 +44,7 @@
       "reflection": 0.056361999999999995,
       "morning": 0.0347615,
       "thought": 0.015307700000000002,
-      "read": 0.00787189,
+      "read": 0.00849044,
       "sketch": 0.08411199999999999,
       "decide": 0.01531068,
       "tend": 0.005882500000000001,
@@ -52,7 +54,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
+      "stepDone": 18,
       "sparked": 1,
       "replan": 5
     },
@@ -72,13 +74,14 @@
       "propose ways": 1,
       "wander tiny code toys people pay for": 1,
       "wander https://en.wikipedia.org/wiki/Deadalive": 1,
-      "wander https://github.com/n1m21n/Infinite": 1
+      "wander https://github.com/n1m21n/Infinite": 1,
+      "tinker Shelf Tip Line: one-screen toy shelf with a plain tip line": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 15,
       "max": 40
     }
   },
@@ -88,22 +91,22 @@
     },
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.267
+      "share": 0.264
     }
   },
   "allowance": {
-    "points": 1371,
+    "points": 1347,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 279
+    "minutes": 285
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.3001964,
+    "monthUsd": 7.30081495,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -134,14 +137,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 65,
-      "strangers": 65,
+      "trips": 66,
+      "strangers": 66,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.267,
+      "share": 0.264,
       "wouldFire": false
     },
     "draws": {
