@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-27T12:04:49.317Z",
+  "updatedAt": "2026-12-27T12:20:00.284Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T12:04:49.317Z",
+    "at": "2026-12-27T12:20:00.284Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:09d5f751",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-27T12:19:50.480Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-27T13:05:00.284Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T10:19:42.017Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 786,
+    "ticks": 801,
     "decideCalls": 3,
     "callsByKind": {
       "reflection": 2,
@@ -33,7 +34,7 @@
       "read": 9,
       "sketch": 2,
       "decide": 2,
-      "tend": 1
+      "tend": 2
     },
     "spendByKind": {
       "reflection": 0.056361999999999995,
@@ -42,11 +43,11 @@
       "read": 0.0052534700000000005,
       "sketch": 0.08411199999999999,
       "decide": 0.0038264,
-      "tend": 0.0011936
+      "tend": 0.0029007
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 7,
+      "stepDone": 8,
       "sparked": 1,
       "replan": 1
     },
@@ -59,7 +60,7 @@
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
       "wander https://en.wikipedia.org/wiki/December_27": 1,
       "tend workshop": 2,
-      "rest": 1,
+      "rest": 2,
       "wander https://github.com/lewodro/fieldwork": 1,
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1
     },
@@ -86,11 +87,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 148
+    "minutes": 163
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.1126666,
+    "monthUsd": 7.1143737,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
