@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-27T09:19:07.886Z",
+  "updatedAt": "2026-12-27T09:34:38.797Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T09:19:07.886Z",
+    "at": "2026-12-27T09:34:38.797Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/5: rest",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:11f6897b",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-27T09:34:36.948Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-12-27T10:19:38.797Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T07:04:26.499Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 615,
+    "ticks": 632,
     "decideCalls": 2,
     "callsByKind": {
       "reflection": 1,
@@ -32,7 +33,8 @@
       "thought": 4,
       "read": 5,
       "sketch": 1,
-      "decide": 1
+      "decide": 1,
+      "tend": 1
     },
     "spendByKind": {
       "reflection": 0.030546,
@@ -40,11 +42,12 @@
       "thought": 0.0030908,
       "read": 0.00245066,
       "sketch": 0.041819,
-      "decide": 0.00147875
+      "decide": 0.00147875,
+      "tend": 0.0011936
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3,
+      "stepDone": 4,
       "sparked": 1
     },
     "failures": 0,
@@ -55,7 +58,8 @@
       "wander https://www.dwitter.net/d/36985": 1,
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
       "wander https://en.wikipedia.org/wiki/December_27": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
@@ -79,12 +83,12 @@
     "dailySetOn": "2026-12-20"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 134
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.03512404,
+    "monthUsd": 7.03631764,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
