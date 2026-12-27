@@ -1,54 +1,58 @@
 {
-  "updatedAt": "2026-12-27T15:50:22.533Z",
+  "updatedAt": "2026-12-27T16:05:31.558Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T15:50:22.533Z",
+    "at": "2026-12-27T16:05:31.558Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: tend, wandered from tiny code toys people pay for",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:b67bfce5",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "tiny code toys people pay for",
-      "until": "2026-12-27T16:05:23.277Z",
+      "index": 1,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-27T16:35:31.558Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T15:35:23.277Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1016,
+    "ticks": 1032,
     "decideCalls": 5,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 14,
-      "read": 11,
+      "read": 13,
       "sketch": 2,
       "decide": 4,
       "tend": 3,
-      "scout": 1
+      "scout": 1,
+      "search": 1
     },
     "spendByKind": {
       "reflection": 0.056361999999999995,
       "morning": 0.0347615,
       "thought": 0.010767400000000002,
-      "read": 0.005841740000000001,
+      "read": 0.00702894,
       "sketch": 0.08411199999999999,
       "decide": 0.0087362,
       "tend": 0.0043334,
-      "scout": 0.126288
+      "scout": 0.126288,
+      "search": 0.0118108
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "sparked": 1,
       "replan": 3
     },
@@ -60,7 +64,7 @@
       "wander https://www.dwitter.net/d/36985": 1,
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
       "wander https://en.wikipedia.org/wiki/December_27": 1,
-      "tend workshop": 3,
+      "tend workshop": 4,
       "rest": 3,
       "wander https://github.com/lewodro/fieldwork": 1,
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1,
@@ -72,30 +76,32 @@
   },
   "quotas": {
     "readings": {
-      "used": 11,
+      "used": 13,
       "max": 40
     }
   },
   "web": {
-    "pausedHosts": {},
+    "pausedHosts": {
+      "tinytabby.itch.io": "2026-12-28T16:05:36.136Z"
+    },
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.264
+      "share": 0.258
     }
   },
   "allowance": {
-    "points": 1379,
+    "points": 1377,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 59
+    "minutes": 75
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.25217957,
+    "monthUsd": 7.26517757,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -126,14 +132,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 63,
-      "strangers": 63,
+      "trips": 64,
+      "strangers": 64,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.264,
+      "share": 0.258,
       "wouldFire": false
     },
     "draws": {
@@ -142,14 +148,15 @@
       "constraintsRefused": 0
     },
     "places": {
-      "wouldFire": 0,
+      "wouldFire": 1,
       "repeatedPlace": 0,
-      "stuckInOnePlace": 0,
+      "stuckInOnePlace": 1,
       "weekendRevisit": 0
     }
   },
   "warnings": [
-    "started \"tend workshop\" 3 times today",
-    "started \"rest\" 3 times today"
+    "started \"tend workshop\" 4 times today",
+    "started \"rest\" 3 times today",
+    "tinytabby.itch.io is paused until 2026-12-28T16:05Z (it answered 429 or 403)"
   ]
 }
