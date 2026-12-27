@@ -1,37 +1,38 @@
 {
-  "updatedAt": "2026-12-27T20:05:47.812Z",
+  "updatedAt": "2026-12-27T20:20:59.544Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T20:05:47.812Z",
+    "at": "2026-12-27T20:20:59.544Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/3: rest, sketched \"Shelf Tip Line\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:95c8bef2",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Shelf Tip Line: one-screen toy shelf with a plain tip line",
-      "until": "2026-12-27T20:20:50.734Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-27T21:05:59.544Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T18:50:47.161Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1315,
+    "ticks": 1333,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 21,
       "read": 15,
-      "sketch": 2,
+      "sketch": 3,
       "decide": 7,
       "tend": 4,
       "scout": 1,
@@ -43,7 +44,7 @@
       "morning": 0.0347615,
       "thought": 0.016083000000000004,
       "read": 0.00849044,
-      "sketch": 0.08411199999999999,
+      "sketch": 0.12276299999999998,
       "decide": 0.01531068,
       "tend": 0.005882500000000001,
       "scout": 0.126288,
@@ -52,7 +53,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "sparked": 1,
       "replan": 5
     },
@@ -65,7 +66,7 @@
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
       "wander https://en.wikipedia.org/wiki/December_27": 1,
       "tend workshop": 4,
-      "rest": 4,
+      "rest": 5,
       "wander https://github.com/lewodro/fieldwork": 1,
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1,
       "wander https://www.dwitter.net/d/36982": 1,
@@ -100,11 +101,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 338
+    "minutes": 355
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.30159025,
+    "monthUsd": 7.34024125,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -120,17 +121,17 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 3,
+      "made": 4,
       "wouldFire": 0,
       "byKind": {
         "art": 1,
         "game": 1,
-        "tool": 1
+        "tool": 2
       }
     },
     "texts": {
-      "texts": 11,
-      "meanMaxSimilarity": 0.01834795180726739,
+      "texts": 10,
+      "meanMaxSimilarity": 0.020182746987994125,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
@@ -146,8 +147,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 3,
-      "constraintsOffered": 3,
+      "collisionsUsed": 4,
+      "constraintsOffered": 4,
       "constraintsRefused": 0
     },
     "places": {
@@ -159,7 +160,7 @@
   },
   "warnings": [
     "started \"tend workshop\" 4 times today",
-    "started \"rest\" 4 times today",
+    "started \"rest\" 5 times today",
     "tinytabby.itch.io is paused until 2026-12-28T16:05Z (it answered 429 or 403)"
   ]
 }
