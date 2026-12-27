@@ -1,37 +1,41 @@
 {
-  "updatedAt": "2026-12-27T15:19:49.590Z",
+  "updatedAt": "2026-12-27T15:35:23.277Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T15:19:49.590Z",
+    "at": "2026-12-27T15:35:23.277Z",
     "asleep": false,
-    "summary": "sync",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-27:23c485a5",
-    "stepsLeft": 0,
+    "planId": "2026-12-27:b67bfce5",
+    "stepsLeft": 3,
     "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-27T15:35:19.214Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "tiny code toys people pay for",
+      "until": "2026-12-27T16:05:23.277Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-27T13:05:08.090Z",
+    "lastReplanAt": "2026-12-27T15:35:23.277Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 985,
-    "decideCalls": 4,
+    "ticks": 1001,
+    "decideCalls": 5,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 13,
       "read": 11,
       "sketch": 2,
-      "decide": 3,
+      "decide": 4,
       "tend": 3,
       "scout": 1
     },
@@ -41,15 +45,15 @@
       "thought": 0.010018500000000001,
       "read": 0.005841740000000001,
       "sketch": 0.08411199999999999,
-      "decide": 0.00630595,
+      "decide": 0.0087362,
       "tend": 0.0043334,
       "scout": 0.126288
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "sparked": 1,
-      "replan": 2
+      "replan": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -64,7 +68,8 @@
       "wander https://github.com/lewodro/fieldwork": 1,
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1,
       "wander https://www.dwitter.net/d/36982": 1,
-      "propose ways": 1
+      "propose ways": 1,
+      "wander tiny code toys people pay for": 1
     },
     "longestGapMinutes": 2
   },
@@ -82,18 +87,18 @@
     }
   },
   "allowance": {
-    "points": 1382,
+    "points": 1379,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 29
+    "minutes": 44
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.24900042,
+    "monthUsd": 7.25143067,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
