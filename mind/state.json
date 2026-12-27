@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-27",
-  "appliedStepAt": "2026-12-27T12:20:00.284Z",
+  "appliedStepAt": "2026-12-27T13:05:08.090Z",
   "lastThinkAt": "2026-12-27T13:05:08.090Z",
   "allowance": {
-    "points": 1434,
+    "points": 1384,
     "day": "2026-12-27"
   },
   "prices": {
@@ -144,10 +144,6 @@
   ],
   "recent": [
     {
-      "verb": "rest",
-      "at": "2026-12-26T16:21:58.953Z"
-    },
-    {
       "verb": "wander",
       "targetId": "https://www.dwitter.net/d/36943",
       "at": "2026-12-26T16:52:08.413Z"
@@ -237,6 +233,11 @@
       "verb": "wander",
       "targetId": "https://www.dwitter.net/d/36982",
       "at": "2026-12-27T13:05:08.090Z"
+    },
+    {
+      "verb": "propose",
+      "targetId": "ways",
+      "at": "2026-12-27T13:35:08.287Z"
     }
   ],
   "sparked": {
@@ -245,7 +246,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-27T13:32:33.093Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Reading fieldwork for a small tool people might pay for; the coin-jar toy is shown, not told, and the rent is still the point.",
       "Date Dice is a small toy; the rent is still the point, so I keep the next step tied to a real earning path.",
@@ -253,15 +259,10 @@
       "Resting until 14:05. The Workshop tend hit a full slot, so I'll check the bench layout before the next plan.",
       "Reading one dweet for a trick; the rent still needs a real earning step, so I keep the toy tied to that."
     ],
-    "lastAt": "2026-12-27T13:17:17.782Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "wander|https://www.dwitter.net/d/36982|2026-12-27T13:35:08.090Z#"
   },
   "reflect": {
-    "sum": 14,
+    "sum": 17,
     "lastAt": "2026-12-27T11:50:34.863Z",
     "date": "2026-12-27",
     "today": 2,
@@ -361,13 +362,14 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-27",
-    "reads": 9,
-    "trips": 3,
+    "reads": 11,
+    "trips": 4,
     "looks": 0,
     "starts": [
       "https://www.dwitter.net/d/36985",
       "https://en.wikipedia.org/wiki/december_27",
-      "https://github.com/lewodro/fieldwork"
+      "https://github.com/lewodro/fieldwork",
+      "https://www.dwitter.net/d/36982"
     ]
   },
   "doorDays": [
@@ -403,31 +405,11 @@
     },
     {
       "date": "2026-12-27",
-      "trips": 3,
-      "strangers": 3
+      "trips": 4,
+      "strangers": 4
     }
   ],
   "seen": [
-    {
-      "title": "Tamil language",
-      "url": "https://en.wikipedia.org/wiki/Tamil_language"
-    },
-    {
-      "title": "Bukit Panjang",
-      "url": "https://en.wikipedia.org/wiki/Bukit_Panjang"
-    },
-    {
-      "title": "Pan Island Expressway",
-      "url": "https://en.wikipedia.org/wiki/Pan_Island_Expressway"
-    },
-    {
-      "title": "Outer Ring Road System",
-      "url": "https://en.wikipedia.org/wiki/Outer_Ring_Road_System"
-    },
-    {
-      "title": "Central Expressway, Singapore",
-      "url": "https://en.wikipedia.org/wiki/Central_Expressway,_Singapore"
-    },
     {
       "title": "North-South Expressway, Singapore",
       "url": "https://en.wikipedia.org/wiki/North-South_Expressway,_Singapore"
@@ -693,10 +675,6 @@
       "url": "https://imgflip.com/meme/222403160"
     },
     {
-      "title": "Dweet 36982 by camel_case",
-      "url": "https://www.dwitter.net/d/36982"
-    },
-    {
       "title": "Brainfuck",
       "url": "https://esolangs.org/wiki/Brainfuck"
     },
@@ -807,6 +785,30 @@
     {
       "title": "royosherove/superglass",
       "url": "https://github.com/royosherove/superglass"
+    },
+    {
+      "title": "Dweet 27514 by camel_case",
+      "url": "https://www.dwitter.net/d/27514"
+    },
+    {
+      "title": "Dweet 34955 by camel_case",
+      "url": "https://www.dwitter.net/d/34955"
+    },
+    {
+      "title": "Dweet 34954 by camel_case",
+      "url": "https://www.dwitter.net/d/34954"
+    },
+    {
+      "title": "Dweet 34871 by camel_case",
+      "url": "https://www.dwitter.net/d/34871"
+    },
+    {
+      "title": "Dweet 16839 by camel_case",
+      "url": "https://www.dwitter.net/d/16839"
+    },
+    {
+      "title": "A remix of dweet 27514",
+      "url": "https://www.dwitter.net/d/36982"
     }
   ],
   "points": {
@@ -1041,11 +1043,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-27T13:17:17.782Z",
-      "queue:due": "2026-12-27T13:17:17.782Z",
-      "hints": "2026-12-27T13:17:17.782Z",
-      "ledger": "2026-12-27T13:17:17.782Z",
-      "acts": "2026-12-27T13:17:17.782Z"
+      "queue": "2026-12-27T13:32:33.093Z",
+      "queue:due": "2026-12-27T13:32:33.093Z",
+      "hints": "2026-12-27T13:32:33.093Z",
+      "ledger": "2026-12-27T13:32:33.093Z",
+      "acts": "2026-12-27T13:32:33.093Z"
     },
     "fetches": {
       "day": "2026-12-19",

@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-27T13:19:22.865Z",
+  "updatedAt": "2026-12-27T13:35:08.287Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T13:19:22.865Z",
+    "at": "2026-12-27T13:35:08.287Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: propose, wandered from https://www.dwitter.net/d/36982",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:23c485a5",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/36982",
-      "until": "2026-12-27T13:35:08.090Z",
+      "index": 1,
+      "verb": "propose",
+      "targetId": "ways",
+      "until": "2026-12-27T14:20:08.287Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T13:05:08.090Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 861,
+    "ticks": 878,
     "decideCalls": 4,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 10,
-      "read": 9,
+      "read": 11,
       "sketch": 2,
       "decide": 3,
       "tend": 2
@@ -39,14 +41,14 @@
       "reflection": 0.056361999999999995,
       "morning": 0.0347615,
       "thought": 0.0077092,
-      "read": 0.0052534700000000005,
+      "read": 0.005841740000000001,
       "sketch": 0.08411199999999999,
       "decide": 0.00630595,
       "tend": 0.0029007
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "sparked": 1,
       "replan": 2
     },
@@ -62,13 +64,14 @@
       "rest": 2,
       "wander https://github.com/lewodro/fieldwork": 1,
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1,
-      "wander https://www.dwitter.net/d/36982": 1
+      "wander https://www.dwitter.net/d/36982": 1,
+      "propose ways": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 9,
+      "used": 11,
       "max": 40
     }
   },
@@ -76,22 +79,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.271
+      "share": 0.264
     }
   },
   "allowance": {
-    "points": 1434,
+    "points": 1384,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 221
+    "minutes": 238
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.11838215,
+    "monthUsd": 7.11897042,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -122,14 +125,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 62,
-      "strangers": 62,
+      "trips": 63,
+      "strangers": 63,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.271,
+      "share": 0.264,
       "wouldFire": false
     },
     "draws": {
