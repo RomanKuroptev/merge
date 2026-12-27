@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 7.2771643,
+  "spentUsd": 7.2994302,
   "calls": [
-    {
-      "at": "2026-12-19T18:38:56.836Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 767,
-      "cacheRead": 0,
-      "cacheWrite": 5215,
-      "output": 104,
-      "usd": 0.000780575
-    },
-    {
-      "at": "2026-12-19T19:37:38.762Z",
-      "kind": "sketch",
-      "model": "claude-sonnet-5-5",
-      "input": 8913,
-      "cacheRead": 0,
-      "cacheWrite": 5461,
-      "output": 825,
-      "usd": 0.0397285
-    },
     {
       "at": "2026-12-19T19:38:22.332Z",
       "kind": "thought",
@@ -5031,6 +5011,26 @@
       "cacheWrite": 5658,
       "output": 1828,
       "usd": 0.00226625
+    },
+    {
+      "at": "2026-12-27T18:52:39.866Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 594,
+      "cacheRead": 0,
+      "cacheWrite": 5228,
+      "output": 82,
+      "usd": 0.0007539
+    },
+    {
+      "at": "2026-12-27T19:00:01.438Z",
+      "kind": "weekly",
+      "model": "claude-sonnet-5-5",
+      "input": 8186,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 514,
+      "usd": 0.021512
     }
   ],
   "byKind": {
@@ -5043,12 +5043,12 @@
       "usd": 0.56629663
     },
     "thought": {
-      "calls": 431,
-      "input": 294256,
+      "calls": 432,
+      "input": 294850,
       "cacheRead": 104886,
-      "cacheWrite": 1768495,
-      "output": 44197,
-      "usd": 0.27363567
+      "cacheWrite": 1773723,
+      "output": 44279,
+      "usd": 0.27438957
     },
     "read": {
       "calls": 332,
@@ -5139,12 +5139,12 @@
       "usd": 0.073301
     },
     "weekly": {
-      "calls": 2,
-      "input": 11170,
+      "calls": 3,
+      "input": 19356,
       "cacheRead": 0,
       "cacheWrite": 3742,
-      "output": 930,
-      "usd": 0.040995
+      "output": 1444,
+      "usd": 0.062507
     },
     "found": {
       "calls": 2,
@@ -5252,5 +5252,5 @@
       "calls": 500
     }
   ],
-  "journalN": 780
+  "journalN": 782
 }
