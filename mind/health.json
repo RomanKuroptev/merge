@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-27T09:04:36.948Z",
+  "updatedAt": "2026-12-27T09:19:07.886Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T09:04:36.948Z",
+    "at": "2026-12-27T09:19:07.886Z",
     "asleep": false,
-    "summary": "step 4/5: tend, wandered from https://en.wikipedia.org/wiki/December_27",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,25 +24,28 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 600,
-    "decideCalls": 1,
+    "ticks": 615,
+    "decideCalls": 2,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
-      "thought": 3,
+      "thought": 4,
       "read": 5,
-      "sketch": 1
+      "sketch": 1,
+      "decide": 1
     },
     "spendByKind": {
       "reflection": 0.030546,
       "morning": 0.0347615,
-      "thought": 0.0022849,
+      "thought": 0.0030908,
       "read": 0.00245066,
-      "sketch": 0.041819
+      "sketch": 0.041819,
+      "decide": 0.00147875
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3
+      "stepDone": 3,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -79,11 +80,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 120
+    "minutes": 134
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.03283939,
+    "monthUsd": 7.03512404,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
