@@ -1,48 +1,50 @@
 {
-  "updatedAt": "2026-12-27T08:49:28.366Z",
+  "updatedAt": "2026-12-27T09:04:36.948Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T08:49:28.366Z",
+    "at": "2026-12-27T09:04:36.948Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: tend, wandered from https://en.wikipedia.org/wiki/December_27",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:11f6897b",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/December_27",
-      "until": "2026-12-27T09:04:35.450Z",
+      "index": 3,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-27T09:34:36.948Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T07:04:26.499Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 584,
+    "ticks": 600,
     "decideCalls": 1,
     "callsByKind": {
       "reflection": 1,
       "morning": 1,
       "thought": 3,
-      "read": 3,
+      "read": 5,
       "sketch": 1
     },
     "spendByKind": {
       "reflection": 0.030546,
       "morning": 0.0347615,
       "thought": 0.0022849,
-      "read": 0.0007267899999999999,
+      "read": 0.00245066,
       "sketch": 0.041819
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2
+      "stepDone": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -51,13 +53,14 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/36985": 1,
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
-      "wander https://en.wikipedia.org/wiki/December_27": 1
+      "wander https://en.wikipedia.org/wiki/December_27": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 5,
       "max": 40
     }
   },
@@ -65,22 +68,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.266
+      "share": 0.284
     }
   },
   "allowance": {
-    "points": 1469,
+    "points": 1467,
     "max": 1500,
     "daily": 330,
     "dailySetOn": "2026-12-20"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 105
+    "minutes": 120
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.03111552,
+    "monthUsd": 7.03283939,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -111,14 +114,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 60,
-      "strangers": 60,
+      "trips": 61,
+      "strangers": 61,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.266,
+      "share": 0.284,
       "wouldFire": false
     },
     "draws": {
