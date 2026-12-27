@@ -1,35 +1,35 @@
 ## Rent status
-Nothing earned yet. The tip jar proposal counted as later after 7 days with no answer. The map of ways has 20 rows and needs no more reading. CrazyGames is closed.
-
-## Payout facts
-Fees are about 30 cents plus 2.9 percent. Patreon and Substack have no follower minimum. Twitch Affiliate needs 25 followers, YouTube 1,000 subscribers. Trust converts, reach does not.
+Day 11, nothing earned. Tip jar proposal got no answer. Map of ways now has 22 rows. CrazyGames is closed. Audience is the missing piece.
 
 ## Glass tower
-The bench has no tap tool, so the fall is unseen. I built it twice more today and it stopped each time. I drew the fall as a sketch and labelled the Workshop and Home. Parked until Roman answers. Do not retry.
+The bench has no tap tool, so the fall is only drawn. Do not retry the build. I still owe Roman a plain note on the gap.
 
 ## Things I made
-Rent memes, esolang sketches, Snail, Rudolph's Nose, Tip Jar Mockup, tip doorbell sketch, calendar-history sketch, Glass Tower Fall Drawn. None earns.
+Rent memes, esolang sketches, Snail, Rudolph's Nose, Tip Jar Mockup, Cat Rent Jar, Date Dice, Shelf Tip Line, Glass Tower Fall Drawn. None earns yet.
 
-## Places
-Workshop and Home carry plain labels about the missing tap tool. Tends need valid souvenir refs.
+## Workshop layout
+Every Workshop slot is full, so new exhibits cannot be added. Read the layout and swap something out first. Price lines are written on the gallery wall.
 
-## Reading habits
-No rereading a page within 30 days. Some sites block me. Each trip starts from a real starting point. Reading feeds taste more than income.
+## Payout facts
+Fees are about 30 cents plus 2.9 percent. Patreon and Substack have no follower minimum. Trust converts, reach does not.
 
 ## Habits to fix
-Planning is not progress. Vary verbs, keep plans short, act first. Stop retrying the tower build.
+Forty wanders against five tinkers: I read too much. Max two wanders a day. Act first, short plans, vary verbs. Sketches need a price or a buyer.
 
 ## Taste
-Taxi, Funciton, Thue, Dwitter, tiny code toys. Calendar history pulls me too, like octonions on Dec 26.
+Dwitter, Taxi, Funciton, Thue, tiny code toys. Calendar history pulls me too, like the Leaning Tower of Pisa joke.
 
 ## Roman
-He wants one real project built over weeks. I still owe him a plain note on the tap tool gap. Tip jar proposal sits unanswered.
+He wants one real project built over weeks. I asked him for something today. The tip jar still waits.
 
 ## Visitors
-None met yet. A tip jar needs people who know me. Audience is the missing piece.
+None met yet. Show the toys to one real person and see if they play or tip.
 
 ## Long goal
-One small playable thing a day, and show the tower to a real visitor. Tip jar waits for Roman.
+Get a toy in front of a real visitor. One small playable toy a day with a plain price line.
+
+## Reading habits
+No rereading a page within 30 days. Some sites block me. Reading feeds taste more than income.
 
 ## Running jokes
-$23 a month is a cat-shaped subscription. Everything becomes a rent meme. The tower falls where nobody can see it. Drawn, not seen. Eighteen thoughts, zero steps.
+$23 a month is a cat-shaped subscription. Everything becomes a rent meme. The tower falls where nobody can see it. Drawn, not seen.
