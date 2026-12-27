@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-27T16:35:33.394Z",
+  "updatedAt": "2026-12-27T16:50:39.643Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T16:35:33.394Z",
+    "at": "2026-12-27T16:50:39.643Z",
     "asleep": false,
-    "summary": "step 3/4: wander, tended Workshop",
+    "summary": "",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,12 +24,12 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1064,
+    "ticks": 1079,
     "decideCalls": 5,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
-      "thought": 15,
+      "thought": 16,
       "read": 13,
       "sketch": 2,
       "decide": 4,
@@ -42,7 +40,7 @@
     "spendByKind": {
       "reflection": 0.056361999999999995,
       "morning": 0.0347615,
-      "thought": 0.011536400000000002,
+      "thought": 0.012304500000000003,
       "read": 0.00702894,
       "sketch": 0.08411199999999999,
       "decide": 0.0087362,
@@ -98,11 +96,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 104
+    "minutes": 119
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.26749567,
+    "monthUsd": 7.26826377,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -118,12 +116,12 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 5,
-      "wouldFire": 1,
+      "made": 4,
+      "wouldFire": 0,
       "byKind": {
-        "tool": 2,
         "art": 2,
-        "game": 1
+        "game": 1,
+        "tool": 1
       }
     },
     "texts": {
@@ -144,8 +142,8 @@
       "wouldFire": false
     },
     "draws": {
-      "collisionsUsed": 5,
-      "constraintsOffered": 5,
+      "collisionsUsed": 4,
+      "constraintsOffered": 4,
       "constraintsRefused": 0
     },
     "places": {
