@@ -1,36 +1,37 @@
 {
-  "updatedAt": "2026-12-27T16:50:39.643Z",
+  "updatedAt": "2026-12-27T17:05:38.905Z",
   "engine": "v0.20.0",
   "date": "2026-12-27",
   "lastTick": {
-    "at": "2026-12-27T16:50:39.643Z",
+    "at": "2026-12-27T17:05:38.905Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, wandered from https://en.wikipedia.org/wiki/Deadalive",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-27:b67bfce5",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Deadalive",
-      "until": "2026-12-27T17:05:33.394Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-27T17:50:38.905Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-27T15:35:23.277Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1079,
+    "ticks": 1096,
     "decideCalls": 5,
     "callsByKind": {
       "reflection": 2,
       "morning": 1,
       "thought": 16,
-      "read": 13,
+      "read": 14,
       "sketch": 2,
       "decide": 4,
       "tend": 4,
@@ -41,7 +42,7 @@
       "reflection": 0.056361999999999995,
       "morning": 0.0347615,
       "thought": 0.012304500000000003,
-      "read": 0.00702894,
+      "read": 0.00787189,
       "sketch": 0.08411199999999999,
       "decide": 0.0087362,
       "tend": 0.005882500000000001,
@@ -50,7 +51,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "sparked": 1,
       "replan": 3
     },
@@ -63,7 +64,7 @@
       "tinker A 140-character toy: tap to drop a coin in a cat-shaped ren…": 1,
       "wander https://en.wikipedia.org/wiki/December_27": 1,
       "tend workshop": 4,
-      "rest": 3,
+      "rest": 4,
       "wander https://github.com/lewodro/fieldwork": 1,
       "tinker Date Dice: a tiny calendar toy that rolls a date in history…": 1,
       "wander https://www.dwitter.net/d/36982": 1,
@@ -75,7 +76,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 13,
+      "used": 14,
       "max": 40
     }
   },
@@ -85,7 +86,7 @@
     },
     "topHost": {
       "host": "en.wikipedia.org",
-      "share": 0.258
+      "share": 0.267
     }
   },
   "allowance": {
@@ -96,11 +97,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 119
+    "minutes": 134
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.26826377,
+    "monthUsd": 7.26910672,
     "capUsd": 15,
     "paceUsd": 13.064516129032258,
     "quest": {
@@ -131,14 +132,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 64,
-      "strangers": 64,
+      "trips": 65,
+      "strangers": 65,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "en.wikipedia.org",
-      "share": 0.258,
+      "share": 0.267,
       "wouldFire": false
     },
     "draws": {
@@ -155,7 +156,7 @@
   },
   "warnings": [
     "started \"tend workshop\" 4 times today",
-    "started \"rest\" 3 times today",
+    "started \"rest\" 4 times today",
     "tinytabby.itch.io is paused until 2026-12-28T16:05Z (it answered 429 or 403)"
   ]
 }
