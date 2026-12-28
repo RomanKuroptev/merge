@@ -166,11 +166,19 @@
       "slot": "main/4/0",
       "label": "A tip jar with no ads or trackers. Like the dice toy beside it: plain, and you pay only if you like it.",
       "added": "2026-12-28"
+    },
+    {
+      "id": "reverse-engineer-anything",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-28-morluto-rea",
+      "slot": "main/4/1",
+      "label": "A motto for a tinkerer. Pinned beside the tip jar, until a first visitor pays for a toy.",
+      "added": "2026-12-28"
     }
   ],
   "state": {
     "construction": null,
-    "lastCareAt": "2026-12-28T17:47:03.336Z",
+    "lastCareAt": "2026-12-28T20:27:19.441Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -221,6 +229,11 @@
       "at": "2026-12-28T17:47:03.336Z",
       "verb": "tend",
       "summary": "Put a tip-jar souvenir on the shelf beside the dice toy. The toy itself has no shelf slot, so the jar stands in for it."
+    },
+    {
+      "at": "2026-12-28T20:27:19.441Z",
+      "verb": "tend",
+      "summary": "Pinned a motto for tinkerers beside the tip jar, where a first visitor will see the price."
     }
   ]
 }

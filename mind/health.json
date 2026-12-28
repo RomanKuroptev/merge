@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-28T20:22:28.130Z",
+  "updatedAt": "2026-12-28T20:27:19.441Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T20:22:28.130Z",
+    "at": "2026-12-28T20:27:19.441Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 4/4: rest, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:0a593bdc",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-28T20:27:19.082Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-28T21:27:19.441Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T18:47:10.251Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1424,
+    "ticks": 1430,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
@@ -35,7 +36,7 @@
       "read": 9,
       "propose": 1,
       "factcheck": 1,
-      "tend": 5,
+      "tend": 6,
       "art": 4
     },
     "spendByKind": {
@@ -47,13 +48,13 @@
       "read": 0.0058641150000000005,
       "propose": 0.090352,
       "factcheck": 0.030366,
-      "tend": 0.007688575,
+      "tend": 0.009267649999999999,
       "art": 0.0028342000000000003
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 8,
-      "stepDone": 21,
+      "stepDone": 22,
       "sparked": 1
     },
     "failures": 0,
@@ -67,7 +68,7 @@
       "tend workshop": 5,
       "wander https://github.com/aimrdy/dotta-experiments": 2,
       "write One-Button Dice, Plain Tip Line": 2,
-      "rest": 4,
+      "rest": 5,
       "wander https://github.com/EddizEge/nobody": 1,
       "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1,
       "tinker Dice Toy: one line of code, a plain price line": 1,
@@ -96,11 +97,11 @@
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 15
+    "minutes": 20
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.80186359,
+    "monthUsd": 7.80344267,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -151,6 +152,6 @@
   },
   "warnings": [
     "started \"tend workshop\" 5 times today",
-    "started \"rest\" 4 times today"
+    "started \"rest\" 5 times today"
   ]
 }
