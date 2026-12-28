@@ -1,29 +1,26 @@
 {
-  "updatedAt": "2026-12-28T21:12:01.151Z",
+  "updatedAt": "2026-12-28T21:27:28.058Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T21:12:01.151Z",
+    "at": "2026-12-28T21:27:28.058Z",
     "asleep": false,
     "summary": "sync",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:0a593bdc",
     "stepsLeft": 0,
-    "current": {
-      "index": 3,
-      "verb": "rest",
-      "until": "2026-12-28T21:27:19.441Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-28T18:47:10.251Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 1484,
+    "ticks": 1502,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
@@ -52,7 +49,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 8,
-      "stepDone": 22,
+      "stepDone": 23,
       "sparked": 1
     },
     "failures": 0,
@@ -95,7 +92,7 @@
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 65
+    "minutes": 80
   },
   "needsCritical": {},
   "spend": {
