@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-28T17:21:27.771Z",
+  "updatedAt": "2026-12-28T17:26:53.844Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T17:21:27.771Z",
+    "at": "2026-12-28T17:26:53.844Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: tend, wrote \"One-Button Dice: the plain price\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:057d3cca",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "One-Button Dice, Plain Tip Line",
-      "until": "2026-12-28T17:26:47.898Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-28T17:46:53.844Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T16:36:45.984Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1218,
+    "ticks": 1225,
     "decideCalls": 11,
     "callsByKind": {
       "reflection": 2,
@@ -36,7 +38,7 @@
       "propose": 1,
       "factcheck": 1,
       "tend": 4,
-      "art": 2
+      "art": 3
     },
     "spendByKind": {
       "reflection": 0.05709,
@@ -48,12 +50,12 @@
       "propose": 0.090352,
       "factcheck": 0.030366,
       "tend": 0.0060237,
-      "art": 0.0014386
+      "art": 0.00214845
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 7,
-      "stepDone": 16,
+      "stepDone": 17,
       "sparked": 1
     },
     "failures": 0,
@@ -71,7 +73,8 @@
       "wander https://github.com/EddizEge/nobody": 1,
       "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1,
       "tinker Dice Toy: one line of code, a plain price line": 1,
-      "write Glass Tower Fall, Drawn": 1
+      "write Glass Tower Fall, Drawn": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -86,18 +89,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1216,
+    "points": 1214,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 183
+    "minutes": 188
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.75437788,
+    "monthUsd": 7.75508773,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -122,8 +125,8 @@
       }
     },
     "texts": {
-      "texts": 9,
-      "meanMaxSimilarity": 0.018674234172127817,
+      "texts": 10,
+      "meanMaxSimilarity": 0.021378239326343605,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
