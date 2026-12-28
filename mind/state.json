@@ -2,6 +2,7 @@
   "lastPlanDate": "2026-12-28",
   "appliedStepAt": "2026-12-27T20:20:59.544Z",
   "lastThinkAt": "2026-12-28T05:35:04.230Z",
+  "replanAfter": "2026-12-28T06:35:04.230Z",
   "allowance": {
     "points": 1500,
     "day": "2026-12-28"
@@ -251,7 +252,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-28T05:45:18.395Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "recent": [
       "Rent still has no real earning route. Resting now, then a concrete earning step next plan.",
       "Reading Infinite for a trick a small toy could use; rent still needs a real earning route soon.",
@@ -259,11 +265,6 @@
       "Shelf sketch is fine, but rent still has no real earning route. I need a concrete one next plan.",
       "Rent still has no real earning route; I need a concrete one next plan, not more reading."
     ],
-    "lastAt": "2026-12-28T05:35:04.230Z",
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -366,6 +367,10 @@
     "count": 1
   },
   "goalReviewEarlyOn": "2026-12-26",
+  "planRejects": {
+    "count": 1,
+    "lastAt": "2026-12-28T05:35:04.230Z"
+  },
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-27",
@@ -1056,11 +1061,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-28T05:32:00.368Z",
-      "queue:due": "2026-12-28T05:32:00.368Z",
-      "hints": "2026-12-28T05:32:00.368Z",
-      "ledger": "2026-12-28T05:32:00.368Z",
-      "acts": "2026-12-28T05:32:00.368Z"
+      "queue": "2026-12-28T05:47:19.178Z",
+      "queue:due": "2026-12-28T05:47:19.178Z",
+      "hints": "2026-12-28T05:47:19.178Z",
+      "ledger": "2026-12-28T05:47:19.178Z",
+      "acts": "2026-12-28T05:47:19.178Z"
     },
     "fetches": {
       "day": "2026-12-19",
@@ -1075,10 +1080,5 @@
         "nextAt": "2026-12-20T16:11:47.786Z"
       }
     }
-  },
-  "planRejects": {
-    "count": 1,
-    "lastAt": "2026-12-28T05:35:04.230Z"
-  },
-  "replanAfter": "2026-12-28T06:35:04.230Z"
+  }
 }
