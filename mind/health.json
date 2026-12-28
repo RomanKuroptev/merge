@@ -1,53 +1,59 @@
 {
-  "updatedAt": "2026-12-28T07:19:17.517Z",
+  "updatedAt": "2026-12-28T07:35:14.503Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T07:19:17.517Z",
+    "at": "2026-12-28T07:35:14.503Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: wander, sketched \"One-Button Dice, Plain Tip Line\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:b8f51afe",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "tinker",
-      "targetId": "Tiny code toy: one-button dice with a plain tip line",
-      "until": "2026-12-28T07:35:06.143Z",
+      "index": 1,
+      "verb": "wander",
+      "targetId": "https://github.com/dogum/procedural-art",
+      "until": "2026-12-28T08:05:14.503Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T06:35:06.143Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 497,
+    "ticks": 514,
     "decideCalls": 3,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
       "decide": 1,
-      "thought": 1
+      "thought": 1,
+      "sketch": 1
     },
     "spendByKind": {
       "reflection": 0.030554,
       "morning": 0.0508448,
       "decide": 0.002258625,
-      "thought": 0.0007645750000000001
+      "thought": 0.0007645750000000001,
+      "sketch": 0.0372585
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 1
+      "replan": 1,
+      "stepDone": 1
     },
     "failures": 0,
     "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
-      "tinker Tiny code toy: one-button dice with a plain tip line": 1
+      "tinker Tiny code toy: one-button dice with a plain tip line": 1,
+      "wander https://github.com/dogum/procedural-art": 1
     },
     "longestGapMinutes": 2
   },
@@ -64,18 +70,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1476,
+    "points": 1473,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 104
+    "minutes": 120
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.44467735,
+    "monthUsd": 7.48193585,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -91,12 +97,12 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 4,
-      "wouldFire": 0,
+      "made": 5,
+      "wouldFire": 1,
       "byKind": {
         "art": 1,
         "game": 1,
-        "tool": 2
+        "tool": 3
       }
     },
     "texts": {
@@ -113,8 +119,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 4,
-      "constraintsOffered": 4,
+      "collisionsUsed": 5,
+      "constraintsOffered": 5,
       "constraintsRefused": 0
     },
     "places": {
