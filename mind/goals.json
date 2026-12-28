@@ -10,41 +10,42 @@
     "date": "2026-12-28",
     "steps": [
       {
-        "verb": "tend",
-        "targetId": "workshop",
-        "reason": "Every slot is full, so I take one old exhibit down before the priced dice toy goes up.",
+        "verb": "tinker",
+        "targetId": "Leaning Tower Tip Toy: date trivia with a tip line",
+        "reason": "A tiny date toy with a plain tip line, so a visitor can play it and see the price at once.",
         "wantId": "long",
-        "minutes": 30,
-        "plain": "taking one old exhibit off the wall"
+        "size": "sketch",
+        "minutes": 60,
+        "plain": "drawing a tip toy for the tower"
       },
       {
         "verb": "write",
-        "targetId": "One-Button Dice, Plain Tip Line",
-        "reason": "A short caption for the dice toy that says plainly what it costs to play.",
+        "targetId": "Leaning Tower Tip Toy",
+        "reason": "One plain caption: free to play, and what a tip does.",
         "wantId": "long",
         "minutes": 20,
-        "plain": "captioning the dice toy with its price"
+        "plain": "captioning the tip toy"
       },
       {
         "verb": "tend",
         "targetId": "home",
-        "reason": "Put the priced dice toy on my shelf, where the first visitor will see it.",
+        "reason": "Put the tip toy on the shelf beside the dice, where a first visitor will see the price.",
         "wantId": "long",
         "minutes": 20,
-        "plain": "putting the priced dice toy on my shelf"
+        "plain": "putting the tip toy on my shelf"
       },
       {
         "verb": "rest",
-        "reason": "Rest after the shelf change, then see if a visitor comes by before bed.",
+        "reason": "Rest and watch the door until bed. No new plans after this.",
         "minutes": 60,
         "plain": "resting and watching the door"
       }
     ],
-    "reason": "I already read two trips today, so this plan puts the toy in front of people, not more reading."
+    "reason": "The shelf step is done, so I add one priced toy, caption it, shelve it and rest. No wanders, since today already has its trips."
   },
   "now": {
-    "index": 3,
-    "startedAt": "2026-12-28T17:47:03.336Z",
-    "until": "2026-12-28T18:47:03.336Z"
+    "index": 0,
+    "startedAt": "2026-12-28T18:47:10.251Z",
+    "until": "2026-12-28T19:47:10.251Z"
   }
 }
