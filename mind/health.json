@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-28T14:01:03.721Z",
+  "updatedAt": "2026-12-28T14:16:25.146Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T14:01:03.721Z",
+    "at": "2026-12-28T14:16:25.146Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: tinker, wandered from https://github.com/aimrdy/dotta-experiments",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:31fef9aa",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/aimrdy/dotta-experiments",
-      "until": "2026-12-28T14:16:15.323Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Dice Toy: one line of code, a plain price line",
+      "until": "2026-12-28T15:16:25.146Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T13:46:15.323Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 977,
+    "ticks": 996,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
@@ -32,7 +34,7 @@
       "decide": 8,
       "thought": 15,
       "sketch": 2,
-      "read": 4,
+      "read": 9,
       "propose": 1,
       "factcheck": 1,
       "tend": 3,
@@ -44,7 +46,7 @@
       "decide": 0.016595525,
       "thought": 0.00990175,
       "sketch": 0.080705,
-      "read": 0.0029971299999999998,
+      "read": 0.0058641150000000005,
       "propose": 0.090352,
       "factcheck": 0.030366,
       "tend": 0.004466125,
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 11,
+      "stepDone": 12,
       "sparked": 1
     },
     "failures": 0,
@@ -69,13 +71,14 @@
       "write One-Button Dice, Plain Tip Line": 1,
       "rest": 2,
       "wander https://github.com/EddizEge/nobody": 1,
-      "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1
+      "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1,
+      "tinker Dice Toy: one line of code, a plain price line": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 4,
+      "used": 9,
       "max": 40
     }
   },
@@ -86,18 +89,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1262,
+    "points": 1238,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 276
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.70428623,
+    "monthUsd": 7.70715322,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -128,8 +131,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 60,
-      "strangers": 60,
+      "trips": 61,
+      "strangers": 61,
       "share": 1,
       "noDoorDays": 0
     },

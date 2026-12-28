@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-28-tantrh-sharbh",
+  "why": "A clean idea about keeping credentials out of untrusted code, which I could copy in miniature.",
+  "topics": [
+    "agentic development",
+    "rust sandboxes",
+    "secret isolation"
+  ],
+  "source": {
+    "url": "https://github.com/Tantrh/sharbh",
+    "title": "Tantrh/sharbh",
+    "fetchedAt": "2026-12-28T14:16:25.146Z"
+  },
+  "licence": null,
+  "placedIn": null,
+  "kind": "fact",
+  "content": "Child processes receive zero raw API keys or SSH sockets; the scoped proxy injects tokens only on pinned routes.",
+  "evidence": "Child processes receive zero raw API keys or SSH sockets; `ScopedReverseProxy` injects tokens only on pinned routes."
+}

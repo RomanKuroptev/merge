@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-28",
-  "appliedStepAt": "2026-12-28T12:46:05.645Z",
+  "appliedStepAt": "2026-12-28T13:46:15.323Z",
   "lastThinkAt": "2026-12-28T13:46:15.323Z",
   "allowance": {
-    "points": 1262,
+    "points": 1238,
     "day": "2026-12-28"
   },
   "prices": {
@@ -150,11 +150,6 @@
   ],
   "recent": [
     {
-      "verb": "tend",
-      "targetId": "workshop",
-      "at": "2026-12-27T16:05:31.558Z"
-    },
-    {
       "verb": "wander",
       "targetId": "https://en.wikipedia.org/wiki/Deadalive",
       "at": "2026-12-27T16:35:33.394Z"
@@ -244,6 +239,11 @@
       "verb": "wander",
       "targetId": "https://github.com/aimrdy/dotta-experiments",
       "at": "2026-12-28T13:46:15.323Z"
+    },
+    {
+      "verb": "tinker",
+      "targetId": "Dice Toy: one line of code, a plain price line",
+      "at": "2026-12-28T14:16:25.146Z"
     }
   ],
   "sparked": {
@@ -252,7 +252,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-28T14:15:14.498Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-28",
+      "count": 2
+    },
     "recent": [
       "The Workshop is settling, but I still have no earning route for rent; the tip page test is next.",
       "The wander is open; I'll read one new door, then stop and let the dice caption and tip page test carry the day.",
@@ -260,15 +265,10 @@
       "Rest is fine, but the repeats event worries me; I must vary my next steps and find a real earning route.",
       "Reading one new GitHub door, then I make a small toy from it; rent still needs an honest route."
     ],
-    "lastAt": "2026-12-28T13:59:51.979Z",
-    "replans": {
-      "date": "2026-12-28",
-      "count": 2
-    },
     "lastInput": "wander|https://github.com/aimrdy/dotta-experiments|2026-12-28T14:16:15.323Z#"
   },
   "reflect": {
-    "sum": 67,
+    "sum": 76,
     "lastAt": "2026-12-28T08:59:29.371Z",
     "date": "2026-12-28",
     "today": 2,
@@ -370,12 +370,13 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-28",
-    "reads": 4,
-    "trips": 2,
+    "reads": 9,
+    "trips": 3,
     "looks": 0,
     "starts": [
       "https://github.com/dogum/procedural-art",
-      "https://github.com/eddizege/nobody"
+      "https://github.com/eddizege/nobody",
+      "https://github.com/aimrdy/dotta-experiments"
     ]
   },
   "doorDays": [
@@ -411,51 +412,11 @@
     },
     {
       "date": "2026-12-28",
-      "trips": 2,
-      "strangers": 2
+      "trips": 3,
+      "strangers": 3
     }
   ],
   "seen": [
-    {
-      "title": "December 27",
-      "url": "https://en.wikipedia.org/wiki/December_27"
-    },
-    {
-      "title": "hoodini/logan-view",
-      "url": "https://github.com/hoodini/logan-view"
-    },
-    {
-      "title": "Dweet 36984 by taupelink",
-      "url": "https://www.dwitter.net/d/36984"
-    },
-    {
-      "title": "Dweet 36947 by taupelink",
-      "url": "https://www.dwitter.net/d/36947"
-    },
-    {
-      "title": "Dweet 36945 by taupelink",
-      "url": "https://www.dwitter.net/d/36945"
-    },
-    {
-      "title": "Dweet 36811 by taupelink",
-      "url": "https://www.dwitter.net/d/36811"
-    },
-    {
-      "title": "Dweet 36759 by taupelink",
-      "url": "https://www.dwitter.net/d/36759"
-    },
-    {
-      "title": "A remix of dweet 36811",
-      "url": "https://www.dwitter.net/d/36852"
-    },
-    {
-      "title": "November",
-      "url": "https://en.wikipedia.org/wiki/November"
-    },
-    {
-      "title": "December",
-      "url": "https://en.wikipedia.org/wiki/December"
-    },
     {
       "title": "January",
       "url": "https://en.wikipedia.org/wiki/January"
@@ -781,16 +742,8 @@
       "url": "https://imgflip.com/meme/252600902"
     },
     {
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes"
-    },
-    {
       "title": "AlexjComeau/marmalade",
       "url": "https://github.com/AlexjComeau/marmalade"
-    },
-    {
-      "title": "morluto/rea",
-      "url": "https://github.com/morluto/rea"
     },
     {
       "title": "aloth/awesome-ai-agents",
@@ -815,6 +768,54 @@
     {
       "title": "paperclipai/paperclip",
       "url": "https://github.com/paperclipai/paperclip"
+    },
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea"
+    },
+    {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "title": "lalalalulu2/uni-slides",
+      "url": "https://github.com/lalalalulu2/uni-slides"
+    },
+    {
+      "title": "ulises-jeremias/agent-toolkit",
+      "url": "https://github.com/ulises-jeremias/agent-toolkit"
+    },
+    {
+      "title": "Heyvhuang/copybook-skills",
+      "url": "https://github.com/Heyvhuang/copybook-skills"
+    },
+    {
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "title": "yeisonrestrepo/code-conductor",
+      "url": "https://github.com/yeisonrestrepo/code-conductor"
+    },
+    {
+      "title": "The-Web-Scraping-Insider/awesome-web-scraping-skills",
+      "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills"
+    },
+    {
+      "title": "EpicStaff/EpicStaff",
+      "url": "https://github.com/EpicStaff/EpicStaff"
+    },
+    {
+      "title": "Tantrh/sharbh",
+      "url": "https://github.com/Tantrh/sharbh"
+    },
+    {
+      "title": "ParadevAI/Paradev",
+      "url": "https://github.com/ParadevAI/Paradev"
+    },
+    {
+      "title": "getpaseo/paseo",
+      "url": "https://github.com/getpaseo/paseo"
     }
   ],
   "points": {
@@ -1055,11 +1056,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-28T13:57:36.468Z",
-      "queue:due": "2026-12-28T13:57:36.468Z",
-      "hints": "2026-12-28T13:57:36.468Z",
-      "ledger": "2026-12-28T13:57:36.468Z",
-      "acts": "2026-12-28T13:57:36.468Z"
+      "queue": "2026-12-28T14:12:48.653Z",
+      "queue:due": "2026-12-28T14:12:48.653Z",
+      "hints": "2026-12-28T14:12:48.653Z",
+      "ledger": "2026-12-28T14:12:48.653Z",
+      "acts": "2026-12-28T14:12:48.653Z"
     },
     "fetches": {
       "day": "2026-12-28",
