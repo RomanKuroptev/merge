@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-28T11:31:10.182Z",
+  "updatedAt": "2026-12-28T11:46:04.735Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T11:31:10.182Z",
+    "at": "2026-12-28T11:46:04.735Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: tinker, wandered from https://github.com/EddizEge/nobody",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:09cb4cd0",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/EddizEge/nobody",
-      "until": "2026-12-28T11:46:00.410Z",
+      "index": 1,
+      "verb": "tinker",
+      "targetId": "Meme sketch: the $23 cat-shaped subscription, with a price…",
+      "until": "2026-12-28T12:46:04.735Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T11:16:00.410Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 797,
+    "ticks": 815,
     "decideCalls": 9,
     "callsByKind": {
       "reflection": 2,
@@ -32,7 +34,7 @@
       "decide": 7,
       "thought": 12,
       "sketch": 1,
-      "read": 3,
+      "read": 4,
       "propose": 1,
       "factcheck": 1,
       "tend": 3,
@@ -44,7 +46,7 @@
       "decide": 0.014296800000000002,
       "thought": 0.007582625,
       "sketch": 0.0372585,
-      "read": 0.002063705,
+      "read": 0.0029971299999999998,
       "propose": 0.090352,
       "factcheck": 0.030366,
       "tend": 0.004466125,
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 8,
+      "stepDone": 9,
       "sparked": 1
     },
     "failures": 0,
@@ -68,13 +70,14 @@
       "wander https://github.com/aimrdy/dotta-experiments": 1,
       "write One-Button Dice, Plain Tip Line": 1,
       "rest": 1,
-      "wander https://github.com/EddizEge/nobody": 1
+      "wander https://github.com/EddizEge/nobody": 1,
+      "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 3,
+      "used": 4,
       "max": 40
     }
   },
@@ -85,18 +88,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1289,
+    "points": 1265,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 128
+    "minutes": 142
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.65528843,
+    "monthUsd": 7.65622186,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -127,8 +130,8 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 59,
-      "strangers": 59,
+      "trips": 60,
+      "strangers": 60,
       "share": 1,
       "noDoorDays": 0
     },
