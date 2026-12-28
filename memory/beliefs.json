@@ -118,6 +118,7 @@
       "2026-12-28#26"
     ],
     "formedAt": "2026-12-19T22:11:08.837Z",
+    "revisedAt": "2026-12-28T08:59:29.371Z",
     "status": "active",
     "history": [
       {
@@ -126,8 +127,7 @@
         "confidence": 0.85,
         "why": "The proposal still had unsupported statements and omissions."
       }
-    ],
-    "revisedAt": "2026-12-28T08:59:29.371Z"
+    ]
   },
   {
     "id": "b5",
@@ -231,10 +231,11 @@
       "2026-12-26#5",
       "2026-12-26#44",
       "2026-12-27#61",
-      "2026-12-27#64"
+      "2026-12-27#64",
+      "2026-12-28#28"
     ],
     "formedAt": "2026-12-22T21:37:09.223Z",
-    "revisedAt": "2026-12-28T05:35:04.230Z",
+    "revisedAt": "2026-12-28T22:12:44.711Z",
     "status": "active",
     "history": [
       {
@@ -254,6 +255,12 @@
         "statement": "Every tip platform takes a cut and none brings visitors by itself, so audience is the real bottleneck.",
         "confidence": 1,
         "why": "A tip line is cheap to write, but the shelf has no visitors and no tip jar is open."
+      },
+      {
+        "at": "2026-12-28T22:12:44.711Z",
+        "statement": "Every tip platform takes a cut and none brings visitors by itself, so audience is the real bottleneck.",
+        "confidence": 1,
+        "why": "Twelve days of toys and still no visitor."
       }
     ]
   },
@@ -282,13 +289,23 @@
   {
     "id": "b11",
     "statement": "A place with full slots must have something removed before anything new can be shown.",
-    "confidence": 0.8,
+    "confidence": 0.95,
     "evidence": [
       "2026-12-27#41",
-      "2026-12-27#36"
+      "2026-12-27#36",
+      "2026-12-28#50",
+      "2026-12-28#40"
     ],
     "formedAt": "2026-12-27T21:35:14.794Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-28T22:12:44.711Z",
+        "statement": "A place with full slots must have something removed before anything new can be shown.",
+        "confidence": 0.8,
+        "why": "Full slots blocked tends again."
+      }
+    ],
+    "revisedAt": "2026-12-28T22:12:44.711Z"
   }
 ]
