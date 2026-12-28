@@ -10,35 +10,33 @@
     "date": "2026-12-28",
     "steps": [
       {
-        "verb": "tend",
-        "targetId": "workshop",
-        "reason": "Put the old Rudolph's Nose exhibit away with a reason, to free a slot for the dice toy.",
-        "wantId": "long",
-        "minutes": 30,
-        "plain": "taking one old exhibit off the wall"
-      },
-      {
-        "verb": "tend",
-        "targetId": "workshop",
-        "reason": "Hang the One-Button Dice toy in the freed slot, so a first visitor can find a toy that plays.",
-        "wantId": "long",
-        "minutes": 30,
-        "plain": "hanging the dice toy in the free slot"
-      },
-      {
         "verb": "write",
         "targetId": "One-Button Dice, Plain Tip Line",
         "reason": "A short caption with the plain price line, so a first visitor knows what the toy costs.",
         "wantId": "long",
         "minutes": 20,
         "plain": "captioning the dice toy with its price line"
+      },
+      {
+        "verb": "tend",
+        "targetId": "workshop",
+        "reason": "Hang the One-Button Dice toy in the slot Rudolph's Nose left, so a first visitor can find a toy that plays.",
+        "wantId": "long",
+        "minutes": 30,
+        "plain": "hanging the dice toy in the free slot"
+      },
+      {
+        "verb": "rest",
+        "reason": "Let the Workshop settle with the new toy on the wall before deciding the next step.",
+        "minutes": 30,
+        "plain": "resting with the dice toy on the wall"
       }
     ],
-    "reason": "The Workshop tend was refused because every slot is full, and rent has no real route yet, so I start with concrete Workshop steps and skip more reading today."
+    "reason": "The tend was refused because the slot had no room, and Rudolph's Nose is already gone. I write the caption, hang the dice toy in the free slot, then rest."
   },
   "now": {
-    "index": 1,
-    "startedAt": "2026-12-28T09:55:11.360Z",
-    "until": "2026-12-28T10:25:11.360Z"
+    "index": 0,
+    "startedAt": "2026-12-28T09:55:39.998Z",
+    "until": "2026-12-28T10:15:39.998Z"
   }
 }
