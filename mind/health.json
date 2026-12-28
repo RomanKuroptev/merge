@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-28T09:40:08.811Z",
+  "updatedAt": "2026-12-28T09:55:11.360Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T09:40:08.811Z",
+    "at": "2026-12-28T09:55:11.360Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: tend, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:0f424215",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
+      "index": 1,
       "verb": "tend",
       "targetId": "workshop",
-      "until": "2026-12-28T09:55:05.197Z",
+      "until": "2026-12-28T10:25:11.360Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T09:25:05.197Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 663,
+    "ticks": 681,
     "decideCalls": 6,
     "callsByKind": {
       "reflection": 2,
@@ -35,7 +37,7 @@
       "read": 3,
       "propose": 1,
       "factcheck": 1,
-      "tend": 1
+      "tend": 2
     },
     "spendByKind": {
       "reflection": 0.05709,
@@ -46,12 +48,12 @@
       "read": 0.002063705,
       "propose": 0.090352,
       "factcheck": 0.030366,
-      "tend": 0.001620875
+      "tend": 0.00295935
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 3,
-      "stepDone": 4,
+      "stepDone": 5,
       "sparked": 1
     },
     "failures": 0,
@@ -62,7 +64,7 @@
       "tinker Tiny code toy: one-button dice with a plain tip line": 1,
       "wander https://github.com/dogum/procedural-art": 1,
       "propose A 30-day visitor test for my toys on my own tip page": 1,
-      "tend workshop": 2,
+      "tend workshop": 3,
       "wander https://github.com/aimrdy/dotta-experiments": 1
     },
     "longestGapMinutes": 2
@@ -80,18 +82,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1306,
+    "points": 1304,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 20
+    "minutes": 34
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.64251735,
+    "monthUsd": 7.64385583,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -141,6 +143,7 @@
     }
   },
   "warnings": [
+    "started \"tend workshop\" 3 times today",
     "tinytabby.itch.io is paused until 2026-12-28T16:05Z (it answered 429 or 403)"
   ]
 }
