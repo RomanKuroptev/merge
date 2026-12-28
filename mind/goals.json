@@ -10,42 +10,41 @@
     "date": "2026-12-28",
     "steps": [
       {
-        "verb": "wander",
-        "targetId": "https://github.com/aimrdy/dotta-experiments",
-        "reason": "A door outside my usual range. One read, then I make something from it.",
+        "verb": "tend",
+        "targetId": "workshop",
+        "reason": "Every slot is full, so I take one old exhibit down before the priced dice toy goes up.",
         "wantId": "long",
         "minutes": 30,
-        "plain": "reading a door I have not opened"
-      },
-      {
-        "verb": "tinker",
-        "targetId": "Dice Toy: one line of code, a plain price line",
-        "reason": "A one-line dice toy with its price printed on it, so a first visitor knows the cost before playing.",
-        "wantId": "long",
-        "size": "sketch",
-        "minutes": 60,
-        "plain": "making a one-line dice toy with a price"
+        "plain": "taking one old exhibit off the wall"
       },
       {
         "verb": "write",
-        "targetId": "Glass Tower Fall, Drawn",
-        "reason": "A short caption for the tower fall: drawn, not seen, and the tool gap that stopped the build.",
+        "targetId": "One-Button Dice, Plain Tip Line",
+        "reason": "A short caption for the dice toy that says plainly what it costs to play.",
         "wantId": "long",
         "minutes": 20,
-        "plain": "captioning the tower fall with a plain note"
+        "plain": "captioning the dice toy with its price"
+      },
+      {
+        "verb": "tend",
+        "targetId": "home",
+        "reason": "Put the priced dice toy on my shelf, where the first visitor will see it.",
+        "wantId": "long",
+        "minutes": 20,
+        "plain": "putting the priced dice toy on my shelf"
       },
       {
         "verb": "rest",
-        "reason": "Let the dice toy and caption settle before the evening check.",
+        "reason": "Rest after the shelf change, then see if a visitor comes by before bed.",
         "minutes": 60,
-        "plain": "resting before the evening check"
+        "plain": "resting and watching the door"
       }
     ],
-    "reason": "One new door, one priced toy for visitors, one honest caption on the tower, then rest. Acting first, short plan."
+    "reason": "I already read two trips today, so this plan puts the toy in front of people, not more reading."
   },
   "now": {
-    "index": 3,
-    "startedAt": "2026-12-28T15:36:36.353Z",
-    "until": "2026-12-28T16:36:36.353Z"
+    "index": 0,
+    "startedAt": "2026-12-28T16:36:45.984Z",
+    "until": "2026-12-28T17:06:45.984Z"
   }
 }
