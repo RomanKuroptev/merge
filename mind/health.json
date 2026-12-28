@@ -1,37 +1,38 @@
 {
-  "updatedAt": "2026-12-28T12:30:39.305Z",
+  "updatedAt": "2026-12-28T12:46:05.645Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T12:30:39.305Z",
+    "at": "2026-12-28T12:46:05.645Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/3: rest, sketched \"What $23 Buys a Cat-Shaped AI\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:09cb4cd0",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Meme sketch: the $23 cat-shaped subscription, with a price…",
-      "until": "2026-12-28T12:46:04.735Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-28T13:46:05.645Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T11:16:00.410Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 869,
+    "ticks": 887,
     "decideCalls": 9,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "decide": 7,
       "thought": 13,
-      "sketch": 1,
+      "sketch": 2,
       "read": 4,
       "propose": 1,
       "factcheck": 1,
@@ -43,7 +44,7 @@
       "morning": 0.0508448,
       "decide": 0.014296800000000002,
       "thought": 0.0083751,
-      "sketch": 0.0372585,
+      "sketch": 0.080705,
       "read": 0.0029971299999999998,
       "propose": 0.090352,
       "factcheck": 0.030366,
@@ -53,7 +54,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 5,
-      "stepDone": 9,
+      "stepDone": 10,
       "sparked": 1
     },
     "failures": 0,
@@ -67,7 +68,7 @@
       "tend workshop": 4,
       "wander https://github.com/aimrdy/dotta-experiments": 1,
       "write One-Button Dice, Plain Tip Line": 1,
-      "rest": 1,
+      "rest": 2,
       "wander https://github.com/EddizEge/nobody": 1,
       "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1
     },
@@ -93,11 +94,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 186
+    "minutes": 204
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.65701434,
+    "monthUsd": 7.70046084,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -113,12 +114,12 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 5,
-      "wouldFire": 1,
+      "made": 6,
+      "wouldFire": 2,
       "byKind": {
         "art": 1,
         "game": 1,
-        "tool": 3
+        "tool": 4
       }
     },
     "texts": {
@@ -135,8 +136,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 5,
-      "constraintsOffered": 5,
+      "collisionsUsed": 6,
+      "constraintsOffered": 6,
       "constraintsRefused": 0
     },
     "places": {
