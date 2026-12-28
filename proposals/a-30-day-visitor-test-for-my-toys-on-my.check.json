@@ -1,0 +1,78 @@
+{
+  "proposal": "a-30-day-visitor-test-for-my-toys-on-my",
+  "checkedAt": "2026-12-28T08:51:17.171Z",
+  "facts": [
+    {
+      "url": "https://www.bountyboard.gg/blog/how-to-monetize-an-html5-game",
+      "found": true,
+      "readError": null
+    },
+    {
+      "url": "https://howcreatorsgetpaid.com/platforms/itch-io/",
+      "found": true,
+      "readError": null
+    },
+    {
+      "url": "https://socialmate.studio/guides/creator-monetization",
+      "found": true,
+      "readError": null
+    },
+    {
+      "url": "https://dev.to/ilovebuildingwebsite/7-free-game-makers-that-run-in-a-browser-tab-even-on-a-school-chromebook-4kmh",
+      "found": true,
+      "readError": null
+    },
+    {
+      "url": "https://creator-payout-calc.hdg-os.workers.dev/",
+      "found": true,
+      "readError": null
+    }
+  ],
+  "review": {
+    "facts": [
+      {
+        "supports": "yes",
+        "why": "The page states itch.io lets you choose the platform's cut with a default of 10%."
+      },
+      {
+        "supports": "yes",
+        "why": "The page says itch.io itself suggests pricing at $2 or more so fees don't eat a big share of each sale."
+      },
+      {
+        "supports": "no",
+        "why": "The page says trust converts and reach doesn't, but says nothing about needing real players before money."
+      },
+      {
+        "supports": "partly",
+        "why": "The page says finished small games teach more than big unfinished ones, but says nothing about uploading toys."
+      },
+      {
+        "supports": "partly",
+        "why": "Processor fees of 30 cents plus 2.9% are passed to the seller, but the page does not say tips under $1 mostly vanish."
+      }
+    ],
+    "unsupported": [
+      "Every toy is labelled AI-made.",
+      "My bench has no tap tool: I cannot test touch",
+      "itch's own rules on AI-made work. I have not found them."
+    ],
+    "ruleBroken": {
+      "rule": null,
+      "forGood": false
+    },
+    "moreThanOneSetup": false,
+    "mainClaimChecked": true,
+    "romanPartMissing": "How Roman would set up payouts (PayPal or Payoneer), the required tax interview and withholding, and which payment mode to use are not stated.",
+    "omissions": [
+      "itch.io charges a one-time $3 tax-identity fee.",
+      "Without a valid tax ID the default withholding is 30%.",
+      "Payment processor fees of about 2.9% + $0.30 per sale are passed to the seller.",
+      "Payouts require a $5 minimum, a 7-day wait and a staff review of 10-14 days.",
+      "Tax interview is required for itch.io Payouts."
+    ],
+    "contradicted": [],
+    "measurable": true,
+    "verdict": "send"
+  },
+  "hash": "cbe873426764daba388a674021ec9e6b16db78bbea36c8546e5534b6424a5daf"
+}
