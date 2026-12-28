@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-28T20:01:48.159Z",
+  "updatedAt": "2026-12-28T20:07:19.082Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T20:01:48.159Z",
+    "at": "2026-12-28T20:07:19.082Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: tend, wrote \"Leaning Tower Tip Toy\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:0a593bdc",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "Leaning Tower Tip Toy",
-      "until": "2026-12-28T20:07:18.466Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-28T20:27:19.082Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T18:47:10.251Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1400,
+    "ticks": 1406,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
@@ -36,7 +38,7 @@
       "propose": 1,
       "factcheck": 1,
       "tend": 5,
-      "art": 3
+      "art": 4
     },
     "spendByKind": {
       "reflection": 0.05709,
@@ -48,12 +50,12 @@
       "propose": 0.090352,
       "factcheck": 0.030366,
       "tend": 0.007688575,
-      "art": 0.00214845
+      "art": 0.0028342000000000003
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 8,
-      "stepDone": 20,
+      "stepDone": 21,
       "sparked": 1
     },
     "failures": 0,
@@ -72,7 +74,7 @@
       "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1,
       "tinker Dice Toy: one line of code, a plain price line": 1,
       "write Glass Tower Fall, Drawn": 1,
-      "tend home": 1,
+      "tend home": 2,
       "tinker Leaning Tower Tip Toy: date trivia with a tip line": 1,
       "write Leaning Tower Tip Toy": 1
     },
@@ -89,18 +91,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1180,
+    "points": 1178,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 341
+    "label": "very good, tired",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.80040876,
+    "monthUsd": 7.80109451,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -125,8 +127,8 @@
       }
     },
     "texts": {
-      "texts": 10,
-      "meanMaxSimilarity": 0.021378239326343605,
+      "texts": 11,
+      "meanMaxSimilarity": 0.020433764022949732,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
