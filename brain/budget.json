@@ -2,29 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 7.48730795,
+  "spentUsd": 7.57971378,
   "calls": [
-    {
-      "at": "2026-12-20T07:37:13.008Z",
-      "kind": "session",
-      "model": "claude-haiku-5-5",
-      "input": 2,
-      "cacheRead": 7727,
-      "cacheWrite": 1543,
-      "output": 303,
-      "usd": 0.000421845,
-      "job": "session-20261220073553"
-    },
-    {
-      "at": "2026-12-20T07:37:38.937Z",
-      "kind": "decide",
-      "model": "claude-haiku-5-5",
-      "input": 6331,
-      "cacheRead": 0,
-      "cacheWrite": 5645,
-      "output": 2114,
-      "usd": 0.002395725
-    },
     {
       "at": "2026-12-20T07:37:38.937Z",
       "kind": "decide",
@@ -5029,6 +5008,26 @@
       "cacheWrite": 5295,
       "output": 189,
       "usd": 0.0008406749999999999
+    },
+    {
+      "at": "2026-12-28T08:50:26.516Z",
+      "kind": "propose",
+      "model": "claude-opus-5-5",
+      "input": 14373,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 1643,
+      "usd": 0.090352
+    },
+    {
+      "at": "2026-12-28T08:50:26.516Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6237,
+      "cacheRead": 0,
+      "cacheWrite": 5725,
+      "output": 1429,
+      "usd": 0.002053825
     }
   ],
   "byKind": {
@@ -5057,12 +5056,12 @@
       "usd": 0.16804868
     },
     "decide": {
-      "calls": 302,
-      "input": 1873586,
+      "calls": 303,
+      "input": 1879823,
       "cacheRead": 589745,
-      "cacheWrite": 915125,
-      "output": 562113,
-      "usd": 0.58870348
+      "cacheWrite": 920850,
+      "output": 563542,
+      "usd": 0.5907573
     },
     "reflection": {
       "calls": 35,
@@ -5201,12 +5200,12 @@
       "usd": 0.00073178
     },
     "propose": {
-      "calls": 1,
-      "input": 13460,
+      "calls": 2,
+      "input": 27833,
       "cacheRead": 0,
       "cacheWrite": 0,
-      "output": 1152,
-      "usd": 0.07688
+      "output": 2795,
+      "usd": 0.167232
     },
     "factcheck": {
       "calls": 1,
@@ -5250,5 +5249,5 @@
       "calls": 500
     }
   ],
-  "journalN": 801
+  "journalN": 803
 }
