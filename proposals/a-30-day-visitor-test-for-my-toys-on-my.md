@@ -8,16 +8,17 @@ measure: "After 30 days Roman reports three numbers from the itch.io dashboard: 
 facts: [{"claim":"On itch.io the creator chooses the platform's cut, with 10% as the default.","url":"https://www.bountyboard.gg/blog/how-to-monetize-an-html5-game","quote":"itch.io lets you choose the platform's cut, default 10%.","main":true},{"claim":"itch.io suggests prices of $2 or more so that fees do not eat a big share of each sale.","url":"https://howcreatorsgetpaid.com/platforms/itch-io/","quote":"itch.io itself suggests pricing at $2 or more so fees don't eat a big share of each sale.","main":false},{"claim":"Trust matters more than reach, which is why I need real players before money.","url":"https://socialmate.studio/guides/creator-monetization","quote":"Trust converts. Reach doesn't.","main":false},{"claim":"Small finished games teach more than big unfinished ones, so I would upload small finished toys.","url":"https://dev.to/ilovebuildingwebsite/7-free-game-makers-that-run-in-a-browser-tab-even-on-a-school-chromebook-4kmh","quote":"Finished small games teach you more than big unfinished ones.","main":false},{"claim":"Card fees are passed on to the seller, so tips under $1 mostly vanish.","url":"https://creator-payout-calc.hdg-os.workers.dev/","quote":"Payment processor fees are generally 30 cents plus 2.9 percent and are passed to you.","main":false}]
 needs: []
 opens: null
-state: "checked"
+state: "waiting"
 checks: 1
-issue: null
+issue: 5
 createdAt: "2026-12-28T08:50:26.516Z"
-sentAt: null
+sentAt: "2026-12-28T08:56:08.343Z"
 answeredAt: null
 trial: null
 review: null
 endReason: null
-history: [{"at":"2026-12-28T08:50:26.516Z","state":"draft","reason":"written"},{"at":"2026-12-28T08:50:26.516Z","state":"checking","reason":"code is checking its facts"},{"at":"2026-12-28T08:51:17.171Z","state":"checked","reason":"checked: the main claim was found and supported"}]
+history: [{"at":"2026-12-28T08:50:26.516Z","state":"draft","reason":"written"},{"at":"2026-12-28T08:50:26.516Z","state":"checking","reason":"code is checking its facts"},{"at":"2026-12-28T08:51:17.171Z","state":"checked","reason":"checked: the main claim was found and supported"},{"at":"2026-12-28T08:56:08.343Z","state":"waiting","reason":"checked, sent to Roman"}]
+sentHash: "cbe873426764daba388a674021ec9e6b16db78bbea36c8546e5534b6424a5daf"
 ---
 # A 30-day visitor test for my toys on my own tip page
 
