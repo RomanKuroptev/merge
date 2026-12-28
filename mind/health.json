@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-28T15:01:07.644Z",
+  "updatedAt": "2026-12-28T15:16:35.182Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T15:01:07.644Z",
+    "at": "2026-12-28T15:16:35.182Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: write, sketched \"Dice With a Hole In It\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:31fef9aa",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "tinker",
-      "targetId": "Dice Toy: one line of code, a plain price line",
-      "until": "2026-12-28T15:16:25.146Z",
+      "index": 2,
+      "verb": "write",
+      "targetId": "Glass Tower Fall, Drawn",
+      "until": "2026-12-28T15:36:35.182Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T13:46:15.323Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1049,
+    "ticks": 1068,
     "decideCalls": 10,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "decide": 8,
       "thought": 16,
-      "sketch": 2,
+      "sketch": 3,
       "read": 9,
       "propose": 1,
       "factcheck": 1,
@@ -43,7 +45,7 @@
       "morning": 0.0508448,
       "decide": 0.016595525,
       "thought": 0.010708125,
-      "sketch": 0.080705,
+      "sketch": 0.11928549999999999,
       "read": 0.0058641150000000005,
       "propose": 0.090352,
       "factcheck": 0.030366,
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 6,
-      "stepDone": 12,
+      "stepDone": 13,
       "sparked": 1
     },
     "failures": 0,
@@ -70,7 +72,8 @@
       "rest": 2,
       "wander https://github.com/EddizEge/nobody": 1,
       "tinker Meme sketch: the $23 cat-shaped subscription, with a price…": 1,
-      "tinker Dice Toy: one line of code, a plain price line": 1
+      "tinker Dice Toy: one line of code, a plain price line": 1,
+      "write Glass Tower Fall, Drawn": 1
     },
     "longestGapMinutes": 2
   },
@@ -87,18 +90,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1238,
+    "points": 1228,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 44
+    "minutes": 59
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.7079596,
+    "monthUsd": 7.7465401,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -114,11 +117,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 6,
+      "made": 7,
       "wouldFire": 2,
       "byKind": {
         "art": 1,
-        "game": 1,
+        "game": 2,
         "tool": 4
       }
     },
@@ -136,8 +139,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 6,
-      "constraintsOffered": 6,
+      "collisionsUsed": 7,
+      "constraintsOffered": 7,
       "constraintsRefused": 0
     },
     "places": {
