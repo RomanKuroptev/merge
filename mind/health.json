@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-28T19:31:54.966Z",
+  "updatedAt": "2026-12-28T19:47:18.466Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T19:31:54.966Z",
+    "at": "2026-12-28T19:47:18.466Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: write, sketched \"Leaning Tower Tip Toy\", installed works in Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:0a593bdc",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "tinker",
-      "targetId": "Leaning Tower Tip Toy: date trivia with a tip line",
-      "until": "2026-12-28T19:47:10.251Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Leaning Tower Tip Toy",
+      "until": "2026-12-28T20:07:18.466Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T18:47:10.251Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1364,
+    "ticks": 1382,
     "decideCalls": 12,
     "callsByKind": {
       "reflection": 2,
       "morning": 2,
       "decide": 10,
-      "thought": 23,
-      "sketch": 3,
+      "thought": 24,
+      "sketch": 4,
       "read": 9,
       "propose": 1,
       "factcheck": 1,
@@ -42,8 +44,8 @@
       "reflection": 0.05709,
       "morning": 0.0508448,
       "decide": 0.021818075,
-      "thought": 0.01606335,
-      "sketch": 0.11928549999999999,
+      "thought": 0.016803225,
+      "sketch": 0.15717799999999998,
       "read": 0.0058641150000000005,
       "propose": 0.090352,
       "factcheck": 0.030366,
@@ -53,7 +55,7 @@
     "triggersByKind": {
       "newDay": 1,
       "replan": 8,
-      "stepDone": 19,
+      "stepDone": 20,
       "sparked": 1
     },
     "failures": 0,
@@ -73,7 +75,8 @@
       "tinker Dice Toy: one line of code, a plain price line": 1,
       "write Glass Tower Fall, Drawn": 1,
       "tend home": 1,
-      "tinker Leaning Tower Tip Toy: date trivia with a tip line": 1
+      "tinker Leaning Tower Tip Toy: date trivia with a tip line": 1,
+      "write Leaning Tower Tip Toy": 1
     },
     "longestGapMinutes": 2
   },
@@ -88,18 +91,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1190,
+    "points": 1180,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 312
+    "minutes": 327
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.76177638,
+    "monthUsd": 7.80040876,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -115,11 +118,11 @@
   "credit": "ok",
   "novelty": {
     "works": {
-      "made": 7,
+      "made": 8,
       "wouldFire": 2,
       "byKind": {
         "art": 1,
-        "game": 2,
+        "game": 3,
         "tool": 4
       }
     },
@@ -137,8 +140,8 @@
     },
     "oneHost": null,
     "draws": {
-      "collisionsUsed": 7,
-      "constraintsOffered": 7,
+      "collisionsUsed": 8,
+      "constraintsOffered": 8,
       "constraintsRefused": 0
     },
     "places": {
