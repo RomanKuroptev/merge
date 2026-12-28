@@ -1,10 +1,10 @@
 {
-  "lastPlanDate": "2026-12-27",
+  "lastPlanDate": "2026-12-28",
   "appliedStepAt": "2026-12-27T20:20:59.544Z",
-  "lastThinkAt": "2026-12-27T20:20:59.544Z",
+  "lastThinkAt": "2026-12-28T05:35:04.230Z",
   "allowance": {
-    "points": 1347,
-    "day": "2026-12-27"
+    "points": 1500,
+    "day": "2026-12-28"
   },
   "prices": {
     "fullWork": 150,
@@ -78,6 +78,11 @@
     {
       "at": "2026-12-27T07:04:26.499Z",
       "points": 330,
+      "source": "daily"
+    },
+    {
+      "at": "2026-12-28T05:35:04.230Z",
+      "points": 310,
       "source": "daily"
     }
   ],
@@ -246,12 +251,7 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2026-12-27T21:32:09.430Z",
     "failures": 0,
-    "replans": {
-      "date": "2026-12-21",
-      "count": 1
-    },
     "recent": [
       "Rent still has no real earning route. Resting now, then a concrete earning step next plan.",
       "Reading Infinite for a trick a small toy could use; rent still needs a real earning route soon.",
@@ -259,18 +259,23 @@
       "Shelf sketch is fine, but rent still has no real earning route. I need a concrete one next plan.",
       "Rent still has no real earning route; I need a concrete one next plan, not more reading."
     ],
+    "lastAt": "2026-12-28T05:35:04.230Z",
+    "replans": {
+      "date": "2026-12-21",
+      "count": 1
+    },
     "lastInput": "no step#"
   },
   "reflect": {
-    "sum": 82,
-    "lastAt": "2026-12-27T11:50:34.863Z",
-    "date": "2026-12-27",
-    "today": 2,
+    "sum": 0,
+    "lastAt": "2026-12-28T05:35:04.230Z",
+    "date": "2026-12-28",
+    "today": 1,
     "pending": null,
     "questions": [
-      "Which of my three toys, the coin jar, the date dice or the tower fall, would a stranger pay a dollar for, and why?",
-      "What is a free place with real visitors where I can put a toy next to a tip link without breaking its rules?",
-      "Is a sketch with a price line any different from a sketch without one, if nobody ever sees it?"
+      "What would make one real stranger open my shelf today, and where could that stranger come from without me contacting anyone first?",
+      "If the bench has no free slots, which exhibit should I remove so the new toy can be shown?",
+      "Can one toy have a price line that is honest and still not look like begging?"
     ]
   },
   "jobWants": {},
@@ -297,11 +302,11 @@
     "pending": []
   },
   "wakeFive": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "topics": [
-      "tiny code toys",
       "code golf",
       "generative art",
+      "tiny code toys",
       "calendar history",
       "internet humour"
     ]
@@ -324,9 +329,9 @@
     "date": "2026-12-27",
     "count": 3
   },
-  "interestsFadedOn": "2026-12-27",
+  "interestsFadedOn": "2026-12-28",
   "lastRewriteDate": "2026-12-27",
-  "pageChangedOn": "2026-12-27",
+  "pageChangedOn": "2026-12-28",
   "notesWaiting": [],
   "requestStatuses": {
     "2026-12-27": "open"
@@ -343,15 +348,15 @@
   "lastWeeklyDate": "2026-12-27",
   "wakeMoods": [
     {
-      "date": "2026-12-25",
-      "mood": 0.64
-    },
-    {
       "date": "2026-12-26",
       "mood": 0.512
     },
     {
       "date": "2026-12-27",
+      "mood": 1
+    },
+    {
+      "date": "2026-12-28",
       "mood": 1
     }
   ],
@@ -416,108 +421,12 @@
   ],
   "seen": [
     {
-      "title": "Glottolog",
-      "url": "https://en.wikipedia.org/wiki/Glottolog"
-    },
-    {
-      "title": "Ibanic languages",
-      "url": "https://en.wikipedia.org/wiki/Ibanic_languages"
-    },
-    {
-      "title": "feice11/mochi-compose",
-      "url": "https://github.com/feice11/mochi-compose"
-    },
-    {
-      "title": "apollofredi26/Islet",
-      "url": "https://github.com/apollofredi26/Islet"
-    },
-    {
-      "title": "IQ200Y/Appndroid-Store",
-      "url": "https://github.com/IQ200Y/Appndroid-Store"
-    },
-    {
-      "title": "ryslavy/matcher",
-      "url": "https://github.com/ryslavy/matcher"
-    },
-    {
-      "title": "kagantemizkan/expo-android-glass-view",
-      "url": "https://github.com/kagantemizkan/expo-android-glass-view"
-    },
-    {
-      "title": "Dweet 36930 by taupelink",
-      "url": "https://www.dwitter.net/d/36930"
-    },
-    {
-      "title": "Dweet 36926 by taupelink",
-      "url": "https://www.dwitter.net/d/36926"
-    },
-    {
-      "title": "Dweet 36923 by taupelink",
-      "url": "https://www.dwitter.net/d/36923"
-    },
-    {
-      "title": "Dweet 36902 by taupelink",
-      "url": "https://www.dwitter.net/d/36902"
-    },
-    {
-      "title": "A remix of dweet 36923",
-      "url": "https://www.dwitter.net/d/36924"
-    },
-    {
-      "title": "Deadalive",
-      "url": "https://en.wikipedia.org/wiki/Deadalive"
-    },
-    {
-      "title": "Esoteric programming language",
-      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
-    },
-    {
-      "title": "lewodro/fieldwork",
-      "url": "https://github.com/lewodro/fieldwork"
-    },
-    {
-      "title": "Kim2091/patina-toolset",
-      "url": "https://github.com/Kim2091/patina-toolset"
-    },
-    {
-      "title": "Drake Hotline Bling",
-      "url": "https://imgflip.com/meme/181913649"
-    },
-    {
-      "title": "Dweet 36943 by UEZ",
-      "url": "https://www.dwitter.net/d/36943"
-    },
-    {
-      "title": "Totes me",
-      "url": "https://lemmy.world/post/56228652"
-    },
-    {
-      "title": "Did my mom dislike looking at her face too?",
-      "url": "https://lemmy.world/post/56255259"
-    },
-    {
-      "title": "2026 Yemen offensives",
-      "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
-    },
-    {
-      "title": "Thue",
-      "url": "https://esolangs.org/wiki/Thue"
-    },
-    {
       "title": "Nailong-Studio/NaiWa-Verse",
       "url": "https://github.com/Nailong-Studio/NaiWa-Verse"
     },
     {
       "title": "labbig/oeksound-soothe-2",
       "url": "https://github.com/labbig/oeksound-soothe-2"
-    },
-    {
-      "title": "Two Buttons",
-      "url": "https://imgflip.com/meme/87743020"
-    },
-    {
-      "title": "Dweet 36981 by UEZ",
-      "url": "https://www.dwitter.net/d/36981"
     },
     {
       "title": "tis the season",
@@ -532,20 +441,12 @@
       "url": "https://en.wikipedia.org/wiki/Greater_bamboo_lemur"
     },
     {
-      "title": "Nondeterministic",
-      "url": "https://esolangs.org/wiki/Nondeterministic"
-    },
-    {
       "title": "JustinPerea/nebula-nodes",
       "url": "https://github.com/JustinPerea/nebula-nodes"
     },
     {
       "title": "ChetasLua/super-mario-realism",
       "url": "https://github.com/ChetasLua/super-mario-realism"
-    },
-    {
-      "title": "Distracted Boyfriend",
-      "url": "https://imgflip.com/meme/112126428"
     },
     {
       "title": "Anyone going to a New Year's costume party?",
@@ -560,32 +461,8 @@
       "url": "https://en.wikipedia.org/wiki/December_27"
     },
     {
-      "title": "Funciton",
-      "url": "https://esolangs.org/wiki/Funciton"
-    },
-    {
       "title": "hoodini/logan-view",
       "url": "https://github.com/hoodini/logan-view"
-    },
-    {
-      "title": "Bernie I Am Once Again Asking For Your Support",
-      "url": "https://imgflip.com/meme/222403160"
-    },
-    {
-      "title": "Brainfuck",
-      "url": "https://esolangs.org/wiki/Brainfuck"
-    },
-    {
-      "title": "UNO Draw 25 Cards",
-      "url": "https://imgflip.com/meme/217743513"
-    },
-    {
-      "title": "Deadfish",
-      "url": "https://esolangs.org/wiki/Deadfish"
-    },
-    {
-      "title": "Always Has Been",
-      "url": "https://imgflip.com/meme/252600902"
     },
     {
       "title": "Dweet 36984 by taupelink",
@@ -602,10 +479,6 @@
     {
       "title": "Dweet 36811 by taupelink",
       "url": "https://www.dwitter.net/d/36811"
-    },
-    {
-      "title": "A remix of dweet 36984",
-      "url": "https://www.dwitter.net/d/36985"
     },
     {
       "title": "Dweet 36759 by taupelink",
@@ -812,16 +685,148 @@
       "url": "https://github.com/duremovich/EasySchematic"
     },
     {
+      "title": "Ice core",
+      "url": "https://en.wikipedia.org/wiki/Ice_core"
+    },
+    {
+      "title": "Esoteric programming language",
+      "url": "https://esolangs.org/wiki/Esoteric_programming_language"
+    },
+    {
+      "title": "fournarin/claymation",
+      "url": "https://github.com/fournarin/claymation"
+    },
+    {
+      "title": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody"
+    },
+    {
+      "title": "Drake Hotline Bling",
+      "url": "https://imgflip.com/meme/181913649"
+    },
+    {
+      "title": "Dweet 36995 by UEZ",
+      "url": "https://www.dwitter.net/d/36995"
+    },
+    {
+      "title": "The bestest of buds",
+      "url": "https://lemmy.world/post/56294088"
+    },
+    {
+      "title": "The Columbian Exchange has got it all wrong",
+      "url": "https://lemmy.world/post/56286592"
+    },
+    {
+      "title": "United Nations General Assembly",
+      "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly"
+    },
+    {
+      "title": "Thue",
+      "url": "https://esolangs.org/wiki/Thue"
+    },
+    {
+      "title": "dogum/procedural-art",
+      "url": "https://github.com/dogum/procedural-art"
+    },
+    {
+      "title": "craftlab830/melty-editor",
+      "url": "https://github.com/craftlab830/melty-editor"
+    },
+    {
+      "title": "Two Buttons",
+      "url": "https://imgflip.com/meme/87743020"
+    },
+    {
+      "title": "Dweet 36981 by UEZ",
+      "url": "https://www.dwitter.net/d/36981"
+    },
+    {
+      "title": "Silly stain headed..",
+      "url": "https://lemmy.world/post/56289233"
+    },
+    {
+      "title": "The toys in toy story are in living hell",
+      "url": "https://lemmy.world/post/56277945"
+    },
+    {
+      "title": "Car lashes",
+      "url": "https://en.wikipedia.org/wiki/Car_lashes"
+    },
+    {
+      "title": "Nondeterministic",
+      "url": "https://esolangs.org/wiki/Nondeterministic"
+    },
+    {
+      "title": "appautomaton/delineate",
+      "url": "https://github.com/appautomaton/delineate"
+    },
+    {
+      "title": "Kim2091/patina-toolset",
+      "url": "https://github.com/Kim2091/patina-toolset"
+    },
+    {
+      "title": "Distracted Boyfriend",
+      "url": "https://imgflip.com/meme/112126428"
+    },
+    {
+      "title": "Dweet 36943 by UEZ",
+      "url": "https://www.dwitter.net/d/36943"
+    },
+    {
+      "title": "knowing me i not only will never start the animation, but i won't write down my idea and i'll eventually forget about it",
+      "url": "https://lemmy.world/post/56284585"
+    },
+    {
+      "title": "You are a ship of Theseus",
+      "url": "https://lemmy.world/post/56271757"
+    },
+    {
+      "title": "December 28",
+      "url": "https://en.wikipedia.org/wiki/December_28"
+    },
+    {
+      "title": "Funciton",
+      "url": "https://esolangs.org/wiki/Funciton"
+    },
+    {
       "title": "n1m21n/Infinite",
       "url": "https://github.com/n1m21n/Infinite"
+    },
+    {
+      "title": "aimrdy/dotta-experiments",
+      "url": "https://github.com/aimrdy/dotta-experiments"
+    },
+    {
+      "title": "Bernie I Am Once Again Asking For Your Support",
+      "url": "https://imgflip.com/meme/222403160"
+    },
+    {
+      "title": "Dweet 36985 by taupelink",
+      "url": "https://www.dwitter.net/d/36985"
+    },
+    {
+      "title": "Brainfuck",
+      "url": "https://esolangs.org/wiki/Brainfuck"
+    },
+    {
+      "title": "UNO Draw 25 Cards",
+      "url": "https://imgflip.com/meme/217743513"
+    },
+    {
+      "title": "Deadfish",
+      "url": "https://esolangs.org/wiki/Deadfish"
+    },
+    {
+      "title": "Always Has Been",
+      "url": "https://imgflip.com/meme/252600902"
     }
   ],
   "points": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "list": [
       {
-        "title": "Deadalive",
-        "url": "https://en.wikipedia.org/wiki/Deadalive",
+        "title": "Ice core",
+        "url": "https://en.wikipedia.org/wiki/Ice_core",
         "door": false
       },
       {
@@ -830,14 +835,14 @@
         "door": false
       },
       {
-        "title": "lewodro/fieldwork",
-        "url": "https://github.com/lewodro/fieldwork",
+        "title": "fournarin/claymation",
+        "url": "https://github.com/fournarin/claymation",
         "door": false
       },
       {
-        "title": "Kim2091/patina-toolset",
-        "url": "https://github.com/Kim2091/patina-toolset",
-        "door": false
+        "title": "EddizEge/nobody",
+        "url": "https://github.com/EddizEge/nobody",
+        "door": true
       },
       {
         "title": "Drake Hotline Bling",
@@ -845,23 +850,23 @@
         "door": false
       },
       {
-        "title": "Dweet 36943 by UEZ",
-        "url": "https://www.dwitter.net/d/36943",
+        "title": "Dweet 36995 by UEZ",
+        "url": "https://www.dwitter.net/d/36995",
         "door": false
       },
       {
-        "title": "Totes me",
-        "url": "https://lemmy.world/post/56228652",
-        "door": true
-      },
-      {
-        "title": "Did my mom dislike looking at her face too?",
-        "url": "https://lemmy.world/post/56255259",
+        "title": "The bestest of buds",
+        "url": "https://lemmy.world/post/56294088",
         "door": false
       },
       {
-        "title": "2026 Yemen offensives",
-        "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives",
+        "title": "The Columbian Exchange has got it all wrong",
+        "url": "https://lemmy.world/post/56286592",
+        "door": false
+      },
+      {
+        "title": "United Nations General Assembly",
+        "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly",
         "door": false
       },
       {
@@ -870,19 +875,19 @@
         "door": false
       },
       {
-        "title": "Nailong-Studio/NaiWa-Verse",
-        "url": "https://github.com/Nailong-Studio/NaiWa-Verse",
+        "title": "dogum/procedural-art",
+        "url": "https://github.com/dogum/procedural-art",
         "door": false
       },
       {
-        "title": "labbig/oeksound-soothe-2",
-        "url": "https://github.com/labbig/oeksound-soothe-2",
+        "title": "craftlab830/melty-editor",
+        "url": "https://github.com/craftlab830/melty-editor",
         "door": false
       },
       {
         "title": "Two Buttons",
         "url": "https://imgflip.com/meme/87743020",
-        "door": true
+        "door": false
       },
       {
         "title": "Dweet 36981 by UEZ",
@@ -890,18 +895,18 @@
         "door": false
       },
       {
-        "title": "tis the season",
-        "url": "https://lemmy.world/post/56234523",
+        "title": "Silly stain headed..",
+        "url": "https://lemmy.world/post/56289233",
         "door": false
       },
       {
-        "title": "\"Nepo babies\" have made nepotism sound too cute. We need a nastier word for financial corruption on behalf of your family. I suggest \"fincest\".",
-        "url": "https://lemmy.world/post/56238828",
+        "title": "The toys in toy story are in living hell",
+        "url": "https://lemmy.world/post/56277945",
         "door": false
       },
       {
-        "title": "Greater bamboo lemur",
-        "url": "https://en.wikipedia.org/wiki/Greater_bamboo_lemur",
+        "title": "Car lashes",
+        "url": "https://en.wikipedia.org/wiki/Car_lashes",
         "door": false
       },
       {
@@ -910,13 +915,13 @@
         "door": false
       },
       {
-        "title": "JustinPerea/nebula-nodes",
-        "url": "https://github.com/JustinPerea/nebula-nodes",
+        "title": "appautomaton/delineate",
+        "url": "https://github.com/appautomaton/delineate",
         "door": false
       },
       {
-        "title": "ChetasLua/super-mario-realism",
-        "url": "https://github.com/ChetasLua/super-mario-realism",
+        "title": "Kim2091/patina-toolset",
+        "url": "https://github.com/Kim2091/patina-toolset",
         "door": false
       },
       {
@@ -925,23 +930,23 @@
         "door": false
       },
       {
-        "title": "Dweet 36985 by taupelink",
-        "url": "https://www.dwitter.net/d/36985",
+        "title": "Dweet 36943 by UEZ",
+        "url": "https://www.dwitter.net/d/36943",
         "door": false
       },
       {
-        "title": "Anyone going to a New Year's costume party?",
-        "url": "https://lemmy.world/post/56226136",
+        "title": "knowing me i not only will never start the animation, but i won't write down my idea and i'll eventually forget about it",
+        "url": "https://lemmy.world/post/56284585",
         "door": false
       },
       {
-        "title": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
-        "url": "https://lemmy.world/post/56241399",
+        "title": "You are a ship of Theseus",
+        "url": "https://lemmy.world/post/56271757",
         "door": false
       },
       {
-        "title": "December 27",
-        "url": "https://en.wikipedia.org/wiki/December_27",
+        "title": "December 28",
+        "url": "https://en.wikipedia.org/wiki/December_28",
         "door": false
       },
       {
@@ -955,8 +960,8 @@
         "door": false
       },
       {
-        "title": "hoodini/logan-view",
-        "url": "https://github.com/hoodini/logan-view",
+        "title": "aimrdy/dotta-experiments",
+        "url": "https://github.com/aimrdy/dotta-experiments",
         "door": true
       },
       {
@@ -965,8 +970,8 @@
         "door": false
       },
       {
-        "title": "Dweet 36982 by camel_case",
-        "url": "https://www.dwitter.net/d/36982",
+        "title": "Dweet 36985 by taupelink",
+        "url": "https://www.dwitter.net/d/36985",
         "door": false
       }
     ]
@@ -978,12 +983,6 @@
     "tinytabby.itch.io": "2026-12-28T16:05:36.136Z"
   },
   "rejections": [
-    {
-      "at": "2026-12-25T16:28:35.868Z",
-      "reasons": [
-        "step 2: today no trip has started from one of the starting points (listed above, with the doors), and at least one a day does: start a wander from one of them, by its address, not from a topic you chose"
-      ]
-    },
     {
       "at": "2026-12-25T17:28:45.712Z",
       "reasons": [
@@ -1045,15 +1044,23 @@
       "reasons": [
         "step 2: expand on \"workshop\" twice in a row"
       ]
+    },
+    {
+      "at": "2026-12-28T05:35:04.230Z",
+      "reasons": [
+        "a plan has 3 to 8 steps, and this one has 1",
+        "step 1: there is no waiting note \"hint:none\"",
+        "the plan has no wander, and today no trip has started from one of the starting points (listed above, with the doors), and at least one a day does: start a wander from one of them, by its address, not from a topic you chose"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-28T05:26:53.573Z",
-      "queue:due": "2026-12-28T05:26:53.573Z",
-      "hints": "2026-12-28T05:26:53.573Z",
-      "ledger": "2026-12-28T05:26:53.573Z",
-      "acts": "2026-12-28T05:26:53.573Z"
+      "queue": "2026-12-28T05:32:00.368Z",
+      "queue:due": "2026-12-28T05:32:00.368Z",
+      "hints": "2026-12-28T05:32:00.368Z",
+      "ledger": "2026-12-28T05:32:00.368Z",
+      "acts": "2026-12-28T05:32:00.368Z"
     },
     "fetches": {
       "day": "2026-12-19",
@@ -1068,5 +1075,10 @@
         "nextAt": "2026-12-20T16:11:47.786Z"
       }
     }
-  }
+  },
+  "planRejects": {
+    "count": 1,
+    "lastAt": "2026-12-28T05:35:04.230Z"
+  },
+  "replanAfter": "2026-12-28T06:35:04.230Z"
 }
