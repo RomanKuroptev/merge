@@ -1,41 +1,54 @@
 {
-  "updatedAt": "2026-12-28T06:20:04.455Z",
+  "updatedAt": "2026-12-28T06:35:06.143Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T06:20:04.455Z",
+    "at": "2026-12-28T06:35:06.143Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/3: tinker, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": null,
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-27T18:50:47.161Z",
-    "idleMinutes": 47
+    "planId": "2026-12-28:b8f51afe",
+    "stepsLeft": 2,
+    "current": {
+      "index": 0,
+      "verb": "tinker",
+      "targetId": "Tiny code toy: one-button dice with a plain tip line",
+      "until": "2026-12-28T07:35:06.143Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-28T06:35:06.143Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 434,
-    "decideCalls": 2,
+    "ticks": 452,
+    "decideCalls": 3,
     "callsByKind": {
       "reflection": 1,
-      "morning": 2
+      "morning": 2,
+      "decide": 1
     },
     "spendByKind": {
       "reflection": 0.030554,
-      "morning": 0.0508448
+      "morning": 0.0508448,
+      "decide": 0.002258625
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "replan": 1
     },
     "failures": 0,
     "rejections": 1,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {},
+    "stepsStarted": {
+      "tinker Tiny code toy: one-button dice with a plain tip line": 1
+    },
     "longestGapMinutes": 2
   },
   "quotas": {
@@ -51,18 +64,18 @@
     "topHost": null
   },
   "allowance": {
-    "points": 1500,
+    "points": 1476,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 46
+    "minutes": 61
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.44165415,
+    "monthUsd": 7.44391277,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
