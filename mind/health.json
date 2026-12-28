@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-28T10:30:09.402Z",
+  "updatedAt": "2026-12-28T10:45:55.103Z",
   "engine": "v0.20.0",
   "date": "2026-12-28",
   "lastTick": {
-    "at": "2026-12-28T10:30:09.402Z",
+    "at": "2026-12-28T10:45:55.103Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/3: rest, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-28:4d74ce9e",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-28T10:45:48.856Z",
+      "index": 2,
+      "verb": "rest",
+      "until": "2026-12-28T11:15:55.103Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-28T09:55:39.998Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 724,
+    "ticks": 743,
     "decideCalls": 8,
     "callsByKind": {
       "reflection": 2,
@@ -35,7 +36,7 @@
       "read": 3,
       "propose": 1,
       "factcheck": 1,
-      "tend": 2,
+      "tend": 3,
       "art": 1
     },
     "spendByKind": {
@@ -47,13 +48,13 @@
       "read": 0.002063705,
       "propose": 0.090352,
       "factcheck": 0.030366,
-      "tend": 0.00295935,
+      "tend": 0.004466125,
       "art": 0.00071245
     },
     "triggersByKind": {
       "newDay": 1,
       "replan": 4,
-      "stepDone": 6,
+      "stepDone": 7,
       "sparked": 1
     },
     "failures": 0,
@@ -66,7 +67,8 @@
       "propose A 30-day visitor test for my toys on my own tip page": 1,
       "tend workshop": 4,
       "wander https://github.com/aimrdy/dotta-experiments": 1,
-      "write One-Button Dice, Plain Tip Line": 1
+      "write One-Button Dice, Plain Tip Line": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
@@ -90,11 +92,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 68
+    "minutes": 83
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.64980567,
+    "monthUsd": 7.65131245,
     "capUsd": 15,
     "paceUsd": 13.548387096774194,
     "quest": {
@@ -119,8 +121,8 @@
       }
     },
     "texts": {
-      "texts": 11,
-      "meanMaxSimilarity": 0.0186025486716081,
+      "texts": 10,
+      "meanMaxSimilarity": 0.019357831163078303,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
