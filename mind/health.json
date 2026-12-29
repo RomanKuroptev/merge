@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-29T20:28:07.434Z",
+  "updatedAt": "2026-12-29T20:33:30.270Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T20:28:07.434Z",
+    "at": "2026-12-29T20:33:30.270Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: write, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:2ea24f18",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-29T20:33:20.861Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Why a visitor comes before a tip jar",
+      "until": "2026-12-29T20:53:30.270Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T20:13:20.861Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1416,
+    "ticks": 1424,
     "decideCalls": 13,
     "callsByKind": {
       "thought": 31,
@@ -33,7 +35,7 @@
       "read": 16,
       "sketch": 1,
       "art": 6,
-      "tend": 5,
+      "tend": 6,
       "decide": 12,
       "goalreview": 1,
       "scout": 1,
@@ -46,7 +48,7 @@
       "read": 0.008433935,
       "sketch": 0.0469575,
       "art": 0.0043251999999999995,
-      "tend": 0.007221225,
+      "tend": 0.00852235,
       "decide": 0.026461065,
       "goalreview": 0.019352,
       "scout": 0.128072,
@@ -54,7 +56,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 26,
+      "stepDone": 27,
       "replan": 8,
       "sparked": 1
     },
@@ -80,7 +82,8 @@
       "wander https://www.dwitter.net/d/37013": 1,
       "write What a first visitor sees in the first minute": 1,
       "wander https://github.com/fournarin/claymation": 1,
-      "write The bench has no tap tool, said plainly": 1
+      "write The bench has no tap tool, said plainly": 1,
+      "write Why a visitor comes before a tip jar": 1
     },
     "longestGapMinutes": 2
   },
@@ -101,18 +104,18 @@
     }
   },
   "allowance": {
-    "points": 1308,
+    "points": 1298,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 153
+    "minutes": 159
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.20461347,
+    "monthUsd": 8.2059146,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
