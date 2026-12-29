@@ -2,40 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 7.94835962,
+  "spentUsd": 7.96864518,
   "calls": [
-    {
-      "at": "2026-12-21T07:10:35.489Z",
-      "kind": "thought",
-      "model": "claude-haiku-5-5",
-      "input": 602,
-      "cacheRead": 0,
-      "cacheWrite": 5232,
-      "output": 113,
-      "usd": 0.0007707
-    },
-    {
-      "at": "2026-12-21T07:40:33.018Z",
-      "kind": "buildplan",
-      "model": "claude-opus-5-5",
-      "input": 491,
-      "cacheRead": 0,
-      "cacheWrite": 0,
-      "output": 2423,
-      "usd": 0.050424,
-      "job": "session-20261221073953"
-    },
-    {
-      "at": "2026-12-21T07:40:34.344Z",
-      "kind": "session",
-      "model": "claude-haiku-5-5",
-      "input": 4,
-      "cacheRead": 0,
-      "cacheWrite": 5013,
-      "output": 160,
-      "usd": 0.000707025,
-      "job": "session-20261221073953"
-    },
     {
       "at": "2026-12-21T07:40:36.283Z",
       "kind": "session",
@@ -5028,6 +4996,36 @@
       "cacheWrite": 5743,
       "output": 2055,
       "usd": 0.0024084749999999998
+    },
+    {
+      "at": "2026-12-29T08:34:33.120Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 618,
+      "cacheRead": 5313,
+      "cacheWrite": 0,
+      "output": 99,
+      "usd": 0.00016443
+    },
+    {
+      "at": "2026-12-29T08:41:33.782Z",
+      "kind": "goalreview",
+      "model": "claude-sonnet-5-5",
+      "input": 7466,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 442,
+      "usd": 0.019352
+    },
+    {
+      "at": "2026-12-29T08:44:45.877Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 620,
+      "cacheRead": 0,
+      "cacheWrite": 5313,
+      "output": 86,
+      "usd": 0.000769125
     }
   ],
   "byKind": {
@@ -5040,12 +5038,12 @@
       "usd": 0.65274793
     },
     "thought": {
-      "calls": 469,
-      "input": 317018,
-      "cacheRead": 120771,
-      "cacheWrite": 1953575,
-      "output": 48031,
-      "usd": 0.3011228
+      "calls": 471,
+      "input": 318256,
+      "cacheRead": 126084,
+      "cacheWrite": 1958888,
+      "output": 48216,
+      "usd": 0.30205636
     },
     "read": {
       "calls": 343,
@@ -5096,12 +5094,12 @@
       "usd": 2.159542
     },
     "goalreview": {
-      "calls": 13,
-      "input": 55292,
+      "calls": 14,
+      "input": 62758,
       "cacheRead": 0,
       "cacheWrite": 22300,
-      "output": 4142,
-      "usd": 0.207754
+      "output": 4584,
+      "usd": 0.227106
     },
     "vision": {
       "calls": 9,
@@ -5249,5 +5247,5 @@
       "calls": 500
     }
   ],
-  "journalN": 869
+  "journalN": 872
 }
