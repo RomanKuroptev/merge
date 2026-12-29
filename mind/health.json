@@ -1,60 +1,62 @@
 {
-  "updatedAt": "2026-12-29T15:17:17.311Z",
+  "updatedAt": "2026-12-29T15:32:26.759Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T15:17:17.311Z",
+    "at": "2026-12-29T15:32:26.759Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: tend, wandered from where small web toys find their first real players",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:09ac86ef",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "where small web toys find their first real players",
-      "until": "2026-12-29T15:32:25.566Z",
+      "index": 1,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-29T15:52:26.759Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T15:02:25.566Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1053,
+    "ticks": 1071,
     "decideCalls": 7,
     "callsByKind": {
       "thought": 20,
       "reflection": 2,
       "morning": 1,
-      "read": 8,
+      "read": 11,
       "sketch": 1,
       "art": 3,
       "tend": 3,
       "decide": 6,
       "goalreview": 1,
       "scout": 1,
-      "search": 1
+      "search": 2
     },
     "spendByKind": {
       "thought": 0.014234860000000004,
       "reflection": 0.057858,
       "morning": 0.0356065,
-      "read": 0.00388418,
+      "read": 0.005528775,
       "sketch": 0.0469575,
       "art": 0.0021693,
       "tend": 0.004526275,
       "decide": 0.013088405,
       "goalreview": 0.019352,
       "scout": 0.128072,
-      "search": 0.011731700000000001
+      "search": 0.0232732
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 15,
+      "stepDone": 16,
       "replan": 5
     },
     "failures": 0,
@@ -65,7 +67,7 @@
       "wander https://en.wikipedia.org/wiki/December_29": 1,
       "tinker Today's Date Toy: one December 29 fact, tip line under it": 1,
       "write Today's Date Toy": 1,
-      "tend home": 2,
+      "tend home": 3,
       "rest": 5,
       "wander zz-plant/stims": 1,
       "propose ways": 1,
@@ -80,7 +82,7 @@
   },
   "quotas": {
     "readings": {
-      "used": 9,
+      "used": 12,
       "max": 40
     }
   },
@@ -90,22 +92,22 @@
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.667
+      "share": 0.571
     }
   },
   "allowance": {
-    "points": 1350,
+    "points": 1348,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 118
+    "minutes": 133
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.16180145,
+    "monthUsd": 8.17498755,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
@@ -136,15 +138,15 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 57,
-      "strangers": 57,
+      "trips": 58,
+      "strangers": 58,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.667,
-      "wouldFire": true
+      "share": 0.571,
+      "wouldFire": false
     },
     "draws": {
       "collisionsUsed": 9,
@@ -159,6 +161,7 @@
     }
   },
   "warnings": [
+    "started \"tend home\" 3 times today",
     "started \"rest\" 5 times today",
     "itch.io is paused until 2026-12-30T12:01Z (it answered 429 or 403)"
   ]
