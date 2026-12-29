@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-29T08:44:45.877Z",
+  "updatedAt": "2026-12-29T08:59:40.730Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T08:44:45.877Z",
+    "at": "2026-12-29T08:59:40.730Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: propose, wandered from zz-plant/stims",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:62017d93",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "zz-plant/stims",
-      "until": "2026-12-29T08:59:38.155Z",
+      "index": 1,
+      "verb": "propose",
+      "targetId": "ways",
+      "until": "2026-12-29T09:44:40.730Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T08:29:38.155Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 606,
+    "ticks": 621,
     "decideCalls": 2,
     "callsByKind": {
       "thought": 8,
       "reflection": 1,
       "morning": 1,
-      "read": 1,
+      "read": 4,
       "sketch": 1,
       "art": 1,
       "tend": 1,
@@ -41,7 +43,7 @@
       "thought": 0.005560855000000001,
       "reflection": 0.031104,
       "morning": 0.0356065,
-      "read": 0.000975075,
+      "read": 0.00276019,
       "sketch": 0.0469575,
       "art": 0.000721,
       "tend": 0.001639125,
@@ -50,7 +52,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4,
+      "stepDone": 5,
       "replan": 1
     },
     "failures": 0,
@@ -63,13 +65,14 @@
       "write Today's Date Toy": 1,
       "tend home": 1,
       "rest": 1,
-      "wander zz-plant/stims": 1
+      "wander zz-plant/stims": 1,
+      "propose ways": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 1,
+      "used": 4,
       "max": 40
     }
   },
@@ -77,22 +80,22 @@
     "pausedHosts": {},
     "topHost": {
       "host": "api.github.com",
-      "share": 0.9
+      "share": 0.923
     }
   },
   "allowance": {
-    "points": 1446,
+    "points": 1383,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 16
+    "minutes": 31
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.96864518,
+    "monthUsd": 7.9704303,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
@@ -123,14 +126,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 54,
-      "strangers": 54,
+      "trips": 55,
+      "strangers": 55,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.9,
+      "share": 0.923,
       "wouldFire": true
     },
     "draws": {
