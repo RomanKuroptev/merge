@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-29T17:37:03.025Z",
+  "updatedAt": "2026-12-29T17:52:58.505Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T17:37:03.025Z",
+    "at": "2026-12-29T17:52:58.505Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: tend",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:10593b19",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "What a first visitor sees in the first minute",
-      "until": "2026-12-29T17:52:49.495Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-29T18:12:58.505Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T16:52:47.480Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1215,
+    "ticks": 1234,
     "decideCalls": 10,
     "callsByKind": {
       "thought": 25,
@@ -32,7 +34,7 @@
       "morning": 1,
       "read": 13,
       "sketch": 1,
-      "art": 4,
+      "art": 5,
       "tend": 4,
       "decide": 9,
       "goalreview": 1,
@@ -45,7 +47,7 @@
       "morning": 0.0356065,
       "read": 0.00614582,
       "sketch": 0.0469575,
-      "art": 0.0028902,
+      "art": 0.0036181,
       "tend": 0.0056962,
       "decide": 0.019370285,
       "goalreview": 0.019352,
@@ -54,7 +56,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 20,
+      "stepDone": 21,
       "replan": 6,
       "sparked": 1
     },
@@ -72,7 +74,7 @@
       "propose ways": 1,
       "write Finding a first visitor": 1,
       "wander how small browser toys find their first real player": 1,
-      "tend workshop": 1,
+      "tend workshop": 2,
       "wander https://www.dwitter.net/d/37006": 1,
       "write Honest routes to a first visitor": 1,
       "wander where small web toys find their first real players": 1,
@@ -98,18 +100,18 @@
     }
   },
   "allowance": {
-    "points": 1325,
+    "points": 1323,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
-    "label": "very good, a bit worn",
-    "minutes": 260
+    "label": "very good, tired",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.18763937,
+    "monthUsd": 8.18836727,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
