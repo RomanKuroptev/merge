@@ -2,29 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 7.9704303,
+  "spentUsd": 7.99798973,
   "calls": [
-    {
-      "at": "2026-12-21T07:41:24.168Z",
-      "kind": "buildreview",
-      "model": "claude-opus-5-5",
-      "input": 4,
-      "cacheRead": 0,
-      "cacheWrite": 3097,
-      "output": 1611,
-      "usd": 0.047721,
-      "job": "session-20261221073953"
-    },
-    {
-      "at": "2026-12-21T07:41:38.056Z",
-      "kind": "decide",
-      "model": "claude-haiku-5-5",
-      "input": 6821,
-      "cacheRead": 0,
-      "cacheWrite": 5662,
-      "output": 2540,
-      "usd": 0.00265985
-    },
     {
       "at": "2026-12-21T07:46:19.847Z",
       "kind": "thought",
@@ -5024,6 +5003,26 @@
       "cacheWrite": 0,
       "output": 141,
       "usd": 0.0007265700000000001
+    },
+    {
+      "at": "2026-12-29T09:00:11.362Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 728,
+      "cacheRead": 0,
+      "cacheWrite": 5313,
+      "output": 137,
+      "usd": 0.0008054249999999999
+    },
+    {
+      "at": "2026-12-29T09:00:11.362Z",
+      "kind": "reflection",
+      "model": "claude-sonnet-5-5",
+      "input": 10147,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 646,
+      "usd": 0.026754
     }
   ],
   "byKind": {
@@ -5036,12 +5035,12 @@
       "usd": 0.65274793
     },
     "thought": {
-      "calls": 471,
-      "input": 318256,
+      "calls": 472,
+      "input": 318984,
       "cacheRead": 126084,
-      "cacheWrite": 1958888,
-      "output": 48216,
-      "usd": 0.30205636
+      "cacheWrite": 1964201,
+      "output": 48353,
+      "usd": 0.30286179
     },
     "read": {
       "calls": 346,
@@ -5060,12 +5059,12 @@
       "usd": 0.60897817
     },
     "reflection": {
-      "calls": 37,
-      "input": 280401,
+      "calls": 38,
+      "input": 290548,
       "cacheRead": 0,
       "cacheWrite": 72693,
-      "output": 28846,
-      "usd": 1.0309945
+      "output": 29492,
+      "usd": 1.0577485
     },
     "tend": {
       "calls": 58,
@@ -5245,5 +5244,5 @@
       "calls": 500
     }
   ],
-  "journalN": 875
+  "journalN": 877
 }
