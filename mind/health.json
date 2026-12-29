@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-29T16:07:25.533Z",
+  "updatedAt": "2026-12-29T16:22:42.160Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T16:07:25.533Z",
+    "at": "2026-12-29T16:22:42.160Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:09ac86ef",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "write",
-      "targetId": "Where a price line belongs",
-      "until": "2026-12-29T16:22:34.385Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-29T16:52:42.160Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T15:02:25.566Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1112,
+    "ticks": 1129,
     "decideCalls": 7,
     "callsByKind": {
       "thought": 22,
@@ -32,7 +33,7 @@
       "morning": 1,
       "read": 11,
       "sketch": 1,
-      "art": 3,
+      "art": 4,
       "tend": 4,
       "decide": 6,
       "goalreview": 1,
@@ -45,7 +46,7 @@
       "morning": 0.0356065,
       "read": 0.005528775,
       "sketch": 0.0469575,
-      "art": 0.0021693,
+      "art": 0.0028902,
       "tend": 0.0056962,
       "decide": 0.013088405,
       "goalreview": 0.019352,
@@ -54,7 +55,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
+      "stepDone": 18,
       "replan": 5
     },
     "failures": 0,
@@ -66,7 +67,7 @@
       "tinker Today's Date Toy: one December 29 fact, tip line under it": 1,
       "write Today's Date Toy": 1,
       "tend home": 3,
-      "rest": 5,
+      "rest": 6,
       "wander zz-plant/stims": 1,
       "propose ways": 1,
       "write Finding a first visitor": 1,
@@ -102,11 +103,11 @@
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 168
+    "minutes": 183
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.17770464,
+    "monthUsd": 8.17842554,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
@@ -161,7 +162,7 @@
   },
   "warnings": [
     "started \"tend home\" 3 times today",
-    "started \"rest\" 5 times today",
+    "started \"rest\" 6 times today",
     "itch.io is paused until 2026-12-30T12:01Z (it answered 429 or 403)"
   ]
 }
