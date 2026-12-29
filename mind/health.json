@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T07:51:34.195Z",
+  "updatedAt": "2026-12-29T08:06:49.212Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T07:51:34.195Z",
+    "at": "2026-12-29T08:06:49.212Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -12,37 +12,39 @@
   },
   "plan": {
     "planId": "2026-12-29:495bfb44",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "write",
-      "targetId": "Today's Date Toy",
-      "until": "2026-12-29T07:56:56.639Z",
+      "index": 3,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-29T08:26:58.682Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T06:06:39.159Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 541,
+    "ticks": 560,
     "decideCalls": 1,
     "callsByKind": {
-      "thought": 4,
+      "thought": 5,
       "reflection": 1,
       "morning": 1,
       "read": 1,
-      "sketch": 1
+      "sketch": 1,
+      "art": 1
     },
     "spendByKind": {
-      "thought": 0.0030749500000000003,
+      "thought": 0.0038365750000000005,
       "reflection": 0.031104,
       "morning": 0.0356065,
       "read": 0.000975075,
-      "sketch": 0.0469575
+      "sketch": 0.0469575,
+      "art": 0.000721
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2
+      "stepDone": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -51,7 +53,8 @@
     "stepsStarted": {
       "wander https://en.wikipedia.org/wiki/December_29": 1,
       "tinker Today's Date Toy: one December 29 fact, tip line under it": 1,
-      "write Today's Date Toy": 1
+      "write Today's Date Toy": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -69,18 +72,18 @@
     }
   },
   "allowance": {
-    "points": 1451,
+    "points": 1449,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 107
+    "minutes": 122
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 7.94203866,
+    "monthUsd": 7.94352129,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
