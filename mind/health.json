@@ -1,58 +1,62 @@
 {
-  "updatedAt": "2026-12-29T11:46:30.633Z",
+  "updatedAt": "2026-12-29T12:01:54.220Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T11:46:30.633Z",
+    "at": "2026-12-29T12:01:54.220Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: tend, looked for how small browser toys find their first real player, read nothing",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:998d8cd3",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "how small browser toys find their first real player",
-      "until": "2026-12-29T12:01:53.020Z",
+      "index": 1,
+      "verb": "tend",
+      "targetId": "workshop",
+      "until": "2026-12-29T12:31:54.220Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T11:31:53.020Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 818,
+    "ticks": 836,
     "decideCalls": 4,
     "callsByKind": {
       "thought": 14,
       "reflection": 2,
       "morning": 1,
-      "read": 4,
+      "read": 5,
       "sketch": 1,
       "art": 2,
       "tend": 2,
       "decide": 3,
       "goalreview": 1,
-      "scout": 1
+      "scout": 1,
+      "search": 1
     },
     "spendByKind": {
       "thought": 0.009618610000000003,
       "reflection": 0.057858,
       "morning": 0.0356065,
-      "read": 0.00276019,
+      "read": 0.003190465,
       "sketch": 0.0469575,
       "art": 0.0014371,
       "tend": 0.00332895,
       "decide": 0.006771325,
       "goalreview": 0.019352,
-      "scout": 0.128072
+      "scout": 0.128072,
+      "search": 0.011731700000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 9,
+      "stepDone": 10,
       "replan": 3
     },
     "failures": 0,
@@ -68,36 +72,39 @@
       "wander zz-plant/stims": 1,
       "propose ways": 1,
       "write Finding a first visitor": 1,
-      "wander how small browser toys find their first real player": 1
+      "wander how small browser toys find their first real player": 1,
+      "tend workshop": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 4,
+      "used": 6,
       "max": 40
     }
   },
   "web": {
-    "pausedHosts": {},
+    "pausedHosts": {
+      "itch.io": "2026-12-30T12:01:58.644Z"
+    },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.923
+      "share": 0.8
     }
   },
   "allowance": {
-    "points": 1368,
+    "points": 1366,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 200
+    "minutes": 215
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.13608286,
+    "monthUsd": 8.14824484,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
@@ -128,14 +135,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 55,
-      "strangers": 55,
+      "trips": 56,
+      "strangers": 56,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.923,
+      "share": 0.8,
       "wouldFire": true
     },
     "draws": {
@@ -151,6 +158,7 @@
     }
   },
   "warnings": [
-    "started \"rest\" 3 times today"
+    "started \"rest\" 3 times today",
+    "itch.io is paused until 2026-12-30T12:01Z (it answered 429 or 403)"
   ]
 }
