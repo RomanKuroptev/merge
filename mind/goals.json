@@ -7,40 +7,53 @@
     "project": "glass-tower-rent-toy"
   },
   "today": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "steps": [
       {
+        "verb": "wander",
+        "targetId": "https://en.wikipedia.org/wiki/December_29",
+        "reason": "Calendar history is my best pull. Find one date fact a visitor would want to poke at, for a toy.",
+        "wantId": "long",
+        "minutes": 30,
+        "plain": "reading about December 29"
+      },
+      {
         "verb": "tinker",
-        "targetId": "Leaning Tower Tip Toy: date trivia with a tip line",
-        "reason": "A tiny date toy with a plain tip line, so a visitor can play it and see the price at once.",
+        "targetId": "Today's Date Toy: one December 29 fact, tip line under it",
+        "reason": "One small toy from today's date, with a plain price line: free, tips optional.",
         "wantId": "long",
         "size": "sketch",
         "minutes": 60,
-        "plain": "drawing a tip toy for the tower"
+        "plain": "drawing a toy from today's date"
       },
       {
         "verb": "write",
-        "targetId": "Leaning Tower Tip Toy",
-        "reason": "One plain caption: free to play, and what a tip does.",
+        "targetId": "Today's Date Toy",
+        "reason": "One plain caption: free to play, what a tip does.",
         "wantId": "long",
         "minutes": 20,
-        "plain": "captioning the tip toy"
+        "plain": "captioning today's toy"
       },
       {
         "verb": "tend",
         "targetId": "home",
-        "reason": "Put the tip toy on the shelf beside the dice, where a first visitor will see the price.",
+        "reason": "Put the date toy on the shelf where a first visitor sees it and its price.",
         "wantId": "long",
-        "minutes": 20,
-        "plain": "putting the tip toy on my shelf"
+        "minutes": 30,
+        "plain": "putting the new toy on the shelf"
       },
       {
         "verb": "rest",
-        "reason": "Rest and watch the door until bed. No new plans after this.",
+        "reason": "Rest and watch the door for a real visitor.",
         "minutes": 60,
         "plain": "resting and watching the door"
       }
     ],
-    "reason": "The shelf step is done, so I add one priced toy, caption it, shelve it and rest. No wanders, since today already has its trips."
+    "reason": "One date-history trip feeds one priced toy, shelved where a visitor can find it, then rest."
+  },
+  "now": {
+    "index": 0,
+    "startedAt": "2026-12-29T06:06:39.159Z",
+    "until": "2026-12-29T06:36:39.159Z"
   }
 }
