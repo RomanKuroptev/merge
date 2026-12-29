@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 8.18500686,
+  "spentUsd": 8.18763937,
   "calls": [
-    {
-      "at": "2026-12-21T14:05:28.116Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 874,
-      "cacheRead": 0,
-      "cacheWrite": 1990,
-      "output": 129,
-      "usd": 0.00040064999999999995
-    },
-    {
-      "at": "2026-12-21T14:05:28.116Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 860,
-      "cacheRead": 0,
-      "cacheWrite": 1986,
-      "output": 245,
-      "usd": 0.00045675
-    },
     {
       "at": "2026-12-21T14:06:08.681Z",
       "kind": "session",
@@ -5021,6 +5001,26 @@
       "cacheWrite": 0,
       "output": 239,
       "usd": 0.00021837
+    },
+    {
+      "at": "2026-12-29T17:23:12.909Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6318,
+      "cacheRead": 0,
+      "cacheWrite": 5743,
+      "output": 979,
+      "usd": 0.0018391750000000002
+    },
+    {
+      "at": "2026-12-29T17:24:45.480Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 687,
+      "cacheRead": 0,
+      "cacheWrite": 5313,
+      "output": 121,
+      "usd": 0.000793325
     }
   ],
   "byKind": {
@@ -5033,12 +5033,12 @@
       "usd": 0.65274793
     },
     "thought": {
-      "calls": 487,
-      "input": 327843,
+      "calls": 488,
+      "input": 328530,
       "cacheRead": 131397,
-      "cacheWrite": 2038583,
-      "output": 49754,
-      "usd": 0.31379912
+      "cacheWrite": 2043896,
+      "output": 49875,
+      "usd": 0.31459245
     },
     "read": {
       "calls": 355,
@@ -5049,12 +5049,12 @@
       "usd": 0.17799495
     },
     "decide": {
-      "calls": 318,
-      "input": 1977452,
+      "calls": 319,
+      "input": 1983770,
       "cacheRead": 606956,
-      "cacheWrite": 989658,
-      "output": 593157,
-      "usd": 0.6241008
+      "cacheWrite": 995401,
+      "output": 594136,
+      "usd": 0.62593998
     },
     "reflection": {
       "calls": 38,
@@ -5242,5 +5242,5 @@
       "calls": 500
     }
   ],
-  "journalN": 917
+  "journalN": 919
 }
