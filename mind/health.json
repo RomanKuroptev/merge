@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-29T13:31:59.777Z",
+  "updatedAt": "2026-12-29T13:47:14.452Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T13:31:59.777Z",
+    "at": "2026-12-29T13:47:14.452Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/3: write, wandered from https://www.dwitter.net/d/37006",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:04131f13",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://www.dwitter.net/d/37006",
-      "until": "2026-12-29T13:47:06.250Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Honest routes to a first visitor",
+      "until": "2026-12-29T14:17:14.452Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T13:17:06.250Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 943,
+    "ticks": 958,
     "decideCalls": 5,
     "callsByKind": {
       "thought": 17,
       "reflection": 2,
       "morning": 1,
-      "read": 5,
+      "read": 8,
       "sketch": 1,
       "art": 2,
       "tend": 3,
@@ -43,7 +45,7 @@
       "thought": 0.011940485000000004,
       "reflection": 0.057858,
       "morning": 0.0356065,
-      "read": 0.003190465,
+      "read": 0.00388418,
       "sketch": 0.0469575,
       "art": 0.0014371,
       "tend": 0.004526275,
@@ -54,7 +56,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "replan": 4
     },
     "failures": 0,
@@ -72,13 +74,14 @@
       "write Finding a first visitor": 1,
       "wander how small browser toys find their first real player": 1,
       "tend workshop": 1,
-      "wander https://www.dwitter.net/d/37006": 1
+      "wander https://www.dwitter.net/d/37006": 1,
+      "write Honest routes to a first visitor": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 6,
+      "used": 9,
       "max": 40
     }
   },
@@ -88,22 +91,22 @@
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.8
+      "share": 0.667
     }
   },
   "allowance": {
-    "points": 1363,
+    "points": 1353,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 14
+    "minutes": 29
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.15392873,
+    "monthUsd": 8.15462245,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
@@ -134,14 +137,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 56,
-      "strangers": 56,
+      "trips": 57,
+      "strangers": 57,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.8,
+      "share": 0.667,
       "wouldFire": true
     },
     "draws": {
