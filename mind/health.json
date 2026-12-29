@@ -1,30 +1,34 @@
 {
-  "updatedAt": "2026-12-29T11:16:55.262Z",
+  "updatedAt": "2026-12-29T11:31:53.020Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T11:16:55.262Z",
+    "at": "2026-12-29T11:31:53.020Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/3: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan",
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-29:c640b4c0",
-    "stepsLeft": 0,
+    "planId": "2026-12-29:998d8cd3",
+    "stepsLeft": 2,
     "current": {
-      "index": 2,
-      "verb": "rest",
-      "until": "2026-12-29T11:31:43.335Z",
+      "index": 0,
+      "verb": "wander",
+      "targetId": "how small browser toys find their first real player",
+      "until": "2026-12-29T12:01:53.020Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-29T09:46:30.364Z",
+    "lastReplanAt": "2026-12-29T11:31:53.020Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 783,
-    "decideCalls": 3,
+    "ticks": 801,
+    "decideCalls": 4,
     "callsByKind": {
       "thought": 13,
       "reflection": 2,
@@ -33,7 +37,7 @@
       "sketch": 1,
       "art": 2,
       "tend": 2,
-      "decide": 2,
+      "decide": 3,
       "goalreview": 1,
       "scout": 1
     },
@@ -45,14 +49,14 @@
       "sketch": 0.0469575,
       "art": 0.0014371,
       "tend": 0.00332895,
-      "decide": 0.00454085,
+      "decide": 0.006771325,
       "goalreview": 0.019352,
       "scout": 0.128072
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
-      "replan": 2
+      "stepDone": 9,
+      "replan": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -66,7 +70,8 @@
       "rest": 3,
       "wander zz-plant/stims": 1,
       "propose ways": 1,
-      "write Finding a first visitor": 1
+      "write Finding a first visitor": 1,
+      "wander how small browser toys find their first real player": 1
     },
     "longestGapMinutes": 2
   },
@@ -84,18 +89,18 @@
     }
   },
   "allowance": {
-    "points": 1371,
+    "points": 1368,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 170
+    "minutes": 185
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.13309115,
+    "monthUsd": 8.13532163,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
