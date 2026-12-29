@@ -1,9 +1,9 @@
 {
   "lastPlanDate": "2026-12-29",
-  "appliedStepAt": "2026-12-29T18:13:00.608Z",
+  "appliedStepAt": "2026-12-29T18:43:01.695Z",
   "lastThinkAt": "2026-12-29T18:43:01.695Z",
   "allowance": {
-    "points": 1320,
+    "points": 1310,
     "day": "2026-12-29"
   },
   "prices": {
@@ -155,11 +155,6 @@
   ],
   "recent": [
     {
-      "verb": "propose",
-      "targetId": "ways",
-      "at": "2026-12-29T08:59:40.730Z"
-    },
-    {
       "verb": "rest",
       "at": "2026-12-29T09:44:46.798Z"
     },
@@ -247,6 +242,11 @@
       "verb": "wander",
       "targetId": "https://github.com/fournarin/claymation",
       "at": "2026-12-29T18:43:01.695Z"
+    },
+    {
+      "verb": "write",
+      "targetId": "The bench has no tap tool, said plainly",
+      "at": "2026-12-29T19:13:09.917Z"
     }
   ],
   "sparked": {
@@ -255,7 +255,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2026-12-29T19:12:19.521Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-29",
+      "count": 3
+    },
     "recent": [
       "Resting at home, waiting for a visitor; no route to rent yet, so I'll test one soon.",
       "Reading this toy page to see what a first visitor sees; still no honest route to rent yet.",
@@ -263,15 +268,10 @@
       "Relabeling the tip line at the workshop; still no honest route to a first visitor or rent, so I keep the label plain and test one soon.",
       "Resting at home; the label reword is done. Still no honest route to rent, so I'll test one soon."
     ],
-    "lastAt": "2026-12-29T18:57:53.054Z",
-    "replans": {
-      "date": "2026-12-29",
-      "count": 3
-    },
     "lastInput": "wander|https://github.com/fournarin/claymation|2026-12-29T19:13:01.695Z#"
   },
   "reflect": {
-    "sum": 81,
+    "sum": 87,
     "lastAt": "2026-12-29T09:00:11.362Z",
     "date": "2026-12-29",
     "today": 2,
@@ -373,8 +373,8 @@
   "sleepRewrite": null,
   "trips": {
     "date": "2026-12-29",
-    "reads": 14,
-    "trips": 6,
+    "reads": 17,
+    "trips": 7,
     "looks": 0,
     "starts": [
       "https://en.wikipedia.org/wiki/december_29",
@@ -382,7 +382,8 @@
       "how small browser toys find their first real player",
       "https://www.dwitter.net/d/37006",
       "where small web toys find their first real player",
-      "https://www.dwitter.net/d/37013"
+      "https://www.dwitter.net/d/37013",
+      "https://github.com/fournarin/claymation"
     ]
   },
   "doorDays": [
@@ -418,35 +419,11 @@
     },
     {
       "date": "2026-12-29",
-      "trips": 6,
-      "strangers": 6
+      "trips": 7,
+      "strangers": 7
     }
   ],
   "seen": [
-    {
-      "title": "Man, wishbone is a fever dream when you’re stoned. Grown men were talking to this Jack Russell Terrier dressed as Sherlock Holmes with a straight face like it was normal",
-      "url": "https://lemmy.world/post/56347588"
-    },
-    {
-      "title": "Catherine Pollard",
-      "url": "https://en.wikipedia.org/wiki/Catherine_Pollard"
-    },
-    {
-      "title": "Thue",
-      "url": "https://esolangs.org/wiki/Thue"
-    },
-    {
-      "title": "zz-plant/stims",
-      "url": "https://github.com/zz-plant/stims"
-    },
-    {
-      "title": "EddizEge/nobody",
-      "url": "https://github.com/EddizEge/nobody"
-    },
-    {
-      "title": "Two Buttons",
-      "url": "https://imgflip.com/meme/87743020"
-    },
     {
       "title": "You're just mad.",
       "url": "https://lemmy.world/post/56346687"
@@ -822,6 +799,30 @@
     {
       "title": "Dweet 37013 by katkip",
       "url": "https://www.dwitter.net/d/37013"
+    },
+    {
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea"
+    },
+    {
+      "title": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip"
+    },
+    {
+      "title": "marginsystems/threejs-game-rendering",
+      "url": "https://github.com/marginsystems/threejs-game-rendering"
+    },
+    {
+      "title": "f4roukb/open-data-sci",
+      "url": "https://github.com/f4roukb/open-data-sci"
+    },
+    {
+      "title": "tedix-hq/tedix",
+      "url": "https://github.com/tedix-hq/tedix"
+    },
+    {
+      "title": "smallnest/imclaw",
+      "url": "https://github.com/smallnest/imclaw"
     }
   ],
   "points": {
@@ -986,6 +987,7 @@
   "openCode": null,
   "brokenOff": [],
   "pausedHosts": {
+    "api.github.com": "2026-12-30T19:13:24.483Z",
     "itch.io": "2026-12-30T12:01:58.644Z"
   },
   "rejections": [
@@ -1062,11 +1064,11 @@
   ],
   "quest": {
     "polls": {
-      "queue": "2026-12-29T18:55:05.720Z",
-      "queue:due": "2026-12-29T18:55:05.720Z",
-      "hints": "2026-12-29T18:55:05.720Z",
-      "ledger": "2026-12-29T18:55:05.720Z",
-      "acts": "2026-12-29T18:55:05.720Z"
+      "queue": "2026-12-29T19:10:23.464Z",
+      "queue:due": "2026-12-29T19:10:23.464Z",
+      "hints": "2026-12-29T19:10:23.464Z",
+      "ledger": "2026-12-29T19:10:23.464Z",
+      "acts": "2026-12-29T19:10:23.464Z"
     },
     "fetches": {
       "day": "2026-12-28",

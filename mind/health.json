@@ -1,36 +1,38 @@
 {
-  "updatedAt": "2026-12-29T18:57:53.054Z",
+  "updatedAt": "2026-12-29T19:13:09.917Z",
   "engine": "v0.20.0",
   "date": "2026-12-29",
   "lastTick": {
-    "at": "2026-12-29T18:57:53.054Z",
+    "at": "2026-12-29T19:13:09.917Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: write, wandered from https://github.com/fournarin/claymation",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-29:638b1f80",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://github.com/fournarin/claymation",
-      "until": "2026-12-29T19:13:01.695Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "The bench has no tap tool, said plainly",
+      "until": "2026-12-29T19:43:09.917Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-29T18:43:01.695Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1311,
+    "ticks": 1329,
     "decideCalls": 11,
     "callsByKind": {
       "thought": 28,
       "reflection": 2,
       "morning": 1,
-      "read": 13,
+      "read": 16,
       "sketch": 1,
       "art": 5,
       "tend": 5,
@@ -43,7 +45,7 @@
       "thought": 0.020398760000000005,
       "reflection": 0.057858,
       "morning": 0.0356065,
-      "read": 0.00614582,
+      "read": 0.008433935,
       "sketch": 0.0469575,
       "art": 0.0036181,
       "tend": 0.007221225,
@@ -54,7 +56,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 23,
+      "stepDone": 24,
       "replan": 7,
       "sparked": 1
     },
@@ -79,38 +81,40 @@
       "write Where a price line belongs": 1,
       "wander https://www.dwitter.net/d/37013": 1,
       "write What a first visitor sees in the first minute": 1,
-      "wander https://github.com/fournarin/claymation": 1
+      "wander https://github.com/fournarin/claymation": 1,
+      "write The bench has no tap tool, said plainly": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 14,
+      "used": 17,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {
+      "api.github.com": "2026-12-30T19:13:24.483Z",
       "itch.io": "2026-12-30T12:01:58.644Z"
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.522
+      "share": 0.577
     }
   },
   "allowance": {
-    "points": 1320,
+    "points": 1310,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 64
+    "minutes": 79
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.19455837,
+    "monthUsd": 8.19684649,
     "capUsd": 15,
     "paceUsd": 14.03225806451613,
     "quest": {
@@ -141,14 +145,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 59,
-      "strangers": 59,
+      "trips": 60,
+      "strangers": 60,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.522,
+      "share": 0.577,
       "wouldFire": false
     },
     "draws": {
@@ -166,6 +170,7 @@
   "warnings": [
     "started \"tend home\" 3 times today",
     "started \"rest\" 7 times today",
+    "api.github.com is paused until 2026-12-30T19:13Z (it answered 429 or 403)",
     "itch.io is paused until 2026-12-30T12:01Z (it answered 429 or 403)"
   ]
 }
