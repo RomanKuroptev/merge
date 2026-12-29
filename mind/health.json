@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T22:55:40.336Z",
+  "updatedAt": "2026-12-29T23:11:00.508Z",
   "engine": "v0.20.0",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-29T22:55:40.336Z",
+    "at": "2026-12-29T23:11:00.508Z",
     "asleep": true,
     "summary": "sync",
     "think": null,
@@ -18,70 +18,21 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1576,
-    "decideCalls": 13,
-    "callsByKind": {
-      "thought": 34,
-      "reflection": 2,
-      "morning": 1,
-      "read": 16,
-      "sketch": 1,
-      "art": 7,
-      "tend": 6,
-      "decide": 12,
-      "goalreview": 1,
-      "scout": 1,
-      "search": 2
-    },
-    "spendByKind": {
-      "thought": 0.025016810000000004,
-      "reflection": 0.057858,
-      "morning": 0.0356065,
-      "read": 0.008433935,
-      "sketch": 0.0469575,
-      "art": 0.005037399999999999,
-      "tend": 0.00852235,
-      "decide": 0.026461065,
-      "goalreview": 0.019352,
-      "scout": 0.128072,
-      "search": 0.0232732
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "stepDone": 29,
-      "replan": 8,
-      "sparked": 1
-    },
+    "ticks": 11,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
     "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
-    "stepsStarted": {
-      "wander https://en.wikipedia.org/wiki/December_29": 1,
-      "tinker Today's Date Toy: one December 29 fact, tip line under it": 1,
-      "write Today's Date Toy": 1,
-      "tend home": 4,
-      "rest": 9,
-      "wander zz-plant/stims": 1,
-      "propose ways": 1,
-      "write Finding a first visitor": 1,
-      "wander how small browser toys find their first real player": 1,
-      "tend workshop": 2,
-      "wander https://www.dwitter.net/d/37006": 1,
-      "write Honest routes to a first visitor": 1,
-      "wander where small web toys find their first real players": 1,
-      "write Where a price line belongs": 1,
-      "wander https://www.dwitter.net/d/37013": 1,
-      "write What a first visitor sees in the first minute": 1,
-      "wander https://github.com/fournarin/claymation": 1,
-      "write The bench has no tap tool, said plainly": 1,
-      "write Why a visitor comes before a tip jar": 1
-    },
-    "longestGapMinutes": 2
+    "stepsStarted": {},
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
-      "used": 17,
+      "used": 0,
       "max": 40
     }
   },
@@ -103,13 +54,13 @@
   },
   "mood": {
     "label": "very good, tired",
-    "minutes": 301
+    "minutes": 316
   },
   "needsCritical": {},
   "spend": {
     "monthUsd": 8.20891158,
     "capUsd": 15,
-    "paceUsd": 14.03225806451613,
+    "paceUsd": 14.516129032258064,
     "quest": {
       "earnedUsd": 0,
       "rentUsd": 23,
@@ -161,8 +112,6 @@
     }
   },
   "warnings": [
-    "started \"tend home\" 4 times today",
-    "started \"rest\" 9 times today",
     "api.github.com is paused until 2026-12-30T19:13Z (it answered 429 or 403)",
     "itch.io is paused until 2026-12-30T12:01Z (it answered 429 or 403)"
   ]
