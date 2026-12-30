@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-30T16:53:53.150Z",
+  "updatedAt": "2026-12-30T17:08:58.151Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T16:53:53.150Z",
+    "at": "2026-12-30T17:08:58.151Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: write, looked for how small browser games get found and tipped, read nothing",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:6f2aab2b",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "how small browser games get found and tipped",
-      "until": "2026-12-30T17:08:49.068Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Payout fees",
+      "until": "2026-12-30T17:38:58.151Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T16:38:49.068Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1171,
+    "ticks": 1188,
     "decideCalls": 18,
     "callsByKind": {
       "sleep": 1,
       "reflection": 2,
       "morning": 2,
       "thought": 22,
-      "read": 16,
+      "read": 17,
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 3,
@@ -39,7 +41,7 @@
       "art": 2,
       "found": 1,
       "scout": 1,
-      "search": 2,
+      "search": 3,
       "goalreview": 1
     },
     "spendByKind": {
@@ -47,7 +49,7 @@
       "reflection": 0.061824000000000004,
       "morning": 0.0566498,
       "thought": 0.016697525,
-      "read": 0.00835151,
+      "read": 0.008774635,
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.004481975,
@@ -55,12 +57,12 @@
       "art": 0.00143245,
       "found": 0.0011077,
       "scout": 0.123208,
-      "search": 0.0237896,
+      "search": 0.035298,
       "goalreview": 0.019434
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 17,
+      "stepDone": 18,
       "sparked": 2,
       "buildResult": 2,
       "replan": 6
@@ -87,39 +89,42 @@
       "wander where small browser toys get found and tipped": 1,
       "wander https://lemmy.world/post/56366224": 1,
       "write Calendar history jokes": 1,
-      "wander how small browser games get found and tipped": 1
+      "wander how small browser games get found and tipped": 1,
+      "write Payout fees": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 16,
+      "used": 18,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {
+      "nionola.itch.io": "2026-12-31T17:09:02.221Z",
+      "thesugarray.itch.io": "2026-12-31T17:09:02.139Z",
       "itch.io": "2026-12-31T15:43:45.102Z",
       "api.github.com": "2026-12-30T19:13:24.483Z"
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.357
+      "share": 0.341
     }
   },
   "allowance": {
-    "points": 1257,
+    "points": 1247,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 44
+    "minutes": 59
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.67750234,
+    "monthUsd": 8.68943387,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
@@ -150,14 +155,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 57,
-      "strangers": 57,
+      "trips": 58,
+      "strangers": 58,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.357,
+      "share": 0.341,
       "wouldFire": false
     },
     "draws": {
@@ -175,6 +180,8 @@
   "warnings": [
     "18 decide calls today (more than 15)",
     "3 plans turned down today",
+    "nionola.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
+    "thesugarray.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
     "itch.io is paused until 2026-12-31T15:43Z (it answered 429 or 403)",
     "api.github.com is paused until 2026-12-30T19:13Z (it answered 429 or 403)"
   ]
