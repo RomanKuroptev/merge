@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2026-12-30T10:27:22.499Z",
+  "updatedAt": "2026-12-30T10:41:31.557Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T10:27:22.499Z",
+    "at": "2026-12-30T10:41:31.557Z",
     "asleep": false,
-    "summary": "step 2/3: propose, wandered from https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse",
+    "summary": "sync",
     "think": null,
-    "triggers": [
-      "stepDone"
-    ],
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -26,18 +24,18 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 719,
-    "decideCalls": 6,
+    "ticks": 735,
+    "decideCalls": 7,
     "callsByKind": {
       "sleep": 1,
       "reflection": 2,
       "morning": 2,
-      "thought": 9,
+      "thought": 10,
       "read": 8,
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 2,
-      "decide": 4,
+      "decide": 5,
       "art": 1,
       "found": 1
     },
@@ -45,19 +43,19 @@
       "sleep": 0.02132,
       "reflection": 0.061824000000000004,
       "morning": 0.0566498,
-      "thought": 0.007031475000000001,
+      "thought": 0.00786565,
       "read": 0.005018565,
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.002988,
-      "decide": 0.007803254999999999,
+      "decide": 0.00937098,
       "art": 0.0007202,
       "found": 0.0011077
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 9,
-      "sparked": 1,
+      "sparked": 2,
       "buildResult": 1,
       "replan": 1
     },
@@ -103,11 +101,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 150
+    "minutes": 163
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.44101364,
+    "monthUsd": 8.44341554,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
