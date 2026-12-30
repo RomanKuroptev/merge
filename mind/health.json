@@ -1,32 +1,33 @@
 {
-  "updatedAt": "2026-12-30T07:56:27.777Z",
+  "updatedAt": "2026-12-30T07:56:52.762Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T07:56:27.777Z",
+    "at": "2026-12-30T07:56:52.762Z",
     "asleep": false,
-    "summary": "step 5/5: rest, wandered from December 30",
-    "think": null,
+    "summary": "thought about sparked, left rest, step 1/4: write, new plan",
+    "think": "decide",
     "triggers": [
-      "stepDone"
+      "sparked"
     ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-30:eb24c402",
-    "stepsLeft": 0,
+    "planId": "2026-12-30:e5075750",
+    "stepsLeft": 3,
     "current": {
-      "index": 4,
-      "verb": "rest",
-      "until": "2026-12-30T08:26:27.777Z",
+      "index": 0,
+      "verb": "write",
+      "targetId": "Visitors",
+      "until": "2026-12-30T08:26:52.762Z",
       "overdueMinutes": 0
     },
-    "lastReplanAt": "2026-12-30T05:46:07.339Z",
+    "lastReplanAt": "2026-12-30T07:56:52.762Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 546,
-    "decideCalls": 2,
+    "ticks": 547,
+    "decideCalls": 4,
     "callsByKind": {
       "sleep": 1,
       "reflection": 1,
@@ -35,7 +36,8 @@
       "read": 5,
       "fieldnote": 1,
       "notecheck": 1,
-      "tend": 1
+      "tend": 1,
+      "decide": 2
     },
     "spendByKind": {
       "sleep": 0.02132,
@@ -45,11 +47,13 @@
       "read": 0.00292376,
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
-      "tend": 0.0015778250000000001
+      "tend": 0.0015778250000000001,
+      "decide": 0.003926305
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4
+      "stepDone": 4,
+      "sparked": 1
     },
     "failures": 0,
     "rejections": 0,
@@ -60,7 +64,8 @@
       "write ways": 1,
       "tend workshop": 1,
       "wander December 30": 1,
-      "rest": 1
+      "rest": 1,
+      "write Visitors": 1
     },
     "longestGapMinutes": 2
   },
@@ -81,7 +86,7 @@
     }
   },
   "allowance": {
-    "points": 1462,
+    "points": 1452,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
@@ -92,7 +97,7 @@
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.36976629,
+    "monthUsd": 8.3736926,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
