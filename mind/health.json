@@ -1,30 +1,31 @@
 {
-  "updatedAt": "2026-12-30T09:12:43.124Z",
+  "updatedAt": "2026-12-30T09:27:12.119Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T09:12:43.124Z",
+    "at": "2026-12-30T09:27:12.119Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: rest, tended Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:e5075750",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "home",
-      "until": "2026-12-30T09:27:02.124Z",
+      "index": 3,
+      "verb": "rest",
+      "until": "2026-12-30T09:57:12.119Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T07:56:52.762Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 638,
+    "ticks": 654,
     "decideCalls": 5,
     "callsByKind": {
       "sleep": 1,
@@ -34,7 +35,7 @@
       "read": 5,
       "fieldnote": 1,
       "notecheck": 1,
-      "tend": 1,
+      "tend": 2,
       "decide": 3,
       "art": 1,
       "found": 1
@@ -47,14 +48,14 @@
       "read": 0.00292376,
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
-      "tend": 0.0015778250000000001,
+      "tend": 0.002988,
       "decide": 0.00541953,
       "art": 0.0007202,
       "found": 0.0011077
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 6,
+      "stepDone": 7,
       "sparked": 1,
       "buildResult": 1
     },
@@ -67,7 +68,7 @@
       "write ways": 1,
       "tend workshop": 1,
       "wander December 30": 1,
-      "rest": 1,
+      "rest": 2,
       "write Visitors": 1,
       "found Front Step": 1,
       "tend home": 1
@@ -98,11 +99,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 76
+    "minutes": 90
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.43356196,
+    "monthUsd": 8.43497214,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
