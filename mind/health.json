@@ -1,30 +1,26 @@
 {
-  "updatedAt": "2026-12-30T12:57:28.489Z",
+  "updatedAt": "2026-12-30T13:12:49.878Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T12:57:28.489Z",
+    "at": "2026-12-30T13:12:49.878Z",
     "asleep": false,
-    "summary": "",
+    "summary": "asked for an expansion of Home",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:a0b5acab",
     "stepsLeft": 0,
-    "current": {
-      "index": 2,
-      "verb": "expand",
-      "targetId": "home",
-      "until": "2026-12-30T13:12:49.492Z",
-      "overdueMinutes": 0
-    },
+    "current": null,
     "lastReplanAt": "2026-12-30T11:42:36.794Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 891,
+    "ticks": 911,
     "decideCalls": 11,
     "callsByKind": {
       "sleep": 1,
@@ -58,7 +54,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 13,
+      "stepDone": 14,
       "sparked": 2,
       "buildResult": 1,
       "replan": 3
@@ -107,8 +103,8 @@
     "dailySetOn": "2026-12-27"
   },
   "mood": {
-    "label": "very good, steady",
-    "minutes": 302
+    "label": "very good, a bit worn",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
