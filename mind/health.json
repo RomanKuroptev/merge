@@ -1,62 +1,66 @@
 {
-  "updatedAt": "2026-12-30T12:26:57.728Z",
+  "updatedAt": "2026-12-30T12:42:49.492Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T12:26:57.728Z",
+    "at": "2026-12-30T12:42:49.492Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 3/3: expand, wandered from where a stranger finds a tiny code toy",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:a0b5acab",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "wander",
-      "targetId": "where a stranger finds a tiny code toy",
-      "until": "2026-12-30T12:42:46.839Z",
+      "index": 2,
+      "verb": "expand",
+      "targetId": "home",
+      "until": "2026-12-30T13:12:49.492Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T11:42:36.794Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 854,
+    "ticks": 874,
     "decideCalls": 11,
     "callsByKind": {
       "sleep": 1,
       "reflection": 2,
       "morning": 2,
       "thought": 13,
-      "read": 8,
+      "read": 12,
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 3,
       "decide": 9,
       "art": 1,
       "found": 1,
-      "scout": 1
+      "scout": 1,
+      "search": 1
     },
     "spendByKind": {
       "sleep": 0.02132,
       "reflection": 0.061824000000000004,
       "morning": 0.0566498,
       "thought": 0.010256775,
-      "read": 0.005018565,
+      "read": 0.007087979999999999,
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.004481975,
       "decide": 0.017847230000000002,
       "art": 0.0007202,
       "found": 0.0011077,
-      "scout": 0.123208
+      "scout": 0.123208,
+      "search": 0.0123084
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 12,
+      "stepDone": 13,
       "sparked": 2,
       "buildResult": 1,
       "replan": 3
@@ -78,13 +82,14 @@
       "propose ways": 1,
       "tend front-step": 1,
       "wander https://esolangs.org/wiki/Brainfuck": 1,
-      "wander where a stranger finds a tiny code toy": 1
+      "wander where a stranger finds a tiny code toy": 1,
+      "expand home": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 8,
+      "used": 11,
       "max": 40
     }
   },
@@ -94,22 +99,22 @@
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.441
+      "share": 0.405
     }
   },
   "allowance": {
-    "points": 1296,
+    "points": 1276,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 271
+    "minutes": 287
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.57898491,
+    "monthUsd": 8.59336272,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
@@ -140,14 +145,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 54,
-      "strangers": 54,
+      "trips": 55,
+      "strangers": 55,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.441,
+      "share": 0.405,
       "wouldFire": false
     },
     "draws": {
