@@ -1,0 +1,91 @@
+{
+  "id": "expand-20261230-1312",
+  "kind": "expand",
+  "status": "done",
+  "placeId": "home",
+  "patch": {
+    "verb": "expand",
+    "change": {
+      "kind": "enlarge",
+      "roomId": "main",
+      "size": [
+        10.4,
+        8.4,
+        3.2
+      ],
+      "moves": [],
+      "addParts": [
+        {
+          "part": "case-table",
+          "at": [
+            0,
+            0,
+            -1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "plaque-stand",
+          "at": [
+            1.3,
+            0,
+            -1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "candle",
+          "at": [
+            0,
+            0.9,
+            -1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "notice-board",
+          "at": [
+            0,
+            1.3,
+            -4.1
+          ],
+          "rot": 0
+        },
+        {
+          "part": "string-lights",
+          "at": [
+            0,
+            2.7,
+            -4
+          ],
+          "rot": 0
+        }
+      ]
+    },
+    "summary": "Stretched the main room a little and put a display table and a notice board in it, so a visitor has an obvious place to stand."
+  },
+  "wishes": [],
+  "constraint": {
+    "text": "Use only the colours of one time of day.",
+    "refused": true,
+    "reason": "The kit has no colour choices, so I could not honestly follow a time-of-day palette."
+  },
+  "collision": [
+    "2026-12-30-january-1",
+    "2026-12-29-nancyadams77-waves-api-550a"
+  ],
+  "calls": [
+    {
+      "at": "2026-12-30T13:13:05.870Z",
+      "kind": "expand",
+      "model": "claude-sonnet-5-5",
+      "input": 9822,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 967,
+      "usd": 0.029314,
+      "job": "expand-20261230-1312"
+    }
+  ],
+  "at": "2026-12-30T13:13:17.551Z"
+}

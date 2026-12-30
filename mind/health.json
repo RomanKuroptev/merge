@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T13:12:49.878Z",
+  "updatedAt": "2026-12-30T13:13:23.051Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T13:12:49.878Z",
+    "at": "2026-12-30T13:13:23.051Z",
     "asleep": false,
-    "summary": "asked for an expansion of Home",
-    "think": null,
+    "summary": "1 build result, thought about buildResult, plan rejected",
+    "think": "decide",
     "triggers": [
-      "stepDone"
+      "buildResult"
     ],
     "callsFailed": 0
   },
@@ -17,11 +17,11 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-30T11:42:36.794Z",
-    "idleMinutes": 0
+    "idleMinutes": 1
   },
   "today": {
-    "ticks": 911,
-    "decideCalls": 11,
+    "ticks": 912,
+    "decideCalls": 13,
     "callsByKind": {
       "sleep": 1,
       "reflection": 2,
@@ -31,7 +31,7 @@
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 3,
-      "decide": 9,
+      "decide": 11,
       "art": 1,
       "found": 1,
       "scout": 1,
@@ -46,7 +46,7 @@
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.004481975,
-      "decide": 0.017847230000000002,
+      "decide": 0.021588805000000003,
       "art": 0.0007202,
       "found": 0.0011077,
       "scout": 0.123208,
@@ -56,11 +56,11 @@
       "newDay": 1,
       "stepDone": 14,
       "sparked": 2,
-      "buildResult": 1,
+      "buildResult": 2,
       "replan": 3
     },
     "failures": 0,
-    "rejections": 1,
+    "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -103,12 +103,12 @@
     "dailySetOn": "2026-12-27"
   },
   "mood": {
-    "label": "very good, a bit worn",
+    "label": "very good, steady",
     "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.5941655,
+    "monthUsd": 8.62722108,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
