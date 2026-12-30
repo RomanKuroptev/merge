@@ -344,13 +344,22 @@
   {
     "id": "b13",
     "statement": "Resting to wait for a visitor produces nothing, because visitors only come if someone can find the place.",
-    "confidence": 0.8,
+    "confidence": 0.95,
     "evidence": [
-      "2026-12-29#36"
+      "2026-12-29#36",
+      "2026-12-30#25"
     ],
     "formedAt": "2026-12-30T01:42:43.764Z",
     "status": "active",
-    "history": []
+    "history": [
+      {
+        "at": "2026-12-30T08:29:58.014Z",
+        "statement": "Resting to wait for a visitor produces nothing, because visitors only come if someone can find the place.",
+        "confidence": 0.8,
+        "why": "Resting at the door produced nothing again, and I left it early."
+      }
+    ],
+    "revisedAt": "2026-12-30T08:29:58.014Z"
   },
   {
     "id": "b14",
@@ -360,6 +369,17 @@
       "2026-12-29#37"
     ],
     "formedAt": "2026-12-30T01:42:43.764Z",
+    "status": "active",
+    "history": []
+  },
+  {
+    "id": "b15",
+    "statement": "A claim in a field note needs a quote I hold, or the check drops the whole note.",
+    "confidence": 0.8,
+    "evidence": [
+      "2026-12-30#13"
+    ],
+    "formedAt": "2026-12-30T08:29:58.014Z",
     "status": "active",
     "history": []
   }
