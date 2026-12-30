@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-30T17:23:40.144Z",
+  "updatedAt": "2026-12-30T17:39:06.171Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T17:23:40.144Z",
+    "at": "2026-12-30T17:39:06.171Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/3: wander",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:6f2aab2b",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 1,
-      "verb": "write",
-      "targetId": "Payout fees",
-      "until": "2026-12-30T17:38:58.151Z",
+      "index": 2,
+      "verb": "wander",
+      "targetId": "https://imgflip.com/meme/217743513",
+      "until": "2026-12-30T18:04:06.171Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T16:38:49.068Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1203,
+    "ticks": 1222,
     "decideCalls": 18,
     "callsByKind": {
       "sleep": 1,
@@ -36,7 +38,7 @@
       "notecheck": 1,
       "tend": 3,
       "decide": 16,
-      "art": 2,
+      "art": 3,
       "found": 1,
       "scout": 1,
       "search": 3,
@@ -52,7 +54,7 @@
       "notecheck": 0.010718,
       "tend": 0.004481975,
       "decide": 0.03334108,
-      "art": 0.00143245,
+      "art": 0.0021807,
       "found": 0.0011077,
       "scout": 0.123208,
       "search": 0.035298,
@@ -60,7 +62,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 18,
+      "stepDone": 19,
       "sparked": 2,
       "buildResult": 2,
       "replan": 6
@@ -88,7 +90,8 @@
       "wander https://lemmy.world/post/56366224": 1,
       "write Calendar history jokes": 1,
       "wander how small browser games get found and tipped": 1,
-      "write Payout fees": 1
+      "write Payout fees": 1,
+      "wander https://imgflip.com/meme/217743513": 1
     },
     "longestGapMinutes": 4
   },
@@ -111,18 +114,18 @@
     }
   },
   "allowance": {
-    "points": 1247,
+    "points": 1244,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 73
+    "minutes": 88
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.69022835,
+    "monthUsd": 8.6909766,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
