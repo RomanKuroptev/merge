@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T13:58:22.302Z",
+  "updatedAt": "2026-12-30T14:14:04.722Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T13:58:22.302Z",
+    "at": "2026-12-30T14:14:04.722Z",
     "asleep": false,
-    "summary": "",
+    "summary": "new long goal, reviewed the long goal early",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -15,11 +15,11 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-30T11:42:36.794Z",
-    "idleMinutes": 46
+    "idleMinutes": 63
   },
   "today": {
-    "ticks": 965,
-    "decideCalls": 13,
+    "ticks": 984,
+    "decideCalls": 15,
     "callsByKind": {
       "sleep": 1,
       "reflection": 2,
@@ -29,11 +29,12 @@
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 3,
-      "decide": 11,
+      "decide": 13,
       "art": 1,
       "found": 1,
       "scout": 1,
-      "search": 1
+      "search": 1,
+      "goalreview": 1
     },
     "spendByKind": {
       "sleep": 0.02132,
@@ -44,21 +45,22 @@
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.004481975,
-      "decide": 0.021588805000000003,
+      "decide": 0.025856880000000002,
       "art": 0.0007202,
       "found": 0.0011077,
       "scout": 0.123208,
-      "search": 0.0123084
+      "search": 0.0123084,
+      "goalreview": 0.019434
     },
     "triggersByKind": {
       "newDay": 1,
       "stepDone": 14,
       "sparked": 2,
       "buildResult": 2,
-      "replan": 3
+      "replan": 4
     },
     "failures": 0,
-    "rejections": 2,
+    "rejections": 3,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {
@@ -102,11 +104,11 @@
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 45
+    "minutes": 62
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.62801286,
+    "monthUsd": 8.65171494,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
@@ -160,6 +162,8 @@
     }
   },
   "warnings": [
+    "no step in progress for 63 minutes while awake",
+    "3 plans turned down today",
     "api.github.com is paused until 2026-12-30T19:13Z (it answered 429 or 403)"
   ]
 }
