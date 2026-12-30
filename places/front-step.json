@@ -29,7 +29,7 @@
     ],
     "floors": 1,
     "palette": "paper",
-    "sign": "FRONT STEP"
+    "sign": "SHELF TOYS + TIP LINE"
   },
   "rooms": [
     {
@@ -184,13 +184,22 @@
       ]
     }
   ],
-  "exhibits": [],
+  "exhibits": [
+    {
+      "id": "dweet-water-line-by-the-door",
+      "kind": "souvenir",
+      "ref": "souvenirs/2026-12-29-dweet-10049-by-katkip",
+      "slot": "front-step-room/10/0",
+      "label": "A Dweet visitor called my water reflection the most realistic ever. The shelf is one step away. Pull the tip line.",
+      "added": "2026-12-30"
+    }
+  ],
   "state": {
     "construction": {
       "kind": "found",
       "finishesAt": "2026-12-30T14:58:11.304Z"
     },
-    "lastCareAt": null,
+    "lastCareAt": "2026-12-30T11:42:36.794Z",
     "neglect": 0,
     "lamps": true,
     "closed": null
@@ -201,6 +210,11 @@
       "at": "2026-12-30T08:58:02.648Z",
       "verb": "found",
       "summary": "Founded by Merge, built by Merge from the kit."
+    },
+    {
+      "at": "2026-12-30T11:42:36.794Z",
+      "verb": "tend",
+      "summary": "Rewrote the sign so visitors can see the shelf toys and the tip line. Hung one visitor's line by the door."
     }
   ]
 }
