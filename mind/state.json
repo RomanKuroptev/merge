@@ -1,7 +1,7 @@
 {
   "lastPlanDate": "2026-12-30",
   "appliedStepAt": "2026-12-30T08:26:54.957Z",
-  "lastThinkAt": "2026-12-30T08:57:02.124Z",
+  "lastThinkAt": "2026-12-30T08:58:11.304Z",
   "allowance": {
     "points": 1370,
     "day": "2026-12-30"
@@ -277,7 +277,7 @@
     "lastInput": "found|Front Step|2026-12-30T08:56:54.957Z#"
   },
   "reflect": {
-    "sum": 0,
+    "sum": 5,
     "lastAt": "2026-12-30T08:29:58.014Z",
     "date": "2026-12-30",
     "today": 2,
@@ -307,7 +307,8 @@
       "session-20261221143736",
       "session-20261221165948",
       "session-20261226142704",
-      "session-20261226172217"
+      "session-20261226172217",
+      "found-20261230-0857"
     ],
     "pending": []
   },
@@ -322,13 +323,25 @@
     ]
   },
   "lastExpandedPlace": "workshop",
-  "requestSeen": {},
+  "requestSeen": {
+    "front-step": "self-built"
+  },
   "wishSeen": {
     "dice": "open"
   },
   "placesSeen": [
     "home",
-    "workshop"
+    "workshop",
+    "front-step"
+  ],
+  "fallbackTries": {
+    "front-step": {
+      "tries": 1,
+      "next": "2026-12-31T08:57:20.756Z"
+    }
+  },
+  "founds": [
+    "2026-12-30T08:57:02.124Z"
   ],
   "visits": {
     "date": "2026-12-30",
@@ -1099,8 +1112,5 @@
         "nextAt": "2026-12-30T06:56:17.797Z"
       }
     }
-  },
-  "founds": [
-    "2026-12-30T08:57:02.124Z"
-  ]
+  }
 }

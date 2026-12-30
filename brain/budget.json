@@ -2,28 +2,8 @@
   "month": "2026-12",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 8.40759335,
+  "spentUsd": 8.43276458,
   "calls": [
-    {
-      "at": "2026-12-21T19:52:20.202Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 816,
-      "cacheRead": 0,
-      "cacheWrite": 1990,
-      "output": 147,
-      "usd": 0.00040385000000000003
-    },
-    {
-      "at": "2026-12-21T19:52:20.202Z",
-      "kind": "read",
-      "model": "claude-haiku-5-5",
-      "input": 3593,
-      "cacheRead": 1990,
-      "cacheWrite": 0,
-      "output": 230,
-      "usd": 0.0004942
-    },
     {
       "at": "2026-12-21T19:54:18.803Z",
       "kind": "thought",
@@ -5016,6 +4996,27 @@
       "cacheWrite": 5772,
       "output": 445,
       "usd": 0.0011077
+    },
+    {
+      "at": "2026-12-30T08:58:02.648Z",
+      "kind": "foundbuild",
+      "model": "claude-sonnet-5-5",
+      "input": 2364,
+      "cacheRead": 0,
+      "cacheWrite": 5136,
+      "output": 611,
+      "usd": 0.023678,
+      "job": "found-20261230-0857"
+    },
+    {
+      "at": "2026-12-30T08:58:11.304Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6311,
+      "cacheRead": 0,
+      "cacheWrite": 5765,
+      "output": 283,
+      "usd": 0.001493225
     }
   ],
   "byKind": {
@@ -5044,12 +5045,12 @@
       "usd": 0.18320684
     },
     "decide": {
-      "calls": 324,
-      "input": 2015276,
+      "calls": 325,
+      "input": 2021587,
       "cacheRead": 618442,
-      "cacheWrite": 1012630,
-      "output": 605332,
-      "usd": 0.63695706
+      "cacheWrite": 1018395,
+      "output": 605615,
+      "usd": 0.63845029
     },
     "reflection": {
       "calls": 40,
@@ -5140,12 +5141,12 @@
       "usd": 0.00440238
     },
     "foundbuild": {
-      "calls": 1,
-      "input": 2426,
+      "calls": 2,
+      "input": 4790,
       "cacheRead": 0,
-      "cacheWrite": 3746,
-      "output": 411,
-      "usd": 0.018327
+      "cacheWrite": 8882,
+      "output": 1022,
+      "usd": 0.042005
     },
     "repair": {
       "calls": 2,
@@ -5253,5 +5254,5 @@
       "calls": 500
     }
   ],
-  "journalN": 962
+  "journalN": 964
 }
