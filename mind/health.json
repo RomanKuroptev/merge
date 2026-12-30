@@ -1,37 +1,39 @@
 {
-  "updatedAt": "2026-12-30T10:11:45.337Z",
+  "updatedAt": "2026-12-30T10:27:22.499Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T10:11:45.337Z",
+    "at": "2026-12-30T10:27:22.499Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/3: propose, wandered from https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:8bf534fa",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse",
-      "until": "2026-12-30T10:27:17.001Z",
+      "index": 1,
+      "verb": "propose",
+      "targetId": "ways",
+      "until": "2026-12-30T11:12:22.499Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T09:57:17.001Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 703,
+    "ticks": 719,
     "decideCalls": 6,
     "callsByKind": {
       "sleep": 1,
       "reflection": 2,
       "morning": 2,
       "thought": 9,
-      "read": 5,
+      "read": 8,
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 2,
@@ -44,7 +46,7 @@
       "reflection": 0.061824000000000004,
       "morning": 0.0566498,
       "thought": 0.007031475000000001,
-      "read": 0.00292376,
+      "read": 0.005018565,
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.002988,
@@ -54,7 +56,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 8,
+      "stepDone": 9,
       "sparked": 1,
       "buildResult": 1,
       "replan": 1
@@ -72,13 +74,14 @@
       "write Visitors": 1,
       "found Front Step": 1,
       "tend home": 1,
-      "wander https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse": 1
+      "wander https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse": 1,
+      "propose ways": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 5,
+      "used": 8,
       "max": 40
     }
   },
@@ -89,22 +92,22 @@
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.484
+      "share": 0.441
     }
   },
   "allowance": {
-    "points": 1367,
+    "points": 1304,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 135
+    "minutes": 150
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.43891883,
+    "monthUsd": 8.44101364,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
@@ -135,14 +138,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 52,
-      "strangers": 52,
+      "trips": 53,
+      "strangers": 53,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.484,
+      "share": 0.441,
       "wouldFire": false
     },
     "draws": {
