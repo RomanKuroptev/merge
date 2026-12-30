@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-30T07:11:04.548Z",
+  "updatedAt": "2026-12-30T07:26:21.600Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T07:11:04.548Z",
+    "at": "2026-12-30T07:26:21.600Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/5: wander, tended Workshop",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:eb24c402",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 2,
-      "verb": "tend",
-      "targetId": "workshop",
-      "until": "2026-12-30T07:26:17.797Z",
+      "index": 3,
+      "verb": "wander",
+      "targetId": "December 30",
+      "until": "2026-12-30T07:56:21.600Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T05:46:07.339Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 492,
+    "ticks": 510,
     "decideCalls": 2,
     "callsByKind": {
       "sleep": 1,
@@ -33,7 +35,8 @@
       "thought": 3,
       "read": 2,
       "fieldnote": 1,
-      "notecheck": 1
+      "notecheck": 1,
+      "tend": 1
     },
     "spendByKind": {
       "sleep": 0.02132,
@@ -42,11 +45,12 @@
       "thought": 0.002303775,
       "read": 0.000577145,
       "fieldnote": 0.033243,
-      "notecheck": 0.010718
+      "notecheck": 0.010718,
+      "tend": 0.0015778250000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 2
+      "stepDone": 3
     },
     "failures": 0,
     "rejections": 0,
@@ -55,7 +59,8 @@
     "stepsStarted": {
       "wander https://www.dwitter.net/d/37019": 1,
       "write ways": 1,
-      "tend workshop": 1
+      "tend workshop": 1,
+      "wander December 30": 1
     },
     "longestGapMinutes": 2
   },
@@ -76,18 +81,18 @@
     }
   },
   "allowance": {
-    "points": 1465,
+    "points": 1462,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 85
+    "minutes": 100
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.36505931,
+    "monthUsd": 8.36663714,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
