@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-30T08:11:39.116Z",
+  "updatedAt": "2026-12-30T08:26:54.957Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T08:11:39.116Z",
+    "at": "2026-12-30T08:26:54.957Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 2/4: found, wrote \"Where a first visitor finds my toys\"",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:e5075750",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "write",
-      "targetId": "Visitors",
-      "until": "2026-12-30T08:26:52.762Z",
+      "index": 1,
+      "verb": "found",
+      "targetId": "Front Step",
+      "until": "2026-12-30T08:56:54.957Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T07:56:52.762Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 564,
+    "ticks": 582,
     "decideCalls": 4,
     "callsByKind": {
       "sleep": 1,
@@ -35,7 +37,8 @@
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 1,
-      "decide": 2
+      "decide": 2,
+      "art": 1
     },
     "spendByKind": {
       "sleep": 0.02132,
@@ -46,11 +49,12 @@
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.0015778250000000001,
-      "decide": 0.003926305
+      "decide": 0.003926305,
+      "art": 0.0007202
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 4,
+      "stepDone": 5,
       "sparked": 1
     },
     "failures": 0,
@@ -63,7 +67,8 @@
       "tend workshop": 1,
       "wander December 30": 1,
       "rest": 1,
-      "write Visitors": 1
+      "write Visitors": 1,
+      "found Front Step": 1
     },
     "longestGapMinutes": 2
   },
@@ -84,18 +89,18 @@
     }
   },
   "allowance": {
-    "points": 1452,
+    "points": 1372,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 16
+    "minutes": 31
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.37450182,
+    "monthUsd": 8.37522202,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
@@ -120,8 +125,8 @@
       }
     },
     "texts": {
-      "texts": 12,
-      "meanMaxSimilarity": 0.026277246092850343,
+      "texts": 13,
+      "meanMaxSimilarity": 0.025503320717724636,
       "repeatedWriting": 0,
       "repeatedDiary": 0
     },
