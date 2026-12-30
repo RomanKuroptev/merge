@@ -1,25 +1,33 @@
 {
-  "updatedAt": "2026-12-30T18:49:14.480Z",
+  "updatedAt": "2026-12-30T19:04:18.884Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T18:49:14.480Z",
+    "at": "2026-12-30T19:04:18.884Z",
     "asleep": false,
-    "summary": "",
-    "think": null,
-    "triggers": [],
+    "summary": "thought about replan, step 1/4: wander, new plan",
+    "think": "decide",
+    "triggers": [
+      "replan"
+    ],
     "callsFailed": 0
   },
   "plan": {
-    "planId": "2026-12-30:6f2aab2b",
-    "stepsLeft": 0,
-    "current": null,
-    "lastReplanAt": "2026-12-30T16:38:49.068Z",
-    "idleMinutes": 48
+    "planId": "2026-12-30:731512a1",
+    "stepsLeft": 3,
+    "current": {
+      "index": 0,
+      "verb": "wander",
+      "targetId": "Ko-fi and V0.3.23 - One Potion Please! - itch.io",
+      "until": "2026-12-30T19:34:18.884Z",
+      "overdueMinutes": 0
+    },
+    "lastReplanAt": "2026-12-30T19:04:18.884Z",
+    "idleMinutes": 0
   },
   "today": {
-    "ticks": 1306,
-    "decideCalls": 20,
+    "ticks": 1325,
+    "decideCalls": 22,
     "callsByKind": {
       "sleep": 1,
       "reflection": 2,
@@ -29,7 +37,7 @@
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 3,
-      "decide": 18,
+      "decide": 20,
       "art": 3,
       "found": 1,
       "scout": 1,
@@ -46,7 +54,7 @@
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.004481975,
-      "decide": 0.037528455,
+      "decide": 0.042212330000000006,
       "art": 0.0021807,
       "found": 0.0011077,
       "scout": 0.123208,
@@ -59,7 +67,7 @@
       "stepDone": 20,
       "sparked": 2,
       "buildResult": 2,
-      "replan": 7
+      "replan": 8
     },
     "failures": 0,
     "rejections": 4,
@@ -85,7 +93,8 @@
       "write Calendar history jokes": 1,
       "wander how small browser games get found and tipped": 1,
       "write Payout fees": 1,
-      "wander https://imgflip.com/meme/217743513": 1
+      "wander https://imgflip.com/meme/217743513": 1,
+      "wander Ko-fi and V0.3.23 - One Potion Please! - itch.io": 1
     },
     "longestGapMinutes": 4
   },
@@ -108,18 +117,18 @@
     }
   },
   "allowance": {
-    "points": 1244,
+    "points": 1241,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 160
+    "minutes": 176
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.69770651,
+    "monthUsd": 8.70239039,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
@@ -173,7 +182,7 @@
     }
   },
   "warnings": [
-    "20 decide calls today (more than 15)",
+    "22 decide calls today (more than 15)",
     "4 plans turned down today",
     "nionola.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
     "thesugarray.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
