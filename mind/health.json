@@ -1,37 +1,38 @@
 {
-  "updatedAt": "2026-12-30T07:40:53.495Z",
+  "updatedAt": "2026-12-30T07:56:27.777Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T07:40:53.495Z",
+    "at": "2026-12-30T07:56:27.777Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 5/5: rest, wandered from December 30",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:eb24c402",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 3,
-      "verb": "wander",
-      "targetId": "December 30",
-      "until": "2026-12-30T07:56:21.600Z",
+      "index": 4,
+      "verb": "rest",
+      "until": "2026-12-30T08:26:27.777Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T05:46:07.339Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 527,
+    "ticks": 546,
     "decideCalls": 2,
     "callsByKind": {
       "sleep": 1,
       "reflection": 1,
       "morning": 2,
       "thought": 4,
-      "read": 2,
+      "read": 5,
       "fieldnote": 1,
       "notecheck": 1,
       "tend": 1
@@ -41,14 +42,14 @@
       "reflection": 0.031336,
       "morning": 0.0566498,
       "thought": 0.0030863,
-      "read": 0.000577145,
+      "read": 0.00292376,
       "fieldnote": 0.033243,
       "notecheck": 0.010718,
       "tend": 0.0015778250000000001
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 3
+      "stepDone": 4
     },
     "failures": 0,
     "rejections": 0,
@@ -58,13 +59,14 @@
       "wander https://www.dwitter.net/d/37019": 1,
       "write ways": 1,
       "tend workshop": 1,
-      "wander December 30": 1
+      "wander December 30": 1,
+      "rest": 1
     },
     "longestGapMinutes": 2
   },
   "quotas": {
     "readings": {
-      "used": 2,
+      "used": 5,
       "max": 40
     }
   },
@@ -75,7 +77,7 @@
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.536
+      "share": 0.484
     }
   },
   "allowance": {
@@ -85,12 +87,12 @@
     "dailySetOn": "2026-12-27"
   },
   "mood": {
-    "label": "very good, rested",
-    "minutes": 115
+    "label": "very good, steady",
+    "minutes": 0
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.36741967,
+    "monthUsd": 8.36976629,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
@@ -121,14 +123,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 51,
-      "strangers": 51,
+      "trips": 52,
+      "strangers": 52,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.536,
+      "share": 0.484,
       "wouldFire": false
     },
     "draws": {
