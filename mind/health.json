@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-30T08:44:27.844Z",
+  "updatedAt": "2026-12-30T08:57:02.124Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T08:44:27.844Z",
+    "at": "2026-12-30T08:57:02.124Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 3/4: tend, founded Front Step",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:e5075750",
-    "stepsLeft": 2,
+    "stepsLeft": 1,
     "current": {
-      "index": 1,
-      "verb": "found",
-      "targetId": "Front Step",
-      "until": "2026-12-30T08:56:54.957Z",
+      "index": 2,
+      "verb": "tend",
+      "targetId": "home",
+      "until": "2026-12-30T09:27:02.124Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T07:56:52.762Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 603,
+    "ticks": 618,
     "decideCalls": 4,
     "callsByKind": {
       "sleep": 1,
@@ -36,7 +38,8 @@
       "notecheck": 1,
       "tend": 1,
       "decide": 2,
-      "art": 1
+      "art": 1,
+      "found": 1
     },
     "spendByKind": {
       "sleep": 0.02132,
@@ -48,11 +51,12 @@
       "notecheck": 0.010718,
       "tend": 0.0015778250000000001,
       "decide": 0.003926305,
-      "art": 0.0007202
+      "art": 0.0007202,
+      "found": 0.0011077
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 5,
+      "stepDone": 6,
       "sparked": 1
     },
     "failures": 0,
@@ -66,7 +70,8 @@
       "wander December 30": 1,
       "rest": 1,
       "write Visitors": 1,
-      "found Front Step": 1
+      "found Front Step": 1,
+      "tend home": 1
     },
     "longestGapMinutes": 2
   },
@@ -87,18 +92,18 @@
     }
   },
   "allowance": {
-    "points": 1372,
+    "points": 1370,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, steady",
-    "minutes": 48
+    "minutes": 61
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.40648565,
+    "monthUsd": 8.40759335,
     "capUsd": 15,
     "paceUsd": 14.516129032258064,
     "quest": {
