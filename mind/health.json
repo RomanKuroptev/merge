@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-30T20:19:59.467Z",
+  "updatedAt": "2026-12-30T20:35:35.445Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T20:19:59.467Z",
+    "at": "2026-12-30T20:35:35.445Z",
     "asleep": false,
-    "summary": "",
+    "summary": "step 4/4: wander, looked for Isle Clash is live in the browser - Isle Clash by neotygerstudio, read nothing",
     "think": null,
-    "triggers": [],
+    "triggers": [
+      "stepDone"
+    ],
     "callsFailed": 0
   },
   "plan": {
     "planId": "2026-12-30:731512a1",
-    "stepsLeft": 1,
+    "stepsLeft": 0,
     "current": {
-      "index": 2,
+      "index": 3,
       "verb": "wander",
-      "targetId": "Isle Clash is live in the browser - Isle Clash by neotygers…",
-      "until": "2026-12-30T20:35:28.414Z",
+      "targetId": "Reserved Table (Demo) by NioNola",
+      "until": "2026-12-30T21:05:35.445Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T19:04:18.884Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1414,
+    "ticks": 1434,
     "decideCalls": 22,
     "callsByKind": {
       "sleep": 1,
@@ -62,7 +64,7 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 22,
+      "stepDone": 23,
       "sparked": 2,
       "buildResult": 2,
       "replan": 8
@@ -94,36 +96,38 @@
       "wander https://imgflip.com/meme/217743513": 1,
       "wander Ko-fi and V0.3.23 - One Potion Please! - itch.io": 1,
       "write Tip platform cuts": 1,
-      "wander Isle Clash is live in the browser - Isle Clash by neotygers…": 1
+      "wander Isle Clash is live in the browser - Isle Clash by neotygers…": 1,
+      "wander Reserved Table (Demo) by NioNola": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 21,
+      "used": 22,
       "max": 40
     }
   },
   "web": {
     "pausedHosts": {
+      "neotygerstudio.itch.io": "2026-12-31T20:35:35.662Z",
       "nionola.itch.io": "2026-12-31T17:09:02.221Z",
       "thesugarray.itch.io": "2026-12-31T17:09:02.139Z",
       "itch.io": "2026-12-31T15:43:45.102Z"
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.319
+      "share": 0.313
     }
   },
   "allowance": {
-    "points": 1228,
+    "points": 1225,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 255
+    "minutes": 270
   },
   "needsCritical": {},
   "spend": {
@@ -158,14 +162,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 60,
-      "strangers": 60,
+      "trips": 61,
+      "strangers": 61,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.319,
+      "share": 0.313,
       "wouldFire": false
     },
     "draws": {
@@ -183,6 +187,7 @@
   "warnings": [
     "22 decide calls today (more than 15)",
     "4 plans turned down today",
+    "neotygerstudio.itch.io is paused until 2026-12-31T20:35Z (it answered 429 or 403)",
     "nionola.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
     "thesugarray.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
     "itch.io is paused until 2026-12-31T15:43Z (it answered 429 or 403)"
