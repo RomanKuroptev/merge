@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-12-30T19:19:24.808Z",
+  "updatedAt": "2026-12-30T19:35:18.843Z",
   "engine": "v0.20.0",
   "date": "2026-12-30",
   "lastTick": {
-    "at": "2026-12-30T19:19:24.808Z",
+    "at": "2026-12-30T19:35:18.843Z",
     "asleep": false,
-    "summary": "sync",
+    "summary": "step 2/4: write, looked for Ko-fi and V0.3.23 - One Potion Please! - itch.io, read nothing",
     "think": null,
-    "triggers": [],
-    "callsFailed": 0
+    "triggers": [
+      "stepDone"
+    ],
+    "callsFailed": 1
   },
   "plan": {
     "planId": "2026-12-30:731512a1",
-    "stepsLeft": 3,
+    "stepsLeft": 2,
     "current": {
-      "index": 0,
-      "verb": "wander",
-      "targetId": "Ko-fi and V0.3.23 - One Potion Please! - itch.io",
-      "until": "2026-12-30T19:34:18.884Z",
+      "index": 1,
+      "verb": "write",
+      "targetId": "Tip platform cuts",
+      "until": "2026-12-30T20:05:18.843Z",
       "overdueMinutes": 0
     },
     "lastReplanAt": "2026-12-30T19:04:18.884Z",
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1343,
+    "ticks": 1361,
     "decideCalls": 22,
     "callsByKind": {
       "sleep": 1,
@@ -62,12 +64,12 @@
     },
     "triggersByKind": {
       "newDay": 1,
-      "stepDone": 20,
+      "stepDone": 21,
       "sparked": 2,
       "buildResult": 2,
       "replan": 8
     },
-    "failures": 0,
+    "failures": 1,
     "rejections": 4,
     "refusals": 0,
     "cutOff": 0,
@@ -92,13 +94,14 @@
       "wander how small browser games get found and tipped": 1,
       "write Payout fees": 1,
       "wander https://imgflip.com/meme/217743513": 1,
-      "wander Ko-fi and V0.3.23 - One Potion Please! - itch.io": 1
+      "wander Ko-fi and V0.3.23 - One Potion Please! - itch.io": 1,
+      "write Tip platform cuts": 1
     },
     "longestGapMinutes": 4
   },
   "quotas": {
     "readings": {
-      "used": 20,
+      "used": 21,
       "max": 40
     }
   },
@@ -110,18 +113,18 @@
     },
     "topHost": {
       "host": "api.github.com",
-      "share": 0.326
+      "share": 0.319
     }
   },
   "allowance": {
-    "points": 1241,
+    "points": 1231,
     "max": 1500,
     "daily": 310,
     "dailySetOn": "2026-12-27"
   },
   "mood": {
     "label": "very good, a bit worn",
-    "minutes": 191
+    "minutes": 207
   },
   "needsCritical": {},
   "spend": {
@@ -156,14 +159,14 @@
       "repeatedDiary": 0
     },
     "doors": {
-      "trips": 59,
-      "strangers": 59,
+      "trips": 60,
+      "strangers": 60,
       "share": 1,
       "noDoorDays": 0
     },
     "oneHost": {
       "host": "api.github.com",
-      "share": 0.326,
+      "share": 0.319,
       "wouldFire": false
     },
     "draws": {
