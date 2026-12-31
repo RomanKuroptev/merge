@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T07:01:43.964Z",
+  "updatedAt": "2026-12-31T07:17:03.657Z",
   "engine": "v0.20.0",
   "date": "2026-12-31",
   "lastTick": {
-    "at": "2026-12-31T07:01:43.964Z",
+    "at": "2026-12-31T07:17:03.657Z",
     "asleep": false,
     "summary": "sync",
     "think": null,
@@ -15,24 +15,27 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-30T19:04:18.884Z",
-    "idleMinutes": 57
+    "idleMinutes": 72
   },
   "today": {
-    "ticks": 482,
-    "decideCalls": 2,
+    "ticks": 500,
+    "decideCalls": 4,
     "callsByKind": {
       "reflection": 1,
-      "morning": 2
+      "morning": 2,
+      "decide": 2
     },
     "spendByKind": {
       "reflection": 0.027024,
-      "morning": 0.059503
+      "morning": 0.059503,
+      "decide": 0.004221375
     },
     "triggersByKind": {
-      "newDay": 1
+      "newDay": 1,
+      "replan": 1
     },
     "failures": 0,
-    "rejections": 1,
+    "rejections": 2,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -64,11 +67,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 56
+    "minutes": 71
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.81857442,
+    "monthUsd": 8.82279579,
     "capUsd": 15,
     "paceUsd": 15,
     "quest": {
@@ -122,6 +125,7 @@
     }
   },
   "warnings": [
+    "no step in progress for 72 minutes while awake",
     "neotygerstudio.itch.io is paused until 2026-12-31T20:35Z (it answered 429 or 403)",
     "nionola.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
     "thesugarray.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
