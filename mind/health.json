@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T17:05:16.461Z",
+  "updatedAt": "2026-12-31T17:19:41.156Z",
   "engine": "v0.20.0",
   "date": "2026-12-31",
   "lastTick": {
-    "at": "2026-12-31T17:05:16.461Z",
+    "at": "2026-12-31T17:19:41.156Z",
     "asleep": false,
     "summary": "",
     "think": null,
@@ -15,31 +15,31 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-30T19:04:18.884Z",
-    "idleMinutes": 672
+    "idleMinutes": 686
   },
   "today": {
-    "ticks": 1197,
-    "decideCalls": 22,
+    "ticks": 1214,
+    "decideCalls": 24,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
-      "decide": 20,
+      "decide": 22,
       "goalreview": 1,
       "thought": 1
     },
     "spendByKind": {
       "reflection": 0.027024,
       "morning": 0.059503,
-      "decide": 0.04062755,
+      "decide": 0.044369925,
       "goalreview": 0.019216,
       "thought": 0.000764475
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 10
+      "replan": 11
     },
     "failures": 0,
-    "rejections": 11,
+    "rejections": 12,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -53,9 +53,7 @@
   },
   "web": {
     "pausedHosts": {
-      "neotygerstudio.itch.io": "2026-12-31T20:35:35.662Z",
-      "nionola.itch.io": "2026-12-31T17:09:02.221Z",
-      "thesugarray.itch.io": "2026-12-31T17:09:02.139Z"
+      "neotygerstudio.itch.io": "2026-12-31T20:35:35.662Z"
     },
     "topHost": {
       "host": "api.github.com",
@@ -70,11 +68,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 671
+    "minutes": 685
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.87918245,
+    "monthUsd": 8.88292483,
     "capUsd": 15,
     "paceUsd": 15,
     "quest": {
@@ -128,11 +126,9 @@
     }
   },
   "warnings": [
-    "no step in progress for 672 minutes while awake",
-    "22 decide calls today (more than 15)",
-    "11 plans turned down today",
-    "neotygerstudio.itch.io is paused until 2026-12-31T20:35Z (it answered 429 or 403)",
-    "nionola.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)",
-    "thesugarray.itch.io is paused until 2026-12-31T17:09Z (it answered 429 or 403)"
+    "no step in progress for 686 minutes while awake",
+    "24 decide calls today (more than 15)",
+    "12 plans turned down today",
+    "neotygerstudio.itch.io is paused until 2026-12-31T20:35Z (it answered 429 or 403)"
   ]
 }
