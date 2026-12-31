@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T22:51:17.508Z",
+  "updatedAt": "2026-12-31T23:06:36.269Z",
   "engine": "v0.20.0",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "lastTick": {
-    "at": "2026-12-31T22:51:17.508Z",
+    "at": "2026-12-31T23:06:36.269Z",
     "asleep": true,
     "summary": "",
     "think": null,
@@ -18,34 +18,17 @@
     "idleMinutes": 0
   },
   "today": {
-    "ticks": 1602,
-    "decideCalls": 32,
-    "callsByKind": {
-      "reflection": 1,
-      "morning": 2,
-      "decide": 30,
-      "goalreview": 1,
-      "thought": 1,
-      "sleep": 1
-    },
-    "spendByKind": {
-      "reflection": 0.027024,
-      "morning": 0.059503,
-      "decide": 0.060027925,
-      "goalreview": 0.019216,
-      "thought": 0.000764475,
-      "sleep": 0.017721
-    },
-    "triggersByKind": {
-      "newDay": 1,
-      "replan": 15
-    },
+    "ticks": 7,
+    "decideCalls": 0,
+    "callsByKind": {},
+    "spendByKind": {},
+    "triggersByKind": {},
     "failures": 0,
-    "rejections": 15,
+    "rejections": 0,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
-    "longestGapMinutes": 2
+    "longestGapMinutes": 0
   },
   "quotas": {
     "readings": {
@@ -68,13 +51,13 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 1030
+    "minutes": 1045
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.91630384,
+    "monthUsd": 0,
     "capUsd": 15,
-    "paceUsd": 15,
+    "paceUsd": 0.4838709677419355,
     "quest": {
       "earnedUsd": 0,
       "rentUsd": 23,
@@ -125,8 +108,5 @@
       "weekendRevisit": 0
     }
   },
-  "warnings": [
-    "32 decide calls today (more than 15)",
-    "15 plans turned down today"
-  ]
+  "warnings": []
 }
