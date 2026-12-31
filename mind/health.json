@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T18:04:54.257Z",
+  "updatedAt": "2026-12-31T18:20:22.382Z",
   "engine": "v0.20.0",
   "date": "2026-12-31",
   "lastTick": {
-    "at": "2026-12-31T18:04:54.257Z",
+    "at": "2026-12-31T18:20:22.382Z",
     "asleep": false,
-    "summary": "",
+    "summary": "sync",
     "think": null,
     "triggers": [],
     "callsFailed": 0
@@ -15,31 +15,31 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-30T19:04:18.884Z",
-    "idleMinutes": 736
+    "idleMinutes": 752
   },
   "today": {
-    "ticks": 1269,
-    "decideCalls": 24,
+    "ticks": 1288,
+    "decideCalls": 26,
     "callsByKind": {
       "reflection": 1,
       "morning": 2,
-      "decide": 22,
+      "decide": 24,
       "goalreview": 1,
       "thought": 1
     },
     "spendByKind": {
       "reflection": 0.027024,
       "morning": 0.059503,
-      "decide": 0.044369925,
+      "decide": 0.0483703,
       "goalreview": 0.019216,
       "thought": 0.000764475
     },
     "triggersByKind": {
       "newDay": 1,
-      "replan": 11
+      "replan": 12
     },
     "failures": 0,
-    "rejections": 12,
+    "rejections": 13,
     "refusals": 0,
     "cutOff": 0,
     "stepsStarted": {},
@@ -68,11 +68,11 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 735
+    "minutes": 751
   },
   "needsCritical": {},
   "spend": {
-    "monthUsd": 8.88292483,
+    "monthUsd": 8.88692521,
     "capUsd": 15,
     "paceUsd": 15,
     "quest": {
@@ -126,9 +126,9 @@
     }
   },
   "warnings": [
-    "no step in progress for 736 minutes while awake",
-    "24 decide calls today (more than 15)",
-    "12 plans turned down today",
+    "no step in progress for 752 minutes while awake",
+    "26 decide calls today (more than 15)",
+    "13 plans turned down today",
     "neotygerstudio.itch.io is paused until 2026-12-31T20:35Z (it answered 429 or 403)"
   ]
 }
