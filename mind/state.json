@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2027-01-01",
   "appliedStepAt": "2026-12-30T20:35:35.445Z",
-  "lastThinkAt": "2027-01-01T06:15:20.318Z",
-  "replanAfter": "2027-01-01T07:15:20.318Z",
+  "lastThinkAt": "2027-01-01T07:15:22.734Z",
+  "replanAfter": "2027-01-01T08:15:22.734Z",
   "allowance": {
     "points": 1500,
     "day": "2027-01-01"
@@ -276,7 +276,7 @@
     "pending": null
   },
   "thought": {
-    "lastAt": "2027-01-01T06:56:13.138Z",
+    "lastAt": "2027-01-01T07:11:29.522Z",
     "failures": 0,
     "replans": {
       "date": "2026-12-30",
@@ -406,8 +406,8 @@
   },
   "goalReviewEarlyOn": "2026-12-31",
   "planRejects": {
-    "count": 2,
-    "lastAt": "2027-01-01T06:15:20.318Z"
+    "count": 1,
+    "lastAt": "2027-01-01T07:15:22.734Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -1033,12 +1033,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-31T12:06:02.541Z",
-      "reasons": [
-        "step 1: \"wander\" three times in a row"
-      ]
-    },
-    {
       "at": "2026-12-31T13:06:05.298Z",
       "reasons": [
         "step 1: there is no proposal \"ways\"",
@@ -1097,15 +1091,21 @@
         "step 1: \"home\" has not gone 7 days without care",
         "step 2: today no trip has started from one of the starting points (listed above, with the doors), and at least one a day does: start a wander from one of them, by its address, not from a topic you chose"
       ]
+    },
+    {
+      "at": "2027-01-01T07:15:22.734Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2027-01-01T07:00:05.315Z",
-      "queue:due": "2027-01-01T07:00:05.315Z",
-      "hints": "2027-01-01T07:00:05.315Z",
-      "ledger": "2027-01-01T07:00:05.315Z",
-      "acts": "2027-01-01T07:00:05.315Z"
+      "queue": "2027-01-01T07:15:22.734Z",
+      "queue:due": "2027-01-01T07:15:22.734Z",
+      "hints": "2027-01-01T07:15:22.734Z",
+      "ledger": "2027-01-01T07:15:22.734Z",
+      "acts": "2027-01-01T07:15:22.734Z"
     },
     "fetches": {
       "day": "2026-12-28",
