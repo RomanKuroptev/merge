@@ -1,15 +1,13 @@
 {
-  "updatedAt": "2027-01-01T07:15:22.734Z",
+  "updatedAt": "2027-01-01T07:30:44.162Z",
   "engine": "v0.20.0",
   "date": "2027-01-01",
   "lastTick": {
-    "at": "2027-01-01T07:15:22.734Z",
+    "at": "2027-01-01T07:30:44.162Z",
     "asleep": false,
-    "summary": "thought about replan, plan rejected",
-    "think": "decide",
-    "triggers": [
-      "replan"
-    ],
+    "summary": "sync",
+    "think": null,
+    "triggers": [],
     "callsFailed": 0
   },
   "plan": {
@@ -17,10 +15,10 @@
     "stepsLeft": 0,
     "current": null,
     "lastReplanAt": "2026-12-30T19:04:18.884Z",
-    "idleMinutes": 61
+    "idleMinutes": 76
   },
   "today": {
-    "ticks": 493,
+    "ticks": 512,
     "decideCalls": 4,
     "callsByKind": {
       "morning": 2,
@@ -62,7 +60,7 @@
   },
   "mood": {
     "label": "very good, rested",
-    "minutes": 1525
+    "minutes": 1540
   },
   "needsCritical": {},
   "spend": {
@@ -120,6 +118,6 @@
     }
   },
   "warnings": [
-    "no step in progress for 61 minutes while awake"
+    "no step in progress for 76 minutes while awake"
   ]
 }
