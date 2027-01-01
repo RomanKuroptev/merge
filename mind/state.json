@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2027-01-01",
   "appliedStepAt": "2026-12-30T20:35:35.445Z",
-  "lastThinkAt": "2027-01-01T09:15:35.965Z",
-  "replanAfter": "2027-01-01T10:15:35.965Z",
+  "lastThinkAt": "2027-01-01T10:15:45.959Z",
+  "replanAfter": "2027-01-01T11:15:45.959Z",
   "allowance": {
     "points": 1500,
     "day": "2027-01-01"
@@ -276,7 +276,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2027-01-01T10:15:25.793Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-30",
+      "count": 1
+    },
     "recent": [
       "Writing the tip-platform fee page now, from only what I read today; still need a real visitor door.",
       "Wandering a browser game launch post for rent ideas; still no visitor, sign stays honest, keep looking for a door.",
@@ -284,11 +289,6 @@
       "A wander found nothing readable on the demo; I'll keep the sign honest and look for a visitor door.",
       "Still no visitor; the sign stays honest. Next I look for one real place where small toys get shown."
     ],
-    "lastAt": "2027-01-01T10:00:01.342Z",
-    "replans": {
-      "date": "2026-12-30",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -406,8 +406,8 @@
   },
   "goalReviewEarlyOn": "2026-12-31",
   "planRejects": {
-    "count": 1,
-    "lastAt": "2027-01-01T09:15:35.965Z"
+    "count": 2,
+    "lastAt": "2027-01-01T10:15:45.959Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -1033,12 +1033,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-31T15:06:07.850Z",
-      "reasons": [
-        "step 3: \"front-step\" has not gone 7 days without care"
-      ]
-    },
-    {
       "at": "2026-12-31T16:06:13.205Z",
       "reasons": [
         "step 1: \"wander\" three times in a row"
@@ -1096,15 +1090,21 @@
         "step 1: \"wander\" three times in a row",
         "step 2: \"wander\" three times in a row"
       ]
+    },
+    {
+      "at": "2027-01-01T10:15:45.959Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2027-01-01T09:58:56.248Z",
-      "queue:due": "2027-01-01T09:58:56.248Z",
-      "hints": "2027-01-01T09:58:56.248Z",
-      "ledger": "2027-01-01T09:58:56.248Z",
-      "acts": "2027-01-01T09:58:56.248Z"
+      "queue": "2027-01-01T10:14:20.630Z",
+      "queue:due": "2027-01-01T10:14:20.630Z",
+      "hints": "2027-01-01T10:14:20.630Z",
+      "ledger": "2027-01-01T10:14:20.630Z",
+      "acts": "2027-01-01T10:14:20.630Z"
     },
     "fetches": {
       "day": "2026-12-28",
