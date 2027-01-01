@@ -2,7 +2,7 @@
   "month": "2027-01",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.0884625,
+  "spentUsd": 0.11193525,
   "calls": [
     {
       "at": "2027-01-01T06:15:20.318Z",
@@ -203,6 +203,46 @@
       "cacheWrite": 0,
       "output": 1535,
       "usd": 0.0014301
+    },
+    {
+      "at": "2027-01-01T16:16:11.076Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 5963,
+      "cacheRead": 0,
+      "cacheWrite": 5700,
+      "output": 1571,
+      "usd": 0.0020943000000000003
+    },
+    {
+      "at": "2027-01-01T16:16:11.076Z",
+      "kind": "decide",
+      "model": "claude-haiku-5-5",
+      "input": 6017,
+      "cacheRead": 5700,
+      "cacheWrite": 0,
+      "output": 1976,
+      "usd": 0.0016467
+    },
+    {
+      "at": "2027-01-01T16:16:39.853Z",
+      "kind": "goalreview",
+      "model": "claude-sonnet-5-5",
+      "input": 7363,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 425,
+      "usd": 0.018976
+    },
+    {
+      "at": "2027-01-01T16:18:22.611Z",
+      "kind": "thought",
+      "model": "claude-haiku-5-5",
+      "input": 555,
+      "cacheRead": 0,
+      "cacheWrite": 5270,
+      "output": 83,
+      "usd": 0.00075575
     }
   ],
   "byKind": {
@@ -215,12 +255,28 @@
       "usd": 0.054544
     },
     "decide": {
-      "calls": 18,
-      "input": 108140,
-      "cacheRead": 51300,
-      "cacheWrite": 51300,
-      "output": 32358,
-      "usd": 0.0339185
+      "calls": 20,
+      "input": 120120,
+      "cacheRead": 57000,
+      "cacheWrite": 57000,
+      "output": 35905,
+      "usd": 0.0376595
+    },
+    "goalreview": {
+      "calls": 1,
+      "input": 7363,
+      "cacheRead": 0,
+      "cacheWrite": 0,
+      "output": 425,
+      "usd": 0.018976
+    },
+    "thought": {
+      "calls": 1,
+      "input": 555,
+      "cacheRead": 0,
+      "cacheWrite": 5270,
+      "output": 83,
+      "usd": 0.00075575
     }
   },
   "history": [
@@ -245,5 +301,5 @@
       "calls": 500
     }
   ],
-  "journalN": 1091
+  "journalN": 1095
 }
