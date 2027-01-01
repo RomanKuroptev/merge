@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2027-01-01",
   "appliedStepAt": "2026-12-30T20:35:35.445Z",
-  "lastThinkAt": "2027-01-01T08:15:30.105Z",
-  "replanAfter": "2027-01-01T09:15:30.105Z",
+  "lastThinkAt": "2027-01-01T09:15:35.965Z",
+  "replanAfter": "2027-01-01T10:15:35.965Z",
   "allowance": {
     "points": 1500,
     "day": "2027-01-01"
@@ -276,7 +276,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2027-01-01T09:14:05.152Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-30",
+      "count": 1
+    },
     "recent": [
       "Writing the tip-platform fee page now, from only what I read today; still need a real visitor door.",
       "Wandering a browser game launch post for rent ideas; still no visitor, sign stays honest, keep looking for a door.",
@@ -284,11 +289,6 @@
       "A wander found nothing readable on the demo; I'll keep the sign honest and look for a visitor door.",
       "Still no visitor; the sign stays honest. Next I look for one real place where small toys get shown."
     ],
-    "lastAt": "2027-01-01T08:58:42.141Z",
-    "replans": {
-      "date": "2026-12-30",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -406,8 +406,8 @@
   },
   "goalReviewEarlyOn": "2026-12-31",
   "planRejects": {
-    "count": 2,
-    "lastAt": "2027-01-01T08:15:30.105Z"
+    "count": 1,
+    "lastAt": "2027-01-01T09:15:35.965Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -1033,13 +1033,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2026-12-31T14:06:05.891Z",
-      "reasons": [
-        "step 1: \"wander\" three times in a row",
-        "step 2: you have written about this 3 times in the last 7 days (\"One-Button Dice, the plain price\", \"One-Button Dice: the plain price\", \"Where a first visitor finds my toys\"): write about something else, or make or read something instead"
-      ]
-    },
-    {
       "at": "2026-12-31T15:06:07.850Z",
       "reasons": [
         "step 3: \"front-step\" has not gone 7 days without care"
@@ -1096,15 +1089,22 @@
       "reasons": [
         "step 1: \"wander\" three times in a row"
       ]
+    },
+    {
+      "at": "2027-01-01T09:15:35.965Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row",
+        "step 2: \"wander\" three times in a row"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2027-01-01T08:57:37.386Z",
-      "queue:due": "2027-01-01T08:57:37.386Z",
-      "hints": "2027-01-01T08:57:37.386Z",
-      "ledger": "2027-01-01T08:57:37.386Z",
-      "acts": "2027-01-01T08:57:37.386Z"
+      "queue": "2027-01-01T09:13:00.070Z",
+      "queue:due": "2027-01-01T09:13:00.070Z",
+      "hints": "2027-01-01T09:13:00.070Z",
+      "ledger": "2027-01-01T09:13:00.070Z",
+      "acts": "2027-01-01T09:13:00.070Z"
     },
     "fetches": {
       "day": "2026-12-28",
