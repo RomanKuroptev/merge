@@ -1,8 +1,8 @@
 {
   "lastPlanDate": "2027-01-02",
   "appliedStepAt": "2026-12-30T20:35:35.445Z",
-  "lastThinkAt": "2027-01-02T18:49:51.071Z",
-  "replanAfter": "2027-01-02T19:49:51.071Z",
+  "lastThinkAt": "2027-01-02T19:49:59.035Z",
+  "replanAfter": "2027-01-02T20:49:59.035Z",
   "allowance": {
     "points": 1500,
     "day": "2027-01-02"
@@ -281,7 +281,12 @@
     "pending": null
   },
   "thought": {
+    "lastAt": "2027-01-02T19:49:18.639Z",
     "failures": 0,
+    "replans": {
+      "date": "2026-12-30",
+      "count": 1
+    },
     "recent": [
       "Wandering a browser game launch post for rent ideas; still no visitor, sign stays honest, keep looking for a door.",
       "Demo wander: robots file blocked one page; I'll keep the sign honest and keep looking for a visitor door.",
@@ -289,11 +294,6 @@
       "Still no visitor; the sign stays honest. Next I look for one real place where small toys get shown.",
       "Still no visitor. Next: one concrete outside step, finding an open page where strangers see small toys."
     ],
-    "lastAt": "2027-01-02T19:34:52.133Z",
-    "replans": {
-      "date": "2026-12-30",
-      "count": 1
-    },
     "lastInput": "no step#"
   },
   "reflect": {
@@ -411,8 +411,8 @@
   },
   "goalReviewEarlyOn": "2027-01-01",
   "planRejects": {
-    "count": 1,
-    "lastAt": "2027-01-02T18:49:51.071Z"
+    "count": 2,
+    "lastAt": "2027-01-02T19:49:59.035Z"
   },
   "sleepRewrite": null,
   "trips": {
@@ -1038,12 +1038,6 @@
   "pausedHosts": {},
   "rejections": [
     {
-      "at": "2027-01-02T09:48:42.234Z",
-      "reasons": [
-        "step 1: \"wander\" three times in a row"
-      ]
-    },
-    {
       "at": "2027-01-02T10:48:52.116Z",
       "reasons": [
         "step 1: \"wander\" three times in a row"
@@ -1101,15 +1095,23 @@
         "step 1: \"wander\" three times in a row",
         "step 4: \"front-step\" has not gone 7 days without care"
       ]
+    },
+    {
+      "at": "2027-01-02T19:49:59.035Z",
+      "reasons": [
+        "step 1: \"wander\" three times in a row",
+        "step 3: \"home\" has not gone 7 days without care",
+        "step 4: it would start 43 minutes before bed, and nothing starts in the last 45"
+      ]
     }
   ],
   "quest": {
     "polls": {
-      "queue": "2027-01-02T19:32:26.452Z",
-      "queue:due": "2027-01-02T19:32:26.452Z",
-      "hints": "2027-01-02T19:32:26.452Z",
-      "ledger": "2027-01-02T19:32:26.452Z",
-      "acts": "2027-01-02T19:32:26.452Z"
+      "queue": "2027-01-02T19:47:53.242Z",
+      "queue:due": "2027-01-02T19:47:53.242Z",
+      "hints": "2027-01-02T19:47:53.242Z",
+      "ledger": "2027-01-02T19:47:53.242Z",
+      "acts": "2027-01-02T19:47:53.242Z"
     },
     "fetches": {
       "day": "2026-12-28",
