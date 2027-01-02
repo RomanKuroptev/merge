@@ -2,7 +2,7 @@
   "month": "2027-01",
   "serverUsd": 7.4,
   "capUsd": 15,
-  "spentUsd": 0.14401235,
+  "spentUsd": 0.20040835,
   "calls": [
     {
       "at": "2027-01-01T06:15:20.318Z",
@@ -334,16 +334,36 @@
       "output": 1540,
       "usd": 0.016717,
       "batch": "msgbatch_018rPhaBhRXSCyxZ25AZEosb"
+    },
+    {
+      "at": "2027-01-02T06:48:28.162Z",
+      "kind": "morning",
+      "model": "claude-sonnet-5-5",
+      "input": 6465,
+      "cacheRead": 0,
+      "cacheWrite": 5650,
+      "output": 692,
+      "usd": 0.033975
+    },
+    {
+      "at": "2027-01-02T06:48:28.162Z",
+      "kind": "morning",
+      "model": "claude-sonnet-5-5",
+      "input": 6613,
+      "cacheRead": 5650,
+      "cacheWrite": 0,
+      "output": 863,
+      "usd": 0.022421
     }
   ],
   "byKind": {
     "morning": {
-      "calls": 2,
-      "input": 13092,
-      "cacheRead": 5700,
-      "cacheWrite": 5700,
-      "output": 1354,
-      "usd": 0.054544
+      "calls": 4,
+      "input": 26170,
+      "cacheRead": 11350,
+      "cacheWrite": 11350,
+      "output": 2909,
+      "usd": 0.11094
     },
     "decide": {
       "calls": 28,
@@ -400,5 +420,5 @@
       "calls": 500
     }
   ],
-  "journalN": 1104
+  "journalN": 1106
 }
